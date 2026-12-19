@@ -1,0 +1,6 @@
+[original] bars27-34: 25.2s notes_in=189 notes_out=129 groups={'voice': 53, 'electric_guitar': 37, 'synth_bass': 39} STATS=-
+[original] bars44-51: 25.8s notes_in=546 notes_out=400 groups={'electric_guitar': 243, 'synth_lead': 157} STATS=-
+[patched] bars27-34: 25.5s notes_in=189 notes_out=136 groups={'voice': 60, 'electric_guitar': 37, 'synth_bass': 39} STATS={'unassigned': 11, 'total_notes': 189, 'reassigned': 11}
+[patched] bars44-51: 25.3s notes_in=546 notes_out=409 groups={'electric_guitar': 243, 'synth_voice': 90, 'synth_lead': 76} STATS={'unassigned': 15, 'total_notes': 546, 'reassigned': 15}
+DONE
+exit=0

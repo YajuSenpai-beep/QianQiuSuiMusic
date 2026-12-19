@@ -1,0 +1,225 @@
+{
+ "bars10-17": {
+  "base_full": {
+   "notes": 242,
+   "drums": 28,
+   "chroma": 0.714,
+   "agree_full": 1.0,
+   "agree_det": 0.645,
+   "tracks": {
+    "distorted electric guitar": 216,
+    "electric bass": 26
+   }
+  },
+  "cond_A_hybrid8": {
+   "sec": 20.2,
+   "eos_warn": 0,
+   "notes": 315,
+   "drums": 19,
+   "chroma": 0.725,
+   "agree_full": 0.832,
+   "agree_det": 0.66,
+   "tracks": {
+    "acoustic piano": 212,
+    "string ensemble": 103
+   }
+  },
+  "cond_B_broad": {
+   "sec": 43.0,
+   "eos_warn": 0,
+   "notes": 838,
+   "drums": 61,
+   "chroma": 0.732,
+   "agree_full": 0.393,
+   "agree_det": 0.366,
+   "tracks": {
+    "acoustic piano": 274,
+    "electric piano": 205,
+    "clean electric guitar": 189,
+    "electric bass": 13,
+    "string ensemble": 88,
+    "synth lead": 69
+   }
+  },
+  "cond_C_minimal": {
+   "sec": 22.1,
+   "eos_warn": 0,
+   "notes": 414,
+   "drums": 41,
+   "chroma": 0.714,
+   "agree_full": 0.708,
+   "agree_det": 0.548,
+   "tracks": {
+    "acoustic piano": 244,
+    "string ensemble": 170
+   }
+  },
+  "cfg2_condA": {
+   "sec": 22.1,
+   "eos_warn": 0,
+   "notes": 302,
+   "drums": 30,
+   "chroma": 0.697,
+   "agree_full": 0.785,
+   "agree_det": 0.656,
+   "tracks": {
+    "acoustic piano": 210,
+    "string ensemble": 89,
+    "electric bass": 3
+   }
+  }
+ },
+ "bars27-34": {
+  "base_full": {
+   "notes": 133,
+   "drums": 94,
+   "chroma": 0.534,
+   "agree_full": 1.0,
+   "agree_det": 0.383,
+   "tracks": {
+    "distorted electric guitar": 68,
+    "electric bass": 65
+   }
+  },
+  "cond_A_hybrid8": {
+   "sec": 15.7,
+   "eos_warn": 0,
+   "notes": 220,
+   "drums": 121,
+   "chroma": 0.519,
+   "agree_full": 0.509,
+   "agree_det": 0.441,
+   "tracks": {
+    "distorted electric guitar": 37,
+    "electric bass": 74,
+    "string ensemble": 17,
+    "synth strings": 92
+   }
+  },
+  "cond_B_broad": {
+   "sec": 72.8,
+   "eos_warn": 2,
+   "notes": 374,
+   "drums": 117,
+   "chroma": 0.575,
+   "agree_full": 0.206,
+   "agree_det": 0.289,
+   "tracks": {
+    "electric bass": 78,
+    "string ensemble": 74,
+    "acoustic piano": 72,
+    "electric piano": 72,
+    "distorted electric guitar": 42,
+    "synth strings": 36
+   }
+  },
+  "cond_C_minimal": {
+   "sec": 8.4,
+   "eos_warn": 0,
+   "notes": 101,
+   "drums": 102,
+   "chroma": 0.469,
+   "agree_full": 0.604,
+   "agree_det": 0.564,
+   "tracks": {
+    "distorted electric guitar": 49,
+    "string ensemble": 19,
+    "electric bass": 33
+   }
+  },
+  "cfg2_condA": {
+   "sec": 12.4,
+   "eos_warn": 0,
+   "notes": 132,
+   "drums": 81,
+   "chroma": 0.519,
+   "agree_full": 0.591,
+   "agree_det": 0.614,
+   "tracks": {
+    "distorted electric guitar": 35,
+    "electric bass": 42,
+    "string ensemble": 43,
+    "synth strings": 10,
+    "synth pad": 2
+   }
+  }
+ },
+ "bars44-51": {
+  "base_full": {
+   "notes": 443,
+   "drums": 119,
+   "chroma": 0.577,
+   "agree_full": 1.0,
+   "agree_det": 0.668,
+   "tracks": {
+    "electric bass": 90,
+    "acoustic piano": 323,
+    "string ensemble": 30
+   }
+  },
+  "cond_A_hybrid8": {
+   "sec": 26.1,
+   "eos_warn": 0,
+   "notes": 505,
+   "drums": 136,
+   "chroma": 0.541,
+   "agree_full": 0.63,
+   "agree_det": 0.55,
+   "tracks": {
+    "electric bass": 89,
+    "acoustic piano": 315,
+    "distorted electric guitar": 32,
+    "string ensemble": 56,
+    "synth strings": 13
+   }
+  },
+  "cond_B_broad": {
+   "sec": 59.6,
+   "eos_warn": 1,
+   "notes": 872,
+   "drums": 130,
+   "chroma": 0.581,
+   "agree_full": 0.439,
+   "agree_det": 0.397,
+   "tracks": {
+    "acoustic guitar": 581,
+    "electric bass": 94,
+    "acoustic piano": 48,
+    "electric piano": 36,
+    "string ensemble": 70,
+    "synth strings": 36,
+    "synth pad": 7
+   }
+  },
+  "cond_C_minimal": {
+   "sec": 26.0,
+   "eos_warn": 0,
+   "notes": 496,
+   "drums": 107,
+   "chroma": 0.586,
+   "agree_full": 0.565,
+   "agree_det": 0.528,
+   "tracks": {
+    "electric bass": 94,
+    "acoustic piano": 289,
+    "distorted electric guitar": 68,
+    "string ensemble": 45
+   }
+  },
+  "cfg2_condA": {
+   "sec": 17.0,
+   "eos_warn": 0,
+   "notes": 237,
+   "drums": 98,
+   "chroma": 0.508,
+   "agree_full": 0.549,
+   "agree_det": 0.603,
+   "tracks": {
+    "acoustic piano": 179,
+    "string ensemble": 47,
+    "distorted electric guitar": 10,
+    "electric bass": 1
+   }
+  }
+ }
+}

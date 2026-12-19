@@ -1,0 +1,25 @@
+{
+ "n_notes": 286,
+ "det": {
+  "guitar": 172,
+  "bass": 86,
+  "keys": 7,
+  "lead": 19,
+  "strings": 2
+ },
+ "base": {
+  "keys": 204,
+  "strings": 9,
+  "bass": 73
+ },
+ "condA": {
+  "keys": 105,
+  "guitar": 71,
+  "strings": 28,
+  "bass": 73
+ },
+ "sil_det": -0.10327655189547297,
+ "sil_base": -0.048788390302863784,
+ "sil_cond": -0.026378152863655177,
+ "sil_vote": -0.04029266185680045
+}

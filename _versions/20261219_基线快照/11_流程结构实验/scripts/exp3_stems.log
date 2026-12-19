@@ -1,0 +1,134 @@
+D:\transcribe_work\pkgs\pretty_midi\pretty_midi.py:122: RuntimeWarning: Tempo, Key or Time signature change events found on non-zero tracks.  This is not a valid type 0 or type 1 MIDI file.  Tempo, Key or Time Signature may be wrong.
+  warnings.warn(
+[muscriptor] load audio: 0.03s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.008s
+[muscriptor] encode conditions (total): 0.010s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] generate total: 4.80s
+[muscriptor] transcribe total: 4.83s (20.6s audio)
+[bars27-34] stem=drums    4.8s n=157 tracks={'drums': 157} agree_base=0.24 agree_det=0.53
+[muscriptor] load audio: 0.02s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] generate total: 1.20s
+[muscriptor] transcribe total: 1.22s (20.6s audio)
+[bars27-34] stem=bass     1.2s n=  0 tracks={} agree_base=0.00 agree_det=0.00
+[muscriptor] load audio: 0.02s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.008s
+[muscriptor] encode conditions (total): 0.011s
+[muscriptor] mel-spec (1 × 80000 samples): 0.018s
+[muscriptor] encode conditions (total): 0.026s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] generate total: 7.82s
+[muscriptor] transcribe total: 7.84s (20.6s audio)
+[bars27-34] stem=other    7.8s n= 99 tracks={'string ensemble': 69, 'french horn': 30} agree_base=0.11 agree_det=0.17
+[muscriptor] load audio: 0.04s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.007s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.007s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.010s
+[muscriptor] generate total: 1.88s
+[muscriptor] transcribe total: 1.92s (20.6s audio)
+[bars27-34] stem=vocals   1.9s n=  0 tracks={} agree_base=0.00 agree_det=0.00
+[bars27-34] full_base n=227 {'drums': 94, 'guitar': 68, 'bass': 65}  stems_union n=256 {'drums': 157, 'strings': 69, 'french horn': 30} (agree_base=0.191, agree_det=0.391)
+[muscriptor] load audio: 0.04s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.007s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.009s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.007s
+[muscriptor] generate total: 4.18s
+[muscriptor] transcribe total: 4.22s (20.6s audio)
+[bars44-51] stem=drums    4.2s n= 63 tracks={'drums': 63} agree_base=0.54 agree_det=0.30
+[muscriptor] load audio: 0.06s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.010s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.009s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.009s
+[muscriptor] generate total: 2.10s
+[muscriptor] transcribe total: 2.16s (20.6s audio)
+[bars44-51] stem=bass     2.2s n=  0 tracks={} agree_base=0.00 agree_det=0.00
+[muscriptor] load audio: 0.04s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.007s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] mel-spec (1 × 80000 samples): 0.009s
+[muscriptor] encode conditions (total): 0.028s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] generate total: 59.30s
+[muscriptor] transcribe total: 59.34s (20.6s audio)
+[bars44-51] stem=other   59.3s n=461 tracks={'acoustic piano': 447, 'drums': 14} agree_base=0.36 agree_det=0.32
+[muscriptor] load audio: 0.02s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] generate total: 6.87s
+[muscriptor] transcribe total: 6.89s (20.6s audio)
+[bars44-51] stem=vocals   6.9s n=102 tracks={'voice': 102} agree_base=0.14 agree_det=0.14
+[bars44-51] full_base n=562 {'drums': 119, 'bass': 90, 'keys': 323, 'strings': 30}  stems_union n=626 {'drums': 77, 'keys': 447, 'voice': 102} (agree_base=0.343, agree_det=0.289)
+DONE
+exit=0

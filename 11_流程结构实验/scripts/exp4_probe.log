@@ -1,0 +1,360 @@
+D:\transcribe_work\pkgs\pretty_midi\pretty_midi.py:122: RuntimeWarning: Tempo, Key or Time signature change events found on non-zero tracks.  This is not a valid type 0 or type 1 MIDI file.  Tempo, Key or Time Signature may be wrong.
+  warnings.warn(
+
+== bars27-34: base full-mix pitched=133 chroma=0.534 agree_det=0.376
+[muscriptor] load audio: 0.07s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.029s
+[muscriptor] encode conditions (total): 0.037s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.010s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.011s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.009s
+[muscriptor] generate total: 25.86s
+[muscriptor] transcribe total: 25.93s (20.6s audio)
+  acoustic_piano              26.0 s  pitched=199  recall_base=0.242  agree_det=0.221  chroma=0.544  {'acoustic piano': 1}
+[muscriptor] load audio: 0.05s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.009s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.007s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.009s
+[muscriptor] mel-spec (1 × 80000 samples): 0.014s
+[muscriptor] encode conditions (total): 0.018s
+[muscriptor] generate total: 18.77s
+[muscriptor] transcribe total: 18.82s (20.6s audio)
+  distorted_electric_guitar   18.8 s  pitched=77  recall_base=0.203  agree_det=0.494  chroma=0.429  {'distorted electric guitar': 1}
+[muscriptor] load audio: 0.05s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.013s
+[muscriptor] encode conditions (total): 0.019s
+[muscriptor] mel-spec (1 × 80000 samples): 0.012s
+[muscriptor] encode conditions (total): 0.017s
+[muscriptor] mel-spec (1 × 80000 samples): 0.027s
+[muscriptor] encode conditions (total): 0.035s
+[muscriptor] mel-spec (1 × 80000 samples): 0.018s
+[muscriptor] encode conditions (total): 0.021s
+[muscriptor] mel-spec (1 × 80000 samples): 0.012s
+[muscriptor] encode conditions (total): 0.017s
+[muscriptor] generate total: 79.78s
+[muscriptor] transcribe total: 79.83s (20.6s audio)
+  clean_electric_guitar       79.9 s  pitched=243  recall_base=0.181  agree_det=0.173  chroma=0.585  {'clean electric guitar': 1}
+[muscriptor] load audio: 0.05s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.012s
+[muscriptor] encode conditions (total): 0.017s
+[muscriptor] mel-spec (1 × 80000 samples): 0.013s
+[muscriptor] encode conditions (total): 0.018s
+[muscriptor] mel-spec (1 × 80000 samples): 0.022s
+[muscriptor] encode conditions (total): 0.029s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.007s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] generate total: 26.05s
+[muscriptor] transcribe total: 26.10s (20.6s audio)
+  string_ensemble             26.1 s  pitched=114  recall_base=0.181  agree_det=0.316  chroma=0.394  {'string ensemble': 1}
+[muscriptor] load audio: 0.05s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.012s
+[muscriptor] encode conditions (total): 0.015s
+[muscriptor] mel-spec (1 × 80000 samples): 0.008s
+[muscriptor] encode conditions (total): 0.010s
+[muscriptor] mel-spec (1 × 80000 samples): 0.008s
+[muscriptor] encode conditions (total): 0.012s
+[muscriptor] mel-spec (1 × 80000 samples): 0.009s
+[muscriptor] encode conditions (total): 0.013s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.010s
+[muscriptor] generate total: 22.67s
+[muscriptor] transcribe total: 22.71s (20.6s audio)
+  synth_strings               22.7 s  pitched=216  recall_base=0.211  agree_det=0.236  chroma=0.517  {'synth strings': 1}
+[muscriptor] load audio: 0.03s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.008s
+[muscriptor] encode conditions (total): 0.011s
+[muscriptor] mel-spec (1 × 80000 samples): 0.009s
+[muscriptor] encode conditions (total): 0.011s
+[muscriptor] mel-spec (1 × 80000 samples): 0.011s
+[muscriptor] encode conditions (total): 0.015s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.010s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.009s
+[muscriptor] generate total: 23.23s
+[muscriptor] transcribe total: 23.26s (20.6s audio)
+  synth_lead                  23.3 s  pitched=209  recall_base=0.264  agree_det=0.22  chroma=0.552  {'synth lead': 1}
+[muscriptor] load audio: 0.04s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.011s
+[muscriptor] encode conditions (total): 0.013s
+[muscriptor] mel-spec (1 × 80000 samples): 0.008s
+[muscriptor] encode conditions (total): 0.011s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.011s
+[muscriptor] mel-spec (1 × 80000 samples): 0.008s
+[muscriptor] encode conditions (total): 0.010s
+[muscriptor] mel-spec (1 × 80000 samples): 0.010s
+[muscriptor] encode conditions (total): 0.013s
+[muscriptor] generate total: 25.70s
+[muscriptor] transcribe total: 25.74s (20.6s audio)
+  synth_pad                   25.8 s  pitched=269  recall_base=0.282  agree_det=0.182  chroma=0.669  {'synth pad': 1}
+[muscriptor] load audio: 0.04s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.009s
+[muscriptor] encode conditions (total): 0.012s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.009s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.009s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] mel-spec (1 × 80000 samples): 0.008s
+[muscriptor] encode conditions (total): 0.013s
+[muscriptor] generate total: 22.36s
+[muscriptor] transcribe total: 22.40s (20.6s audio)
+  electric_bass               22.4 s  pitched=228  recall_base=0.405  agree_det=0.263  chroma=0.622  {'electric bass': 1}
+[muscriptor] load audio: 0.04s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.011s
+[muscriptor] encode conditions (total): 0.015s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.009s
+[muscriptor] mel-spec (1 × 80000 samples): 0.009s
+[muscriptor] encode conditions (total): 0.011s
+[muscriptor] mel-spec (1 × 80000 samples): 0.009s
+[muscriptor] encode conditions (total): 0.012s
+[muscriptor] mel-spec (1 × 80000 samples): 0.017s
+[muscriptor] encode conditions (total): 0.022s
+[muscriptor] generate total: 2.79s
+[muscriptor] transcribe total: 2.83s (20.6s audio)
+  orchestral_harp              2.8 s  pitched=0  recall_base=0.0  agree_det=0.0  chroma=0.0  {}
+[muscriptor] load audio: 0.05s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.011s
+[muscriptor] encode conditions (total): 0.014s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.010s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.010s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] generate total: 15.16s
+[muscriptor] transcribe total: 15.20s (20.6s audio)
+  flutes                      15.2 s  pitched=153  recall_base=0.22  agree_det=0.203  chroma=0.534  {'flutes': 1}
+[muscriptor] load audio: 0.04s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] generate total: 8.99s
+[muscriptor] transcribe total: 9.04s (20.6s audio)
+  french_horn                  9.1 s  pitched=141  recall_base=0.189  agree_det=0.369  chroma=0.512  {'french horn': 1}
+
+== bars44-51: base full-mix pitched=443 chroma=0.577 agree_det=0.668
+[muscriptor] load audio: 0.03s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] generate total: 18.07s
+[muscriptor] transcribe total: 18.10s (20.6s audio)
+  acoustic_piano              18.1 s  pitched=236  recall_base=0.302  agree_det=0.572  chroma=0.404  {'acoustic piano': 1}
+[muscriptor] load audio: 0.02s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] generate total: 38.26s
+[muscriptor] transcribe total: 38.29s (20.6s audio)
+  distorted_electric_guitar   38.4 s  pitched=808  recall_base=0.617  agree_det=0.321  chroma=0.712  {'distorted electric guitar': 1}
+[muscriptor] load audio: 0.02s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.007s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] generate total: 24.54s
+[muscriptor] transcribe total: 24.56s (20.6s audio)
+  clean_electric_guitar       24.6 s  pitched=606  recall_base=0.601  agree_det=0.411  chroma=0.715  {'clean electric guitar': 1}
+[muscriptor] load audio: 0.04s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.007s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] generate total: 31.80s
+[muscriptor] transcribe total: 31.84s (20.6s audio)
+  string_ensemble             31.9 s  pitched=665  recall_base=0.553  agree_det=0.328  chroma=0.668  {'string ensemble': 1}
+[muscriptor] load audio: 0.05s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] generate total: 26.89s
+[muscriptor] transcribe total: 26.94s (20.6s audio)
+  synth_strings               27.0 s  pitched=664  recall_base=0.601  agree_det=0.369  chroma=0.675  {'synth strings': 1}
+[muscriptor] load audio: 0.05s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.007s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] generate total: 23.89s
+[muscriptor] transcribe total: 23.95s (20.6s audio)
+  synth_lead                  24.0 s  pitched=615  recall_base=0.577  agree_det=0.395  chroma=0.623  {'synth lead': 1}
+[muscriptor] load audio: 0.04s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.007s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] generate total: 24.02s
+[muscriptor] transcribe total: 24.06s (20.6s audio)
+  synth_pad                   24.1 s  pitched=655  recall_base=0.614  agree_det=0.385  chroma=0.646  {'synth pad': 1}
+[muscriptor] load audio: 0.03s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] generate total: 7.84s
+[muscriptor] transcribe total: 7.88s (20.6s audio)
+  electric_bass                7.9 s  pitched=94  recall_base=0.144  agree_det=0.809  chroma=0.263  {'electric bass': 1}
+[muscriptor] load audio: 0.02s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] generate total: 11.87s
+[muscriptor] transcribe total: 11.89s (20.6s audio)
+  orchestral_harp             11.9 s  pitched=237  recall_base=0.164  agree_det=0.283  chroma=0.674  {'orchestral harp': 1}
+[muscriptor] load audio: 0.05s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] generate total: 51.92s
+[muscriptor] transcribe total: 51.97s (20.6s audio)
+  flutes                      52.0 s  pitched=316  recall_base=0.283  agree_det=0.383  chroma=0.55  {'flutes': 1}
+[muscriptor] load audio: 0.02s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] generate total: 18.27s
+[muscriptor] transcribe total: 18.29s (20.6s audio)
+  french_horn                 18.3 s  pitched=337  recall_base=0.254  agree_det=0.326  chroma=0.549  {'french horn': 1}
+DONE
+exit=0

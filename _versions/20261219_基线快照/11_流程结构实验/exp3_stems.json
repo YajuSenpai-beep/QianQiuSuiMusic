@@ -1,0 +1,113 @@
+{
+ "bars27-34": {
+  "full_base": {
+   "n": 227,
+   "tracks": {
+    "drums": 94,
+    "guitar": 68,
+    "bass": 65
+   },
+   "agree_det": 0.436
+  },
+  "drums": {
+   "sec": 4.8,
+   "n": 157,
+   "tracks": {
+    "drums": 157
+   },
+   "agree_base": 0.242,
+   "agree_det": 0.529
+  },
+  "bass": {
+   "sec": 1.2,
+   "n": 0,
+   "tracks": {},
+   "agree_base": 0.0,
+   "agree_det": 0.0
+  },
+  "other": {
+   "sec": 7.8,
+   "n": 99,
+   "tracks": {
+    "string ensemble": 69,
+    "french horn": 30
+   },
+   "agree_base": 0.111,
+   "agree_det": 0.172
+  },
+  "vocals": {
+   "sec": 1.9,
+   "n": 0,
+   "tracks": {},
+   "agree_base": 0.0,
+   "agree_det": 0.0
+  },
+  "stems_union": {
+   "n": 256,
+   "tracks": {
+    "drums": 157,
+    "strings": 69,
+    "french horn": 30
+   },
+   "agree_base": 0.191,
+   "agree_det": 0.391
+  }
+ },
+ "bars44-51": {
+  "full_base": {
+   "n": 562,
+   "tracks": {
+    "drums": 119,
+    "bass": 90,
+    "keys": 323,
+    "strings": 30
+   },
+   "agree_det": 0.632
+  },
+  "drums": {
+   "sec": 4.2,
+   "n": 63,
+   "tracks": {
+    "drums": 63
+   },
+   "agree_base": 0.54,
+   "agree_det": 0.302
+  },
+  "bass": {
+   "sec": 2.2,
+   "n": 0,
+   "tracks": {},
+   "agree_base": 0.0,
+   "agree_det": 0.0
+  },
+  "other": {
+   "sec": 59.3,
+   "n": 461,
+   "tracks": {
+    "acoustic piano": 447,
+    "drums": 14
+   },
+   "agree_base": 0.362,
+   "agree_det": 0.321
+  },
+  "vocals": {
+   "sec": 6.9,
+   "n": 102,
+   "tracks": {
+    "voice": 102
+   },
+   "agree_base": 0.137,
+   "agree_det": 0.137
+  },
+  "stems_union": {
+   "n": 626,
+   "tracks": {
+    "drums": 77,
+    "keys": 447,
+    "voice": 102
+   },
+   "agree_base": 0.343,
+   "agree_det": 0.289
+  }
+ }
+}

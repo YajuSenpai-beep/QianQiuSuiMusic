@@ -1,0 +1,44 @@
+[
+  {
+    "name": "electric guitar",
+    "program": 26,
+    "is_drum": false,
+    "notes": 839
+  },
+  {
+    "name": "synth bass",
+    "program": 38,
+    "is_drum": false,
+    "notes": 420
+  },
+  {
+    "name": "piano",
+    "program": 0,
+    "is_drum": false,
+    "notes": 339
+  },
+  {
+    "name": "banjo",
+    "program": 105,
+    "is_drum": false,
+    "notes": 201
+  },
+  {
+    "name": "synth lead",
+    "program": 80,
+    "is_drum": false,
+    "notes": 130
+  },
+  {
+    "name": "string ensemble",
+    "program": 44,
+    "is_drum": false,
+    "notes": 136
+  },
+  {
+    "name": "Drums",
+    "program": 0,
+    "is_drum": true,
+    "notes": 1213
+  }
+]

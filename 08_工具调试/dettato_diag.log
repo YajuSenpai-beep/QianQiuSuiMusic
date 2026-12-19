@@ -1,0 +1,19 @@
+dettato loaded
+
+== bars27-34: pitched() 25.8s
+  rinfo: {'transcribed': 203, 'kept': 186, 'inserted': 3, 'dropped': 17}
+  rep keys: ['onset', 'offset', 'pitch', 'inserted', 'score'] n(rep)= 189  inserted= 3
+  raw transcriber res keys: ['onset', 'offset', 'pitch', 'conf', 'slot'] n= {'onset': 203, 'offset': 203, 'pitch': 203, 'conf': 203, 'slot': 203}
+  ginfo: {'tuning_cents': 2.03, 'tuning_strength': 0.535, 'retune_cents': 0.0, 'retune_ratio': 1.0, 'duration_s': 20.65, 'notes_in': 189, 'notes_out': 129}
+  groups: [('voice', 53), ('electric_guitar', 37), ('synth_bass', 39)]
+  drums: 161 hits in 2.9s; last_info: {'router': 0.14370788866654038, 'model': 'drum-kit'}
+
+== bars44-51: pitched() 26.5s
+  rinfo: {'transcribed': 553, 'kept': 518, 'inserted': 28, 'dropped': 35}
+  rep keys: ['onset', 'offset', 'pitch', 'inserted', 'score'] n(rep)= 546  inserted= 28
+  raw transcriber res keys: ['onset', 'offset', 'pitch', 'conf', 'slot'] n= {'onset': 553, 'offset': 553, 'pitch': 553, 'conf': 553, 'slot': 553}
+  ginfo: {'tuning_cents': -0.1, 'tuning_strength': 0.418, 'retune_cents': 0.0, 'retune_ratio': 1.0, 'duration_s': 20.65, 'notes_in': 546, 'notes_out': 400}
+  groups: [('electric_guitar', 243), ('synth_lead', 157)]
+  drums: 196 hits in 2.9s; last_info: {'router': 0.00032690648367861286, 'model': 'drum-kit'}
+DONE
+exit=0

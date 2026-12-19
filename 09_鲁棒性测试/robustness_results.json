@@ -1,0 +1,177 @@
+{
+ "muscriptor": {
+  "silence_5s": {
+   "ok": true,
+   "sec": 0.2,
+   "eos_warn": 0,
+   "tracks": {},
+   "n_notes": 0,
+   "midi_bytes": 33
+  },
+  "tiny_0.3s": {
+   "ok": true,
+   "sec": 3.0,
+   "eos_warn": 0,
+   "tracks": {
+    "acoustic piano": 70
+   },
+   "n_notes": 70,
+   "midi_bytes": 523
+  },
+  "dc_offset_0.5": {
+   "ok": true,
+   "sec": 0.3,
+   "eos_warn": 0,
+   "tracks": {},
+   "n_notes": 0,
+   "midi_bytes": 33
+  },
+  "sine_440_5s": {
+   "ok": true,
+   "sec": 0.3,
+   "eos_warn": 0,
+   "tracks": {},
+   "n_notes": 0,
+   "midi_bytes": 33
+  },
+  "white_noise_5s": {
+   "ok": true,
+   "sec": 0.3,
+   "eos_warn": 0,
+   "tracks": {},
+   "n_notes": 0,
+   "midi_bytes": 33
+  },
+  "real_clipped": {
+   "ok": true,
+   "sec": 11.5,
+   "eos_warn": 0,
+   "tracks": {
+    "distorted electric guitar": 143,
+    "electric bass": 46,
+    "drums": 72
+   },
+   "n_notes": 261,
+   "midi_bytes": 1984
+  },
+  "real_quiet_x0.02": {
+   "ok": true,
+   "sec": 1.8,
+   "eos_warn": 0,
+   "tracks": {
+    "string ensemble": 25,
+    "drums": 13
+   },
+   "n_notes": 38,
+   "midi_bytes": 396
+  },
+  "real_8k": {
+   "ok": true,
+   "sec": 5.6,
+   "eos_warn": 0,
+   "tracks": {
+    "clean electric guitar": 73,
+    "electric bass": 20,
+    "drums": 41
+   },
+   "n_notes": 134,
+   "midi_bytes": 1143
+  },
+  "real_reversed": {
+   "ok": true,
+   "sec": 4.3,
+   "eos_warn": 0,
+   "tracks": {
+    "distorted electric guitar": 21,
+    "electric bass": 22,
+    "string ensemble": 22,
+    "drums": 22
+   },
+   "n_notes": 87,
+   "midi_bytes": 885
+  }
+ },
+ "dettato": {
+  "silence_5s": {
+   "ok": true,
+   "sec": 10.5,
+   "tracks": {},
+   "n_notes": 0,
+   "info": {
+    "notes": {
+     "transcribed": 0,
+     "dropped": 0,
+     "inserted": 0,
+     "grouped": 0
+    },
+    "tuning_cents": 0.0,
+    "drums": {
+     "hits": 0,
+     "router": 0.9532142678896586,
+     "model": "orchestral"
+    }
+   }
+  },
+  "tiny_0.3s": {
+   "ok": true,
+   "sec": 5.6,
+   "tracks": {},
+   "n_notes": 0,
+   "info": {
+    "notes": {
+     "transcribed": 3,
+     "dropped": 0,
+     "inserted": 0,
+     "grouped": 0
+    },
+    "tuning_cents": 0.0,
+    "drums": {
+     "hits": 0,
+     "router": 0.9586911201477051,
+     "model": "orchestral"
+    }
+   }
+  },
+  "real_clipped": {
+   "ok": true,
+   "sec": 10.5,
+   "tracks": {
+    "synth lead": 45,
+    "Drums": 57
+   },
+   "n_notes": 102,
+   "info": {
+    "notes": {
+     "transcribed": 58,
+     "dropped": 3,
+     "inserted": 8,
+     "grouped": 45
+    },
+    "tuning_cents": 1.21,
+    "drums": {
+     "hits": 57,
+     "router": 0.9946542382240295,
+     "model": "orchestral"
+    }
+   }
+  },
+  "real_8k": {
+   "ok": true,
+   "sec": 9.9,
+   "tracks": {
+    "voice": 44
+   },
+   "n_notes": 44,
+   "info": {
+    "notes": {
+     "transcribed": 60,
+     "dropped": 1,
+     "inserted": 3,
+     "grouped": 44
+    },
+    "tuning_cents": 2.67,
+    "drums": "skipped: source recorded at 8000 Hz (the drum model needs >= 40000 Hz)"
+   }
+  }
+ }
+}

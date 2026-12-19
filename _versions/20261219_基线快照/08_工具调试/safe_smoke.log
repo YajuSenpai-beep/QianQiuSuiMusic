@@ -1,0 +1,36 @@
+[muscriptor] load audio: 0.02s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.006s
+[muscriptor] encode conditions (total): 0.008s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] generate total: 121.96s
+[muscriptor] transcribe total: 121.98s (20.6s audio)
+D:\transcribe_work\pkgs\pretty_midi\pretty_midi.py:122: RuntimeWarning: Tempo, Key or Time signature change events found on non-zero tracks.  This is not a valid type 0 or type 1 MIDI file.  Tempo, Key or Time Signature may be wrong.
+  warnings.warn(
+[muscriptor] load audio: 0.02s
+[muscriptor] audio: 20.6s → 5 chunk(s) of 5.0s
+[muscriptor] build conditions: 0.00s
+[muscriptor] mel-spec (1 × 80000 samples): 0.004s
+[muscriptor] encode conditions (total): 0.006s
+[muscriptor] mel-spec (1 × 80000 samples): 0.002s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.004s
+[muscriptor] mel-spec (1 × 80000 samples): 0.005s
+[muscriptor] encode conditions (total): 0.007s
+[muscriptor] mel-spec (1 × 80000 samples): 0.003s
+[muscriptor] encode conditions (total): 0.005s
+[muscriptor] generate total: 28.42s
+[muscriptor] transcribe total: 28.44s (20.6s audio)
+D:\transcribe_work\pkgs\pretty_midi\pretty_midi.py:122: RuntimeWarning: Tempo, Key or Time signature change events found on non-zero tracks.  This is not a valid type 0 or type 1 MIDI file.  Tempo, Key or Time Signature may be wrong.
+  warnings.warn(
+result: 150.5s kw={'cfg_coef': 1.0, 'instruments': ['acoustic_piano', 'distorted_electric_guitar', 'electric_bass', 'string_ensemble', 'synth_lead', 'synth_pad', 'synth_strings', 'drums']} tracks=[('electric bass', 89), ('drums', 136), ('acoustic piano', 315), ('distorted electric guitar', 32), ('string ensemble', 56), ('synth strings', 13)]
+exit=0

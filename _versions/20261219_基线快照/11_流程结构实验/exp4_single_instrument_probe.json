@@ -1,0 +1,256 @@
+{
+ "bars27-34": {
+  "base": {
+   "n_pitched": 133,
+   "chroma": 0.534,
+   "agree_det": 0.376
+  },
+  "acoustic_piano": {
+   "sec": 26.0,
+   "n_all": 199,
+   "n_pitched": 199,
+   "recall_base": 0.242,
+   "agree_det": 0.221,
+   "chroma": 0.544,
+   "tracks": {
+    "acoustic piano": 1
+   }
+  },
+  "distorted_electric_guitar": {
+   "sec": 18.8,
+   "n_all": 77,
+   "n_pitched": 77,
+   "recall_base": 0.203,
+   "agree_det": 0.494,
+   "chroma": 0.429,
+   "tracks": {
+    "distorted electric guitar": 1
+   }
+  },
+  "clean_electric_guitar": {
+   "sec": 79.9,
+   "n_all": 243,
+   "n_pitched": 243,
+   "recall_base": 0.181,
+   "agree_det": 0.173,
+   "chroma": 0.585,
+   "tracks": {
+    "clean electric guitar": 1
+   }
+  },
+  "string_ensemble": {
+   "sec": 26.1,
+   "n_all": 114,
+   "n_pitched": 114,
+   "recall_base": 0.181,
+   "agree_det": 0.316,
+   "chroma": 0.394,
+   "tracks": {
+    "string ensemble": 1
+   }
+  },
+  "synth_strings": {
+   "sec": 22.7,
+   "n_all": 216,
+   "n_pitched": 216,
+   "recall_base": 0.211,
+   "agree_det": 0.236,
+   "chroma": 0.517,
+   "tracks": {
+    "synth strings": 1
+   }
+  },
+  "synth_lead": {
+   "sec": 23.3,
+   "n_all": 209,
+   "n_pitched": 209,
+   "recall_base": 0.264,
+   "agree_det": 0.22,
+   "chroma": 0.552,
+   "tracks": {
+    "synth lead": 1
+   }
+  },
+  "synth_pad": {
+   "sec": 25.8,
+   "n_all": 269,
+   "n_pitched": 269,
+   "recall_base": 0.282,
+   "agree_det": 0.182,
+   "chroma": 0.669,
+   "tracks": {
+    "synth pad": 1
+   }
+  },
+  "electric_bass": {
+   "sec": 22.4,
+   "n_all": 228,
+   "n_pitched": 228,
+   "recall_base": 0.405,
+   "agree_det": 0.263,
+   "chroma": 0.622,
+   "tracks": {
+    "electric bass": 1
+   }
+  },
+  "orchestral_harp": {
+   "sec": 2.8,
+   "n_all": 0,
+   "n_pitched": 0,
+   "recall_base": 0.0,
+   "agree_det": 0.0,
+   "chroma": 0.0,
+   "tracks": {}
+  },
+  "flutes": {
+   "sec": 15.2,
+   "n_all": 153,
+   "n_pitched": 153,
+   "recall_base": 0.22,
+   "agree_det": 0.203,
+   "chroma": 0.534,
+   "tracks": {
+    "flutes": 1
+   }
+  },
+  "french_horn": {
+   "sec": 9.1,
+   "n_all": 141,
+   "n_pitched": 141,
+   "recall_base": 0.189,
+   "agree_det": 0.369,
+   "chroma": 0.512,
+   "tracks": {
+    "french horn": 1
+   }
+  }
+ },
+ "bars44-51": {
+  "base": {
+   "n_pitched": 443,
+   "chroma": 0.577,
+   "agree_det": 0.668
+  },
+  "acoustic_piano": {
+   "sec": 18.1,
+   "n_all": 236,
+   "n_pitched": 236,
+   "recall_base": 0.302,
+   "agree_det": 0.572,
+   "chroma": 0.404,
+   "tracks": {
+    "acoustic piano": 1
+   }
+  },
+  "distorted_electric_guitar": {
+   "sec": 38.4,
+   "n_all": 808,
+   "n_pitched": 808,
+   "recall_base": 0.617,
+   "agree_det": 0.321,
+   "chroma": 0.712,
+   "tracks": {
+    "distorted electric guitar": 1
+   }
+  },
+  "clean_electric_guitar": {
+   "sec": 24.6,
+   "n_all": 606,
+   "n_pitched": 606,
+   "recall_base": 0.601,
+   "agree_det": 0.411,
+   "chroma": 0.715,
+   "tracks": {
+    "clean electric guitar": 1
+   }
+  },
+  "string_ensemble": {
+   "sec": 31.9,
+   "n_all": 665,
+   "n_pitched": 665,
+   "recall_base": 0.553,
+   "agree_det": 0.328,
+   "chroma": 0.668,
+   "tracks": {
+    "string ensemble": 1
+   }
+  },
+  "synth_strings": {
+   "sec": 27.0,
+   "n_all": 664,
+   "n_pitched": 664,
+   "recall_base": 0.601,
+   "agree_det": 0.369,
+   "chroma": 0.675,
+   "tracks": {
+    "synth strings": 1
+   }
+  },
+  "synth_lead": {
+   "sec": 24.0,
+   "n_all": 615,
+   "n_pitched": 615,
+   "recall_base": 0.577,
+   "agree_det": 0.395,
+   "chroma": 0.623,
+   "tracks": {
+    "synth lead": 1
+   }
+  },
+  "synth_pad": {
+   "sec": 24.1,
+   "n_all": 655,
+   "n_pitched": 655,
+   "recall_base": 0.614,
+   "agree_det": 0.385,
+   "chroma": 0.646,
+   "tracks": {
+    "synth pad": 1
+   }
+  },
+  "electric_bass": {
+   "sec": 7.9,
+   "n_all": 94,
+   "n_pitched": 94,
+   "recall_base": 0.144,
+   "agree_det": 0.809,
+   "chroma": 0.263,
+   "tracks": {
+    "electric bass": 1
+   }
+  },
+  "orchestral_harp": {
+   "sec": 11.9,
+   "n_all": 237,
+   "n_pitched": 237,
+   "recall_base": 0.164,
+   "agree_det": 0.283,
+   "chroma": 0.674,
+   "tracks": {
+    "orchestral harp": 1
+   }
+  },
+  "flutes": {
+   "sec": 52.0,
+   "n_all": 316,
+   "n_pitched": 316,
+   "recall_base": 0.283,
+   "agree_det": 0.383,
+   "chroma": 0.55,
+   "tracks": {
+    "flutes": 1
+   }
+  },
+  "french_horn": {
+   "sec": 18.3,
+   "n_all": 337,
+   "n_pitched": 337,
+   "recall_base": 0.254,
+   "agree_det": 0.326,
+   "chroma": 0.549,
+   "tracks": {
+    "french horn": 1
+   }
+  }
+ }
+}

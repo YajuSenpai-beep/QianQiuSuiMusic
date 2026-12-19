@@ -1,0 +1,14 @@
+# 大音频 / 渲染中间件：可重生成，不入 git；哈希见 _versions/MANIFEST_*.sha256
+*.wav
+*.mp3
+*.flac
+10_总谱工程/renders/parts/
+10_总谱工程/renders/v2_page-*.png
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
+desktop.ini

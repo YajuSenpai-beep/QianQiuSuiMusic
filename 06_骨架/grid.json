@@ -1,0 +1,47 @@
+{
+  "eighth_s": 0.21506,
+  "bar0_s": 0.48331999999999997,
+  "bar_s": 2.58072,
+  "quarter_bpm": 139.4959546173161,
+  "bar_eighths": 12,
+  "n_bars": 72,
+  "time_signature": "12/8",
+  "key_guess": "G minor / Bb major",
+  "sections_bars": [
+    {
+      "name": "前奏 Intro",
+      "first_bar": 0,
+      "last_bar": 4
+    },
+    {
+      "name": "A",
+      "first_bar": 5,
+      "last_bar": 18
+    },
+    {
+      "name": "B",
+      "first_bar": 19,
+      "last_bar": 34
+    },
+    {
+      "name": "C",
+      "first_bar": 35,
+      "last_bar": 43
+    },
+    {
+      "name": "D",
+      "first_bar": 44,
+      "last_bar": 50
+    },
+    {
+      "name": "E",
+      "first_bar": 51,
+      "last_bar": 67
+    },
+    {
+      "name": "尾奏 Outro",
+      "first_bar": 68,
+      "last_bar": 71
+    }
+  ]
+}

@@ -51,3 +51,8 @@
 2. 里程碑（可交付版本）打标签 + 复制一份到 `_versions/<日期>_<名称>/`（只放文本/小文件，大音频不进快照）。
 3. 大文件（wav/mp3/flac/safetensors）不进 git，靠 MANIFEST SHA256 校验；修改大文件时重新生成清单。
 4. 不改写已发布标签（禁止 force-push / amend 已发布提交）。
+
+### v8 · 2026-12-19 · 内容修订：总谱 v3（回应试听反馈：单薄 / 主旋律 / 打击乐 / 电子乐过响）
+- `10_总谱工程/千秋岁_总谱_v3.musicxml`、`总谱v3_质检.md`、`scripts/build_full_score_v3.py`、`scripts/hat_fill_slots.json`。
+- `renders/千秋岁_总谱_v3.pdf`（26 页）、`renders/千秋岁_总谱_v3.mp3`、`renders/千秋岁_总谱_v3_p1.png`、`renders/parts_v3/*`。
+- 改动：①主旋律三源候选 + 八度折叠 Viterbi 重算（163→127 音，去掉 D6/F6 八度尖峰与碎片）；②恢复 v2 去重删掉的伴奏层（Strings 379 / Piano 1180 / Guitar 1181 / Banjo 201 / Bass 393）；③鼓改用 UnpitchedPercussion（MIDI 通道 10），dettato+MuScriptor 鼓并集 + 音频高频瞬态补 51 个踩镲 = 1604 击；④力度记号平衡（Lead 最响 −22.0 dB，Strings/Bass/Drums −23，Guitar −24.5，Piano −26.6，Banjo −36.7；v2 中 Guitar 最响 −24.2、Drums −30.5）。总混 MP3 RMS −20.6→−16.7 dB。

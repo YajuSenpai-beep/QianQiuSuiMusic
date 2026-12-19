@@ -60,3 +60,9 @@
 ### v9 · 2026-12-19 · 量化评测（v2 vs v3 vs 原曲）
 - `10_总谱工程/量化评测报告.md`、`量化评测数据.json`、`scripts/quant_eval.py`、`v2v3_stats.json`。
 - 关键数字：RMS −20.4→−16.6 dBFS；响度包络相关 .932→.955；中频带差 −6.0→−1.0 dB；鼓分轨 −30.5→−23.5 dB；强高频瞬态槽召回 .907→1.0；旋律 ≥9 半音大跳 37→15（最大 24→14）；最响声部 Guitar→Lead（Lead−Guitar −5.1→+2.5 dB）。剩余缺口：低频仍 −4.8 dB、立体声过窄（L/R 相关 .725 vs 原曲 .440）、2–6 kHz +2.1 dB。
+
+### v10 · 2026-12-19 · 总谱 v4：乐器选择修订 + 开头 1–2 秒修正
+- `10_总谱工程/千秋岁_总谱_v4.musicxml`、`总谱v4_质检.md`、`scripts/build_full_score_v4.py`；渲染 `renders/千秋岁_总谱_v4.{pdf,mp3,_p1.png}`、`renders/parts_v4/`。
+- 开头问题定位：原曲 1.77–2.42 s 是低频闷击（2–8k −22.2 dB，质心 990 Hz）；v3 把该处按鼓组播放（底鼓+两个军鼓+闭镲）变成亮鼓（2–8k −9.1 dB，质心 2419 Hz）。v4 前奏（0–4 小节）剔除鼓组高键位，仅保留底鼓/通鼓 → v4 同一窗口 2–8k −17.0 dB、质心 1253 Hz。
+- 乐器修订：Lead Flute→Violin；Strings 名称改为 String Ensemble；Guitar Electric→Acoustic；Banjo→Koto；Bass/Drums 不变。
+- 力度重标定：分轨 RMS v4 Bass −20.4 / Lead −21.2 / Strings −23.1 / Drums −23.6 / Guitar −25.4 / Piano −26.6 / Koto −32.8；全曲 RMS −15.9 dBFS，低频差 −3.0 dB（v3 −4.8）。

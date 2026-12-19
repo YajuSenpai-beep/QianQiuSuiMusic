@@ -66,3 +66,9 @@
 - 开头问题定位：原曲 1.77–2.42 s 是低频闷击（2–8k −22.2 dB，质心 990 Hz）；v3 把该处按鼓组播放（底鼓+两个军鼓+闭镲）变成亮鼓（2–8k −9.1 dB，质心 2419 Hz）。v4 前奏（0–4 小节）剔除鼓组高键位，仅保留底鼓/通鼓 → v4 同一窗口 2–8k −17.0 dB、质心 1253 Hz。
 - 乐器修订：Lead Flute→Violin；Strings 名称改为 String Ensemble；Guitar Electric→Acoustic；Banjo→Koto；Bass/Drums 不变。
 - 力度重标定：分轨 RMS v4 Bass −20.4 / Lead −21.2 / Strings −23.1 / Drums −23.6 / Guitar −25.4 / Piano −26.6 / Koto −32.8；全曲 RMS −15.9 dBFS，低频差 −3.0 dB（v3 −4.8）。
+
+### v11 · 2026-12-19 · 总谱 v5：恢复原始乐器类型（保留 v4 开头闷击修正与力度优化）
+- `10_总谱工程/千秋岁_总谱_v5.musicxml`、`总谱v5_质检.md`、`scripts/build_full_score_v5.py`；渲染 `renders/千秋岁_总谱_v5.{pdf,mp3}`。
+- 乐器回到原始选取：Flute / StringInstrument / Piano / Electric Guitar / Banjo / Electric Bass / Percussion(ch10)。
+- 保留 v4 改动：前奏鼓组剔除高键位（只留底鼓/通鼓）、小节 0 鼓力度 f；Bass mf→f 补低频。
+- 量化：RMS −15.9 dBFS；低频差 −3.1 dB（v3 −4.8）；中频 −1.0；高频 +2.0；开头第一击 2–8k −17.0 dB、质心 1253 Hz。

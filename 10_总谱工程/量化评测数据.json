@@ -1,0 +1,225 @@
+{
+ "rms_dB": {
+  "orig": -14.2,
+  "v2": -20.4,
+  "v3": -16.6
+ },
+ "loud_env": {
+  "v2": {
+   "corr_vs_orig": 0.932,
+   "dyn_range_p95_p5_dB": 8.4,
+   "section_dB": {
+    "Intro": -22.1,
+    "A": -20.9,
+    "B": -20.0,
+    "C": -22.2,
+    "D": -19.8,
+    "E": -19.2,
+    "Outro": -25.2
+   }
+  },
+  "v3": {
+   "corr_vs_orig": 0.955,
+   "dyn_range_p95_p5_dB": 10.3,
+   "section_dB": {
+    "Intro": -21.4,
+    "A": -20.2,
+    "B": -17.2,
+    "C": -18.0,
+    "D": -15.4,
+    "E": -13.8,
+    "Outro": -19.0
+   }
+  },
+  "orig": {
+   "dyn_range_p95_p5_dB": 9.1
+  }
+ },
+ "orig_section_dB": {
+  "Intro": -16.6,
+  "A": -16.8,
+  "B": -14.6,
+  "C": -16.6,
+  "D": -13.6,
+  "E": -11.5,
+  "Outro": -17.6
+ },
+ "onset_corr": {
+  "v2": {
+   "full": {
+    "best_corr": 0.774,
+    "best_lag_s": 0.046,
+    "corr_at_lag0": -0.116
+   },
+   "low_30_200": {
+    "best_corr": 0.158,
+    "best_lag_s": 0.046,
+    "corr_at_lag0": 0.032
+   },
+   "mid_200_2k": {
+    "best_corr": 0.466,
+    "best_lag_s": 0.046,
+    "corr_at_lag0": 0.06
+   },
+   "hf_2_8k": {
+    "best_corr": 0.629,
+    "best_lag_s": 0.046,
+    "corr_at_lag0": -0.012
+   }
+  },
+  "v3": {
+   "full": {
+    "best_corr": 0.781,
+    "best_lag_s": 0.046,
+    "corr_at_lag0": -0.106
+   },
+   "low_30_200": {
+    "best_corr": 0.163,
+    "best_lag_s": 0.046,
+    "corr_at_lag0": 0.045
+   },
+   "mid_200_2k": {
+    "best_corr": 0.478,
+    "best_lag_s": 0.046,
+    "corr_at_lag0": 0.103
+   },
+   "hf_2_8k": {
+    "best_corr": 0.648,
+    "best_lag_s": 0.046,
+    "corr_at_lag0": -0.0
+   }
+  }
+ },
+ "chroma_cos": {
+  "v2": 0.862,
+  "v3": 0.87
+ },
+ "bands": {
+  "v2": {
+   "low": {
+    "level_diff_dB": -9.2,
+    "env_corr": 0.851
+   },
+   "lowmid": {
+    "level_diff_dB": -3.1,
+    "env_corr": 0.885
+   },
+   "mid": {
+    "level_diff_dB": -6.0,
+    "env_corr": 0.912
+   },
+   "high": {
+    "level_diff_dB": -2.9,
+    "env_corr": 0.815
+   },
+   "air": {
+    "level_diff_dB": -5.9,
+    "env_corr": 0.617
+   },
+   "centroid_median": 1540.0,
+   "centroid_orig": 1663.0,
+   "centroid_corr": -0.128
+  },
+  "v3": {
+   "low": {
+    "level_diff_dB": -4.8,
+    "env_corr": 0.864
+   },
+   "lowmid": {
+    "level_diff_dB": -1.2,
+    "env_corr": 0.912
+   },
+   "mid": {
+    "level_diff_dB": -1.0,
+    "env_corr": 0.906
+   },
+   "high": {
+    "level_diff_dB": 2.1,
+    "env_corr": 0.835
+   },
+   "air": {
+    "level_diff_dB": 0.5,
+    "env_corr": 0.669
+   },
+   "centroid_median": 1806.0,
+   "centroid_orig": 1663.0,
+   "centroid_corr": -0.089
+  }
+ },
+ "stereo": {
+  "orig": {
+   "corr_LR": 0.44,
+   "side_over_mid": 0.389
+  },
+  "v2": {
+   "corr_LR": 0.764,
+   "side_over_mid": 0.134
+  },
+  "v3": {
+   "corr_LR": 0.725,
+   "side_over_mid": 0.16
+  }
+ },
+ "drums": {
+  "v2": {
+   "attack_slots": 607,
+   "recall_strong_slots": 0.907,
+   "precision_vs_strong": 0.641
+  },
+  "v3": {
+   "attack_slots": 657,
+   "recall_strong_slots": 1.0,
+   "precision_vs_strong": 0.653
+  }
+ },
+ "melody": {
+  "v2": {
+   "note_events": 210,
+   "leaps_ge9": 37,
+   "max_leap": 24,
+   "pitch_min": 62,
+   "pitch_max": 89,
+   "mean_salience": 0.64,
+   "frac_sal>=0.35": 0.762
+  },
+  "v3": {
+   "note_events": 183,
+   "leaps_ge9": 15,
+   "max_leap": 14,
+   "pitch_min": 67,
+   "pitch_max": 82,
+   "mean_salience": 0.642,
+   "frac_sal>=0.35": 0.765
+  }
+ },
+ "stem_balance": {
+  "v2": {
+   "rms": {
+    "01_Lead": -29.3,
+    "02_Strings": -28.3,
+    "03_Piano": -32.0,
+    "04_Guitar": -24.2,
+    "05_Banjo": -36.7,
+    "06_Bass": -26.3,
+    "07_Drums": -30.5
+   },
+   "spread_max_min_dB": 12.5,
+   "loudest": "04_Guitar",
+   "lead_minus_guitar_dB": -5.1
+  },
+  "v3": {
+   "rms": {
+    "01_Lead": -22.0,
+    "02_Strings": -23.1,
+    "03_Piano": -26.6,
+    "04_Guitar": -24.5,
+    "05_Banjo": -36.7,
+    "06_Bass": -23.1,
+    "07_Drums": -23.5
+   },
+   "spread_max_min_dB": 14.7,
+   "loudest": "01_Lead",
+   "lead_minus_guitar_dB": 2.5
+  }
+ }
+}

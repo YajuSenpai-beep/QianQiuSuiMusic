@@ -56,3 +56,7 @@
 - `10_总谱工程/千秋岁_总谱_v3.musicxml`、`总谱v3_质检.md`、`scripts/build_full_score_v3.py`、`scripts/hat_fill_slots.json`。
 - `renders/千秋岁_总谱_v3.pdf`（26 页）、`renders/千秋岁_总谱_v3.mp3`、`renders/千秋岁_总谱_v3_p1.png`、`renders/parts_v3/*`。
 - 改动：①主旋律三源候选 + 八度折叠 Viterbi 重算（163→127 音，去掉 D6/F6 八度尖峰与碎片）；②恢复 v2 去重删掉的伴奏层（Strings 379 / Piano 1180 / Guitar 1181 / Banjo 201 / Bass 393）；③鼓改用 UnpitchedPercussion（MIDI 通道 10），dettato+MuScriptor 鼓并集 + 音频高频瞬态补 51 个踩镲 = 1604 击；④力度记号平衡（Lead 最响 −22.0 dB，Strings/Bass/Drums −23，Guitar −24.5，Piano −26.6，Banjo −36.7；v2 中 Guitar 最响 −24.2、Drums −30.5）。总混 MP3 RMS −20.6→−16.7 dB。
+
+### v9 · 2026-12-19 · 量化评测（v2 vs v3 vs 原曲）
+- `10_总谱工程/量化评测报告.md`、`量化评测数据.json`、`scripts/quant_eval.py`、`v2v3_stats.json`。
+- 关键数字：RMS −20.4→−16.6 dBFS；响度包络相关 .932→.955；中频带差 −6.0→−1.0 dB；鼓分轨 −30.5→−23.5 dB；强高频瞬态槽召回 .907→1.0；旋律 ≥9 半音大跳 37→15（最大 24→14）；最响声部 Guitar→Lead（Lead−Guitar −5.1→+2.5 dB）。剩余缺口：低频仍 −4.8 dB、立体声过窄（L/R 相关 .725 vs 原曲 .440）、2–6 kHz +2.1 dB。

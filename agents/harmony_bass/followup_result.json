@@ -1,0 +1,481 @@
+{
+ "role": "Agent A (facts + harmony/bass) — follow-up",
+ "branch": "agent/harmony-bass",
+ "base_integration_commit": "363d72b",
+ "commit": "PENDING_CONTENT_COMMIT",
+ "recommendation": "Use layers/harmony_bass_v12_supported.json as v12 default: restores Bass F1 .5564 / chord root .9219 / 0 pitch changes to v11, 0 FAIL, weak unchanged; harmony .728 (WARN). Use layers/harmony_bass_v12_balanced.json only if the integration gate must keep harmony >=0.75 PASS (harmony .751 PASS, Bass F1 .4604, root .8906, bass weak 10.7% from 18 listed weak-dominant changes). Do not keep current aggressive harmony_bass_v12.json (Bass F1 .1486, root .6875, 170/277 beats bass pc != chord root).",
+ "changed_files": [
+  "10_总谱工程/scripts/flow/harmony_bass.py",
+  "layers/harmony_bass_v12_supported.json",
+  "layers/harmony_bass_v12_balanced.json",
+  "agents/harmony_bass/test_harmony_bass.py",
+  "agents/harmony_bass/report.md",
+  "agents/harmony_bass/result.json",
+  "agents/harmony_bass/followup_result.json",
+  "agents/harmony_bass/followup/audits/v11_baseline_eval.json",
+  "agents/harmony_bass/followup/audits/v12_aggressive_eval.json",
+  "agents/harmony_bass/followup/audits/v12_v11bass_control_eval.json",
+  "agents/harmony_bass/followup/audits/v12_supported_eval.json",
+  "agents/harmony_bass/followup/audits/v12_supported_audit.json",
+  "agents/harmony_bass/followup/audits/v12_supported_审计.md",
+  "agents/harmony_bass/followup/audits/v12_balanced_eval.json",
+  "agents/harmony_bass/followup/audits/v12_balanced_audit.json",
+  "agents/harmony_bass/followup/audits/v12_balanced_审计.md"
+ ],
+ "four_column_comparison": {
+  "note": "v11 = frozen v11 XML/audit + v11 silver eval; v12 variants = current merged melody/accompaniment/drums/expression + variant Bass layer, composed, MuseScore rendered, audit_score + eval_golden --label silver. v11-bass-on-merged control isolates merged-layer effect.",
+  "v11": {
+   "harmony_mean_cos_nonempty": 0.701,
+   "harmony_section_mean_cos": {
+    "Intro": 0.532,
+    "A": 0.656,
+    "B": 0.73,
+    "C": 0.658,
+    "D": 0.772,
+    "E": 0.748,
+    "Outro": 0.706
+   },
+   "harmony_status": "WARN",
+   "bass_f1": 0.5564,
+   "bass_f1_A": 0.1379,
+   "bass_f1_E": 0.6731,
+   "bass_f1_octave_equiv": 0.6466,
+   "chord_root_acc": 0.9375,
+   "chord_root_A": 1.0,
+   "chord_root_E": 0.875,
+   "chord_quality_acc": 0.4531,
+   "bass_weak_pct": 7.9,
+   "overall_weak_pct": 13.4,
+   "bass_root_conflict": {
+    "beats_with_bass": 269,
+    "root_mismatch": 52,
+    "not_chord_tone": 11,
+    "definition": "earliest bass pc vs facts/chords_v12 root/quality"
+   },
+   "changed_beats_vs_v11": 0,
+   "notes": 394,
+   "midi_range": [
+    29,
+    43
+   ],
+   "audit_gates": {
+    "fail": 1,
+    "warn": 2,
+    "pass": 16
+   }
+  },
+  "aggressive_current_v12": {
+   "layer": "layers/harmony_bass_v12.json",
+   "harmony_mean_cos_nonempty": 0.777,
+   "harmony_section_mean_cos": {
+    "Intro": 0.755,
+    "A": 0.744,
+    "B": 0.784,
+    "C": 0.728,
+    "D": 0.818,
+    "E": 0.796,
+    "Outro": 0.883
+   },
+   "harmony_status": "PASS",
+   "bass_f1": 0.1486,
+   "bass_f1_A": 0.0513,
+   "bass_f1_E": 0.1835,
+   "bass_f1_octave_equiv": 0.1757,
+   "chord_root_acc": 0.6875,
+   "chord_root_A": 0.7188,
+   "chord_root_E": 0.6562,
+   "chord_quality_acc": 0.375,
+   "bass_weak_pct": 7.2,
+   "overall_weak_pct": 9.7,
+   "bass_root_conflict": {
+    "beats_with_bass": 277,
+    "root_mismatch": 170,
+    "not_chord_tone": 1,
+    "formal_root_vs_bass_pc": 0,
+    "definition": "earliest bass pc vs facts/chords_v12 root/quality; formal {root,bass_pc}=0 because bass_pc was rewritten from this layer"
+   },
+   "changed_beats_vs_v11": "174 pc-beats + 8 fills (notes 430; metadata.stats.changed_beats=174, fills=8)",
+   "notes": 430,
+   "midi_range": [
+    28,
+    46
+   ],
+   "weak_budget_beats": 36,
+   "weak_selected_count": 37,
+   "audit_gates": {
+    "fail": 0,
+    "warn": 1,
+    "pass": 19
+   }
+  },
+  "supported": {
+   "layer": "layers/harmony_bass_v12_supported.json",
+   "harmony_mean_cos_nonempty": 0.728,
+   "harmony_section_mean_cos": {
+    "Intro": 0.672,
+    "A": 0.675,
+    "B": 0.742,
+    "C": 0.663,
+    "D": 0.781,
+    "E": 0.771,
+    "Outro": 0.835
+   },
+   "harmony_status": "WARN",
+   "bass_f1": 0.5564,
+   "bass_f1_A": 0.1379,
+   "bass_f1_E": 0.6731,
+   "bass_f1_octave_equiv": 0.6466,
+   "chord_root_acc": 0.9219,
+   "chord_root_A": 0.9375,
+   "chord_root_E": 0.9062,
+   "chord_quality_acc": 0.5312,
+   "bass_weak_pct": 7.8,
+   "overall_weak_pct": 9.8,
+   "bass_root_conflict": {
+    "beats_with_bass": 271,
+    "root_mismatch": 52,
+    "not_chord_tone": 11,
+    "definition": "earliest bass pc vs facts/chords_v12 root/quality"
+   },
+   "changed_beats_vs_v11": "0 pc-beats + 2 model-consensus fills (beats 7,8 G1 slots 21-24 & 24-27)",
+   "notes": 396,
+   "midi_range": [
+    29,
+    43
+   ],
+   "basis": "v11 bass kept note-for-note; 2 fills where >=2 model tracks agree G and low-register CQT rel>=0.25 (0.563/0.817); weak budget disabled; no mid-chroma chord-tone inversions",
+   "audit_gates": {
+    "fail": 0,
+    "warn": 2,
+    "pass": 18
+   }
+  },
+  "balanced": {
+   "layer": "layers/harmony_bass_v12_balanced.json",
+   "harmony_mean_cos_nonempty": 0.751,
+   "harmony_section_mean_cos": {
+    "Intro": 0.741,
+    "A": 0.69,
+    "B": 0.766,
+    "C": 0.697,
+    "D": 0.799,
+    "E": 0.782,
+    "Outro": 0.867
+   },
+   "harmony_status": "PASS",
+   "bass_f1": 0.4604,
+   "bass_f1_A": 0.129,
+   "bass_f1_E": 0.5556,
+   "bass_f1_octave_equiv": 0.5468,
+   "chord_root_acc": 0.8906,
+   "chord_root_A": 0.9375,
+   "chord_root_E": 0.8438,
+   "chord_quality_acc": 0.5156,
+   "bass_weak_pct": 10.7,
+   "overall_weak_pct": 10.2,
+   "bass_root_conflict": {
+    "beats_with_bass": 271,
+    "root_mismatch": 81,
+    "not_chord_tone": 6,
+    "definition": "earliest bass pc vs facts/chords_v12 root/quality"
+   },
+   "changed_beats_vs_v11": "57 pc-beats + 2 fills (changed_beats_vs_v11=59), 18 weak-dominant changes explicitly listed",
+   "notes": 413,
+   "midi_range": [
+    29,
+    46
+   ],
+   "thresholds": {
+    "T": 0.25,
+    "G": 0.06,
+    "ratio": 1.5,
+    "relmin": 0.25,
+    "Tw": 0.55,
+    "oldmax": 0.1,
+    "Gw": 0.06,
+    "relw": 0.0
+   },
+   "basis": "supported base + uniform evidence threshold for chord-tone change (new pc CQT rel>=0.25 at all attack slots, mid-chroma share>=0.25 and >=1.5x old, cos gain>=0.06) + listed dominant mid-chroma exceptions (share>=0.55, old<=0.10, gain>=0.06); weak budget disabled; 18 exception beats listed in metadata.stats.weak_dominant_changes",
+   "audit_gates": {
+    "fail": 0,
+    "warn": 1,
+    "pass": 19
+   }
+  },
+  "v11_bass_on_merged_layers_control": {
+   "layer": "layers/harmony_bass_v11.json with current merged melody/accompaniment/drums/expression",
+   "harmony_direct_layer_cos": 0.7276,
+   "bass_f1": 0.5564,
+   "bass_f1_A": 0.1379,
+   "bass_f1_E": 0.6731,
+   "chord_root_acc": 0.9219,
+   "chord_root_A": 0.9375,
+   "chord_root_E": 0.9062,
+   "note": "isolates merged melody/accompaniment effect on root accuracy (.9375 v11 -> .9219 merged control); supported equals this control on F1/root"
+  },
+  "v11_plus_supported_fills_direct_harmony": 0.7279
+ },
+ "silver_eval_details": {
+  "label": "silver (model-consensus silver, NOT human ground truth)",
+  "coverage": "A bars 9-16, E bars 52-59",
+  "v11": {
+   "A": {
+    "bass_f1": 0.1379,
+    "chord_root": 1.0
+   },
+   "E": {
+    "bass_f1": 0.6731,
+    "chord_root": 0.875
+   }
+  },
+  "aggressive": {
+   "A": {
+    "bass_f1": 0.0513,
+    "chord_root": 0.7188
+   },
+   "E": {
+    "bass_f1": 0.1835,
+    "chord_root": 0.6562
+   }
+  },
+  "supported": {
+   "A": {
+    "bass_f1": 0.1379,
+    "chord_root": 0.9375
+   },
+   "E": {
+    "bass_f1": 0.6731,
+    "chord_root": 0.9062
+   }
+  },
+  "balanced": {
+   "A": {
+    "bass_f1": 0.129,
+    "chord_root": 0.9375
+   },
+   "E": {
+    "bass_f1": 0.5556,
+    "chord_root": 0.8438
+   }
+  },
+  "trusted_subset_note": "silver trusted subset (review=false & conf>=0.5) available in eval JSON; main metrics use all silver entries per eval_golden default"
+ },
+ "tests": {
+  "script": "agents/harmony_bass/test_harmony_bass.py",
+  "command": "D:\\Python\\python.exe agents/harmony_bass/test_harmony_bass.py",
+  "pass": 69,
+  "fail": 0,
+  "strict_contract": {
+   "layers/harmony_bass_v12.json": "OK notes=430 chords=288 (current aggressive, unchanged)",
+   "layers/harmony_bass_v12_supported.json": "OK notes=396 chords=0",
+   "layers/harmony_bass_v12_balanced.json": "OK notes=413 chords=0"
+  },
+  "new_tests_cover": [
+   "strict contract/monophonic/6 Bass only",
+   "v11 fill preserved",
+   "low-confidence guessed flags",
+   "supported keeps all v11 notes exact + only 2 model-consensus G fills",
+   "supported weak note count <=30",
+   "balanced thresholds/changed bounds/18 weak-dominant list",
+   "variant reproducibility",
+   "conflict metadata",
+   "existing aggressive layer checks unaffected"
+  ]
+ },
+ "listening_cues": [
+  {
+   "id": 1,
+   "variant": "supported",
+   "time_orig_s": [
+    5.0,
+    6.29
+   ],
+   "bar": "1.4-2.1",
+   "slots": [
+    21,
+    27
+   ],
+   "expect": "added G1 pedal fills (midi31) where >=2 models agree G; CQT rel .563/.817",
+   "reason": "only change in supported vs v11"
+  },
+  {
+   "id": 2,
+   "variant": "supported",
+   "time_orig_s": [
+    12.74,
+    15.32
+   ],
+   "bar": "4.4-5.2",
+   "slots": [
+    57,
+    69
+   ],
+   "expect": "v11 G31 long note kept; weak rel .15",
+   "reason": "residual weak note in supported; decide if octave/model fill needed"
+  },
+  {
+   "id": 3,
+   "variant": "supported",
+   "time_orig_s": [
+    38.55,
+    40.91
+   ],
+   "bar": "14.2-15.3",
+   "slots": [
+    177,
+    188
+   ],
+   "expect": "v11 Bb34 long note kept; weak rel .18",
+   "reason": "residual weak note in supported"
+  },
+  {
+   "id": 4,
+   "variant": "supported",
+   "time_orig_s": [
+    134.68,
+    137.48
+   ],
+   "bar": "52.1-52.4",
+   "slots": [
+    624,
+    637
+   ],
+   "expect": "v11 Eb39 vs silver gold Eb27/Eb39; E-section octave/onset mismatch limits F1",
+   "reason": "identify whether v11 octave Eb39 or model low Eb27 is correct"
+  },
+  {
+   "id": 5,
+   "variant": "supported",
+   "time_orig_s": [
+    148.23,
+    149.52
+   ],
+   "bar": "57.2-57.3",
+   "slots": [
+    687,
+    693
+   ],
+   "expect": "v11 D38 vs silver gold D26 (below standard E1); exact octave mismatch",
+   "reason": "confirm D2 vs sub-E1 interpretation"
+  },
+  {
+   "id": 6,
+   "variant": "balanced",
+   "time_orig_s": [
+    6.29,
+    8.01
+   ],
+   "bar": "2.2-2.4",
+   "slots": [
+    27,
+    35
+   ],
+   "expect": "weak-dominant G->D (share .75/.81); drives harmony gain but model bass says G",
+   "reason": "listen if D bass is real or over-fit to mid-chroma"
+  },
+  {
+   "id": 7,
+   "variant": "balanced",
+   "time_orig_s": [
+    12.74,
+    14.68
+   ],
+   "bar": "4.4-5.2",
+   "slots": [
+    57,
+    66
+   ],
+   "expect": "G->Bb first inversion, mid-chroma Bb .63-.84; model G",
+   "reason": "judge Bb vs G"
+  },
+  {
+   "id": 8,
+   "variant": "balanced",
+   "time_orig_s": [
+    112.1,
+    113.39
+   ],
+   "bar": "43.2-43.3",
+   "slots": [
+    519,
+    525
+   ],
+   "expect": "F->D (weak-dominant, mid-chroma D .57)",
+   "reason": "C-section end; verify D under Dmin"
+  },
+  {
+   "id": 9,
+   "variant": "balanced",
+   "time_orig_s": [
+    169.52,
+    170.17
+   ],
+   "bar": "65.3",
+   "slots": [
+    786,
+    789
+   ],
+   "expect": "Bb->D (share .60), Bbmaj/D",
+   "reason": "E-section low point; verify D or Bb"
+  },
+  {
+   "id": 10,
+   "variant": "balanced",
+   "time_orig_s": [
+    175.33,
+    177.91
+   ],
+   "bar": "68.1-68.3",
+   "slots": [
+    813,
+    825
+   ],
+   "expect": "F->G (share .86, old .00) G7/G tonic arrival",
+   "reason": "most salient balanced/aggressive change"
+  },
+  {
+   "id": 11,
+   "variant": "balanced",
+   "time_orig_s": [
+    139.84,
+    141.78
+   ],
+   "bar": "54.1-54.2",
+   "slots": [
+    648,
+    657
+   ],
+   "expect": "G->D weak-dominant (share .77/.73) in silver E; main cause of supported E F1 .673 -> balanced .556",
+   "reason": "listen to decide if D bass is justified; if not prefer supported"
+  }
+ ],
+ "unresolved": [
+  "supported harmony 0.728 < 0.75 (WARN) with merged layers; reaching 0.75 requires mid-chroma overrides/weak evidence and costs silver F1; supported upper with only model consensus/CQT evidence is ~0.728",
+  "balanced restores harmony PASS .751 but silver Bass F1 .4604 and root .8906 remain below v11/supported; bass weak 10.7% > v11 7.9% due to 18 listed weak-dominant changes (e.g. E bar54 b216-217 G->D)",
+  "silver is model-consensus silver not ground truth; A-section silver gold contains sub-E1 midi (22/24/26/27) that playable v11/supported range cannot match exactly; silver only covers A9-16/E52-59, changes outside are not F1-verified",
+  "current facts/chords_v12.json bass_pc fields correspond to aggressive Bass; if switching layer update bass_pc or use layer metadata conflict_vs_current_chords (root/quality unchanged)",
+  "supported keeps v11's 30 weak-evidence notes (7.8% audit) incl long G31 57-69 and Bb34 177-188; no octave repair performed to preserve v11 F1/rhythm",
+  "merged melody/accompaniment already changed chord-root baseline (v11 .9375 -> v11-Bass-on-merged .9219); B/C changes require re-evaluation",
+  "supported/balanced layers carry chords=[] to avoid stale aggressive bass_pc in layer; LayerOutput contract still PASS (chords optional)"
+ ],
+ "artifacts": {
+  "layers": [
+   "layers/harmony_bass_v12_supported.json",
+   "layers/harmony_bass_v12_balanced.json"
+  ],
+  "script": "10_总谱工程/scripts/flow/harmony_bass.py",
+  "audits": [
+   "agents/harmony_bass/followup/audits/v12_supported_audit.json",
+   "agents/harmony_bass/followup/audits/v12_balanced_audit.json"
+  ],
+  "evals": [
+   "agents/harmony_bass/followup/audits/v11_baseline_eval.json",
+   "agents/harmony_bass/followup/audits/v12_aggressive_eval.json",
+   "agents/harmony_bass/followup/audits/v12_v11bass_control_eval.json",
+   "agents/harmony_bass/followup/audits/v12_supported_eval.json",
+   "agents/harmony_bass/followup/audits/v12_balanced_eval.json"
+  ],
+  "report": "agents/harmony_bass/report.md (§9)",
+  "tests": "agents/harmony_bass/test_harmony_bass.py"
+ }
+}

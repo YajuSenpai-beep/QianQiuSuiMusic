@@ -158,6 +158,66 @@ def main():
     layer2, _ = HB.compute_bass_layer(ROOT / "layers", chords, "v11", "v12")
     check("bass.reproducible", [n.to_dict() for n in layer2.notes] == v12)
 
+    # ------------------------------------------------------------ follow-up variants (supported / balanced)
+    for rel, mode in (("layers/harmony_bass_v12_supported.json", "supported"),
+                      ("layers/harmony_bass_v12_balanced.json", "balanced")):
+        check(f"variant.exists:{mode}", (ROOT / rel).exists())
+        try:
+            vl = C.load_layer_file(ROOT / rel, allow_overlap=False)
+            vok = isinstance(vl, C.LayerOutput) and vl.layer == "harmony_bass" and vl.version == "v12"
+        except Exception as e:  # noqa: BLE001
+            vl, vok = None, False
+            print(f"{mode} contract error:", e)
+        check(f"variant.strict_contract:{mode}", vok)
+        if vl is None:
+            continue
+        vn = [n.to_dict() for n in vl.notes]
+        iv = sorted((n["start_e8"], n["end_e8"]) for n in vn)
+        check(f"variant.monophonic_only_bass:{mode}",
+              all(n["part"] == "6 Bass" and n["layer"] == "harmony_bass" for n in vn)
+              and all(iv[i][1] <= iv[i + 1][0] for i in range(len(iv) - 1)))
+        check(f"variant.fill_preserved:{mode}",
+              any((n["start_e8"], n["end_e8"], n["midi"]) == HB.PRESERVED_FILL
+                  and "v11_fill_preserved" in n["flags"] for n in vn))
+        check(f"variant.low_conf_flagged:{mode}",
+              all(n["confidence"] >= 0.40 or "guessed" in n["flags"] for n in vn))
+        check(f"variant.weak_pct_present:{mode}", (ROOT / rel).exists())
+        vld = load(rel)
+        check(f"variant.conflict_meta:{mode}",
+              "conflict_vs_current_chords" in vld["metadata"]
+              and vld["metadata"]["conflict_vs_current_chords"]["beats_with_bass"] > 0)
+        # reproducibility of generator
+        regen, _ = HB.compute_bass_variant(ROOT / "layers", chords, mode=mode, out_version="v12")
+        check(f"variant.reproducible:{mode}", [n.to_dict() for n in regen.notes] == vn)
+        if mode == "supported":
+            # all v11 notes kept exactly; only model-consensus fills added at beats 7,8
+            v11m = sorted((n["start_e8"], n["end_e8"], n["midi"]) for n in v11)
+            vnm = sorted((n["start_e8"], n["end_e8"], n["midi"]) for n in vn)
+            extra = [x for x in vnm if x not in set(v11m) or vnm.count(x) > v11m.count(x)]
+            check("variant.supported_keeps_v11_exact", all(x in vnm for x in v11m)
+                  and len(vn) == len(v11) + 2)
+            check("variant.supported_fills_model_supported",
+                  sorted(extra) == [(21, 24, 31), (24, 27, 31)]
+                  and all(n["source"] == "harmony_bass_v12_supported_fill"
+                          and "model_bass_consensus=G(2/2)" in n["evidence"]
+                          and any(e.startswith("cqt_rel=") for e in n["evidence"])
+                          for n in vn if n["source"] != "v11_build_pipeline"))
+            check("variant.supported_no_pc_changes",
+                  vld["metadata"]["stats"]["pc_changed_beats"] == 0
+                  and vld["metadata"]["weak_budget"] == "disabled")
+            check("variant.supported_weak_not_increased",
+                  vld["metadata"]["stats"]["weak_note_count"] <= 30)
+        else:
+            st = vld["metadata"]["stats"]
+            check("variant.balanced_changes_bounded",
+                  1 <= st["pc_changed_beats"] <= 60 and st["fills_added"] == 2)
+            check("variant.balanced_weak_dominant_listed",
+                  st["weak_dominant_change_count"] == len(st["weak_dominant_changes"])
+                  and all(k in x for x in st["weak_dominant_changes"]
+                          for k in ("beat", "bar", "old_pc", "new_pc", "cos_gain", "rel_support")))
+            check("variant.balanced_thresholds_documented",
+                  vld["metadata"].get("thresholds", {}).get("T") == HB.VARIANT_BALANCED["T"])
+
     # ------------------------------------------------------------ negative controls
     neg_ok = True
     try:

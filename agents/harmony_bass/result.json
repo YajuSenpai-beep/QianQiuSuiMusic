@@ -157,7 +157,7 @@
  "tests": {
   "script": "agents/harmony_bass/test_harmony_bass.py",
   "command": "D:\\Python\\python.exe agents/harmony_bass/test_harmony_bass.py",
-  "pass": 46,
+  "pass": 69,
   "fail": 0,
   "strict_contract": "OK layers/harmony_bass_v12.json: layer=harmony_bass version=v12 notes=432 chords=288 parts=['6 Bass']",
   "determinism": "facts/layers hash identical across two full `harmony_bass.py all` runs",
@@ -167,7 +167,8 @@
    "bass_root_conflict_count": 0,
    "chord_tone_mismatch_count": 1,
    "bass_weak_pct": 6.94
-  }
+  },
+  "note": "superseded by follow-up: 69 PASS / 0 FAIL includes supported/balanced variant tests; original 46 tests still pass"
  },
  "bass_layer": {
   "notes": 432,
@@ -441,5 +442,10 @@
   "chords_meta": "agents/harmony_bass/chords_meta.json",
   "bass_changes": "agents/harmony_bass/bass_changes.json"
  },
- "commit_note": "content commit 4c94ab4; this metadata-only follow-up commit records the hash in result.json"
+ "commit_note": "content commit 4c94ab4; this metadata-only follow-up commit records the hash in result.json",
+ "followup_result": "agents/harmony_bass/followup_result.json",
+ "followup_layers": [
+  "layers/harmony_bass_v12_supported.json",
+  "layers/harmony_bass_v12_balanced.json"
+ ]
 }

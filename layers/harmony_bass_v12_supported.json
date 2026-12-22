@@ -1,0 +1,6102 @@
+{
+ "layer": "harmony_bass",
+ "version": "v12",
+ "notes": [
+  {
+   "part": "6 Bass",
+   "start_e8": 6,
+   "end_e8": 9,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch",
+    "v11_fill_bar0_slot6_G1_preserved"
+   ],
+   "flags": [
+    "v11_fill_preserved"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 9,
+   "end_e8": 21,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 21,
+   "end_e8": 24,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_supported_fill",
+   "confidence": 0.8,
+   "evidence": [
+    "v11_bass_gap_beat",
+    "model_bass_consensus=G(2/2)",
+    "cqt_rel=0.563",
+    "beat_energy_ratio=1.591",
+    "chord=Gsus(gap_context)"
+   ],
+   "flags": [
+    "added_fill",
+    "model_supported",
+    "review"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 24,
+   "end_e8": 27,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_supported_fill",
+   "confidence": 0.8,
+   "evidence": [
+    "v11_bass_gap_beat",
+    "model_bass_consensus=G(2/2)",
+    "cqt_rel=0.817",
+    "beat_energy_ratio=0.522",
+    "chord=Gsus(gap_context)"
+   ],
+   "flags": [
+    "added_fill",
+    "model_supported",
+    "review"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 28,
+   "end_e8": 35,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 35,
+   "end_e8": 42,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 42,
+   "end_e8": 45,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 45,
+   "end_e8": 57,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 57,
+   "end_e8": 69,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 81,
+   "end_e8": 93,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 93,
+   "end_e8": 104,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 105,
+   "end_e8": 116,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 117,
+   "end_e8": 129,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 129,
+   "end_e8": 141,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 141,
+   "end_e8": 147,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 147,
+   "end_e8": 152,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 153,
+   "end_e8": 162,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 162,
+   "end_e8": 163,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 163,
+   "end_e8": 164,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 165,
+   "end_e8": 176,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 177,
+   "end_e8": 188,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 189,
+   "end_e8": 201,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 201,
+   "end_e8": 207,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 207,
+   "end_e8": 213,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 213,
+   "end_e8": 219,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 219,
+   "end_e8": 222,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 222,
+   "end_e8": 225,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 225,
+   "end_e8": 228,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 228,
+   "end_e8": 229,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 231,
+   "end_e8": 234,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 234,
+   "end_e8": 237,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 237,
+   "end_e8": 240,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 240,
+   "end_e8": 241,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 241,
+   "end_e8": 242,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 243,
+   "end_e8": 246,
+   "midi": 33,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 246,
+   "end_e8": 248,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 249,
+   "end_e8": 251,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 252,
+   "end_e8": 255,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 255,
+   "end_e8": 256,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 256,
+   "end_e8": 257,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 257,
+   "end_e8": 258,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 258,
+   "end_e8": 259,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 261,
+   "end_e8": 262,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 264,
+   "end_e8": 265,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 265,
+   "end_e8": 266,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 266,
+   "end_e8": 267,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 267,
+   "end_e8": 268,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 268,
+   "end_e8": 269,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 269,
+   "end_e8": 270,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 270,
+   "end_e8": 271,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 271,
+   "end_e8": 272,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 272,
+   "end_e8": 273,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 273,
+   "end_e8": 276,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 276,
+   "end_e8": 277,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 278,
+   "end_e8": 279,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 279,
+   "end_e8": 280,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 281,
+   "end_e8": 282,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 282,
+   "end_e8": 283,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 283,
+   "end_e8": 284,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 285,
+   "end_e8": 286,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 286,
+   "end_e8": 287,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 288,
+   "end_e8": 289,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 289,
+   "end_e8": 290,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 290,
+   "end_e8": 291,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 291,
+   "end_e8": 294,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 294,
+   "end_e8": 295,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 295,
+   "end_e8": 296,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 296,
+   "end_e8": 297,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 297,
+   "end_e8": 299,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 299,
+   "end_e8": 301,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 301,
+   "end_e8": 302,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 302,
+   "end_e8": 303,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 303,
+   "end_e8": 305,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 305,
+   "end_e8": 306,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 306,
+   "end_e8": 307,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 307,
+   "end_e8": 309,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 309,
+   "end_e8": 312,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 312,
+   "end_e8": 313,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 313,
+   "end_e8": 314,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 315,
+   "end_e8": 316,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 316,
+   "end_e8": 317,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 319,
+   "end_e8": 320,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 321,
+   "end_e8": 323,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 324,
+   "end_e8": 325,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 326,
+   "end_e8": 327,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 327,
+   "end_e8": 330,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 330,
+   "end_e8": 331,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 332,
+   "end_e8": 333,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 333,
+   "end_e8": 335,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 335,
+   "end_e8": 336,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 336,
+   "end_e8": 338,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 338,
+   "end_e8": 339,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 339,
+   "end_e8": 341,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 341,
+   "end_e8": 342,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 342,
+   "end_e8": 343,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 344,
+   "end_e8": 345,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 345,
+   "end_e8": 346,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 348,
+   "end_e8": 349,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 351,
+   "end_e8": 352,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 354,
+   "end_e8": 355,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 355,
+   "end_e8": 356,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 356,
+   "end_e8": 357,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 357,
+   "end_e8": 368,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 368,
+   "end_e8": 369,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 369,
+   "end_e8": 380,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 381,
+   "end_e8": 387,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 387,
+   "end_e8": 393,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 393,
+   "end_e8": 399,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 399,
+   "end_e8": 405,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 405,
+   "end_e8": 408,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 408,
+   "end_e8": 410,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 411,
+   "end_e8": 413,
+   "midi": 41,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 413,
+   "end_e8": 415,
+   "midi": 41,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 415,
+   "end_e8": 417,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 417,
+   "end_e8": 424,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 429,
+   "end_e8": 430,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 430,
+   "end_e8": 431,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 431,
+   "end_e8": 432,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 432,
+   "end_e8": 433,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 433,
+   "end_e8": 434,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 434,
+   "end_e8": 435,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 435,
+   "end_e8": 436,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 436,
+   "end_e8": 437,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 437,
+   "end_e8": 438,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 438,
+   "end_e8": 439,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 439,
+   "end_e8": 440,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 440,
+   "end_e8": 441,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 441,
+   "end_e8": 442,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 442,
+   "end_e8": 443,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 443,
+   "end_e8": 444,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 444,
+   "end_e8": 445,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 445,
+   "end_e8": 446,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 446,
+   "end_e8": 447,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 447,
+   "end_e8": 448,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 448,
+   "end_e8": 449,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 449,
+   "end_e8": 450,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 450,
+   "end_e8": 451,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 451,
+   "end_e8": 452,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 452,
+   "end_e8": 453,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 453,
+   "end_e8": 454,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 454,
+   "end_e8": 455,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 455,
+   "end_e8": 456,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 456,
+   "end_e8": 457,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 457,
+   "end_e8": 458,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 458,
+   "end_e8": 459,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 459,
+   "end_e8": 460,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 460,
+   "end_e8": 461,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 461,
+   "end_e8": 462,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 462,
+   "end_e8": 463,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 463,
+   "end_e8": 464,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 464,
+   "end_e8": 465,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 465,
+   "end_e8": 466,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 466,
+   "end_e8": 467,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 467,
+   "end_e8": 468,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 468,
+   "end_e8": 469,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 469,
+   "end_e8": 470,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 470,
+   "end_e8": 471,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 471,
+   "end_e8": 474,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 477,
+   "end_e8": 478,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 478,
+   "end_e8": 479,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 479,
+   "end_e8": 480,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 480,
+   "end_e8": 481,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 481,
+   "end_e8": 482,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 482,
+   "end_e8": 483,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 483,
+   "end_e8": 484,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 484,
+   "end_e8": 485,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 485,
+   "end_e8": 486,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 486,
+   "end_e8": 487,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 487,
+   "end_e8": 488,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 488,
+   "end_e8": 489,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 489,
+   "end_e8": 490,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 490,
+   "end_e8": 491,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 491,
+   "end_e8": 492,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 492,
+   "end_e8": 493,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 493,
+   "end_e8": 494,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 494,
+   "end_e8": 495,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 495,
+   "end_e8": 496,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 496,
+   "end_e8": 497,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 497,
+   "end_e8": 498,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 498,
+   "end_e8": 499,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 499,
+   "end_e8": 500,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 500,
+   "end_e8": 501,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 501,
+   "end_e8": 502,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 502,
+   "end_e8": 503,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 503,
+   "end_e8": 504,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 504,
+   "end_e8": 505,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 505,
+   "end_e8": 506,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 506,
+   "end_e8": 507,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 507,
+   "end_e8": 508,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 508,
+   "end_e8": 509,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 509,
+   "end_e8": 510,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 510,
+   "end_e8": 511,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 511,
+   "end_e8": 512,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 512,
+   "end_e8": 513,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 513,
+   "end_e8": 514,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 514,
+   "end_e8": 515,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 515,
+   "end_e8": 516,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 516,
+   "end_e8": 517,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 517,
+   "end_e8": 518,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 518,
+   "end_e8": 519,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 519,
+   "end_e8": 520,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 520,
+   "end_e8": 521,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 521,
+   "end_e8": 522,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 522,
+   "end_e8": 523,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 523,
+   "end_e8": 524,
+   "midi": 41,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 524,
+   "end_e8": 525,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 525,
+   "end_e8": 526,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 526,
+   "end_e8": 527,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 527,
+   "end_e8": 528,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 528,
+   "end_e8": 529,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 529,
+   "end_e8": 530,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 530,
+   "end_e8": 531,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 531,
+   "end_e8": 532,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 532,
+   "end_e8": 533,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 533,
+   "end_e8": 534,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 534,
+   "end_e8": 535,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 535,
+   "end_e8": 536,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 536,
+   "end_e8": 537,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 537,
+   "end_e8": 538,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 538,
+   "end_e8": 539,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 539,
+   "end_e8": 540,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 540,
+   "end_e8": 541,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 541,
+   "end_e8": 542,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 542,
+   "end_e8": 543,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 543,
+   "end_e8": 544,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 544,
+   "end_e8": 545,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 545,
+   "end_e8": 546,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 546,
+   "end_e8": 547,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 547,
+   "end_e8": 548,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 548,
+   "end_e8": 549,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 549,
+   "end_e8": 550,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 550,
+   "end_e8": 551,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 551,
+   "end_e8": 552,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 552,
+   "end_e8": 553,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 553,
+   "end_e8": 554,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 554,
+   "end_e8": 555,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 555,
+   "end_e8": 556,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 556,
+   "end_e8": 557,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 557,
+   "end_e8": 558,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 558,
+   "end_e8": 559,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 559,
+   "end_e8": 560,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 560,
+   "end_e8": 561,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 561,
+   "end_e8": 562,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 562,
+   "end_e8": 563,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 563,
+   "end_e8": 564,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 564,
+   "end_e8": 565,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 565,
+   "end_e8": 566,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 566,
+   "end_e8": 567,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 567,
+   "end_e8": 569,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 571,
+   "end_e8": 572,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 572,
+   "end_e8": 573,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 573,
+   "end_e8": 574,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 574,
+   "end_e8": 575,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 575,
+   "end_e8": 576,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 576,
+   "end_e8": 577,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 577,
+   "end_e8": 578,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 578,
+   "end_e8": 579,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 579,
+   "end_e8": 580,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 580,
+   "end_e8": 581,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 581,
+   "end_e8": 582,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 582,
+   "end_e8": 583,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 583,
+   "end_e8": 584,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 584,
+   "end_e8": 585,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 585,
+   "end_e8": 586,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 586,
+   "end_e8": 587,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 587,
+   "end_e8": 588,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 588,
+   "end_e8": 589,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 589,
+   "end_e8": 590,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 590,
+   "end_e8": 591,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 591,
+   "end_e8": 592,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 592,
+   "end_e8": 593,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 593,
+   "end_e8": 594,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 594,
+   "end_e8": 595,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 595,
+   "end_e8": 596,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 596,
+   "end_e8": 597,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 597,
+   "end_e8": 598,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 598,
+   "end_e8": 599,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 599,
+   "end_e8": 600,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 600,
+   "end_e8": 601,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 601,
+   "end_e8": 602,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 602,
+   "end_e8": 603,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 603,
+   "end_e8": 604,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 604,
+   "end_e8": 605,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 605,
+   "end_e8": 606,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 606,
+   "end_e8": 607,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 607,
+   "end_e8": 608,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 608,
+   "end_e8": 609,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 609,
+   "end_e8": 610,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 610,
+   "end_e8": 611,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 611,
+   "end_e8": 612,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 612,
+   "end_e8": 613,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 613,
+   "end_e8": 614,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 614,
+   "end_e8": 615,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 615,
+   "end_e8": 616,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 621,
+   "end_e8": 622,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 622,
+   "end_e8": 623,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 623,
+   "end_e8": 624,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 626,
+   "end_e8": 627,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 627,
+   "end_e8": 631,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 631,
+   "end_e8": 633,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 633,
+   "end_e8": 634,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 636,
+   "end_e8": 637,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 639,
+   "end_e8": 641,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 643,
+   "end_e8": 645,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 645,
+   "end_e8": 648,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 649,
+   "end_e8": 650,
+   "midi": 32,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 650,
+   "end_e8": 651,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 651,
+   "end_e8": 657,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 657,
+   "end_e8": 658,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 658,
+   "end_e8": 659,
+   "midi": 32,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 659,
+   "end_e8": 660,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 660,
+   "end_e8": 663,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 663,
+   "end_e8": 664,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 664,
+   "end_e8": 665,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 666,
+   "end_e8": 667,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 667,
+   "end_e8": 669,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 669,
+   "end_e8": 674,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 674,
+   "end_e8": 675,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 675,
+   "end_e8": 680,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 681,
+   "end_e8": 682,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 682,
+   "end_e8": 683,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 683,
+   "end_e8": 684,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 684,
+   "end_e8": 685,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 685,
+   "end_e8": 686,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 686,
+   "end_e8": 687,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 687,
+   "end_e8": 692,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 693,
+   "end_e8": 698,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 698,
+   "end_e8": 699,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 699,
+   "end_e8": 703,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 703,
+   "end_e8": 705,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 705,
+   "end_e8": 707,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 707,
+   "end_e8": 708,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 708,
+   "end_e8": 711,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 711,
+   "end_e8": 713,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 713,
+   "end_e8": 715,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 715,
+   "end_e8": 717,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 717,
+   "end_e8": 719,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 722,
+   "end_e8": 723,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 723,
+   "end_e8": 727,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 727,
+   "end_e8": 729,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 729,
+   "end_e8": 731,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 732,
+   "end_e8": 734,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 734,
+   "end_e8": 735,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 735,
+   "end_e8": 738,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 738,
+   "end_e8": 739,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 739,
+   "end_e8": 741,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 741,
+   "end_e8": 742,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 742,
+   "end_e8": 743,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 743,
+   "end_e8": 744,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 744,
+   "end_e8": 745,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 746,
+   "end_e8": 747,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 747,
+   "end_e8": 749,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 749,
+   "end_e8": 750,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 750,
+   "end_e8": 751,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 751,
+   "end_e8": 752,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 753,
+   "end_e8": 755,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 755,
+   "end_e8": 756,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 756,
+   "end_e8": 759,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 759,
+   "end_e8": 761,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 761,
+   "end_e8": 762,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 762,
+   "end_e8": 763,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 763,
+   "end_e8": 764,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 765,
+   "end_e8": 766,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 766,
+   "end_e8": 767,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 767,
+   "end_e8": 768,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 768,
+   "end_e8": 769,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 769,
+   "end_e8": 770,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 770,
+   "end_e8": 771,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 771,
+   "end_e8": 773,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 773,
+   "end_e8": 774,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 774,
+   "end_e8": 775,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 775,
+   "end_e8": 776,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 776,
+   "end_e8": 777,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 777,
+   "end_e8": 779,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 779,
+   "end_e8": 780,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 780,
+   "end_e8": 782,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 782,
+   "end_e8": 783,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 783,
+   "end_e8": 785,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 786,
+   "end_e8": 787,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 787,
+   "end_e8": 788,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 788,
+   "end_e8": 789,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 789,
+   "end_e8": 791,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 791,
+   "end_e8": 792,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 792,
+   "end_e8": 793,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 793,
+   "end_e8": 795,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 795,
+   "end_e8": 799,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 799,
+   "end_e8": 801,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 801,
+   "end_e8": 803,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 803,
+   "end_e8": 804,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 804,
+   "end_e8": 809,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 809,
+   "end_e8": 811,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 811,
+   "end_e8": 813,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 813,
+   "end_e8": 823,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 823,
+   "end_e8": 825,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 825,
+   "end_e8": 837,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 837,
+   "end_e8": 838,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "supported_v12_keep_v11_pitch"
+   ],
+   "flags": []
+  }
+ ],
+ "metadata": {
+  "owner": "Agent A (facts/harmony_bass) follow-up",
+  "variant": "supported",
+  "method": "v11 bass layer preserved note-for-note; only bass-gap fills where >=2 model tracks agree on the same bass pitch class and low-register CQT rel>=0.25 at the fill onset; no weak budget, no mid-chroma chord-tone inversion",
+  "base_layer": "layers/harmony_bass_v11.json",
+  "instrument_preserved": "Electric Bass (config_v12 part '6 Bass', layer harmony_bass; config untouched)",
+  "preserved_v11_fills": [
+   [
+    6,
+    9,
+    31
+   ]
+  ],
+  "model_fills": [
+   {
+    "beat": 7,
+    "start_e8": 21,
+    "end_e8": 24,
+    "pc": 7,
+    "midi": 31,
+    "gain": 0.0,
+    "rel": 0.563,
+    "root": 7,
+    "quality": "sus",
+    "votes": 2,
+    "agree": 2
+   },
+   {
+    "beat": 8,
+    "start_e8": 24,
+    "end_e8": 27,
+    "pc": 7,
+    "midi": 31,
+    "gain": 0.0,
+    "rel": 0.817,
+    "root": 7,
+    "quality": "sus",
+    "votes": 2,
+    "agree": 2
+   }
+  ],
+  "weak_budget": "disabled",
+  "conflict_vs_current_chords": {
+   "definition": "beats_with_bass where earliest sounding bass pc == chord root_pc (root_match) or in chord tones {root,quality tones} (chord_tone_match), using facts/chords_v12 root/quality; formal {root,bass_pc} conflict is 0 when bass_pc comes from this layer",
+   "beats_with_bass": 271,
+   "root_match_beats": 219,
+   "root_mismatch_beats": 52,
+   "chord_tone_match_beats": 260,
+   "not_chord_tone_beats": 11,
+   "not_chord_tone_list": [
+    {
+     "beat": 2,
+     "bar": 0,
+     "beat_in_bar": 3,
+     "bass_pc": "G",
+     "root": "F"
+    },
+    {
+     "beat": 98,
+     "bar": 24,
+     "beat_in_bar": 3,
+     "bass_pc": "Bb",
+     "root": "D"
+    },
+    {
+     "beat": 167,
+     "bar": 41,
+     "beat_in_bar": 4,
+     "bass_pc": "C",
+     "root": "Eb"
+    },
+    {
+     "beat": 168,
+     "bar": 42,
+     "beat_in_bar": 1,
+     "bass_pc": "C",
+     "root": "Eb"
+    },
+    {
+     "beat": 169,
+     "bar": 42,
+     "beat_in_bar": 2,
+     "bass_pc": "C",
+     "root": "Eb"
+    },
+    {
+     "beat": 172,
+     "bar": 43,
+     "beat_in_bar": 1,
+     "bass_pc": "C",
+     "root": "G"
+    },
+    {
+     "beat": 173,
+     "bar": 43,
+     "beat_in_bar": 2,
+     "bass_pc": "C",
+     "root": "D"
+    },
+    {
+     "beat": 213,
+     "bar": 53,
+     "beat_in_bar": 2,
+     "bass_pc": "G",
+     "root": "F"
+    },
+    {
+     "beat": 216,
+     "bar": 54,
+     "beat_in_bar": 1,
+     "bass_pc": "Ab",
+     "root": "G"
+    },
+    {
+     "beat": 221,
+     "bar": 55,
+     "beat_in_bar": 2,
+     "bass_pc": "G",
+     "root": "D"
+    },
+    {
+     "beat": 222,
+     "bar": 55,
+     "beat_in_bar": 3,
+     "bass_pc": "G",
+     "root": "D"
+    }
+   ]
+  },
+  "stats": {
+   "n_notes": 396,
+   "pc_changed_beats": 0,
+   "fills_added": 2,
+   "changed_beats_vs_v11": 2,
+   "kept_v11_notes": 394,
+   "weak_note_count": 30,
+   "weak_pct": 7.58
+  },
+  "chords_source": "C:\\Users\\lappland\\Desktop\\扒谱\\worktrees\\agent-harmony-bass\\facts\\chords_v12.json"
+ },
+ "chords": []
+}

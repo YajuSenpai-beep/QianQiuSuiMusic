@@ -1155,6 +1155,335 @@ def compute_bass_layer(layers_dir, chords, base_version="v11", out_version="v12"
     return layer, aux
 
 
+# ============================================================================ conservative variants
+# Follow-up (coordinator request after silver F1 regression):
+#   supported = v11 bass kept, only multi-model (>=2 models) bass-gap fills with strong CQT;
+#               NO weak budget, NO mid-chroma chord-tone inversions.
+#   balanced  = supported base + uniform evidence threshold: mid-chroma chord-tone changes
+#               only when low-register CQT supports the new pc (rel>=0.25), mid-chroma share
+#               is clear (T/G/ratio), or a small listed set of dominant mid-chroma exceptions
+#               (share>=Tw, old share<=oldmax, cos gain>=Gw). Never uses weak budget blindly.
+VARIANT_SUPPORTED = {
+    "mode": "supported",
+    "basis": ("v11 bass layer preserved note-for-note; only bass-gap fills where >=2 model tracks "
+              "agree on the same bass pitch class and low-register CQT rel>=0.25 at the fill onset; "
+              "no weak budget, no mid-chroma chord-tone inversion"),
+}
+VARIANT_BALANCED = {
+    "mode": "balanced",
+    "T": 0.25,        # min mid-chroma energy share of new pc for safe change
+    "G": 0.06,        # min beat-chroma cosine gain for safe change
+    "ratio": 1.5,     # new share >= ratio * old share
+    "relmin": 0.25,   # new pc low-register CQT rel support at all attack slots (no weak new notes)
+    "Tw": 0.55,       # weak-dominant exception: min mid-chroma share of new pc
+    "oldmax": 0.10,   # weak-dominant exception: max mid-chroma share of old pc
+    "Gw": 0.06,       # weak-dominant exception: min cosine gain
+    "relw": 0.0,      # weak-dominant exception: rel gate (0 => may exceed weak budget, listed)
+    "basis": ("supported base + uniform evidence threshold: chord-tone change when low-register CQT "
+              "supports new pc (rel>=0.25), mid-chroma share>=0.25/1.5x old and cos gain>=0.06; "
+              "plus listed dominant mid-chroma exceptions (share>=0.55, old<=0.10, gain>=0.06); "
+              "no fills beyond multi-model fills; all weak-dominant changes listed in metadata"),
+}
+
+
+def _model_bass_beat_notes():
+    """Per model bass notes per beat: {model: {beat: [(midi, overlap_slots), ...]}}."""
+    out = {}
+    for m in MODEL_NAMES:
+        bb = collections.defaultdict(list)
+        for tr in EC.model_tracks(m):
+            nm = (tr.get("name") or "").lower()
+            is_bass = ("bass" in nm) or (tr.get("program") in (33, 38, 39))
+            if not is_bass or tr.get("is_drum") or tr.get("drum"):
+                continue
+            for st, en, midi, vel in tr["notes"]:
+                midi = int(round(midi))
+                s = max(0, _qidx(st))
+                e = max(s + 1, _qidx(en))
+                for b in range(max(0, s // 3), min(N_BEATS, (e - 1) // 3 + 1)):
+                    ov = min(e, 3 * b + 3) - max(s, 3 * b)
+                    if ov > 0:
+                        bb[b].append((midi, ov))
+        out[m] = bb
+    return out
+
+
+def _model_supported_fills(bn, chords):
+    """Bass-gap fills with >=2 model tracks agreeing on pc and strong low-register CQT."""
+    mb = _model_bass_beat_notes()
+    bass_ch = _bass_chroma_from_notes(bn)
+    be = EC.beat_energy()
+    med = float(np.median(be))
+    occupied = np.zeros(N_SLOTS, dtype=bool)
+    for n in bn:
+        occupied[int(n["start_e8"]):int(n["end_e8"])] = True
+    fills = []
+    for b in range(N_BEATS):
+        if bass_ch[b].sum() > 0:
+            continue
+        if be[b] < LOW_ENERGY_FRAC * med:
+            continue
+        s0, s1 = 3 * b, 3 * b + 3
+        if s1 > N_SLOTS or occupied[s0:s1].any():
+            continue
+        votes = []
+        midi_cnt = collections.Counter()
+        for m in MODEL_NAMES:
+            arr = mb[m].get(b, [])
+            if not arr:
+                continue
+            cnt = collections.Counter()
+            md = collections.Counter()
+            for midi, ov in arr:
+                cnt[midi % 12] += ov
+                md[midi] += ov
+            votes.append(cnt.most_common(1)[0][0])
+            midi_cnt[md.most_common(1)[0][0]] += 1
+        if len(votes) < 2:
+            continue
+        pc, nv = collections.Counter(votes).most_common(1)[0]
+        if nv < 2:
+            continue
+        rel = _bass_rel_support(pc, s0)
+        if rel < 0.25:
+            continue
+        # prefer model consensus midi within bass range if CQT-supported, else best supported midi
+        cand_midis = [m for m, _ in midi_cnt.most_common() if BASS_RANGE[0] <= m <= BASS_RANGE[1]]
+        midi = None
+        if cand_midis:
+            r = EC.cqt_rel(s0, cand_midis[0])
+            if r is not None and r >= 0.25:
+                midi = cand_midis[0]
+        if midi is None:
+            midi, rel = _choose_bass_midi(pc, s0, 31 if pc == 7 else 36, 31)
+        root = int(chords[b]["root_pc"])
+        q = chords[b]["quality"]
+        fills.append({"beat": b, "start_e8": s0, "end_e8": s1, "pc": int(pc), "midi": int(midi),
+                      "gain": 0.0, "rel": round(float(rel), 3), "root": root, "quality": q,
+                      "votes": len(votes), "agree": int(nv)})
+    return fills
+
+
+def _variant_conflict_meta(notes, chords):
+    by_beat = [[] for _ in range(N_BEATS)]
+    for n in notes:
+        s0, e0, p0 = int(n["start_e8"]), int(n["end_e8"]), int(n["midi"])
+        for b in range(N_BEATS):
+            if max(s0, 3 * b) < min(e0, 3 * b + 3):
+                by_beat[b].append((s0, -e0, p0))
+    active = root_ok = ct_ok = 0
+    mismatch = []
+    for b in range(N_BEATS):
+        if not by_beat[b]:
+            continue
+        active += 1
+        by_beat[b].sort()
+        first_pc = by_beat[b][0][2] % 12
+        r = int(chords[b]["root_pc"])
+        tones = set(chord_tones(r, chords[b]["quality"]))
+        if first_pc == r:
+            root_ok += 1
+        if first_pc in tones:
+            ct_ok += 1
+        else:
+            mismatch.append({"beat": b, "bar": b // 4, "beat_in_bar": b % 4 + 1,
+                             "bass_pc": PCN[first_pc], "root": PCN[r]})
+    return {
+        "definition": ("beats_with_bass where earliest sounding bass pc == chord root_pc (root_match) or "
+                       "in chord tones {root,quality tones} (chord_tone_match), using facts/chords_v12 "
+                       "root/quality; formal {root,bass_pc} conflict is 0 when bass_pc comes from this layer"),
+        "beats_with_bass": active,
+        "root_match_beats": root_ok,
+        "root_mismatch_beats": active - root_ok,
+        "chord_tone_match_beats": ct_ok,
+        "not_chord_tone_beats": active - ct_ok,
+        "not_chord_tone_list": mismatch[:20],
+    }
+
+
+def compute_bass_variant(layers_dir, chords, mode="supported", out_version="v12"):
+    layers_dir = Path(layers_dir)
+    base_layer = _read_json(layers_dir / C.layer_filename("harmony_bass", "v11"))
+    bn = base_layer["notes"]
+    be = EC.beat_energy()
+    med = float(np.median(be))
+    bc = EC.beat_chroma()
+    fills = _model_supported_fills(bn, chords)
+
+    if mode == "supported":
+        notes = []
+        for n in sorted(bn, key=lambda x: (x["start_e8"], x["end_e8"], x["midi"])):
+            nd = dict(n)
+            nd["part"] = "6 Bass"
+            nd["layer"] = "harmony_bass"
+            ev = list(n.get("evidence", []))
+            ev.append("supported_v12_keep_v11_pitch")
+            if (int(n["start_e8"]), int(n["end_e8"]), int(n["midi"])) == PRESERVED_FILL:
+                ev.append("v11_fill_bar0_slot6_G1_preserved")
+                nd["flags"] = sorted(set(list(n.get("flags", [])) + ["v11_fill_preserved"]))
+            nd["evidence"] = ev
+            notes.append(nd)
+        for f in fills:
+            b = f["beat"]
+            nd = C.NoteEvent(
+                part="6 Bass", start_e8=int(f["start_e8"]), end_e8=int(f["end_e8"]), midi=int(f["midi"]),
+                layer="harmony_bass", source="harmony_bass_v12_supported_fill", confidence=0.8,
+                evidence=[
+                    "v11_bass_gap_beat",
+                    f"model_bass_consensus={PCN[f['pc']]}({f['agree']}/{f['votes']})",
+                    f"cqt_rel={f['rel']:.3f}",
+                    f"beat_energy_ratio={be[b] / med:.3f}",
+                    f"chord={PCN[f['root']]}{f['quality']}(gap_context)",
+                ],
+                flags=["added_fill", "model_supported", "review"]).to_dict()
+            notes.append(nd)
+        notes.sort(key=lambda x: (x["start_e8"], x["end_e8"], x["midi"]))
+        stats = {"n_notes": len(notes), "pc_changed_beats": 0, "fills_added": len(fills),
+                 "changed_beats_vs_v11": len(fills), "kept_v11_notes": len(bn),
+                 "weak_note_count": _count_weak_notes(notes),
+                 "weak_pct": round(100.0 * _count_weak_notes(notes) / max(1, len(notes)), 2)}
+        meta = {
+            "owner": "Agent A (facts/harmony_bass) follow-up",
+            "variant": "supported",
+            "method": VARIANT_SUPPORTED["basis"],
+            "base_layer": "layers/harmony_bass_v11.json",
+            "instrument_preserved": "Electric Bass (config_v12 part '6 Bass', layer harmony_bass; config untouched)",
+            "preserved_v11_fills": [list(PRESERVED_FILL)],
+            "model_fills": fills,
+            "weak_budget": "disabled",
+            "conflict_vs_current_chords": _variant_conflict_meta(notes, chords),
+            "stats": stats,
+        }
+        layer = C.LayerOutput(layer="harmony_bass", version=out_version,
+                              notes=[C.NoteEvent.from_dict(n) for n in notes],
+                              metadata=meta, chords=[])
+        layer.validate(allow_overlap=False)
+        return layer, {"fills": fills, "stats": stats}
+
+    if mode != "balanced":
+        raise ValueError(f"unknown variant mode {mode!r}")
+
+    other_notes = (_layer_notes(layers_dir, "melody", out_version)
+                   + _layer_notes(layers_dir, "accompaniment", out_version))
+    other_chroma = _score_chroma(other_notes)
+    bass_ch = _bass_chroma_from_notes(bn)
+    P = VARIANT_BALANCED
+    target = np.full(N_BEATS, -1, dtype=int)
+    info = {}
+    changes = []
+    weak_changes = []
+
+    def cosv(v, b):
+        return _cos_with_bc(v, bc[b])
+
+    for b in range(N_BEATS):
+        w = float(bass_ch[b].sum())
+        if w <= 0:
+            continue
+        old = int(np.argmax(bass_ch[b]))
+        r, q = int(chords[b]["root_pc"]), chords[b]["quality"]
+        tones = chord_tones(r, q)
+        starts = sorted({int(n["start_e8"]) for n in bn if 3 * b <= int(n["start_e8"]) < 3 * b + 3})
+        atk = set(starts)
+        if any(int(n["start_e8"]) < 3 * b < int(n["end_e8"]) for n in bn):
+            atk.add(3 * b)
+        atk = sorted(atk) or [3 * b]
+        vals = {pc: cosv(other_chroma[b] + np.eye(12)[pc] * w, b) for pc in tones}
+        cur = cosv(other_chroma[b] + bass_ch[b], b)
+        vals.setdefault(old, cur)
+        rel_sup = {pc: round(min(_bass_rel_support(pc, sl) for sl in atk), 3)
+                   for pc in set(tones) | {old}}
+        old_rel = rel_sup[old] if old in tones else 0.0
+        newpc = old
+        if old in tones:
+            el = []
+            for pc in tones:
+                if pc == old:
+                    continue
+                gain = vals[pc] - cur
+                sh = float(bc[b][pc] ** 2)
+                olds = float(bc[b][old] ** 2)
+                safe = (gain >= P["G"] and sh >= P["T"] and sh >= P["ratio"] * olds
+                        and rel_sup[pc] >= P["relmin"])
+                wd = (gain >= P["Gw"] and sh >= P["Tw"] and olds <= P["oldmax"]
+                      and rel_sup[pc] >= P["relw"])
+                if safe or wd:
+                    el.append((gain, pc, sh, safe))
+            if el:
+                best = max(el, key=lambda x: (x[0], x[2]))
+                newpc = best[1]
+                changes.append(b)
+                if not best[3]:
+                    weak_changes.append({
+                        "beat": b, "bar": b // 4, "beat_in_bar": b % 4 + 1,
+                        "old_pc": PCN[old], "new_pc": PCN[newpc],
+                        "cos_gain": round(float(best[0]), 4), "new_mid_share": round(float(best[2]), 3),
+                        "old_mid_share": round(float(bc[b][old] ** 2), 3),
+                        "rel_support": rel_sup[newpc],
+                    })
+        target[b] = newpc
+        info[b] = {
+            "old_pc": old, "new_pc": newpc, "tones": tones,
+            "gain": round(vals[newpc] - cur, 4),
+            "old_share": round(float(bc[b][old] ** 2), 3),
+            "new_share": round(float(bc[b][newpc] ** 2), 3),
+            "root": r, "quality": q, "rel_new": rel_sup[newpc], "old_rel": old_rel,
+            "vals": vals, "cur": cur, "rel_sup": rel_sup, "slots": atk,
+        }
+
+    fill_in = []
+    for f in fills:
+        fill_in.append({"beat": f["beat"], "start_e8": f["start_e8"], "end_e8": f["end_e8"],
+                        "pc": f["pc"], "midi": f["midi"], "gain": 0.0, "rel": f["rel"],
+                        "root": f["root"], "quality": f["quality"]})
+    notes, assemble_stats = _assemble_bass_notes(bn, chords, target, info, bass_ch, bc, be, fill_in, med)
+    weak_n = _count_weak_notes(notes)
+    stats = {
+        "n_notes": len(notes),
+        "pc_changed_beats": len(changes),
+        "weak_dominant_changes": weak_changes,
+        "weak_dominant_change_count": len(weak_changes),
+        "fills_added": len(fill_in),
+        "changed_beats_vs_v11": len(set(changes) | {f["beat"] for f in fill_in}),
+        "kept_v11_notes": sum(1 for n in notes if n["source"] == "v11_build_pipeline"),
+        "revoiced_or_split_notes": sum(1 for n in notes if n["source"] == "harmony_bass_v12_revoice"),
+        "weak_note_count": weak_n,
+        "weak_pct": round(100.0 * weak_n / max(1, len(notes)), 2),
+    }
+    meta = {
+        "owner": "Agent A (facts/harmony_bass) follow-up",
+        "variant": "balanced",
+        "method": VARIANT_BALANCED["basis"],
+        "base_layer": "layers/harmony_bass_v11.json",
+        "thresholds": {k: P[k] for k in ("T", "G", "ratio", "relmin", "Tw", "oldmax", "Gw", "relw")},
+        "instrument_preserved": "Electric Bass (config_v12 part '6 Bass', layer harmony_bass; config untouched)",
+        "preserved_v11_fills": [list(PRESERVED_FILL)],
+        "model_fills": fills,
+        "weak_budget": "disabled; dominant mid-chroma exceptions listed in stats.weak_dominant_changes",
+        "conflict_vs_current_chords": _variant_conflict_meta(notes, chords),
+        "stats": stats,
+    }
+    layer = C.LayerOutput(layer="harmony_bass", version=out_version,
+                          notes=[C.NoteEvent.from_dict(n) for n in notes],
+                          metadata=meta, chords=[])
+    layer.validate(allow_overlap=False)
+    return layer, {"fills": fills, "stats": stats, "changes": changes, "weak_changes": weak_changes}
+
+
+def cmd_variant(args):
+    layers_dir = Path(args.layers) if args.layers else LAYERS
+    chords_path = Path(args.chords) if args.chords else FACTS / "chords_v12.json"
+    chords = _read_json(chords_path)
+    layer, aux = compute_bass_variant(layers_dir, chords, mode=args.mode, out_version="v12")
+    default_name = f"harmony_bass_v12_{args.mode}.json"
+    out = Path(args.out) if args.out else ROOT / "layers" / default_name
+    d = layer.to_dict()
+    d["metadata"]["chords_source"] = str(chords_path)
+    _write_json(out, d)
+    print(f"{args.mode} -> {out}: notes={len(layer.notes)} stats={ {k: v for k, v in layer.metadata['stats'].items() if k != 'weak_dominant_changes'} }")
+    return layer
+
+
 def compute_bass_conflict(notes, chords):
     """Return conflict metrics using the documented definition."""
     by_beat = [[] for _ in range(N_BEATS)]
@@ -1711,6 +2040,9 @@ def main():
     p.add_argument("--out-dir", default=None); p.add_argument("--baseline-version", default="v11")
     p = sub.add_parser("check")
     p.add_argument("--layers", default=None); p.add_argument("--facts-dir", default=None)
+    p = sub.add_parser("variant", help="follow-up evidence-conservative bass layers")
+    p.add_argument("--mode", choices=["supported", "balanced"], required=True)
+    p.add_argument("--layers", default=None); p.add_argument("--chords", default=None); p.add_argument("--out", default=None)
     p = sub.add_parser("all")
     args = ap.parse_args()
     if args.cmd == "grid":
@@ -1723,6 +2055,8 @@ def main():
         cmd_facts(args)
     elif args.cmd == "check":
         return cmd_check(args)
+    elif args.cmd == "variant":
+        cmd_variant(args)
     elif args.cmd == "all":
         cmd_grid(argparse.Namespace(out=None))
         cmd_chords(argparse.Namespace(out=None))

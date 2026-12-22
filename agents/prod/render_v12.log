@@ -1,0 +1,24 @@
+wrote 10_总谱工程\renders\parts_v12\01_Lead.musicxml
+wrote 10_总谱工程\renders\parts_v12\02_Strings.musicxml
+wrote 10_总谱工程\renders\parts_v12\03_Piano.musicxml
+wrote 10_总谱工程\renders\parts_v12\04_Guitar.musicxml
+wrote 10_总谱工程\renders\parts_v12\05_Banjo.musicxml
+wrote 10_总谱工程\renders\parts_v12\06_Bass.musicxml
+wrote 10_总谱工程\renders\parts_v12\07_Drums.musicxml
+render: E:\musescore4\bin\MuseScore4.exe -f -o C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\renders\千秋岁_总谱_v12_full.wav C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\千秋岁_总谱_v12.musicxml
+wrote 10_总谱工程\renders\千秋岁_总谱_v12_full.wav 66.6 MB
+render: E:\musescore4\bin\MuseScore4.exe -f -o C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\renders\parts_v12\01_Lead.wav C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\renders\parts_v12\01_Lead.musicxml
+wrote 10_总谱工程\renders\parts_v12\01_Lead.wav 66.6 MB
+render: E:\musescore4\bin\MuseScore4.exe -f -o C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\renders\parts_v12\02_Strings.wav C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\renders\parts_v12\02_Strings.musicxml
+wrote 10_总谱工程\renders\parts_v12\02_Strings.wav 66.6 MB
+render: E:\musescore4\bin\MuseScore4.exe -f -o C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\renders\parts_v12\03_Piano.wav C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\renders\parts_v12\03_Piano.musicxml
+wrote 10_总谱工程\renders\parts_v12\03_Piano.wav 66.6 MB
+render: E:\musescore4\bin\MuseScore4.exe -f -o C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\renders\parts_v12\04_Guitar.wav C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\renders\parts_v12\04_Guitar.musicxml
+wrote 10_总谱工程\renders\parts_v12\04_Guitar.wav 66.6 MB
+render: E:\musescore4\bin\MuseScore4.exe -f -o C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\renders\parts_v12\05_Banjo.wav C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\renders\parts_v12\05_Banjo.musicxml
+wrote 10_总谱工程\renders\parts_v12\05_Banjo.wav 66.6 MB
+render: E:\musescore4\bin\MuseScore4.exe -f -o C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\renders\parts_v12\06_Bass.wav C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\renders\parts_v12\06_Bass.musicxml
+wrote 10_总谱工程\renders\parts_v12\06_Bass.wav 66.6 MB
+render: E:\musescore4\bin\MuseScore4.exe -f -o C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\renders\parts_v12\07_Drums.wav C:\Users\lappland\Desktop\扒谱\worktrees\agent-prod\10_总谱工程\renders\parts_v12\07_Drums.musicxml
+wrote 10_总谱工程\renders\parts_v12\07_Drums.wav 66.6 MB
+EXIT=0

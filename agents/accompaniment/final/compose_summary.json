@@ -1,0 +1,20 @@
+{
+ "version": "v12",
+ "out": "agents\\accompaniment\\final\\千秋岁_总谱_v12_candidate.musicxml",
+ "bytes": 1395863,
+ "notes": {
+  "1 Lead Melody": 232,
+  "2 Strings": 347,
+  "3 Piano": 1064,
+  "4 Guitar": 561,
+  "5 Banjo Pluck": 152,
+  "6 Bass": 394,
+  "7 Drums": 1186
+ },
+ "expression": {
+  "dynamics": 23,
+  "directives": 92,
+  "note_marks": 281,
+  "missing_targets": 0
+ }
+}

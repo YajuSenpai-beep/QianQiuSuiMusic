@@ -1,12 +1,12 @@
 {
  "spatial_mix": {
-  "corr_LR": 0.449,
-  "side_over_mid": 0.388,
-  "rms_dB_stereo": -13.13,
+  "corr_LR": 0.446,
+  "side_over_mid": 0.389,
+  "rms_dB_stereo": -13.21,
   "peak": 0.99,
-  "corr_LR_before_limit": 0.448,
+  "corr_LR_before_limit": 0.447,
   "side_over_mid_before_limit": 0.389,
-  "rms_dB_stereo_before_limit": -12.99,
+  "rms_dB_stereo_before_limit": -13.04,
   "mid_from_full_musescore_wav": true,
   "prepended_latency_ms": 46.01,
   "samples_active": 8326344,
@@ -17,32 +17,32 @@
  "limiter": {
   "lookahead_ms": 2.0,
   "ceiling": 0.99,
-  "peak_before_limit": 2.0298,
+  "peak_before_limit": 2.0217,
   "peak_after_limit": 0.99,
-  "pct_samples_gain_lt_0.999": 3.42,
+  "pct_samples_gain_lt_0.999": 3.97,
   "pct_samples_gain_lt_0.5": 0.0,
-  "min_gain": 0.488,
-  "pct_samples_gain_lt_0.999_active": 3.5,
-  "min_gain_active": 0.488
+  "min_gain": 0.49,
+  "pct_samples_gain_lt_0.999_active": 4.06,
+  "min_gain_active": 0.49
  },
  "calibration": {
   "orig_stereo_rms_segment": -12.79,
-  "calib_offset_db": -0.1,
-  "target_stereo_rms_segment": -12.89,
-  "mix_stereo_rms_before_gain": -13.0,
-  "calib_gain": 1.0129,
-  "mid_rms_before_gain_dB": -14.53,
-  "mid_rms_after_limit_dB": -14.55
+  "calib_offset_db": -0.15,
+  "target_stereo_rms_segment": -12.94,
+  "mix_stereo_rms_before_gain": -13.05,
+  "calib_gain": 1.0131,
+  "mid_rms_before_gain_dB": -14.58,
+  "mid_rms_after_limit_dB": -14.64
  },
  "target_side_mid": 0.389,
  "mp3_side_over_mid": 0.132,
- "side_energy_scale": 1.687,
+ "side_energy_scale": 1.673,
  "version": "v12",
  "inputs": {
-  "full_wav": "C:\\Users\\lappland\\Desktop\\扒谱\\worktrees\\agent-prod\\10_总谱工程\\renders\\千秋岁_总谱_v12_full.wav",
-  "parts": "C:\\Users\\lappland\\Desktop\\扒谱\\worktrees\\agent-prod\\10_总谱工程\\renders\\parts_v12",
-  "orig": "C:\\Users\\lappland\\Desktop\\扒谱\\worktrees\\agent-prod\\01_Source\\塞壬唱片-MSR,Erik Couttolenc,VISION SOUND - 千秋岁.flac",
-  "out_wav": "C:\\Users\\lappland\\Desktop\\扒谱\\worktrees\\agent-prod\\10_总谱工程\\renders\\千秋岁_总谱_v12_空间化.wav"
+  "full_wav": "C:\\Users\\lappland\\Desktop\\扒谱\\QianqiuSui_Orchestral\\10_总谱工程\\renders\\千秋岁_总谱_v12_full.wav",
+  "parts": "C:\\Users\\lappland\\Desktop\\扒谱\\QianqiuSui_Orchestral\\10_总谱工程\\renders\\parts_v12",
+  "orig": "C:\\Users\\lappland\\Desktop\\扒谱\\QianqiuSui_Orchestral\\01_Source\\塞壬唱片-MSR,Erik Couttolenc,VISION SOUND - 千秋岁.flac",
+  "out_wav": "C:\\Users\\lappland\\Desktop\\扒谱\\QianqiuSui_Orchestral\\10_总谱工程\\renders\\千秋岁_总谱_v12_空间化.wav"
  },
  "params": {
   "layout": [
@@ -102,18 +102,18 @@
   "mp3_latency_s": 0.046,
   "bar0_s": 0.48331999999999997,
   "dur_seg_s": 184.48,
-  "calib_offset_db": -0.1,
+  "calib_offset_db": -0.15,
   "limiter_lookahead_ms": 2.0,
   "limiter_ceiling": 0.99
  },
  "mp3": {
-  "path": "C:\\Users\\lappland\\Desktop\\扒谱\\worktrees\\agent-prod\\10_总谱工程\\renders\\千秋岁_总谱_v12_空间化.mp3",
+  "path": "C:\\Users\\lappland\\Desktop\\扒谱\\QianqiuSui_Orchestral\\10_总谱工程\\renders\\千秋岁_总谱_v12_空间化.mp3",
   "bitrate_mode": "CONSTANT",
   "compression_level": 0.0,
   "size_mb": 7.56,
   "decoded_frames": 8328373,
-  "decoded_peak": 1.0068,
-  "decoded_rms_dB_stereo": -13.13,
+  "decoded_peak": 1.0161,
+  "decoded_rms_dB_stereo": -13.21,
   "note": "lossy codec can overshoot the sample peak slightly; WAV peak is the gated value"
  }
 }

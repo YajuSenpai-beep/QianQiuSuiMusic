@@ -71,12 +71,12 @@
    "max_attack_span_semitones": 24
   },
   "6 Bass": {
-   "notes": 430,
+   "notes": 396,
    "range_midi": [
-    28,
-    46
+    29,
+    43
    ],
-   "range_note": "E1–Bb2",
+   "range_note": "F1–G2",
    "max_attacks_per_slot": 1,
    "max_sounding_per_slot": 1,
    "slots_attack_ge4": 0,
@@ -286,7 +286,7 @@
    "id": "BASS-1",
    "part": "6 Bass",
    "severity": "info",
-   "finding": "音域 MIDI 28–46（E1–A#2），4 弦电贝斯可演奏；单声部。",
+   "finding": "音域 MIDI 29–43（E1–A#2），4 弦电贝斯可演奏；单声部。",
    "evidence": "standard E1(28)–G2(43)+ up to Bb2(46) on G string"
   },
   {
@@ -1307,8 +1307,8 @@
  },
  "bass": {
   "range_midi": [
-   28,
-   46
+   29,
+   43
   ],
   "standard_4string_range_midi": [
    28,

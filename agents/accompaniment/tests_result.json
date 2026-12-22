@@ -81,7 +81,7 @@
   {
    "test": "weak_overall_under_15_and_target_13",
    "pass": true,
-   "detail": "9.6% (v11 13.5%)"
+   "detail": "9.7% (v11 13.7%)"
   },
   {
    "test": "guitar_weak_large_drop",
@@ -96,7 +96,7 @@
   {
    "test": "unison_slot_instances_not_up_vs_v11",
    "pass": true,
-   "detail": "1542 -> 1385"
+   "detail": "1712 -> 1557"
   },
   {
    "test": "melody_not_doubled_same_midi",
@@ -116,7 +116,7 @@
   {
    "test": "density_simultaneous_each_section_ge_85pct",
    "pass": true,
-   "detail": "{'Intro': (4.13, 8.12), 'A': (5.36, 4.98), 'B': (6.36, 6.09), 'C': (5.12, 5.11), 'D': (9.98, 9.8), 'E': (11.43, 11.49), 'Outro': (3.92, 5.04)}"
+   "detail": "{'Intro': (4.13, 8.12), 'A': (5.36, 4.94), 'B': (6.36, 6.09), 'C': (5.12, 5.06), 'D': (9.98, 9.8), 'E': (11.43, 11.47), 'Outro': (3.92, 4.98)}"
   },
   {
    "test": "source_present_guitar_intro_lowmid_arp_v12",

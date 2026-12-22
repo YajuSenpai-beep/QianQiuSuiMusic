@@ -7028,9 +7028,18 @@
   },
   {
    "part": "6 Bass",
-   "bar": 3,
-   "slot": 0.0,
-   "midi": 36,
+   "bar": 2,
+   "slot": 4.0,
+   "midi": 31,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "6 Bass",
+   "bar": 2,
+   "slot": 11.0,
+   "midi": 31,
    "attack": true,
    "mark": "articulation",
    "name": "tenuto"
@@ -7039,7 +7048,7 @@
    "part": "6 Bass",
    "bar": 3,
    "slot": 9.0,
-   "midi": 34,
+   "midi": 31,
    "attack": true,
    "mark": "articulation",
    "name": "tenuto"
@@ -7048,16 +7057,16 @@
    "part": "6 Bass",
    "bar": 4,
    "slot": 9.0,
-   "midi": 34,
+   "midi": 31,
    "attack": true,
    "mark": "articulation",
    "name": "tenuto"
   },
   {
    "part": "6 Bass",
-   "bar": 5,
-   "slot": 6.0,
-   "midi": 38,
+   "bar": 6,
+   "slot": 9.0,
+   "midi": 31,
    "attack": true,
    "mark": "articulation",
    "name": "accent"
@@ -7073,9 +7082,18 @@
   },
   {
    "part": "6 Bass",
+   "bar": 7,
+   "slot": 9.0,
+   "midi": 31,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "6 Bass",
    "bar": 8,
-   "slot": 0.0,
-   "midi": 38,
+   "slot": 9.0,
+   "midi": 31,
    "attack": true,
    "mark": "articulation",
    "name": "tenuto"
@@ -7093,6 +7111,24 @@
    "part": "6 Bass",
    "bar": 10,
    "slot": 9.0,
+   "midi": 39,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "6 Bass",
+   "bar": 11,
+   "slot": 9.0,
+   "midi": 36,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "6 Bass",
+   "bar": 12,
+   "slot": 9.0,
    "midi": 31,
    "attack": true,
    "mark": "articulation",
@@ -7109,8 +7145,17 @@
   },
   {
    "part": "6 Bass",
+   "bar": 14,
+   "slot": 9.0,
+   "midi": 34,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "6 Bass",
    "bar": 15,
-   "slot": 0.0,
+   "slot": 9.0,
    "midi": 29,
    "attack": true,
    "mark": "articulation",
@@ -7119,17 +7164,17 @@
   {
    "part": "6 Bass",
    "bar": 16,
-   "slot": 3.0,
-   "midi": 36,
+   "slot": 9.0,
+   "midi": 29,
    "attack": true,
    "mark": "articulation",
    "name": "tenuto"
   },
   {
    "part": "6 Bass",
-   "bar": 16,
-   "slot": 9.0,
-   "midi": 36,
+   "bar": 17,
+   "slot": 3.0,
+   "midi": 29,
    "attack": true,
    "mark": "articulation",
    "name": "tenuto"
@@ -7147,7 +7192,7 @@
    "part": "6 Bass",
    "bar": 19,
    "slot": 0.0,
-   "midi": 29,
+   "midi": 31,
    "attack": true,
    "mark": "articulation",
    "name": "accent"
@@ -7165,7 +7210,7 @@
    "part": "6 Bass",
    "bar": 29,
    "slot": 0.0,
-   "midi": 31,
+   "midi": 39,
    "attack": true,
    "mark": "articulation",
    "name": "accent"
@@ -7183,7 +7228,7 @@
    "part": "6 Bass",
    "bar": 30,
    "slot": 9.0,
-   "midi": 34,
+   "midi": 36,
    "attack": true,
    "mark": "articulation",
    "name": "tenuto"
@@ -7192,7 +7237,7 @@
    "part": "6 Bass",
    "bar": 31,
    "slot": 9.0,
-   "midi": 36,
+   "midi": 34,
    "attack": true,
    "mark": "articulation",
    "name": "tenuto"
@@ -7201,7 +7246,7 @@
    "part": "6 Bass",
    "bar": 32,
    "slot": 3.0,
-   "midi": 38,
+   "midi": 34,
    "attack": true,
    "mark": "articulation",
    "name": "tenuto"
@@ -7210,6 +7255,15 @@
    "part": "6 Bass",
    "bar": 32,
    "slot": 9.0,
+   "midi": 29,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "6 Bass",
+   "bar": 33,
+   "slot": 3.0,
    "midi": 29,
    "attack": true,
    "mark": "articulation",
@@ -7219,7 +7273,7 @@
    "part": "6 Bass",
    "bar": 34,
    "slot": 9.0,
-   "midi": 36,
+   "midi": 29,
    "attack": true,
    "mark": "articulation",
    "name": "tenuto"
@@ -7227,8 +7281,8 @@
   {
    "part": "6 Bass",
    "bar": 35,
-   "slot": 3.0,
-   "midi": 29,
+   "slot": 9.0,
+   "midi": 31,
    "attack": true,
    "mark": "articulation",
    "name": "accent"
@@ -7237,7 +7291,7 @@
    "part": "6 Bass",
    "bar": 40,
    "slot": 0.0,
-   "midi": 36,
+   "midi": 43,
    "attack": true,
    "mark": "articulation",
    "name": "accent"
@@ -7246,7 +7300,7 @@
    "part": "6 Bass",
    "bar": 44,
    "slot": 0.0,
-   "midi": 31,
+   "midi": 39,
    "attack": true,
    "mark": "articulation",
    "name": "accent"
@@ -7255,15 +7309,24 @@
    "part": "6 Bass",
    "bar": 51,
    "slot": 0.0,
-   "midi": 31,
+   "midi": 29,
    "attack": true,
    "mark": "articulation",
    "name": "accent"
   },
   {
    "part": "6 Bass",
+   "bar": 54,
+   "slot": 3.0,
+   "midi": 31,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "6 Bass",
    "bar": 56,
-   "slot": 0.0,
+   "slot": 2.0,
    "midi": 36,
    "attack": true,
    "mark": "articulation",
@@ -7273,7 +7336,7 @@
    "part": "6 Bass",
    "bar": 60,
    "slot": 2.0,
-   "midi": 38,
+   "midi": 31,
    "attack": true,
    "mark": "articulation",
    "name": "accent"
@@ -7282,7 +7345,7 @@
    "part": "6 Bass",
    "bar": 62,
    "slot": 0.0,
-   "midi": 31,
+   "midi": 39,
    "attack": true,
    "mark": "articulation",
    "name": "accent"
@@ -7291,7 +7354,7 @@
    "part": "6 Bass",
    "bar": 65,
    "slot": 0.0,
-   "midi": 29,
+   "midi": 34,
    "attack": true,
    "mark": "articulation",
    "name": "accent"
@@ -7300,7 +7363,7 @@
    "part": "6 Bass",
    "bar": 67,
    "slot": 9.0,
-   "midi": 31,
+   "midi": 29,
    "attack": true,
    "mark": "articulation",
    "name": "tenuto"
@@ -7399,6 +7462,20 @@
     "text": "Pedal: change at harmony",
     "placement": "below",
     "font_size": 8
+   },
+   {
+    "part": "4 Guitar",
+    "bar": 2,
+    "text": "High accents (MIDI 89-94): octave artificial harmonics (+12), base frets 13-18",
+    "placement": "above",
+    "font_size": 7
+   },
+   {
+    "part": "4 Guitar",
+    "bar": 51,
+    "text": "High accents (MIDI 89-94): octave artificial harmonics (+12), base frets 13-18",
+    "placement": "above",
+    "font_size": 7
    }
   ],
   "summary": {
@@ -7422,19 +7499,19 @@
    "piano_pedal_bars": 49,
    "pedal_changes": 67,
    "pedal_change_bars": 42,
-   "note_marks_total": 510,
+   "note_marks_total": 517,
    "note_marks_by_part": {
     "1 Lead Melody": 306,
     "2 Strings": 57,
     "3 Piano": 32,
     "4 Guitar": 64,
     "5 Banjo Pluck": 17,
-    "6 Bass": 34
+    "6 Bass": 41
    },
    "note_marks_by_kind": {
     "slur": 130,
     "accent": 78,
-    "tenuto": 179,
+    "tenuto": 186,
     "breath-mark": 29,
     "staccato": 86,
     "down-bow": 7,
@@ -7459,7 +7536,7 @@
    "banjo_accents": 0,
    "banjo_staccato": 17,
    "bass_accents": 13,
-   "bass_tenuto": 21
+   "bass_tenuto": 28
   }
  }
 }

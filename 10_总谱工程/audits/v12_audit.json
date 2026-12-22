@@ -190,26 +190,26 @@
     }
    },
    "6 Bass": {
-    "attacks": 430,
-    "total_noteheads": 457,
+    "attacks": 396,
+    "total_noteheads": 434,
     "range_midi": [
-     28,
-     46
+     29,
+     43
     ],
     "median_dur_ql": 0.5,
-    "eighth_share": 0.698,
-    "active_slots": 430,
+    "eighth_share": 0.742,
+    "active_slots": 396,
     "max_attacks_per_slot": 1,
-    "notes_per_bar_mean": 5.97,
+    "notes_per_bar_mean": 5.5,
     "off_grid_attacks": 0,
     "section_counts": {
-     "Intro": 11,
-     "A": 34,
-     "B": 93,
-     "C": 97,
+     "Intro": 9,
+     "A": 19,
+     "B": 87,
+     "C": 94,
      "D": 81,
-     "E": 110,
-     "Outro": 4
+     "E": 103,
+     "Outro": 3
     }
    },
    "7 Drums": {
@@ -234,23 +234,23 @@
    }
   },
   "simultaneous_pitched_notes": {
-   "mean": 7.47,
+   "mean": 7.45,
    "median": 7.0,
    "p90": 12.0,
    "max": 14,
    "section_mean": {
     "Intro": 8.12,
-    "A": 4.98,
+    "A": 4.94,
     "B": 6.09,
-    "C": 5.11,
+    "C": 5.06,
     "D": 9.8,
-    "E": 11.49,
-    "Outro": 5.04
+    "E": 11.47,
+    "Outro": 4.98
    }
   },
   "cross_part_unison": {
-   "unison_slot_instances": 1385,
-   "unison_slot_pair_instances": 697,
+   "unison_slot_instances": 1557,
+   "unison_slot_pair_instances": 783,
    "pairs_top": [
     {
      "parts": [
@@ -268,6 +268,13 @@
     },
     {
      "parts": [
+      "3 Piano",
+      "6 Bass"
+     ],
+     "slots": 105
+    },
+    {
+     "parts": [
       "2 Strings",
       "4 Guitar"
      ],
@@ -282,10 +289,17 @@
     },
     {
      "parts": [
-      "3 Piano",
+      "4 Guitar",
       "6 Bass"
      ],
-     "slots": 24
+     "slots": 4
+    },
+    {
+     "parts": [
+      "2 Strings",
+      "6 Bass"
+     ],
+     "slots": 3
     },
     {
      "parts": [
@@ -293,23 +307,9 @@
       "5 Banjo Pluck"
      ],
      "slots": 2
-    },
-    {
-     "parts": [
-      "4 Guitar",
-      "6 Bass"
-     ],
-     "slots": 1
-    },
-    {
-     "parts": [
-      "2 Strings",
-      "6 Bass"
-     ],
-     "slots": 1
     }
    ],
-   "same_pc_ge3part_instances": 535
+   "same_pc_ge3part_instances": 570
   },
   "melody": {
    "part": "1 Lead Melody",
@@ -366,8 +366,8 @@
    ],
    "doubled_same_midi": 0,
    "doubled_same_midi_pct": 0.0,
-   "doubled_same_pc": 199,
-   "doubled_same_pc_pct": 86.1,
+   "doubled_same_pc": 191,
+   "doubled_same_pc_pct": 82.7,
    "section_counts": {
     "Intro": 8,
     "A": 52,
@@ -449,27 +449,27 @@
    }
   },
   "expression_marks": {
-   "dynamics_direction": 23,
-   "wedge": 4,
-   "articulations": 132,
-   "staccato": 0,
-   "accent": 74,
-   "tenuto": 96,
-   "slur": 108,
-   "pedal": 98,
+   "dynamics_direction": 42,
+   "wedge": 18,
+   "articulations": 318,
+   "staccato": 86,
+   "accent": 78,
+   "tenuto": 186,
+   "slur": 130,
+   "pedal": 232,
    "fermata": 0,
-   "tie_start": 760,
-   "tie_stop": 720
+   "tie_start": 782,
+   "tie_stop": 742
   },
-  "dynamics_count": 23,
+  "dynamics_count": 42,
   "dynamics_per_part": {
    "1 Lead Melody": 6,
-   "2 Strings": 3,
-   "3 Piano": 3,
-   "4 Guitar": 4,
-   "5 Banjo Pluck": 1,
-   "6 Bass": 1,
-   "7 Drums": 5
+   "2 Strings": 6,
+   "3 Piano": 6,
+   "4 Guitar": 6,
+   "5 Banjo Pluck": 4,
+   "6 Bass": 7,
+   "7 Drums": 7
   },
   "part_attack_overlap_pct": {
    "1 Lead Melody": 0.0,
@@ -541,24 +541,24 @@
     "mid_region_rank_gt10_pct": 11.6
    },
    "6 Bass": {
-    "notes": 430,
-    "mean_rel": 0.591,
-    "median_rel": 0.553,
-    "rel_lt_0.25_pct": 7.2,
-    "rel_lt_0.15_pct": 3.0,
-    "lower_octave_dominant_pct": 12.8,
-    "subharm_weak_pct": 12.8,
+    "notes": 396,
+    "mean_rel": 0.661,
+    "median_rel": 0.659,
+    "rel_lt_0.25_pct": 7.8,
+    "rel_lt_0.15_pct": 2.8,
+    "lower_octave_dominant_pct": 20.7,
+    "subharm_weak_pct": 21.7,
     "mid_region_top1_pct": null,
     "mid_region_rank_gt10_pct": null
    }
   },
   "overall": {
-   "notes": 2806,
-   "mean_rel": 0.586,
-   "rel_lt_0.25_pct": 9.7,
-   "rel_lt_0.15_pct": 1.5,
-   "lower_octave_dominant_pct": 30.2,
-   "subharm_weak_pct": 61.2
+   "notes": 2772,
+   "mean_rel": 0.596,
+   "rel_lt_0.25_pct": 9.8,
+   "rel_lt_0.15_pct": 1.4,
+   "lower_octave_dominant_pct": 31.6,
+   "subharm_weak_pct": 63.1
   },
   "melody_detail": [
    {
@@ -3798,29 +3798,43 @@
   ]
  },
  "harmony": {
-  "mean_cos_all_beats": 0.752,
-  "mean_cos_nonempty_beats": 0.777,
-  "median_cos_nonempty": 0.795,
+  "mean_cos_all_beats": 0.705,
+  "mean_cos_nonempty_beats": 0.728,
+  "median_cos_nonempty": 0.751,
   "empty_beats": 9,
   "empty_beats_orig_energetic": [],
   "section_mean_cos": {
-   "Intro": 0.755,
-   "A": 0.744,
-   "B": 0.784,
-   "C": 0.728,
-   "D": 0.818,
-   "E": 0.796,
-   "Outro": 0.883
+   "Intro": 0.672,
+   "A": 0.675,
+   "B": 0.742,
+   "C": 0.663,
+   "D": 0.781,
+   "E": 0.771,
+   "Outro": 0.835
   },
   "worst_beats": [
+   {
+    "beat": 24,
+    "bar": 6,
+    "beat_in_bar": 1,
+    "cos": 0.21,
+    "score_pcs": [
+     "C"
+    ],
+    "orig_top3": [
+     "D",
+     "A",
+     "C#"
+    ]
+   },
    {
     "beat": 22,
     "bar": 5,
     "beat_in_bar": 3,
-    "cos": 0.432,
+    "cos": 0.316,
     "score_pcs": [
      "Bb",
-     "D"
+     "G"
     ],
     "orig_top3": [
      "C#",
@@ -3829,133 +3843,15 @@
     ]
    },
    {
-    "beat": 141,
-    "bar": 35,
-    "beat_in_bar": 2,
-    "cos": 0.503,
-    "score_pcs": [
-     "A",
-     "F",
-     "C"
-    ],
-    "orig_top3": [
-     "C",
-     "C#",
-     "D"
-    ]
-   },
-   {
-    "beat": 259,
-    "bar": 64,
-    "beat_in_bar": 4,
-    "cos": 0.516,
-    "score_pcs": [
-     "Bb",
-     "F",
-     "D",
-     "C"
-    ],
-    "orig_top3": [
-     "D",
-     "C",
-     "F"
-    ]
-   },
-   {
-    "beat": 14,
-    "bar": 3,
-    "beat_in_bar": 3,
-    "cos": 0.553,
-    "score_pcs": [
-     "A",
-     "D",
-     "G",
-     "F"
-    ],
-    "orig_top3": [
-     "D",
-     "C#",
-     "C"
-    ]
-   },
-   {
-    "beat": 11,
-    "bar": 2,
-    "beat_in_bar": 4,
-    "cos": 0.558,
-    "score_pcs": [
-     "D",
-     "G",
-     "F",
-     "A"
-    ],
-    "orig_top3": [
-     "D",
-     "C#",
-     "Eb"
-    ]
-   },
-   {
-    "beat": 203,
-    "bar": 50,
-    "beat_in_bar": 4,
-    "cos": 0.561,
-    "score_pcs": [
-     "F",
-     "A",
-     "C",
-     "D"
-    ],
-    "orig_top3": [
-     "G",
-     "F#",
-     "F"
-    ]
-   },
-   {
-    "beat": 174,
-    "bar": 43,
-    "beat_in_bar": 3,
-    "cos": 0.572,
-    "score_pcs": [
-     "F",
-     "C",
-     "G",
-     "Bb"
-    ],
-    "orig_top3": [
-     "D",
-     "C#",
-     "C"
-    ]
-   },
-   {
-    "beat": 260,
-    "bar": 65,
-    "beat_in_bar": 1,
-    "cos": 0.58,
-    "score_pcs": [
-     "Bb",
-     "F",
-     "D",
-     "G"
-    ],
-    "orig_top3": [
-     "D",
-     "F",
-     "C"
-    ]
-   },
-   {
     "beat": 12,
     "bar": 3,
     "beat_in_bar": 1,
-    "cos": 0.592,
+    "cos": 0.355,
     "score_pcs": [
      "G",
-     "C",
      "A",
-     "D"
+     "D",
+     "C"
     ],
     "orig_top3": [
      "C",
@@ -3967,7 +3863,7 @@
     "beat": 34,
     "bar": 8,
     "beat_in_bar": 3,
-    "cos": 0.593,
+    "cos": 0.412,
     "score_pcs": [
      "G",
      "D"
@@ -3979,85 +3875,183 @@
     ]
    },
    {
-    "beat": 54,
-    "bar": 13,
+    "beat": 218,
+    "bar": 54,
     "beat_in_bar": 3,
-    "cos": 0.595,
+    "cos": 0.433,
     "score_pcs": [
      "G",
-     "D"
-    ],
-    "orig_top3": [
-     "G",
-     "D",
-     "F#"
-    ]
-   },
-   {
-    "beat": 37,
-    "bar": 9,
-    "beat_in_bar": 2,
-    "cos": 0.602,
-    "score_pcs": [
-     "D",
-     "G",
-     "Bb",
-     "C"
-    ],
-    "orig_top3": [
-     "A",
-     "D",
-     "G"
-    ]
-   },
-   {
-    "beat": 74,
-    "bar": 18,
-    "beat_in_bar": 3,
-    "cos": 0.606,
-    "score_pcs": [
      "F",
-     "Bb",
-     "G",
-     "C"
+     "D",
+     "A"
     ],
     "orig_top3": [
      "C",
+     "D",
+     "C#"
+    ]
+   },
+   {
+    "beat": 174,
+    "bar": 43,
+    "beat_in_bar": 3,
+    "cos": 0.447,
+    "score_pcs": [
+     "F",
+     "G",
+     "Bb",
+     "C"
+    ],
+    "orig_top3": [
+     "D",
      "C#",
+     "C"
+    ]
+   },
+   {
+    "beat": 127,
+    "bar": 31,
+    "beat_in_bar": 4,
+    "cos": 0.452,
+    "score_pcs": [
+     "Bb",
+     "F",
+     "A"
+    ],
+    "orig_top3": [
+     "C",
+     "F",
+     "C#"
+    ]
+   },
+   {
+    "beat": 259,
+    "bar": 64,
+    "beat_in_bar": 4,
+    "cos": 0.453,
+    "score_pcs": [
+     "Bb",
+     "F",
+     "D",
+     "C"
+    ],
+    "orig_top3": [
+     "D",
+     "C",
      "F"
     ]
    },
    {
-    "beat": 41,
-    "bar": 10,
-    "beat_in_bar": 2,
-    "cos": 0.608,
+    "beat": 128,
+    "bar": 32,
+    "beat_in_bar": 1,
+    "cos": 0.454,
     "score_pcs": [
-     "D",
-     "A",
+     "Bb",
      "F",
-     "C"
+     "A"
+    ],
+    "orig_top3": [
+     "C",
+     "F",
+     "C#"
+    ]
+   },
+   {
+    "beat": 14,
+    "bar": 3,
+    "beat_in_bar": 3,
+    "cos": 0.458,
+    "score_pcs": [
+     "G",
+     "A",
+     "D",
+     "F"
     ],
     "orig_top3": [
      "D",
+     "C#",
+     "C"
+    ]
+   },
+   {
+    "beat": 35,
+    "bar": 8,
+    "beat_in_bar": 4,
+    "cos": 0.461,
+    "score_pcs": [
+     "G",
+     "D",
+     "Bb",
+     "Eb"
+    ],
+    "orig_top3": [
+     "D",
+     "C",
+     "C#"
+    ]
+   },
+   {
+    "beat": 59,
+    "bar": 14,
+    "beat_in_bar": 4,
+    "cos": 0.472,
+    "score_pcs": [
+     "Bb",
+     "G",
      "F",
-     "G"
+     "D"
+    ],
+    "orig_top3": [
+     "D",
+     "C",
+     "C#"
     ]
    },
    {
     "beat": 160,
     "bar": 40,
     "beat_in_bar": 1,
-    "cos": 0.616,
+    "cos": 0.484,
     "score_pcs": [
      "G",
      "Bb",
-     "C",
-     "Eb"
+     "Eb",
+     "C"
     ],
     "orig_top3": [
      "C",
      "C#",
+     "D"
+    ]
+   },
+   {
+    "beat": 23,
+    "bar": 5,
+    "beat_in_bar": 4,
+    "cos": 0.491,
+    "score_pcs": [
+     "C"
+    ],
+    "orig_top3": [
+     "D",
+     "C",
+     "C#"
+    ]
+   },
+   {
+    "beat": 15,
+    "bar": 3,
+    "beat_in_bar": 4,
+    "cos": 0.495,
+    "score_pcs": [
+     "G",
+     "D",
+     "Bb"
+    ],
+    "orig_top3": [
+     "Bb",
+     "B",
      "D"
     ]
    }
@@ -4071,7 +4065,7 @@
    {
     "bar": 70,
     "section": "Outro",
-    "cos": 0.218
+    "cos": 0.183
    },
    {
     "bar": 0,
@@ -4081,341 +4075,341 @@
    {
     "bar": 3,
     "section": "Intro",
-    "cos": 0.643
-   },
-   {
-    "bar": 65,
-    "section": "E",
-    "cos": 0.655
-   },
-   {
-    "bar": 35,
-    "section": "C",
-    "cos": 0.679
-   },
-   {
-    "bar": 14,
-    "section": "A",
-    "cos": 0.682
-   },
-   {
-    "bar": 8,
-    "section": "A",
-    "cos": 0.686
-   },
-   {
-    "bar": 10,
-    "section": "A",
-    "cos": 0.693
+    "cos": 0.484
    },
    {
     "bar": 5,
     "section": "A",
-    "cos": 0.697
+    "cos": 0.511
    },
    {
-    "bar": 9,
+    "bar": 8,
     "section": "A",
-    "cos": 0.702
+    "cos": 0.522
    },
    {
     "bar": 40,
     "section": "C",
-    "cos": 0.702
+    "cos": 0.599
+   },
+   {
+    "bar": 65,
+    "section": "E",
+    "cos": 0.604
+   },
+   {
+    "bar": 43,
+    "section": "C",
+    "cos": 0.611
+   },
+   {
+    "bar": 32,
+    "section": "B",
+    "cos": 0.612
+   },
+   {
+    "bar": 39,
+    "section": "C",
+    "cos": 0.636
+   },
+   {
+    "bar": 4,
+    "section": "Intro",
+    "cos": 0.64
    }
   ]
  },
  "worst_windows": [
   {
-   "w0": 4,
-   "band_mae_dB": 2.81,
-   "rms_diff_dB": -1.7,
-   "centroid_orig": 376.0,
-   "centroid_mock": 588.0,
-   "centroid_log2_ratio": 0.64,
+   "w0": 12,
+   "band_mae_dB": 2.65,
+   "rms_diff_dB": -1.5,
+   "centroid_orig": 270.0,
+   "centroid_mock": 502.0,
+   "centroid_log2_ratio": 0.89,
    "band_diffs_dB": [
-    -3.6,
-    -1.5,
-    0.6,
-    -3.1,
-    -5.2
+    -2.5,
+    1.2,
+    0.5,
+    3.2,
+    5.9
    ],
-   "score": 6.13
+   "score": 5.61
   },
   {
    "w0": 8,
-   "band_mae_dB": 2.23,
-   "rms_diff_dB": -1.6,
+   "band_mae_dB": 2.03,
+   "rms_diff_dB": -2.1,
    "centroid_orig": 292.0,
-   "centroid_mock": 481.0,
-   "centroid_log2_ratio": 0.71,
+   "centroid_mock": 488.0,
+   "centroid_log2_ratio": 0.74,
    "band_diffs_dB": [
-    -4.3,
-    1.7,
-    0.6,
-    0.2,
+    -4.4,
+    1.2,
+    -0.1,
+    0.1,
     4.3
    ],
-   "score": 4.75
+   "score": 4.53
   },
   {
-   "w0": 12,
-   "band_mae_dB": 2.35,
-   "rms_diff_dB": -0.6,
-   "centroid_orig": 270.0,
-   "centroid_mock": 463.0,
-   "centroid_log2_ratio": 0.78,
+   "w0": 4,
+   "band_mae_dB": 2.52,
+   "rms_diff_dB": -1.6,
+   "centroid_orig": 376.0,
+   "centroid_mock": 552.0,
+   "centroid_log2_ratio": 0.55,
    "band_diffs_dB": [
-    -0.7,
-    1.7,
-    0.3,
-    3.1,
-    5.9
+    -1.2,
+    -2.5,
+    -0.3,
+    -3.4,
+    -5.2
    ],
-   "score": 3.22
+   "score": 4.3
   },
   {
    "w0": 64,
-   "band_mae_dB": 2.07,
-   "rms_diff_dB": -1.6,
+   "band_mae_dB": 2.03,
+   "rms_diff_dB": -1.5,
    "centroid_orig": 573.0,
-   "centroid_mock": 484.0,
-   "centroid_log2_ratio": -0.24,
+   "centroid_mock": 470.0,
+   "centroid_log2_ratio": -0.28,
    "band_diffs_dB": [
-    -1.9,
-    0.2,
     -1.8,
-    -3.4,
-    -3.0
+    0.3,
+    -1.9,
+    -3.3,
+    -2.9
    ],
-   "score": 2.55
-  },
-  {
-   "w0": 52,
-   "band_mae_dB": 2.05,
-   "rms_diff_dB": -1.2,
-   "centroid_orig": 461.0,
-   "centroid_mock": 514.0,
-   "centroid_log2_ratio": 0.16,
-   "band_diffs_dB": [
-    -3.2,
-    1.8,
-    -0.5,
-    -3.4,
-    -1.4
-   ],
-   "score": 1.36
+   "score": 1.89
   },
   {
    "w0": 68,
-   "band_mae_dB": 1.68,
-   "rms_diff_dB": -0.9,
+   "band_mae_dB": 1.62,
+   "rms_diff_dB": -1.1,
    "centroid_orig": 364.0,
-   "centroid_mock": 475.0,
-   "centroid_log2_ratio": 0.38,
+   "centroid_mock": 500.0,
+   "centroid_log2_ratio": 0.46,
    "band_diffs_dB": [
-    1.5,
-    -0.9,
+    0.9,
+    -1.0,
     -2.8,
     2.6,
-    -0.6
+    -0.7
+   ],
+   "score": 0.67
+  },
+  {
+   "w0": 52,
+   "band_mae_dB": 1.92,
+   "rms_diff_dB": -1.2,
+   "centroid_orig": 461.0,
+   "centroid_mock": 516.0,
+   "centroid_log2_ratio": 0.16,
+   "band_diffs_dB": [
+    -2.9,
+    1.6,
+    -0.6,
+    -3.3,
+    -1.2
    ],
    "score": 0.65
   },
   {
-   "w0": 32,
-   "band_mae_dB": 2.07,
-   "rms_diff_dB": 0.9,
-   "centroid_orig": 474.0,
-   "centroid_mock": 499.0,
-   "centroid_log2_ratio": 0.07,
+   "w0": 24,
+   "band_mae_dB": 1.54,
+   "rms_diff_dB": 1.2,
+   "centroid_orig": 514.0,
+   "centroid_mock": 449.0,
+   "centroid_log2_ratio": -0.19,
    "band_diffs_dB": [
-    -0.7,
-    2.1,
-    3.1,
-    -1.8,
-    -2.7
+    0.5,
+    2.4,
+    2.6,
+    -2.1,
+    -0.2
    ],
-   "score": 0.43
+   "score": -0.28
   },
   {
    "w0": 60,
-   "band_mae_dB": 1.84,
-   "rms_diff_dB": -1.1,
+   "band_mae_dB": 1.69,
+   "rms_diff_dB": -1.0,
    "centroid_orig": 667.0,
-   "centroid_mock": 645.0,
+   "centroid_mock": 646.0,
    "centroid_log2_ratio": -0.05,
    "band_diffs_dB": [
-    -2.9,
+    -2.7,
     1.9,
-    -0.9,
-    -1.0,
-    -2.4
+    -0.8,
+    -1.1,
+    -2.0
    ],
-   "score": 0.2
+   "score": -0.71
+  },
+  {
+   "w0": 40,
+   "band_mae_dB": 1.93,
+   "rms_diff_dB": -0.6,
+   "centroid_orig": 297.0,
+   "centroid_mock": 310.0,
+   "centroid_log2_ratio": 0.06,
+   "band_diffs_dB": [
+    -1.3,
+    2.1,
+    -2.0,
+    -1.6,
+    2.5
+   ],
+   "score": -0.75
   },
   {
    "w0": 16,
-   "band_mae_dB": 1.03,
-   "rms_diff_dB": -0.1,
+   "band_mae_dB": 0.92,
+   "rms_diff_dB": 0.0,
    "centroid_orig": 270.0,
-   "centroid_mock": 498.0,
-   "centroid_log2_ratio": 0.88,
+   "centroid_mock": 592.0,
+   "centroid_log2_ratio": 1.13,
    "band_diffs_dB": [
-    -0.5,
-    0.5,
-    3.3,
-    -0.8,
+    -0.3,
+    -0.2,
+    3.7,
+    0.3,
     0.1
    ],
-   "score": -0.72
-  },
-  {
-   "w0": 24,
-   "band_mae_dB": 1.59,
-   "rms_diff_dB": 0.8,
-   "centroid_orig": 514.0,
-   "centroid_mock": 483.0,
-   "centroid_log2_ratio": -0.09,
-   "band_diffs_dB": [
-    0.4,
-    0.5,
-    3.0,
-    -3.9,
-    -0.2
-   ],
-   "score": -0.89
+   "score": -0.95
   }
  ],
  "production": {
   "dur_s": 184.48,
   "rms_dB": {
    "orig": -14.2,
-   "mock": -14.7
+   "mock": -14.8
   },
   "bands": {
    "low_30_150": {
     "orig": 1247.8717,
-    "mock": 847.1332,
-    "diff_dB": -1.7
+    "mock": 857.6262,
+    "diff_dB": -1.6
    },
    "lowmid_150_500": {
     "orig": 174.5019,
-    "mock": 221.084,
-    "diff_dB": 1.0
+    "mock": 225.4314,
+    "diff_dB": 1.1
    },
    "mid_500_2k": {
     "orig": 58.274,
-    "mock": 66.1331,
-    "diff_dB": 0.5
+    "mock": 61.6341,
+    "diff_dB": 0.2
    },
    "high_2_6k": {
     "orig": 2.8916,
-    "mock": 1.9527,
-    "diff_dB": -1.7
+    "mock": 2.0566,
+    "diff_dB": -1.5
    },
    "air_6_11k": {
     "orig": 0.1594,
-    "mock": 0.1231,
-    "diff_dB": -1.1
+    "mock": 0.1285,
+    "diff_dB": -0.9
    }
   },
   "loudness": {
    "orig_dyn_range_p95_p5_dB": 10.3,
-   "mock_dyn_range_p95_p5_dB": 8.7,
-   "loud_env_corr": 0.95
+   "mock_dyn_range_p95_p5_dB": 10.5,
+   "loud_env_corr": 0.947
   },
   "sections": {
    "Intro": {
     "orig_rms_dB": -16.6,
-    "mock_rms_dB": -17.8,
+    "mock_rms_dB": -17.5,
     "band_diffs_dB": {
-     "low_30_150": -1.3,
-     "lowmid_150_500": -1.6,
-     "mid_500_2k": 0.7,
-     "high_2_6k": -1.0,
+     "low_30_150": -0.1,
+     "lowmid_150_500": -2.2,
+     "mid_500_2k": 0.5,
+     "high_2_6k": -1.1,
      "air_6_11k": -1.6
     },
     "centroid_orig_Hz": 382.0,
-    "centroid_mock_Hz": 424.0
+    "centroid_mock_Hz": 358.0
    },
    "A": {
     "orig_rms_dB": -16.8,
-    "mock_rms_dB": -17.6,
+    "mock_rms_dB": -17.8,
     "band_diffs_dB": {
-     "low_30_150": -1.5,
-     "lowmid_150_500": 0.7,
-     "mid_500_2k": 1.5,
-     "high_2_6k": 0.7,
+     "low_30_150": -1.7,
+     "lowmid_150_500": 0.2,
+     "mid_500_2k": 1.7,
+     "high_2_6k": 0.9,
      "air_6_11k": 2.3
     },
     "centroid_orig_Hz": 286.0,
-    "centroid_mock_Hz": 485.0
+    "centroid_mock_Hz": 527.0
    },
    "B": {
     "orig_rms_dB": -14.6,
-    "mock_rms_dB": -14.1,
+    "mock_rms_dB": -14.4,
     "band_diffs_dB": {
-     "low_30_150": -0.9,
-     "lowmid_150_500": 1.2,
-     "mid_500_2k": 2.4,
-     "high_2_6k": -2.0,
+     "low_30_150": -1.1,
+     "lowmid_150_500": 1.8,
+     "mid_500_2k": 1.4,
+     "high_2_6k": -1.8,
      "air_6_11k": -1.5
     },
     "centroid_orig_Hz": 541.0,
-    "centroid_mock_Hz": 550.0
+    "centroid_mock_Hz": 537.0
    },
    "C": {
     "orig_rms_dB": -16.6,
-    "mock_rms_dB": -17.0,
+    "mock_rms_dB": -17.2,
     "band_diffs_dB": {
-     "low_30_150": -0.8,
-     "lowmid_150_500": 1.6,
-     "mid_500_2k": -1.2,
-     "high_2_6k": -0.7,
+     "low_30_150": -1.3,
+     "lowmid_150_500": 1.8,
+     "mid_500_2k": -1.3,
+     "high_2_6k": -0.8,
      "air_6_11k": 2.5
     },
     "centroid_orig_Hz": 252.0,
-    "centroid_mock_Hz": 270.0
+    "centroid_mock_Hz": 289.0
    },
    "D": {
     "orig_rms_dB": -13.6,
-    "mock_rms_dB": -13.7,
+    "mock_rms_dB": -13.5,
     "band_diffs_dB": {
-     "low_30_150": -1.7,
-     "lowmid_150_500": 0.7,
-     "mid_500_2k": 1.1,
-     "high_2_6k": -0.6,
-     "air_6_11k": -0.4
+     "low_30_150": -1.1,
+     "lowmid_150_500": 0.9,
+     "mid_500_2k": 0.9,
+     "high_2_6k": 0.5,
+     "air_6_11k": -0.2
     },
     "centroid_orig_Hz": 584.0,
-    "centroid_mock_Hz": 566.0
+    "centroid_mock_Hz": 559.0
    },
    "E": {
     "orig_rms_dB": -11.5,
     "mock_rms_dB": -12.5,
     "band_diffs_dB": {
-     "low_30_150": -2.4,
-     "lowmid_150_500": 1.5,
-     "mid_500_2k": -0.6,
-     "high_2_6k": -2.2,
-     "air_6_11k": -1.7
+     "low_30_150": -2.3,
+     "lowmid_150_500": 1.6,
+     "mid_500_2k": -0.7,
+     "high_2_6k": -2.1,
+     "air_6_11k": -1.4
     },
     "centroid_orig_Hz": 542.0,
-    "centroid_mock_Hz": 536.0
+    "centroid_mock_Hz": 530.0
    },
    "Outro": {
     "orig_rms_dB": -17.9,
-    "mock_rms_dB": -18.7,
+    "mock_rms_dB": -19.0,
     "band_diffs_dB": {
-     "low_30_150": 1.5,
-     "lowmid_150_500": -0.9,
+     "low_30_150": 0.9,
+     "lowmid_150_500": -1.0,
      "mid_500_2k": -2.8,
      "high_2_6k": 2.6,
-     "air_6_11k": -0.6
+     "air_6_11k": -0.7
     },
     "centroid_orig_Hz": 389.0,
-    "centroid_mock_Hz": 493.0
+    "centroid_mock_Hz": 504.0
    }
   },
   "centroid": {
@@ -4425,11 +4419,11 @@
    "flatness_mock_median": 0.0015
   },
   "onset": {
-   "full_best_corr": 0.796,
+   "full_best_corr": 0.797,
    "full_best_lag_s": 0.0,
-   "full_corr_lag0": 0.796
+   "full_corr_lag0": 0.797
   },
-  "chroma_cos_diagnostic": 0.843,
+  "chroma_cos_diagnostic": 0.878,
   "stereo": {
    "orig": {
     "corr_LR": 0.44,
@@ -4468,8 +4462,8 @@
   },
   {
    "name": "有音高音符弱音频证据比例 (rel<0.25)",
-   "value": "9.7%",
-   "detail": "rel<0.15=1.5% lower_octave_dominant=30.2% subharm_weak=61.2%",
+   "value": "9.8%",
+   "detail": "rel<0.15=1.4% lower_octave_dominant=31.6% subharm_weak=63.1%",
    "status": "PASS"
   },
   {
@@ -4481,7 +4475,7 @@
   {
    "name": "旋律被伴奏同音叠奏比例",
    "value": "0.0%",
-   "detail": "0/231；跨声部同度槽-实例=1385",
+   "detail": "0/231；跨声部同度槽-实例=1557",
    "status": "PASS"
   },
   {
@@ -4492,9 +4486,9 @@
   },
   {
    "name": "和声逐拍余弦（非空拍均值 ≥0.75）",
-   "value": 0.777,
-   "detail": "median=0.795 empty_beats=9 means_by_section={'Intro': 0.755, 'A': 0.744, 'B': 0.784, 'C': 0.728, 'D': 0.818, 'E': 0.796, 'Outro': 0.883}",
-   "status": "PASS"
+   "value": 0.728,
+   "detail": "median=0.751 empty_beats=9 means_by_section={'Intro': 0.672, 'A': 0.675, 'B': 0.742, 'C': 0.663, 'D': 0.781, 'E': 0.771, 'Outro': 0.835}",
+   "status": "WARN"
   },
   {
    "name": "谱面空白拍对应原曲有声（能量>10%中位）",
@@ -4505,24 +4499,24 @@
   {
    "name": "声部冗余（同时发声 p90 ≤12 且 Piano×Guitar 同度槽 ≤200）",
    "value": "p90=12.0, P×G=0",
-   "detail": "mean=7.47 max=14 section_mean={'Intro': 8.12, 'A': 4.98, 'B': 6.09, 'C': 5.11, 'D': 9.8, 'E': 11.49, 'Outro': 5.04}",
+   "detail": "mean=7.45 max=14 section_mean={'Intro': 8.12, 'A': 4.94, 'B': 6.09, 'C': 5.06, 'D': 9.8, 'E': 11.47, 'Outro': 4.98}",
    "status": "PASS"
   },
   {
    "name": "表情/奏法记号（wedge/slur/pedal/articulations）",
    "value": true,
-   "detail": "dynamics=23 marks={'dynamics_direction': 23, 'wedge': 4, 'articulations': 132, 'staccato': 0, 'accent': 74, 'tenuto': 96, 'slur': 108, 'pedal': 98, 'fermata': 0, 'tie_start': 760, 'tie_stop': 720}",
+   "detail": "dynamics=42 marks={'dynamics_direction': 42, 'wedge': 18, 'articulations': 318, 'staccato': 86, 'accent': 78, 'tenuto': 186, 'slur': 130, 'pedal': 232, 'fermata': 0, 'tie_start': 782, 'tie_stop': 742}",
    "status": "PASS"
   },
   {
    "name": "全局频带平衡（各带 |diff|≤3 dB，仅全局不是结论）",
    "value": true,
    "detail": {
-    "low_30_150": -1.7,
-    "lowmid_150_500": 1.0,
-    "mid_500_2k": 0.5,
-    "high_2_6k": -1.7,
-    "air_6_11k": -1.1
+    "low_30_150": -1.6,
+    "lowmid_150_500": 1.1,
+    "mid_500_2k": 0.2,
+    "high_2_6k": -1.5,
+    "air_6_11k": -0.9
    },
    "status": "PASS"
   },
@@ -4540,20 +4534,20 @@
   },
   {
    "name": "最差 4 小节窗口频带 MAE ≤4 dB",
-   "value": "2.81 dB (bars 4–7)",
-   "detail": "RMS diff -1.7 dB; band diffs [-3.6, -1.5, 0.6, -3.1, -5.2]",
+   "value": "2.65 dB (bars 12–15)",
+   "detail": "RMS diff -1.5 dB; band diffs [-2.5, 1.2, 0.5, 3.2, 5.9]",
    "status": "PASS"
   },
   {
    "name": "响度包络相关 ≥0.90",
-   "value": 0.95,
-   "detail": "dyn range orig/mock 10.3/8.7 dB",
+   "value": 0.947,
+   "detail": "dyn range orig/mock 10.3/10.5 dB",
    "status": "PASS"
   },
   {
    "name": "onset 包络相关 ≥0.75",
-   "value": 0.796,
-   "detail": "best lag 0.0s; lag0 0.796",
+   "value": 0.797,
+   "detail": "best lag 0.0s; lag0 0.797",
    "status": "PASS"
   },
   {

@@ -86,7 +86,7 @@
   {
    "test": "recompose_expression_targets",
    "pass": true,
-   "detail": "{'dynamics': 23, 'directives': 92, 'note_marks': 281, 'missing_targets': 0}"
+   "detail": "{'dynamics': 23, 'directives': 92, 'note_marks': 281, 'missing_targets': 0, 'rehearsals': 0, 'text_directions': 0}"
   },
   {
    "test": "recompose_notes_counts",

@@ -72,3 +72,12 @@
 - 乐器回到原始选取：Flute / StringInstrument / Piano / Electric Guitar / Banjo / Electric Bass / Percussion(ch10)。
 - 保留 v4 改动：前奏鼓组剔除高键位（只留底鼓/通鼓）、小节 0 鼓力度 f；Bass mf→f 补低频。
 - 量化：RMS −15.9 dBFS；低频差 −3.1 dB（v3 −4.8）；中频 −1.0；高频 +2.0；开头第一击 2–8k −17.0 dB、质心 1253 Hz。
+
+### v12 · 2026-12-23 · 多 Agent 工程：事实层/旋律/伴奏/Bass/表情/评测/空间化
+- 基线 W0：`v0.6-v11-20261222`（00384b0）+ `w0-scaffold-20261222`（030a179）：契约/证据缓存/组合器/门禁/无损重组；W1 合并 A/B/C/E；W2 合并 D/F。
+- 产物：`10_总谱工程/千秋岁_总谱_v12.musicxml`、`renders/千秋岁_总谱_v12.{mp3,pdf}`、`renders/千秋岁_总谱_v12_空间化.{wav,mp3}`、`renders/千秋岁_总谱_v12_full.wav`、`renders/parts_v12/`、备选 `renders/千秋岁_总谱_v12_balanced.mp3`。
+- 层：facts/grid/chords/arrangement_facts/activity_map；melody v12 231 音（修 fallback 重叠、大跳 10、备选 smooth/conservative）；accompaniment v12 2145 音（严格契约、分段频带 0 FAIL、Guitar 弱 2.7%）；Bass 默认 supported（396 音，v11 394+2 fills，0 拍改音高；balanced/aggressive 留档）；Drums 未改 1186；expression 42 dyn/250 directives/517 marks（排练号/踏板换踩/弓法/气口/Guitar 人工泛音提示）；golden 银标 + eval_golden + 第 20 鼓密度门禁。
+- 审计：v12 谱面 **PASS 18 / WARN 2 / FAIL 0**（WARN 和声 .728、立体声 .766；分段频带 3→0 FAIL、worst 2.65、弱证据 9.8%、叠奏 0%、分段 RMS 0/7）；空间化 **PASS 19 / WARN 1 / FAIL 0**（corr .445 / side-mid .390、RMS −14.5、loud .947、onset .775、峰值 .99；唯一 WARN 和声 .728）。银标 F1 v12：旋律 .144 / Bass .556 / 根音 .922 / 性质 .531 / 鼓 .879。
+- 文档/清单：`总谱v12_质检.md`、`audits/v12_听校清单.md`、`audits/W0_报告.md`、`baseline_v12.sha256`、各 `agents/<role>/report.md+result.json`；测试全通过（26/24/10/8/22/13/33/49/69）。
+- 取舍：为保 Bass/模型共识不硬凑和声 .75（supported .728）；balanced 备选 .751 PASS；细节风险见 QA。
+

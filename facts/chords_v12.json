@@ -10,7 +10,8 @@
   "evidence": [
    "orig_beat_energy_ratio=0.00000",
    "no_audio_evidence=beat_below_2pct_median_energy",
-   "tonic_prior=G_minor_fallback"
+   "tonic_prior=G_minor_fallback",
+   "final_bass=G(beatslots=;supported_bass_v12)"
   ],
   "flags": [
    "guessed",
@@ -29,7 +30,8 @@
   "evidence": [
    "orig_beat_energy_ratio=0.00000",
    "no_audio_evidence=beat_below_2pct_median_energy",
-   "tonic_prior=G_minor_fallback"
+   "tonic_prior=G_minor_fallback",
+   "final_bass=G(beatslots=;supported_bass_v12)"
   ],
   "flags": [
    "guessed",
@@ -53,17 +55,15 @@
    "low_cos=0.485 low_top=Ab",
    "legacy=FF*?(match)",
    "tones=C,F,A",
-   "bass_pc_final=G(was F)",
-   "final_bass=G(beatslots=6-9)",
    "agentC:add_pc=C+(0.35cos) at mid/8ve;orig_top=C:0.34,E:0.12,Eb:0.10",
-   "final_bass=G(beatslots=6-9)"
+   "final_bass=G(beatslots=6-9;supported_bass_v12)"
   ],
   "flags": [
    "audit_worst",
    "guessed",
-   "v11_bass_fill",
    "inversion",
-   "non_chord_bass"
+   "non_chord_bass",
+   "v11_bass_fill"
   ]
  },
  {
@@ -82,8 +82,7 @@
    "low_cos=0.256 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "final_bass=G(beatslots=9-21)",
-   "final_bass=G(beatslots=9-21)"
+   "final_bass=G(beatslots=9-21;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -103,8 +102,7 @@
    "low_cos=0.286 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "final_bass=G(beatslots=9-21)",
-   "final_bass=G(beatslots=9-21)"
+   "final_bass=G(beatslots=9-21;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -124,8 +122,7 @@
    "low_cos=0.233 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "final_bass=G(beatslots=9-21)",
-   "final_bass=G(beatslots=9-21)"
+   "final_bass=G(beatslots=9-21;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -145,8 +142,7 @@
    "low_cos=0.282 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "final_bass=G(beatslots=9-21)",
-   "final_bass=G(beatslots=9-21)"
+   "final_bass=G(beatslots=9-21;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -166,8 +162,7 @@
    "low_cos=0.303 low_top=F",
    "legacy=GGm*(match)",
    "tones=C,D,G",
-   "final_bass=G(beatslots=21-24)",
-   "final_bass=G(beatslots=21-24)"
+   "final_bass=G(beatslots=21-24;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -187,9 +182,8 @@
    "low_cos=0.312 low_top=F",
    "legacy=GGm*(match)",
    "tones=C,D,G",
-   "final_bass=G(beatslots=24-27)",
    "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=G:0.40,D:0.35,C#:0.08",
-   "final_bass=G(beatslots=24-27)"
+   "final_bass=G(beatslots=24-27;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -200,7 +194,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.47,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.564",
    "mid_top=D:0.75,Eb:0.08,C#:0.07",
@@ -209,14 +203,10 @@
    "low_cos=0.150 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=28-35)",
    "agentC:add_pc=D+(0.11cos) at mid/8ve;orig_top=D:0.75,Eb:0.08,C#:0.07",
-   "final_bass=D(beatslots=28-33)"
+   "final_bass=G(beatslots=28-35;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 10,
@@ -225,7 +215,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.46,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.474",
    "mid_top=D:0.81,Eb:0.11,C#:0.05",
@@ -234,14 +224,11 @@
    "low_cos=0.283 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=28-35)",
    "agentC:add_pc=D+(0.11cos) at mid/8ve;orig_top=D:0.81,Eb:0.11,C#:0.05",
-   "final_bass=D(beatslots=28-33)"
+   "final_bass=G(beatslots=28-35;supported_bass_v12)"
   ],
   "flags": [
-   "audit_worst",
-   "inversion"
+   "audit_worst"
   ]
  },
  {
@@ -260,15 +247,11 @@
    "low_cos=0.520 low_top=Ab",
    "legacy=GGm*(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=28-35,35-36)",
    "agentC:add_pc=D+(0.10cos) at mid/8ve;orig_top=D:0.35,C#:0.31,C:0.08",
-   "bass_pc_final=G(was D)",
-   "final_bass=G(beatslots=33-35,35-36)"
+   "final_bass=G(beatslots=28-35,35-42;supported_bass_v12)"
   ],
   "flags": [
-   "audit_worst",
-   "inversion"
+   "audit_worst"
   ]
  },
  {
@@ -278,7 +261,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.81,
-  "bass_pc": 0,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.627",
    "mid_top=C:0.36,C#:0.32,D:0.28",
@@ -287,15 +270,12 @@
    "low_cos=0.274 low_top=F#",
    "legacy=GGm*(match)",
    "tones=C,D,G",
-   "bass_pc_final=C(was G)",
-   "final_bass=C(beatslots=36-42)",
    "agentC:add_pc=C+(0.09cos) at mid/8ve;orig_top=C:0.36,C#:0.32,D:0.28",
-   "final_bass=C(beatslots=36-42)",
-   "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=C:0.36,C#:0.32,D:0.28"
+   "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=C:0.36,C#:0.32,D:0.28",
+   "final_bass=G(beatslots=35-42;supported_bass_v12)"
   ],
   "flags": [
-   "audit_worst",
-   "inversion"
+   "audit_worst"
   ]
  },
  {
@@ -305,7 +285,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.48,
-  "bass_pc": 0,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.525",
    "mid_top=C:0.76,B:0.10,C#:0.09",
@@ -314,14 +294,10 @@
    "low_cos=0.494 low_top=F#",
    "legacy=GGm*(match)",
    "tones=C,D,G",
-   "bass_pc_final=C(was G)",
-   "final_bass=C(beatslots=36-42)",
    "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=C:0.76,B:0.10,C#:0.09",
-   "final_bass=C(beatslots=36-42)"
+   "final_bass=G(beatslots=35-42;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 14,
@@ -330,7 +306,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.55,
-  "bass_pc": 0,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.531",
    "mid_top=D:0.35,C#:0.32,C:0.15",
@@ -339,15 +315,12 @@
    "low_cos=0.355 low_top=F#",
    "legacy=GGm*(match)",
    "tones=C,D,G",
-   "bass_pc_final=C(was G)",
-   "final_bass=C(beatslots=42-45)",
    "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.35,C#:0.32,C:0.15",
-   "final_bass=C(beatslots=42-45)",
-   "agentC:missing_tones=C"
+   "agentC:missing_tones=C",
+   "final_bass=G(beatslots=42-45;supported_bass_v12)"
   ],
   "flags": [
-   "audit_worst",
-   "inversion"
+   "audit_worst"
   ]
  },
  {
@@ -357,7 +330,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.7,
-  "bass_pc": 10,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.638",
    "mid_top=Bb:0.64,B:0.14,D:0.09",
@@ -366,15 +339,12 @@
    "low_cos=0.419 low_top=Ab",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=Bb(was G)",
-   "final_bass=Bb(beatslots=45-57)",
    "agentC:add_pc=Bb+(0.07cos) at mid/8ve;orig_top=Bb:0.64,B:0.14,D:0.09",
-   "final_bass=Bb(beatslots=45-57)",
-   "agentC:add_pc=Bb+(0.06cos) at mid/8ve;orig_top=Bb:0.64,B:0.14,D:0.09"
+   "agentC:add_pc=Bb+(0.06cos) at mid/8ve;orig_top=Bb:0.64,B:0.14,D:0.09",
+   "final_bass=G(beatslots=45-57;supported_bass_v12)"
   ],
   "flags": [
-   "audit_worst",
-   "inversion"
+   "audit_worst"
   ]
  },
  {
@@ -384,7 +354,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.66,
-  "bass_pc": 10,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.703",
    "mid_top=Bb:0.64,D:0.14,B:0.09",
@@ -393,15 +363,11 @@
    "low_cos=0.280 low_top=F",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=Bb(was G)",
-   "final_bass=Bb(beatslots=45-57)",
    "agentC:add_pc=Bb+(0.06cos) at mid/8ve;orig_top=Bb:0.64,D:0.14,B:0.09",
-   "final_bass=Bb(beatslots=45-57)",
-   "agentC:add_pc=Bb+(0.05cos) at mid/8ve;orig_top=Bb:0.64,D:0.14,B:0.09"
+   "agentC:add_pc=Bb+(0.05cos) at mid/8ve;orig_top=Bb:0.64,D:0.14,B:0.09",
+   "final_bass=G(beatslots=45-57;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 17,
@@ -410,7 +376,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.67,
-  "bass_pc": 10,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.720",
    "mid_top=Bb:0.70,D:0.09,A:0.07",
@@ -419,15 +385,11 @@
    "low_cos=0.293 low_top=F",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=Bb(was G)",
-   "final_bass=Bb(beatslots=45-57)",
    "agentC:add_pc=Bb+(0.09cos) at mid/8ve;orig_top=Bb:0.70,D:0.09,A:0.07",
-   "final_bass=Bb(beatslots=45-57)",
-   "agentC:add_pc=Bb+(0.05cos) at mid/8ve;orig_top=Bb:0.70,D:0.09,A:0.07"
+   "agentC:add_pc=Bb+(0.05cos) at mid/8ve;orig_top=Bb:0.70,D:0.09,A:0.07",
+   "final_bass=G(beatslots=45-57;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 18,
@@ -436,7 +398,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.68,
-  "bass_pc": 10,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.737",
    "mid_top=Bb:0.61,D:0.19,A:0.07",
@@ -445,14 +407,10 @@
    "low_cos=0.247 low_top=F",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=Bb(was G)",
-   "final_bass=Bb(beatslots=45-57)",
    "agentC:add_pc=Bb+(0.08cos) at mid/8ve;orig_top=Bb:0.61,D:0.19,A:0.07",
-   "final_bass=Bb(beatslots=45-57)"
+   "final_bass=G(beatslots=45-57;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 19,
@@ -461,7 +419,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.65,
-  "bass_pc": 10,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.568",
    "mid_top=Bb:0.82,A:0.09,B:0.05",
@@ -470,15 +428,12 @@
    "low_cos=0.136 low_top=F",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=Bb(was G)",
-   "final_bass=Bb(beatslots=57-66)",
    "agentC:add_pc=Bb+(0.11cos) at mid/8ve;orig_top=Bb:0.82,A:0.09,B:0.05",
-   "final_bass=Bb(beatslots=57-66)",
-   "agentC:add_pc=A+(0.05cos) at mid/8ve;orig_top=Bb:0.82,A:0.09,B:0.05"
+   "agentC:add_pc=A+(0.05cos) at mid/8ve;orig_top=Bb:0.82,A:0.09,B:0.05",
+   "final_bass=G(beatslots=57-69;supported_bass_v12)"
   ],
   "flags": [
-   "audit_worst",
-   "inversion"
+   "audit_worst"
   ]
  },
  {
@@ -488,7 +443,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.65,
-  "bass_pc": 10,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.540",
    "mid_top=Bb:0.84,A:0.08,B:0.06",
@@ -497,14 +452,11 @@
    "low_cos=0.081 low_top=F",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=Bb(was G)",
-   "final_bass=Bb(beatslots=57-66)",
    "agentC:add_pc=Bb+(0.12cos) at mid/8ve;orig_top=Bb:0.84,A:0.08,B:0.06",
-   "final_bass=Bb(beatslots=57-66)"
+   "final_bass=G(beatslots=57-69;supported_bass_v12)"
   ],
   "flags": [
-   "audit_worst",
-   "inversion"
+   "audit_worst"
   ]
  },
  {
@@ -514,7 +466,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.63,
-  "bass_pc": 10,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.527",
    "mid_top=Bb:0.54,B:0.18,C:0.12",
@@ -523,15 +475,12 @@
    "low_cos=0.118 low_top=F",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=Bb(was G)",
-   "final_bass=Bb(beatslots=57-66)",
    "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=Bb:0.54,B:0.18,C:0.12",
-   "final_bass=Bb(beatslots=57-66)",
-   "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=Bb:0.54,B:0.18,C:0.12"
+   "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=Bb:0.54,B:0.18,C:0.12",
+   "final_bass=G(beatslots=57-69;supported_bass_v12)"
   ],
   "flags": [
-   "audit_worst",
-   "inversion"
+   "audit_worst"
   ]
  },
  {
@@ -541,7 +490,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.52,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.539",
    "mid_top=D:0.21,C#:0.19,C:0.17",
@@ -550,15 +499,11 @@
    "low_cos=0.180 low_top=F",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=66-69)",
    "agentC:add_pc=C+(0.10cos) at mid/8ve;orig_top=D:0.21,C#:0.19,C:0.17",
-   "final_bass=D(beatslots=66-69)",
-   "agentC:add_pc=C+(0.15cos) at mid/8ve;orig_top=D:0.21,C#:0.19,C:0.17"
+   "agentC:add_pc=C+(0.15cos) at mid/8ve;orig_top=D:0.21,C#:0.19,C:0.17",
+   "final_bass=G(beatslots=57-69;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 23,
@@ -567,7 +512,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.42,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.588",
    "mid_top=C:0.28,D:0.27,C#:0.24",
@@ -576,13 +521,10 @@
    "low_cos=0.257 low_top=E",
    "legacy=FF*?(diff)",
    "tones=C,D,G",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=69-72)",
-   "final_bass=D(beatslots=69-72)"
+   "final_bass=G(beatslots=;supported_bass_v12)"
   ],
   "flags": [
-   "legacy_root_disagree",
-   "inversion"
+   "legacy_root_disagree"
   ]
  },
  {
@@ -601,15 +543,12 @@
    "low_cos=0.241 low_top=F#",
    "legacy=FF*?(diff)",
    "tones=D,G,A",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=72-75)",
    "agentC:add_pc=A+(0.15cos) at mid/8ve;orig_top=D:0.59,A:0.20,C#:0.13",
-   "final_bass=D(beatslots=72-75)",
-   "agentC:add_pc=A+(0.15cos) at mid/8ve;orig_top=D:0.59,A:0.20,C#:0.13"
+   "agentC:add_pc=A+(0.15cos) at mid/8ve;orig_top=D:0.59,A:0.20,C#:0.13",
+   "final_bass=D(beatslots=;supported_bass_v12)"
   ],
   "flags": [
    "audit_worst",
-   "inversion",
    "legacy_root_disagree"
   ]
  },
@@ -628,10 +567,10 @@
    "nonbass_model_cos=0.756 top=C",
    "low_cos=0.353 low_top=F#",
    "legacy=GGm*?(diff)",
-   "tones=C,Eb,G"
+   "tones=C,Eb,G",
+   "final_bass=C(beatslots=;supported_bass_v12)"
   ],
   "flags": [
-   "inversion",
    "legacy_root_disagree"
   ]
  },
@@ -651,10 +590,9 @@
    "low_cos=0.391 low_top=E",
    "legacy=EbE♭*?(diff)",
    "tones=C,Eb,G",
-   "final_bass=G(beatslots=78-81)"
+   "final_bass=C(beatslots=;supported_bass_v12)"
   ],
   "flags": [
-   "inversion",
    "legacy_root_disagree"
   ]
  },
@@ -674,8 +612,7 @@
    "low_cos=0.391 low_top=F#",
    "legacy=GGm*(match)",
    "tones=C,D,G",
-   "final_bass=G(beatslots=81-93)",
-   "final_bass=G(beatslots=81-93)"
+   "final_bass=G(beatslots=81-93;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -695,8 +632,7 @@
    "low_cos=0.317 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "final_bass=G(beatslots=81-93)",
-   "final_bass=G(beatslots=81-93)"
+   "final_bass=G(beatslots=81-93;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -716,8 +652,7 @@
    "low_cos=0.241 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "final_bass=G(beatslots=81-93)",
-   "final_bass=G(beatslots=81-93)"
+   "final_bass=G(beatslots=81-93;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -737,8 +672,7 @@
    "low_cos=0.217 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "final_bass=G(beatslots=81-93)",
-   "final_bass=G(beatslots=81-93)"
+   "final_bass=G(beatslots=81-93;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -758,8 +692,7 @@
    "low_cos=0.345 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "final_bass=G(beatslots=93-96)",
-   "final_bass=G(beatslots=93-96)"
+   "final_bass=G(beatslots=93-104;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -770,7 +703,7 @@
   "root_pc": 7,
   "quality": "5",
   "confidence": 0.58,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.882",
    "mid_top=G:0.46,D:0.33,F#:0.06",
@@ -779,14 +712,10 @@
    "low_cos=0.433 low_top=F#",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=96-104)",
-   "final_bass=D(beatslots=96-104)",
-   "agentC:add_pc=D+(0.06cos) at mid/8ve;orig_top=G:0.46,D:0.33,F#:0.06"
+   "agentC:add_pc=D+(0.06cos) at mid/8ve;orig_top=G:0.46,D:0.33,F#:0.06",
+   "final_bass=G(beatslots=93-104;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 33,
@@ -795,7 +724,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.53,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.755",
    "mid_top=D:0.41,G:0.19,Eb:0.08",
@@ -804,14 +733,10 @@
    "low_cos=0.548 low_top=G",
    "legacy=GGm*(match)",
    "tones=C,D,G",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=96-104)",
    "agentC:add_pc=D+(0.06cos) at mid/8ve;orig_top=D:0.41,G:0.19,Eb:0.08",
-   "final_bass=D(beatslots=96-104)"
+   "final_bass=G(beatslots=93-104;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 34,
@@ -820,7 +745,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.49,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.602",
    "mid_top=D:0.69,Eb:0.09,C#:0.08",
@@ -829,15 +754,12 @@
    "low_cos=0.554 low_top=G",
    "legacy=GGm*(match)",
    "tones=C,D,G",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=96-104)",
    "agentC:add_pc=D+(0.12cos) at mid/8ve;orig_top=D:0.69,Eb:0.09,C#:0.08",
-   "final_bass=D(beatslots=96-104)",
-   "agentC:add_pc=D+(0.12cos) at mid/8ve;orig_top=D:0.69,Eb:0.09,C#:0.08"
+   "agentC:add_pc=D+(0.12cos) at mid/8ve;orig_top=D:0.69,Eb:0.09,C#:0.08",
+   "final_bass=G(beatslots=93-104;supported_bass_v12)"
   ],
   "flags": [
-   "audit_worst",
-   "inversion"
+   "audit_worst"
   ]
  },
  {
@@ -847,7 +769,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.56,
-  "bass_pc": 0,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.617",
    "mid_top=D:0.35,C:0.16,Eb:0.16",
@@ -856,15 +778,11 @@
    "low_cos=0.552 low_top=G",
    "legacy=GGm*(match)",
    "tones=C,D,G",
-   "bass_pc_final=C(was G)",
-   "final_bass=C(beatslots=105-108)",
    "agentC:add_pc=Eb+(0.07cos) at mid/8ve;orig_top=D:0.35,C:0.16,Eb:0.16",
-   "final_bass=C(beatslots=105-108)",
-   "agentC:add_pc=Eb+(0.07cos) at mid/8ve;orig_top=D:0.35,C:0.16,Eb:0.16"
+   "agentC:add_pc=Eb+(0.07cos) at mid/8ve;orig_top=D:0.35,C:0.16,Eb:0.16",
+   "final_bass=G(beatslots=105-116;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 36,
@@ -882,8 +800,7 @@
    "low_cos=0.617 low_top=G",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "final_bass=G(beatslots=108-111)",
-   "final_bass=G(beatslots=108-111)"
+   "final_bass=G(beatslots=105-116;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -894,7 +811,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.62,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.614",
    "mid_top=A:0.35,D:0.20,G:0.13",
@@ -903,15 +820,11 @@
    "low_cos=0.550 low_top=G",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=111-116)",
    "agentC:add_pc=A+(0.15cos) at mid/8ve;orig_top=A:0.35,D:0.20,G:0.13",
-   "final_bass=D(beatslots=111-116)",
-   "agentC:add_pc=A+(0.18cos) at mid/8ve;orig_top=A:0.35,D:0.20,G:0.13"
+   "agentC:add_pc=A+(0.18cos) at mid/8ve;orig_top=A:0.35,D:0.20,G:0.13",
+   "final_bass=G(beatslots=105-116;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 38,
@@ -920,7 +833,7 @@
   "root_pc": 7,
   "quality": "7",
   "confidence": 0.55,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.732",
    "mid_top=D:0.37,G:0.18,F:0.08",
@@ -929,15 +842,11 @@
    "low_cos=0.620 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,F,G,B",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=111-116)",
    "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.37,G:0.18,F:0.08",
-   "final_bass=D(beatslots=111-116)",
-   "agentC:add_pc=F+(0.05cos) at mid/8ve;orig_top=D:0.37,G:0.18,F:0.08"
+   "agentC:add_pc=F+(0.05cos) at mid/8ve;orig_top=D:0.37,G:0.18,F:0.08",
+   "final_bass=G(beatslots=105-116;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 39,
@@ -955,14 +864,9 @@
    "low_cos=0.674 low_top=D",
    "legacy=DDm*(match)",
    "tones=D,G,A",
-   "bass_pc_final=G(was D)",
-   "final_bass=G(beatslots=117-123)",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=117-129)"
+   "final_bass=D(beatslots=117-129;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 40,
@@ -980,14 +884,9 @@
    "low_cos=0.767 low_top=D",
    "legacy=DDm(match)",
    "tones=D,G,A",
-   "bass_pc_final=G(was D)",
-   "final_bass=G(beatslots=117-123)",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=117-129)"
+   "final_bass=D(beatslots=117-129;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 41,
@@ -1005,16 +904,11 @@
    "low_cos=0.704 low_top=D",
    "legacy=DDm(match)",
    "tones=D,F,A",
-   "bass_pc_final=F(was D)",
-   "final_bass=F(beatslots=123-126)",
    "agentC:add_pc=G+(0.07cos) at mid/8ve;orig_top=D:0.20,F:0.20,C:0.12",
-   "bass_pc_final=D(was F)",
-   "final_bass=D(beatslots=117-129)",
-   "agentC:add_pc=F+(0.09cos) at mid/8ve;orig_top=D:0.20,F:0.20,C:0.12"
+   "agentC:add_pc=F+(0.09cos) at mid/8ve;orig_top=D:0.20,F:0.20,C:0.12",
+   "final_bass=D(beatslots=117-129;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 42,
@@ -1032,14 +926,9 @@
    "low_cos=0.687 low_top=D",
    "legacy=DDm*(match)",
    "tones=D,G,A",
-   "bass_pc_final=A(was D)",
-   "final_bass=A(beatslots=126-129)",
-   "bass_pc_final=D(was A)",
-   "final_bass=D(beatslots=117-129)"
+   "final_bass=D(beatslots=117-129;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 43,
@@ -1048,7 +937,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.48,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.461",
    "mid_top=G:0.24,C:0.18,F:0.13",
@@ -1057,15 +946,11 @@
    "low_cos=0.618 low_top=Eb",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=129-141)",
    "agentC:add_pc=F+(0.08cos) at mid/8ve;orig_top=G:0.24,C:0.18,F:0.13",
-   "final_bass=G(beatslots=129-141)",
-   "agentC:add_pc=F+(0.08cos) at mid/8ve;orig_top=G:0.24,C:0.18,F:0.13"
+   "agentC:add_pc=F+(0.08cos) at mid/8ve;orig_top=G:0.24,C:0.18,F:0.13",
+   "final_bass=Eb(beatslots=129-141;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 44,
@@ -1074,7 +959,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.63,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.602",
    "mid_top=F:0.32,G:0.22,Bb:0.15",
@@ -1083,15 +968,11 @@
    "low_cos=0.669 low_top=Eb",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=129-141)",
    "agentC:add_pc=F+(0.12cos) at mid/8ve;orig_top=F:0.32,G:0.22,Bb:0.15",
-   "final_bass=G(beatslots=129-141)",
-   "agentC:add_pc=F+(0.12cos) at mid/8ve;orig_top=F:0.32,G:0.22,Bb:0.15"
+   "agentC:add_pc=F+(0.12cos) at mid/8ve;orig_top=F:0.32,G:0.22,Bb:0.15",
+   "final_bass=Eb(beatslots=129-141;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 45,
@@ -1100,7 +981,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.48,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.526",
    "mid_top=G:0.18,C:0.13,F:0.12",
@@ -1109,15 +990,11 @@
    "low_cos=0.696 low_top=Eb",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=129-141)",
    "agentC:add_pc=F+(0.08cos) at mid/8ve;orig_top=G:0.18,C:0.13,F:0.12",
-   "final_bass=G(beatslots=129-141)",
-   "agentC:add_pc=F+(0.08cos) at mid/8ve;orig_top=G:0.18,C:0.13,F:0.12"
+   "agentC:add_pc=F+(0.08cos) at mid/8ve;orig_top=G:0.18,C:0.13,F:0.12",
+   "final_bass=Eb(beatslots=129-141;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 46,
@@ -1126,7 +1003,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.63,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.559",
    "mid_top=G:0.53,F#:0.13,Ab:0.09",
@@ -1135,13 +1012,9 @@
    "low_cos=0.610 low_top=Eb",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=129-141)",
-   "final_bass=G(beatslots=129-141)"
+   "final_bass=Eb(beatslots=129-141;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 47,
@@ -1150,7 +1023,7 @@
   "root_pc": 0,
   "quality": "min",
   "confidence": 0.61,
-  "bass_pc": 3,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.772",
    "mid_top=C:0.51,C#:0.15,G:0.11",
@@ -1159,13 +1032,9 @@
    "low_cos=0.650 low_top=C",
    "legacy=CCm*(match)",
    "tones=C,Eb,G",
-   "bass_pc_final=Eb(was C)",
-   "final_bass=Eb(beatslots=141-144)",
-   "final_bass=Eb(beatslots=141-144)"
+   "final_bass=C(beatslots=141-147;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 48,
@@ -1183,16 +1052,11 @@
    "low_cos=0.651 low_top=C",
    "legacy=CCm*(match)",
    "tones=C,E,G,Bb",
-   "bass_pc_final=E(was C)",
-   "final_bass=E(beatslots=144-147)",
    "agentC:add_pc=F+(0.06cos) at mid/8ve;orig_top=C:0.41,F:0.11,Bb:0.11",
-   "bass_pc_final=C(was E)",
-   "final_bass=C(beatslots=144-147)",
-   "agentC:add_pc=F+(0.06cos) at mid/8ve;orig_top=C:0.41,F:0.11,Bb:0.11"
+   "agentC:add_pc=F+(0.06cos) at mid/8ve;orig_top=C:0.41,F:0.11,Bb:0.11",
+   "final_bass=C(beatslots=141-147;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 49,
@@ -1210,16 +1074,11 @@
    "low_cos=0.693 low_top=D",
    "legacy=DDm(match)",
    "tones=D,F,A",
-   "bass_pc_final=F(was D)",
-   "final_bass=F(beatslots=147-152)",
    "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=D:0.35,C:0.14,Eb:0.09",
-   "bass_pc_final=D(was F)",
-   "final_bass=D(beatslots=147-150)",
-   "agentC:add_pc=C+(0.09cos) at mid/8ve;orig_top=D:0.35,C:0.14,Eb:0.09"
+   "agentC:add_pc=C+(0.09cos) at mid/8ve;orig_top=D:0.35,C:0.14,Eb:0.09",
+   "final_bass=D(beatslots=147-152;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 50,
@@ -1228,7 +1087,7 @@
   "root_pc": 2,
   "quality": "min",
   "confidence": 0.59,
-  "bass_pc": 5,
+  "bass_pc": 2,
   "evidence": [
    "mid_cos=0.694",
    "mid_top=F:0.25,D:0.23,C:0.09",
@@ -1237,13 +1096,9 @@
    "low_cos=0.668 low_top=D",
    "legacy=DDm(match)",
    "tones=D,F,A",
-   "bass_pc_final=F(was D)",
-   "final_bass=F(beatslots=147-152)",
-   "final_bass=F(beatslots=150-152)"
+   "final_bass=D(beatslots=147-152;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 51,
@@ -1252,7 +1107,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.76,
-  "bass_pc": 0,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.703",
    "mid_top=C:0.34,D:0.22,C#:0.10",
@@ -1261,16 +1116,11 @@
    "low_cos=0.515 low_top=Ab",
    "legacy=GGm*(match)",
    "tones=C,D,G",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=153-156)",
    "agentC:add_pc=C+(0.09cos) at mid/8ve;orig_top=C:0.34,D:0.22,C#:0.10",
-   "bass_pc_final=C(was D)",
-   "final_bass=C(beatslots=153-156)",
-   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=C:0.34,D:0.22,C#:0.10"
+   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=C:0.34,D:0.22,C#:0.10",
+   "final_bass=G(beatslots=153-162;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 52,
@@ -1279,7 +1129,7 @@
   "root_pc": 7,
   "quality": "min7",
   "confidence": 0.61,
-  "bass_pc": 5,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.738",
    "mid_top=F:0.28,G:0.23,F#:0.19",
@@ -1288,14 +1138,10 @@
    "low_cos=0.659 low_top=G",
    "legacy=GGm(match)",
    "tones=D,F,G,Bb",
-   "bass_pc_final=F(was G)",
-   "final_bass=F(beatslots=156-159)",
-   "final_bass=F(beatslots=156-159)",
-   "agentC:add_pc=D+(0.06cos) at mid/8ve;orig_top=F:0.28,G:0.23,F#:0.19"
+   "agentC:add_pc=D+(0.06cos) at mid/8ve;orig_top=F:0.28,G:0.23,F#:0.19",
+   "final_bass=G(beatslots=153-162;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 53,
@@ -1304,7 +1150,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.51,
-  "bass_pc": 0,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.679",
    "mid_top=D:0.22,A:0.20,G:0.19",
@@ -1313,15 +1159,11 @@
    "low_cos=0.718 low_top=G",
    "legacy=GGm*(match)",
    "tones=C,D,G",
-   "bass_pc_final=C(was G)",
-   "final_bass=C(beatslots=159-162)",
    "agentC:add_pc=A+(0.07cos) at mid/8ve;orig_top=D:0.22,A:0.20,G:0.19",
-   "final_bass=C(beatslots=159-162)",
-   "agentC:add_pc=A+(0.08cos) at mid/8ve;orig_top=D:0.22,A:0.20,G:0.19"
+   "agentC:add_pc=A+(0.08cos) at mid/8ve;orig_top=D:0.22,A:0.20,G:0.19",
+   "final_bass=G(beatslots=153-162;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 54,
@@ -1339,10 +1181,9 @@
    "low_cos=0.666 low_top=G",
    "legacy=GGm*(match)",
    "tones=C,D,G",
-   "final_bass=G(beatslots=162-163,163-164)",
    "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=G:0.27,D:0.23,F:0.11",
-   "final_bass=G(beatslots=162-163,163-164)",
-   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=G:0.27,D:0.23,F:0.11"
+   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=G:0.27,D:0.23,F:0.11",
+   "final_bass=G(beatslots=162-163,163-164;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -1362,10 +1203,9 @@
    "low_cos=0.712 low_top=D",
    "legacy=DDm*(match)",
    "tones=D,G,A",
-   "final_bass=D(beatslots=165-171)",
    "agentC:add_pc=Eb+(0.05cos) at mid/8ve;orig_top=D:0.30,C#:0.14,G:0.12",
-   "final_bass=D(beatslots=165-174)",
-   "agentC:add_pc=Eb+(0.06cos) at mid/8ve;orig_top=D:0.30,C#:0.14,G:0.12"
+   "agentC:add_pc=Eb+(0.06cos) at mid/8ve;orig_top=D:0.30,C#:0.14,G:0.12",
+   "final_bass=D(beatslots=165-176;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -1385,10 +1225,9 @@
    "low_cos=0.662 low_top=D",
    "legacy=DDm(match)",
    "tones=D,F,A",
-   "final_bass=D(beatslots=165-171)",
    "agentC:add_pc=G+(0.06cos) at mid/8ve;orig_top=G:0.24,F:0.16,A:0.09",
-   "final_bass=D(beatslots=165-174)",
-   "agentC:add_pc=F+(0.06cos) at mid/8ve;orig_top=G:0.24,F:0.16,A:0.09"
+   "agentC:add_pc=F+(0.06cos) at mid/8ve;orig_top=G:0.24,F:0.16,A:0.09",
+   "final_bass=D(beatslots=165-176;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -1408,16 +1247,11 @@
    "low_cos=0.688 low_top=D",
    "legacy=DDm(match)",
    "tones=D,F,A",
-   "bass_pc_final=A(was D)",
-   "final_bass=A(beatslots=171-174)",
    "agentC:add_pc=G+(0.06cos) at mid/8ve;orig_top=F:0.21,D:0.20,G:0.17",
-   "bass_pc_final=D(was A)",
-   "final_bass=D(beatslots=165-174)",
-   "agentC:add_pc=G+(0.09cos) at mid/8ve;orig_top=F:0.21,D:0.20,G:0.17"
+   "agentC:add_pc=G+(0.09cos) at mid/8ve;orig_top=F:0.21,D:0.20,G:0.17",
+   "final_bass=D(beatslots=165-176;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 58,
@@ -1426,7 +1260,7 @@
   "root_pc": 2,
   "quality": "sus",
   "confidence": 0.49,
-  "bass_pc": 7,
+  "bass_pc": 2,
   "evidence": [
    "mid_cos=0.585",
    "mid_top=C:0.30,D:0.23,C#:0.18",
@@ -1435,13 +1269,9 @@
    "low_cos=0.606 low_top=D",
    "legacy=DDm*(match)",
    "tones=D,G,A",
-   "bass_pc_final=G(was D)",
-   "final_bass=G(beatslots=174-176)",
-   "final_bass=G(beatslots=174-176)"
+   "final_bass=D(beatslots=165-176;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 59,
@@ -1450,7 +1280,7 @@
   "root_pc": 10,
   "quality": "maj",
   "confidence": 0.61,
-  "bass_pc": 2,
+  "bass_pc": 10,
   "evidence": [
    "mid_cos=0.469",
    "mid_top=D:0.24,C:0.21,C#:0.13",
@@ -1459,15 +1289,11 @@
    "low_cos=0.611 low_top=D",
    "legacy=BbB♭(match)",
    "tones=D,F,Bb",
-   "bass_pc_final=D(was Bb)",
-   "final_bass=D(beatslots=177-180)",
    "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=D:0.24,C:0.21,C#:0.13",
-   "final_bass=D(beatslots=177-180)",
-   "agentC:add_pc=C+(0.09cos) at mid/8ve;orig_top=D:0.24,C:0.21,C#:0.13"
+   "agentC:add_pc=C+(0.09cos) at mid/8ve;orig_top=D:0.24,C:0.21,C#:0.13",
+   "final_bass=Bb(beatslots=177-188;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 60,
@@ -1476,7 +1302,7 @@
   "root_pc": 10,
   "quality": "maj",
   "confidence": 0.65,
-  "bass_pc": 5,
+  "bass_pc": 10,
   "evidence": [
    "mid_cos=0.784",
    "mid_top=Bb:0.29,F:0.25,D:0.11",
@@ -1485,15 +1311,11 @@
    "low_cos=0.759 low_top=Bb",
    "legacy=BbB♭(match)",
    "tones=D,F,Bb",
-   "bass_pc_final=F(was Bb)",
-   "final_bass=F(beatslots=180-188)",
    "agentC:missing_tones=D",
-   "final_bass=F(beatslots=180-188)",
-   "agentC:missing_tones=D"
+   "agentC:missing_tones=D",
+   "final_bass=Bb(beatslots=177-188;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 61,
@@ -1502,7 +1324,7 @@
   "root_pc": 10,
   "quality": "maj",
   "confidence": 0.49,
-  "bass_pc": 5,
+  "bass_pc": 10,
   "evidence": [
    "mid_cos=0.562",
    "mid_top=C:0.25,D:0.19,A:0.11",
@@ -1511,14 +1333,10 @@
    "low_cos=0.706 low_top=Bb",
    "legacy=BbB♭(match)",
    "tones=D,F,Bb",
-   "bass_pc_final=F(was Bb)",
-   "final_bass=F(beatslots=180-188)",
    "agentC:add_pc=C+(0.06cos) at mid/8ve;orig_top=C:0.25,D:0.19,A:0.11",
-   "final_bass=F(beatslots=180-188)"
+   "final_bass=Bb(beatslots=177-188;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 62,
@@ -1527,7 +1345,7 @@
   "root_pc": 10,
   "quality": "maj",
   "confidence": 0.49,
-  "bass_pc": 5,
+  "bass_pc": 10,
   "evidence": [
    "mid_cos=0.517",
    "mid_top=F:0.25,G:0.15,C:0.13",
@@ -1536,14 +1354,10 @@
    "low_cos=0.453 low_top=F",
    "legacy=BbB♭*(match)",
    "tones=D,F,Bb",
-   "bass_pc_final=F(was Bb)",
-   "final_bass=F(beatslots=180-188)",
    "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=F:0.25,G:0.15,C:0.13",
-   "final_bass=F(beatslots=180-188)"
+   "final_bass=Bb(beatslots=177-188;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 63,
@@ -1552,7 +1366,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.47,
-  "bass_pc": 9,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.482",
    "mid_top=C:0.30,D:0.18,C#:0.15",
@@ -1561,14 +1375,10 @@
    "low_cos=0.626 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F,A",
-   "bass_pc_final=A(was F)",
-   "final_bass=A(beatslots=189-192)",
-   "final_bass=A(beatslots=189-192)",
-   "agentC:add_pc=C+(0.06cos) at mid/8ve;orig_top=C:0.30,D:0.18,C#:0.15"
+   "agentC:add_pc=C+(0.06cos) at mid/8ve;orig_top=C:0.30,D:0.18,C#:0.15",
+   "final_bass=F(beatslots=189-201;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 64,
@@ -1586,14 +1396,9 @@
    "low_cos=0.691 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F,Bb",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=192-201)",
-   "bass_pc_final=F(was C)",
-   "final_bass=F(beatslots=192-195)"
+   "final_bass=F(beatslots=189-201;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 65,
@@ -1602,7 +1407,7 @@
   "root_pc": 5,
   "quality": "5",
   "confidence": 0.5,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.621",
    "mid_top=F:0.23,D:0.23,C:0.16",
@@ -1611,13 +1416,9 @@
    "low_cos=0.755 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=192-201)",
-   "final_bass=C(beatslots=195-201)"
+   "final_bass=F(beatslots=189-201;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 66,
@@ -1626,7 +1427,7 @@
   "root_pc": 5,
   "quality": "5",
   "confidence": 0.52,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.744",
    "mid_top=C:0.56,F:0.15,C#:0.12",
@@ -1635,13 +1436,9 @@
    "low_cos=0.730 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=192-201)",
-   "final_bass=C(beatslots=195-201)"
+   "final_bass=F(beatslots=189-201;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 67,
@@ -1650,7 +1447,7 @@
   "root_pc": 5,
   "quality": "5",
   "confidence": 0.48,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.531",
    "mid_top=C:0.45,C#:0.16,G:0.10",
@@ -1659,13 +1456,9 @@
    "low_cos=0.576 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=201-204)",
-   "final_bass=C(beatslots=201-207)"
+   "final_bass=F(beatslots=201-207;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 68,
@@ -1674,7 +1467,7 @@
   "root_pc": 5,
   "quality": "sus",
   "confidence": 0.81,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.718",
    "mid_top=Bb:0.48,C:0.12,F:0.09",
@@ -1683,15 +1476,10 @@
    "low_cos=0.543 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F,Bb",
-   "bass_pc_final=Bb(was F)",
-   "final_bass=Bb(beatslots=204-207)",
    "agentC:missing_tones=C",
-   "bass_pc_final=C(was Bb)",
-   "final_bass=C(beatslots=201-207)"
+   "final_bass=F(beatslots=201-207;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 69,
@@ -1700,7 +1488,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.6,
-  "bass_pc": 9,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.647",
    "mid_top=C:0.42,A:0.13,C#:0.09",
@@ -1709,13 +1497,9 @@
    "low_cos=0.535 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F,A",
-   "bass_pc_final=A(was F)",
-   "final_bass=A(beatslots=207-210)",
-   "final_bass=A(beatslots=207-210)"
+   "final_bass=F(beatslots=207-213;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 70,
@@ -1724,7 +1508,7 @@
   "root_pc": 0,
   "quality": "sus",
   "confidence": 0.54,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.750",
    "mid_top=G:0.40,F:0.22,C:0.09",
@@ -1733,10 +1517,7 @@
    "low_cos=0.452 low_top=F",
    "legacy=FF*(diff)",
    "tones=C,F,G",
-   "bass_pc_final=G(was F)",
-   "final_bass=G(beatslots=210-213)",
-   "bass_pc_final=C(was G)",
-   "final_bass=C(beatslots=210-213)"
+   "final_bass=F(beatslots=207-213;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -1759,8 +1540,7 @@
    "low_cos=0.465 low_top=F",
    "legacy=FF*(diff)",
    "tones=C,F,G",
-   "final_bass=F(beatslots=213-219)",
-   "final_bass=F(beatslots=213-219)"
+   "final_bass=F(beatslots=213-219;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -1783,8 +1563,7 @@
    "low_cos=0.651 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F,Bb",
-   "final_bass=F(beatslots=213-219)",
-   "final_bass=F(beatslots=213-219)"
+   "final_bass=F(beatslots=213-219;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -1804,8 +1583,7 @@
    "low_cos=0.606 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F,A",
-   "final_bass=F(beatslots=219-222)",
-   "final_bass=F(beatslots=219-222)"
+   "final_bass=F(beatslots=219-222;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -1825,8 +1603,7 @@
    "low_cos=0.619 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F,A",
-   "final_bass=F(beatslots=222-225)",
-   "final_bass=F(beatslots=222-225)"
+   "final_bass=F(beatslots=222-225;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -1837,7 +1614,7 @@
   "root_pc": 7,
   "quality": "min7",
   "confidence": 0.51,
-  "bass_pc": 5,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.531",
    "mid_top=F:0.54,F#:0.10,E:0.09",
@@ -1846,13 +1623,9 @@
    "low_cos=0.531 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,F,G,Bb",
-   "bass_pc_final=F(was G)",
-   "final_bass=F(beatslots=225-228)",
-   "final_bass=F(beatslots=225-228)"
+   "final_bass=G(beatslots=225-228;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 76,
@@ -1861,7 +1634,7 @@
   "root_pc": 7,
   "quality": "min7",
   "confidence": 0.48,
-  "bass_pc": 5,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.498",
    "mid_top=F:0.67,F#:0.21,E:0.03",
@@ -1870,13 +1643,9 @@
    "low_cos=0.641 low_top=F",
    "legacy=GGm7(match)",
    "tones=D,F,G,Bb",
-   "bass_pc_final=F(was G)",
-   "final_bass=F(beatslots=228-229)",
-   "final_bass=F(beatslots=228-229)"
+   "final_bass=G(beatslots=228-229;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 77,
@@ -1894,8 +1663,7 @@
    "low_cos=0.541 low_top=G",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "final_bass=G(beatslots=231-234)",
-   "final_bass=G(beatslots=231-234)"
+   "final_bass=G(beatslots=231-234;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -1915,14 +1683,9 @@
    "low_cos=0.549 low_top=G",
    "legacy=GGm(match)",
    "tones=D,G",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=234-237)",
-   "bass_pc_final=G(was D)",
-   "final_bass=G(beatslots=234-237)"
+   "final_bass=G(beatslots=234-237;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 79,
@@ -1931,7 +1694,7 @@
   "root_pc": 7,
   "quality": "5",
   "confidence": 0.54,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.816",
    "mid_top=G:0.53,Ab:0.19,D:0.15",
@@ -1940,13 +1703,9 @@
    "low_cos=0.635 low_top=G",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=237-240)",
-   "final_bass=D(beatslots=237-240)"
+   "final_bass=G(beatslots=237-240;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 80,
@@ -1964,8 +1723,7 @@
    "low_cos=0.670 low_top=G",
    "legacy=GGm(match)",
    "tones=D,G",
-   "final_bass=G(beatslots=240-241,241-242)",
-   "final_bass=G(beatslots=240-241,241-242)"
+   "final_bass=G(beatslots=240-241,241-242;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -1976,7 +1734,7 @@
   "root_pc": 9,
   "quality": "5",
   "confidence": 0.54,
-  "bass_pc": 4,
+  "bass_pc": 9,
   "evidence": [
    "mid_cos=0.781",
    "mid_top=E:0.41,A:0.26,F:0.06",
@@ -1985,13 +1743,9 @@
    "low_cos=0.717 low_top=A",
    "legacy=AA*(match)",
    "tones=E,A",
-   "bass_pc_final=E(was A)",
-   "final_bass=E(beatslots=243-246)",
-   "final_bass=E(beatslots=243-246)"
+   "final_bass=A(beatslots=243-246;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 82,
@@ -2000,7 +1754,7 @@
   "root_pc": 10,
   "quality": "maj",
   "confidence": 0.58,
-  "bass_pc": 5,
+  "bass_pc": 10,
   "evidence": [
    "mid_cos=0.634",
    "mid_top=F:0.48,E:0.17,F#:0.09",
@@ -2009,14 +1763,10 @@
    "low_cos=0.466 low_top=A",
    "legacy=BbB♭(match)",
    "tones=D,F,Bb",
-   "bass_pc_final=F(was Bb)",
-   "final_bass=F(beatslots=246-248)",
    "agentC:add_pc=F+(0.08cos) at mid/8ve;orig_top=F:0.48,E:0.17,F#:0.09",
-   "final_bass=F(beatslots=246-248)"
+   "final_bass=Bb(beatslots=246-248;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 83,
@@ -2025,7 +1775,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.6,
-  "bass_pc": 2,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.764",
    "mid_top=D:0.29,G:0.24,Eb:0.15",
@@ -2034,13 +1784,9 @@
    "low_cos=0.559 low_top=E",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=249-251)",
-   "final_bass=D(beatslots=249-251)"
+   "final_bass=Eb(beatslots=249-251;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 84,
@@ -2058,15 +1804,10 @@
    "low_cos=0.424 low_top=E",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=252-255)",
-   "bass_pc_final=Eb(was D)",
-   "final_bass=Eb(beatslots=252-255)",
-   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.69,Eb:0.15,C#:0.06"
+   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.69,Eb:0.15,C#:0.06",
+   "final_bass=Eb(beatslots=252-255;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 85,
@@ -2084,10 +1825,9 @@
    "low_cos=0.394 low_top=F",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "final_bass=Eb(beatslots=255-256,256-257,257-258)",
    "agentC:add_pc=D+(0.08cos) at mid/8ve;orig_top=D:0.69,Eb:0.19,C#:0.05",
-   "final_bass=Eb(beatslots=255-256,256-257,257-258)",
-   "agentC:add_pc=D+(0.08cos) at mid/8ve;orig_top=D:0.69,Eb:0.19,C#:0.05"
+   "agentC:add_pc=D+(0.08cos) at mid/8ve;orig_top=D:0.69,Eb:0.19,C#:0.05",
+   "final_bass=Eb(beatslots=255-256,256-257,257-258;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -2098,7 +1838,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.83,
-  "bass_pc": 2,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.670",
    "mid_top=D:0.68,Eb:0.14,C#:0.08",
@@ -2107,14 +1847,10 @@
    "low_cos=0.503 low_top=E",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=258-259)",
-   "final_bass=D(beatslots=258-259)",
-   "agentC:add_pc=Eb+(0.08cos) at mid/8ve;orig_top=D:0.68,Eb:0.14,C#:0.08"
+   "agentC:add_pc=Eb+(0.08cos) at mid/8ve;orig_top=D:0.68,Eb:0.14,C#:0.08",
+   "final_bass=Eb(beatslots=258-259;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 87,
@@ -2123,7 +1859,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.74,
-  "bass_pc": 2,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.766",
    "mid_top=D:0.52,Eb:0.25,C#:0.08",
@@ -2132,14 +1868,10 @@
    "low_cos=0.677 low_top=Eb",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=261-262)",
    "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.52,Eb:0.25,C#:0.08",
-   "final_bass=D(beatslots=261-262)"
+   "final_bass=Eb(beatslots=261-262;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 88,
@@ -2157,14 +1889,9 @@
    "low_cos=0.684 low_top=Eb",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=264-265,265-266,266-267)",
-   "bass_pc_final=Eb(was D)",
-   "final_bass=Eb(beatslots=264-265,265-266,266-267)"
+   "final_bass=Eb(beatslots=264-265,265-266,266-267;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 89,
@@ -2173,7 +1900,7 @@
   "root_pc": 2,
   "quality": "maj7",
   "confidence": 0.52,
-  "bass_pc": 1,
+  "bass_pc": 2,
   "evidence": [
    "mid_cos=0.795",
    "mid_top=D:0.53,Eb:0.10,C#:0.09",
@@ -2182,14 +1909,10 @@
    "low_cos=0.688 low_top=D",
    "legacy=DDm*(match)",
    "tones=C#,D,F#,A",
-   "bass_pc_final=C#(was D)",
-   "final_bass=C#(beatslots=267-268,268-269,269-270)",
-   "final_bass=C#(beatslots=267-268,268-269,269-270)",
-   "agentC:add_pc=Eb+(0.06cos) at mid/8ve;orig_top=D:0.53,Eb:0.10,C#:0.09"
+   "agentC:add_pc=Eb+(0.06cos) at mid/8ve;orig_top=D:0.53,Eb:0.10,C#:0.09",
+   "final_bass=D(beatslots=267-268,268-269,269-270;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 90,
@@ -2198,7 +1921,7 @@
   "root_pc": 2,
   "quality": "maj7",
   "confidence": 0.55,
-  "bass_pc": 6,
+  "bass_pc": 2,
   "evidence": [
    "mid_cos=0.826",
    "mid_top=D:0.51,Eb:0.10,F#:0.08",
@@ -2207,15 +1930,11 @@
    "low_cos=0.683 low_top=D",
    "legacy=DDm*(match)",
    "tones=C#,D,F#,A",
-   "bass_pc_final=F#(was D)",
-   "final_bass=F#(beatslots=270-271,271-272,272-273)",
    "agentC:add_pc=Eb+(0.05cos) at mid/8ve;orig_top=D:0.51,Eb:0.10,F#:0.08",
-   "final_bass=F#(beatslots=270-271,271-272,272-273)",
-   "agentC:add_pc=Eb+(0.06cos) at mid/8ve;orig_top=D:0.51,Eb:0.10,F#:0.08"
+   "agentC:add_pc=Eb+(0.06cos) at mid/8ve;orig_top=D:0.51,Eb:0.10,F#:0.08",
+   "final_bass=D(beatslots=270-271,271-272,272-273;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 91,
@@ -2224,7 +1943,7 @@
   "root_pc": 0,
   "quality": "min",
   "confidence": 0.53,
-  "bass_pc": 7,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.765",
    "mid_top=C:0.55,G:0.15,C#:0.10",
@@ -2233,14 +1952,9 @@
    "low_cos=0.270 low_top=F",
    "legacy=CCm*(match)",
    "tones=C,Eb,G",
-   "bass_pc_final=Eb(was C)",
-   "final_bass=Eb(beatslots=273-276)",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=273-276)"
+   "final_bass=C(beatslots=273-276;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 92,
@@ -2258,8 +1972,7 @@
    "low_cos=0.362 low_top=F",
    "legacy=CCm*(match)",
    "tones=C,Eb,G",
-   "final_bass=C(beatslots=276-277,278-279)",
-   "final_bass=C(beatslots=276-277,278-279)"
+   "final_bass=C(beatslots=276-277,278-279;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -2279,8 +1992,7 @@
    "low_cos=0.610 low_top=C",
    "legacy=CCm*(match)",
    "tones=C,Eb,G",
-   "final_bass=C(beatslots=279-280,281-282)",
-   "final_bass=C(beatslots=279-280,281-282)"
+   "final_bass=C(beatslots=279-280,281-282;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -2291,7 +2003,7 @@
   "root_pc": 0,
   "quality": "min",
   "confidence": 0.5,
-  "bass_pc": 3,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.458",
    "mid_top=D:0.58,C#:0.13,Eb:0.12",
@@ -2300,14 +2012,10 @@
    "low_cos=0.666 low_top=C",
    "legacy=CCm*(match)",
    "tones=C,Eb,G",
-   "bass_pc_final=Eb(was C)",
-   "final_bass=Eb(beatslots=282-283,283-284)",
    "agentC:add_pc=D+(0.06cos) at mid/8ve;orig_top=D:0.58,C#:0.13,Eb:0.12",
-   "final_bass=Eb(beatslots=282-283,283-284)"
+   "final_bass=C(beatslots=282-283,283-284;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 95,
@@ -2325,16 +2033,11 @@
    "low_cos=0.663 low_top=C",
    "legacy=CCm*(match)",
    "tones=C,Eb,G",
-   "bass_pc_final=G(was C)",
-   "final_bass=G(beatslots=285-286,286-287)",
    "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.34,G:0.21,C:0.18",
-   "bass_pc_final=C(was G)",
-   "final_bass=C(beatslots=285-286,286-287)",
-   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.34,G:0.21,C:0.18"
+   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.34,G:0.21,C:0.18",
+   "final_bass=C(beatslots=285-286,286-287;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 96,
@@ -2352,10 +2055,9 @@
    "low_cos=0.703 low_top=C",
    "legacy=CCm*(match)",
    "tones=C,Eb,G",
-   "final_bass=C(beatslots=288-289,289-290,290-291)",
    "agentC:add_pc=D+(0.09cos) at mid/8ve;orig_top=D:0.38,C:0.21,C#:0.11",
-   "final_bass=C(beatslots=288-289,289-290,290-291)",
-   "agentC:add_pc=D+(0.09cos) at mid/8ve;orig_top=D:0.38,C:0.21,C#:0.11"
+   "agentC:add_pc=D+(0.09cos) at mid/8ve;orig_top=D:0.38,C:0.21,C#:0.11",
+   "final_bass=C(beatslots=288-289,289-290,290-291;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -2375,14 +2077,9 @@
    "low_cos=0.422 low_top=C",
    "legacy=DDm(match)",
    "tones=D,F,A",
-   "bass_pc_final=A(was D)",
-   "final_bass=A(beatslots=291-294)",
-   "bass_pc_final=D(was A)",
-   "final_bass=D(beatslots=291-294)"
+   "final_bass=D(beatslots=291-294;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 98,
@@ -2391,7 +2088,7 @@
   "root_pc": 2,
   "quality": "min",
   "confidence": 0.59,
-  "bass_pc": 5,
+  "bass_pc": 10,
   "evidence": [
    "mid_cos=0.630",
    "mid_top=F:0.62,C:0.09,F#:0.07",
@@ -2400,13 +2097,12 @@
    "low_cos=0.546 low_top=Bb",
    "legacy=DDm(match)",
    "tones=D,F,A",
-   "bass_pc_final=F(was D)",
-   "final_bass=F(beatslots=294-295,295-296,296-297)",
-   "final_bass=F(beatslots=294-295,295-296,296-297)",
-   "agentC:add_pc=C+(0.05cos) at mid/8ve;orig_top=F:0.62,C:0.09,F#:0.07"
+   "agentC:add_pc=C+(0.05cos) at mid/8ve;orig_top=F:0.62,C:0.09,F#:0.07",
+   "final_bass=Bb(beatslots=294-295,295-296,296-297;supported_bass_v12)"
   ],
   "flags": [
-   "inversion"
+   "inversion",
+   "non_chord_bass"
   ]
  },
  {
@@ -2425,8 +2121,7 @@
    "low_cos=0.555 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F,A",
-   "final_bass=F(beatslots=297-299,299-301)",
-   "final_bass=F(beatslots=297-299,299-301)"
+   "final_bass=F(beatslots=297-299,299-301;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -2446,10 +2141,9 @@
    "low_cos=0.465 low_top=F",
    "legacy=FF*(diff)",
    "tones=D,F,A",
-   "final_bass=F(beatslots=299-301,301-302,302-303)",
    "agentC:add_pc=Eb+(0.06cos) at mid/8ve;orig_top=D:0.48,C#:0.12,Eb:0.11",
-   "final_bass=F(beatslots=299-301,301-302,302-303)",
-   "agentC:add_pc=Eb+(0.06cos) at mid/8ve;orig_top=D:0.48,C#:0.12,Eb:0.11"
+   "agentC:add_pc=Eb+(0.06cos) at mid/8ve;orig_top=D:0.48,C#:0.12,Eb:0.11",
+   "final_bass=F(beatslots=299-301,301-302,302-303;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -2472,10 +2166,9 @@
    "low_cos=0.525 low_top=F",
    "legacy=FF*(diff)",
    "tones=D,F,A",
-   "final_bass=F(beatslots=303-305,305-306)",
    "agentC:add_pc=Eb+(0.06cos) at mid/8ve;orig_top=D:0.56,C#:0.14,Eb:0.11",
-   "final_bass=F(beatslots=303-305,305-306)",
-   "agentC:add_pc=Eb+(0.06cos) at mid/8ve;orig_top=D:0.56,C#:0.14,Eb:0.11"
+   "agentC:add_pc=Eb+(0.06cos) at mid/8ve;orig_top=D:0.56,C#:0.14,Eb:0.11",
+   "final_bass=F(beatslots=303-305,305-306;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -2489,7 +2182,7 @@
   "root_pc": 2,
   "quality": "min",
   "confidence": 0.5,
-  "bass_pc": 2,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.750",
    "mid_top=D:0.63,Eb:0.09,C#:0.09",
@@ -2498,9 +2191,7 @@
    "low_cos=0.475 low_top=F",
    "legacy=FF*(diff)",
    "tones=D,F,A",
-   "bass_pc_final=D(was F)",
-   "final_bass=D(beatslots=306-307,307-309)",
-   "final_bass=D(beatslots=306-307,307-309)"
+   "final_bass=F(beatslots=306-307,307-309;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -2514,7 +2205,7 @@
   "root_pc": 5,
   "quality": "5",
   "confidence": 0.5,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.604",
    "mid_top=C:0.66,C#:0.12,G:0.06",
@@ -2523,13 +2214,9 @@
    "low_cos=0.532 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=309-312)",
-   "final_bass=C(beatslots=309-312)"
+   "final_bass=F(beatslots=309-312;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 104,
@@ -2538,7 +2225,7 @@
   "root_pc": 5,
   "quality": "5",
   "confidence": 0.51,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.635",
    "mid_top=C:0.74,C#:0.09,B:0.05",
@@ -2547,13 +2234,9 @@
    "low_cos=0.745 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=312-313,313-314)",
-   "final_bass=C(beatslots=312-313,313-314)"
+   "final_bass=F(beatslots=312-313,313-314;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 105,
@@ -2571,10 +2254,9 @@
    "low_cos=0.742 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F",
-   "final_bass=F(beatslots=315-316,316-317)",
    "agentC:add_pc=C+(0.06cos) at mid/8ve;orig_top=C:0.82,C#:0.08,B:0.04",
-   "final_bass=F(beatslots=315-316,316-317)",
-   "agentC:add_pc=C+(0.06cos) at mid/8ve;orig_top=C:0.82,C#:0.08,B:0.04"
+   "agentC:add_pc=C+(0.06cos) at mid/8ve;orig_top=C:0.82,C#:0.08,B:0.04",
+   "final_bass=F(beatslots=315-316,316-317;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -2585,7 +2267,7 @@
   "root_pc": 5,
   "quality": "5",
   "confidence": 0.5,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.568",
    "mid_top=C:0.59,C#:0.26,F:0.02",
@@ -2594,13 +2276,9 @@
    "low_cos=0.685 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=319-320)",
-   "final_bass=C(beatslots=319-320)"
+   "final_bass=F(beatslots=319-320;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 107,
@@ -2609,7 +2287,7 @@
   "root_pc": 7,
   "quality": "7",
   "confidence": 0.49,
-  "bass_pc": 5,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.611",
    "mid_top=F:0.41,D:0.18,F#:0.09",
@@ -2618,13 +2296,9 @@
    "low_cos=0.530 low_top=G",
    "legacy=GGm*(match)",
    "tones=D,F,G,B",
-   "bass_pc_final=F(was G)",
-   "final_bass=F(beatslots=321-323)",
-   "final_bass=F(beatslots=321-323)"
+   "final_bass=G(beatslots=321-323;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 108,
@@ -2633,7 +2307,7 @@
   "root_pc": 7,
   "quality": "7",
   "confidence": 0.5,
-  "bass_pc": 5,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.483",
    "mid_top=F:0.78,F#:0.12,E:0.04",
@@ -2642,14 +2316,10 @@
    "low_cos=0.454 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,F,G,B",
-   "bass_pc_final=F(was G)",
-   "final_bass=F(beatslots=324-325,326-327)",
    "agentC:add_pc=F+(0.07cos) at mid/8ve;orig_top=F:0.78,F#:0.12,E:0.04",
-   "final_bass=F(beatslots=324-325,326-327)"
+   "final_bass=G(beatslots=324-325,326-327;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 109,
@@ -2658,7 +2328,7 @@
   "root_pc": 7,
   "quality": "7",
   "confidence": 0.5,
-  "bass_pc": 5,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.705",
    "mid_top=D:0.28,F:0.18,G:0.15",
@@ -2667,13 +2337,9 @@
    "low_cos=0.462 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,F,G,B",
-   "bass_pc_final=F(was G)",
-   "final_bass=F(beatslots=327-330)",
-   "final_bass=F(beatslots=327-330)"
+   "final_bass=G(beatslots=327-330;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 110,
@@ -2691,8 +2357,7 @@
    "low_cos=0.290 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "final_bass=G(beatslots=330-331,332-333)",
-   "final_bass=G(beatslots=330-331,332-333)"
+   "final_bass=G(beatslots=330-331,332-333;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -2712,8 +2377,7 @@
    "low_cos=0.634 low_top=F",
    "legacy=FF(match)",
    "tones=C,F,A",
-   "final_bass=F(beatslots=333-335,335-336)",
-   "final_bass=F(beatslots=333-335,335-336)"
+   "final_bass=F(beatslots=333-335,335-336;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -2733,14 +2397,9 @@
    "low_cos=0.674 low_top=F",
    "legacy=FF(match)",
    "tones=C,F,A",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=336-338,338-339)",
-   "bass_pc_final=F(was C)",
-   "final_bass=F(beatslots=336-338,338-339)"
+   "final_bass=F(beatslots=336-338,338-339;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 113,
@@ -2758,9 +2417,8 @@
    "low_cos=0.634 low_top=F",
    "legacy=FF(match)",
    "tones=C,F,Bb",
-   "final_bass=F(beatslots=339-341,341-342)",
-   "final_bass=F(beatslots=339-341,341-342)",
-   "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=Bb:0.46,C:0.19,F:0.10"
+   "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=Bb:0.46,C:0.19,F:0.10",
+   "final_bass=F(beatslots=339-341,341-342;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -2780,8 +2438,7 @@
    "low_cos=0.654 low_top=F",
    "legacy=FF(match)",
    "tones=C,F,Bb",
-   "final_bass=F(beatslots=342-343,344-345)",
-   "final_bass=F(beatslots=342-343,344-345)"
+   "final_bass=F(beatslots=342-343,344-345;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -2792,7 +2449,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.57,
-  "bass_pc": 2,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.628",
    "mid_top=D:0.26,C:0.25,G:0.17",
@@ -2801,15 +2458,11 @@
    "low_cos=0.408 low_top=F",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=345-346)",
    "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=D:0.26,C:0.25,G:0.17",
-   "final_bass=D(beatslots=345-346)",
-   "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=D:0.26,C:0.25,G:0.17"
+   "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=D:0.26,C:0.25,G:0.17",
+   "final_bass=Eb(beatslots=345-346;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 116,
@@ -2818,7 +2471,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.59,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.600",
    "mid_top=G:0.70,D:0.10,Ab:0.08",
@@ -2827,14 +2480,10 @@
    "low_cos=0.216 low_top=F",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=348-349)",
-   "final_bass=G(beatslots=348-349)",
-   "agentC:add_pc=G+(0.07cos) at mid/8ve;orig_top=G:0.70,D:0.10,Ab:0.08"
+   "agentC:add_pc=G+(0.07cos) at mid/8ve;orig_top=G:0.70,D:0.10,Ab:0.08",
+   "final_bass=Eb(beatslots=348-349;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 117,
@@ -2843,7 +2492,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.55,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.529",
    "mid_top=G:0.52,F:0.13,D:0.10",
@@ -2852,13 +2501,9 @@
    "low_cos=0.335 low_top=F",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=351-352)",
-   "final_bass=G(beatslots=351-352)"
+   "final_bass=Eb(beatslots=351-352;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 118,
@@ -2867,7 +2512,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.55,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.561",
    "mid_top=G:0.40,F:0.18,F#:0.11",
@@ -2876,15 +2521,11 @@
    "low_cos=0.335 low_top=E",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=354-355,355-356,356-357)",
    "agentC:add_pc=D+(0.05cos) at mid/8ve;orig_top=G:0.40,F:0.18,F#:0.11",
-   "final_bass=G(beatslots=354-355,355-356,356-357)",
-   "agentC:add_pc=D+(0.06cos) at mid/8ve;orig_top=G:0.40,F:0.18,F#:0.11"
+   "agentC:add_pc=D+(0.06cos) at mid/8ve;orig_top=G:0.40,F:0.18,F#:0.11",
+   "final_bass=Eb(beatslots=354-355,355-356,356-357;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 119,
@@ -2902,10 +2543,9 @@
    "low_cos=0.558 low_top=Eb",
    "legacy=DDm(match)",
    "tones=D,F,A",
-   "final_bass=D(beatslots=357-363)",
    "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=D:0.23,G:0.18,C:0.16",
-   "final_bass=D(beatslots=357-363)",
-   "agentC:add_pc=C+(0.09cos) at mid/8ve;orig_top=D:0.23,G:0.18,C:0.16"
+   "agentC:add_pc=C+(0.09cos) at mid/8ve;orig_top=D:0.23,G:0.18,C:0.16",
+   "final_bass=D(beatslots=357-368;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -2925,10 +2565,9 @@
    "low_cos=0.683 low_top=D",
    "legacy=DDm(match)",
    "tones=D,F,A",
-   "final_bass=D(beatslots=357-363)",
    "agentC:add_pc=C+(0.06cos) at mid/8ve;orig_top=D:0.31,G:0.14,C:0.11",
-   "final_bass=D(beatslots=357-363)",
-   "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=D:0.31,G:0.14,C:0.11"
+   "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=D:0.31,G:0.14,C:0.11",
+   "final_bass=D(beatslots=357-368;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -2939,7 +2578,7 @@
   "root_pc": 2,
   "quality": "min",
   "confidence": 0.64,
-  "bass_pc": 5,
+  "bass_pc": 2,
   "evidence": [
    "mid_cos=0.664",
    "mid_top=F:0.57,F#:0.12,D:0.08",
@@ -2948,13 +2587,9 @@
    "low_cos=0.667 low_top=D",
    "legacy=DDm(match)",
    "tones=D,F,A",
-   "bass_pc_final=F(was D)",
-   "final_bass=F(beatslots=363-366)",
-   "final_bass=F(beatslots=363-366)"
+   "final_bass=D(beatslots=357-368;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 122,
@@ -2972,14 +2607,9 @@
    "low_cos=0.664 low_top=D",
    "legacy=DDm(match)",
    "tones=D,F,A",
-   "bass_pc_final=A(was D)",
-   "final_bass=A(beatslots=366-368,368-369)",
-   "bass_pc_final=D(was A)",
-   "final_bass=D(beatslots=366-368,368-369)"
+   "final_bass=D(beatslots=357-368,368-369;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 123,
@@ -2988,7 +2618,7 @@
   "root_pc": 0,
   "quality": "7",
   "confidence": 0.52,
-  "bass_pc": 10,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.519",
    "mid_top=Bb:0.62,B:0.12,A:0.09",
@@ -2997,13 +2627,9 @@
    "low_cos=0.759 low_top=C",
    "legacy=CCm*(match)",
    "tones=C,E,G,Bb",
-   "bass_pc_final=Bb(was C)",
-   "final_bass=Bb(beatslots=369-375)",
-   "final_bass=Bb(beatslots=369-375)"
+   "final_bass=C(beatslots=369-380;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 124,
@@ -3012,7 +2638,7 @@
   "root_pc": 0,
   "quality": "7",
   "confidence": 0.51,
-  "bass_pc": 10,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.516",
    "mid_top=Bb:0.76,B:0.09,A:0.06",
@@ -3021,13 +2647,9 @@
    "low_cos=0.716 low_top=C",
    "legacy=CCm*(match)",
    "tones=C,E,G,Bb",
-   "bass_pc_final=Bb(was C)",
-   "final_bass=Bb(beatslots=369-375)",
-   "final_bass=Bb(beatslots=369-375)"
+   "final_bass=C(beatslots=369-380;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 125,
@@ -3045,14 +2667,9 @@
    "low_cos=0.559 low_top=F",
    "legacy=CCm*(match)",
    "tones=C,G",
-   "bass_pc_final=G(was C)",
-   "final_bass=G(beatslots=375-380)",
-   "bass_pc_final=C(was G)",
-   "final_bass=C(beatslots=375-378)"
+   "final_bass=C(beatslots=369-380;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 126,
@@ -3061,7 +2678,7 @@
   "root_pc": 0,
   "quality": "5",
   "confidence": 0.59,
-  "bass_pc": 7,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.898",
    "mid_top=C:0.43,G:0.39,C#:0.04",
@@ -3070,13 +2687,9 @@
    "low_cos=0.661 low_top=C",
    "legacy=CCm*(match)",
    "tones=C,G",
-   "bass_pc_final=G(was C)",
-   "final_bass=G(beatslots=375-380)",
-   "final_bass=G(beatslots=378-380)"
+   "final_bass=C(beatslots=369-380;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 127,
@@ -3085,7 +2698,7 @@
   "root_pc": 5,
   "quality": "sus",
   "confidence": 0.72,
-  "bass_pc": 0,
+  "bass_pc": 10,
   "evidence": [
    "mid_cos=0.738",
    "mid_top=C:0.40,F:0.24,C#:0.07",
@@ -3094,11 +2707,9 @@
    "low_cos=0.788 low_top=Bb",
    "legacy=BbB♭*(diff)",
    "tones=C,F,Bb",
-   "bass_pc_final=C(was Bb)",
-   "final_bass=C(beatslots=381-387)",
    "agentC:add_pc=C+(0.09cos) at mid/8ve;orig_top=C:0.40,F:0.24,C#:0.07",
-   "final_bass=C(beatslots=381-387)",
-   "agentC:add_pc=C+(0.09cos) at mid/8ve;orig_top=C:0.40,F:0.24,C#:0.07"
+   "agentC:add_pc=C+(0.09cos) at mid/8ve;orig_top=C:0.40,F:0.24,C#:0.07",
+   "final_bass=Bb(beatslots=381-387;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -3112,7 +2723,7 @@
   "root_pc": 5,
   "quality": "sus",
   "confidence": 0.67,
-  "bass_pc": 0,
+  "bass_pc": 10,
   "evidence": [
    "mid_cos=0.767",
    "mid_top=C:0.36,F:0.32,C#:0.08",
@@ -3121,11 +2732,9 @@
    "low_cos=0.672 low_top=Bb",
    "legacy=BbB♭*(diff)",
    "tones=C,F,Bb",
-   "bass_pc_final=C(was Bb)",
-   "final_bass=C(beatslots=381-387)",
    "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=C:0.36,F:0.32,C#:0.08",
-   "final_bass=C(beatslots=381-387)",
-   "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=C:0.36,F:0.32,C#:0.08"
+   "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=C:0.36,F:0.32,C#:0.08",
+   "final_bass=Bb(beatslots=381-387;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -3139,7 +2748,7 @@
   "root_pc": 10,
   "quality": "maj",
   "confidence": 0.66,
-  "bass_pc": 2,
+  "bass_pc": 10,
   "evidence": [
    "mid_cos=0.625",
    "mid_top=F:0.36,D:0.26,C:0.09",
@@ -3148,13 +2757,9 @@
    "low_cos=0.526 low_top=F",
    "legacy=BbB♭(match)",
    "tones=D,F,Bb",
-   "bass_pc_final=D(was Bb)",
-   "final_bass=D(beatslots=387-393)",
-   "final_bass=D(beatslots=387-393)"
+   "final_bass=Bb(beatslots=387-393;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 130,
@@ -3163,7 +2768,7 @@
   "root_pc": 10,
   "quality": "maj",
   "confidence": 0.71,
-  "bass_pc": 2,
+  "bass_pc": 10,
   "evidence": [
    "mid_cos=0.646",
    "mid_top=D:0.40,F:0.32,C#:0.07",
@@ -3172,13 +2777,9 @@
    "low_cos=0.624 low_top=F",
    "legacy=BbB♭(match)",
    "tones=D,F,Bb",
-   "bass_pc_final=D(was Bb)",
-   "final_bass=D(beatslots=387-393)",
-   "final_bass=D(beatslots=387-393)"
+   "final_bass=Bb(beatslots=387-393;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 131,
@@ -3196,10 +2797,7 @@
    "low_cos=0.451 low_top=F",
    "legacy=FF*(diff)",
    "tones=D,F,Bb",
-   "bass_pc_final=D(was F)",
-   "final_bass=D(beatslots=393-396)",
-   "bass_pc_final=F(was D)",
-   "final_bass=F(beatslots=393-399)"
+   "final_bass=F(beatslots=393-399;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -3222,10 +2820,7 @@
    "low_cos=0.418 low_top=F",
    "legacy=FF(diff)",
    "tones=D,F,Bb",
-   "bass_pc_final=Bb(was F)",
-   "final_bass=Bb(beatslots=396-399)",
-   "bass_pc_final=F(was Bb)",
-   "final_bass=F(beatslots=393-399)"
+   "final_bass=F(beatslots=393-399;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -3248,12 +2843,9 @@
    "low_cos=0.423 low_top=F",
    "legacy=FF*(diff)",
    "tones=D,F,G,Bb",
-   "bass_pc_final=G(was F)",
-   "final_bass=G(beatslots=399-402)",
    "agentC:add_pc=D+(0.06cos) at mid/8ve;orig_top=D:0.27,G:0.24,Ab:0.10",
-   "bass_pc_final=F(was G)",
-   "final_bass=F(beatslots=399-402)",
-   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.27,G:0.24,Ab:0.10"
+   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.27,G:0.24,Ab:0.10",
+   "final_bass=F(beatslots=399-405;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -3267,7 +2859,7 @@
   "root_pc": 7,
   "quality": "min7",
   "confidence": 0.49,
-  "bass_pc": 2,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.679",
    "mid_top=G:0.37,D:0.16,C:0.14",
@@ -3276,11 +2868,9 @@
    "low_cos=0.452 low_top=F",
    "legacy=FF*(diff)",
    "tones=D,F,G,Bb",
-   "bass_pc_final=D(was F)",
-   "final_bass=D(beatslots=402-405)",
    "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=G:0.37,D:0.16,C:0.14",
-   "final_bass=D(beatslots=402-405)",
-   "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=G:0.37,D:0.16,C:0.14"
+   "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=G:0.37,D:0.16,C:0.14",
+   "final_bass=F(beatslots=399-405;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -3294,7 +2884,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.51,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.599",
    "mid_top=C:0.57,C#:0.13,F:0.07",
@@ -3303,13 +2893,9 @@
    "low_cos=0.673 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F,A",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=405-408)",
-   "final_bass=C(beatslots=405-408)"
+   "final_bass=F(beatslots=405-408;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 136,
@@ -3318,7 +2904,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.48,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.513",
    "mid_top=C:0.81,C#:0.10,D:0.02",
@@ -3327,13 +2913,9 @@
    "low_cos=0.620 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F,A",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=408-410)",
-   "final_bass=C(beatslots=408-410)"
+   "final_bass=F(beatslots=408-410;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 137,
@@ -3342,7 +2924,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.48,
-  "bass_pc": 9,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.520",
    "mid_top=C:0.71,C#:0.09,G:0.07",
@@ -3351,13 +2933,9 @@
    "low_cos=0.581 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F,A",
-   "bass_pc_final=A(was F)",
-   "final_bass=A(beatslots=411-413,413-414)",
-   "final_bass=A(beatslots=411-413,413-414)"
+   "final_bass=F(beatslots=411-413,413-415;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 138,
@@ -3375,8 +2953,7 @@
    "low_cos=0.647 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F,A",
-   "final_bass=F(beatslots=414-415,415-417)",
-   "final_bass=F(beatslots=414-415,415-417)"
+   "final_bass=F(beatslots=413-415,415-417;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -3387,7 +2964,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.59,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.641",
    "mid_top=C:0.65,C#:0.07,F:0.05",
@@ -3396,13 +2973,9 @@
    "low_cos=0.517 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F,A",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=417-420)",
-   "final_bass=C(beatslots=417-423)"
+   "final_bass=F(beatslots=417-424;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 140,
@@ -3411,7 +2984,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.3,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.668",
    "mid_top=C:0.24,F:0.17,D:0.13",
@@ -3421,17 +2994,14 @@
    "legacy=FF*(match)",
    "tones=C,F,A",
    "orig_beat_energy_ratio=0.0084",
-   "final_bass=F(beatslots=420-423)",
    "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=C:0.24,F:0.17,D:0.13",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=417-423)",
-   "agentC:add_pc=D+(0.08cos) at mid/8ve;orig_top=C:0.24,F:0.17,D:0.13"
+   "agentC:add_pc=D+(0.08cos) at mid/8ve;orig_top=C:0.24,F:0.17,D:0.13",
+   "final_bass=F(beatslots=417-424;supported_bass_v12)"
   ],
   "flags": [
    "guessed",
    "low_energy",
-   "review",
-   "inversion"
+   "review"
   ]
  },
  {
@@ -3451,18 +3021,14 @@
    "legacy=FF*(match)",
    "tones=C,F,A",
    "orig_beat_energy_ratio=0.0011",
-   "bass_pc_final=A(was F)",
-   "final_bass=A(beatslots=423-424)",
    "agentC:add_pc=D+(0.11cos) at mid/8ve;orig_top=C:0.21,D:0.13,C#:0.13",
-   "bass_pc_final=F(was A)",
-   "final_bass=F(beatslots=423-424)",
-   "agentC:add_pc=D+(0.13cos) at mid/8ve;orig_top=C:0.21,D:0.13,C#:0.13"
+   "agentC:add_pc=D+(0.13cos) at mid/8ve;orig_top=C:0.21,D:0.13,C#:0.13",
+   "final_bass=F(beatslots=417-424;supported_bass_v12)"
   ],
   "flags": [
    "guessed",
    "low_energy",
-   "review",
-   "inversion"
+   "review"
   ]
  },
  {
@@ -3481,8 +3047,7 @@
    "low_cos=0.664 low_top=F",
    "legacy=FF*?(match)",
    "tones=C,F,A",
-   "final_bass=F(beatslots=426-429)",
-   "final_bass=F(beatslots=426-429)"
+   "final_bass=F(beatslots=;supported_bass_v12)"
   ],
   "flags": [
    "guessed"
@@ -3504,8 +3069,7 @@
    "low_cos=0.672 low_top=G",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "final_bass=G(beatslots=429-430,430-431,431-432)",
-   "final_bass=G(beatslots=429-430,430-431,431-432)"
+   "final_bass=G(beatslots=429-430,430-431,431-432;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -3525,10 +3089,9 @@
    "low_cos=0.643 low_top=Bb",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "final_bass=G(beatslots=432-433,433-434,434-435)",
    "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.35,G:0.20,Eb:0.08",
-   "final_bass=G(beatslots=432-433,433-434,434-435)",
-   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.35,G:0.20,Eb:0.08"
+   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.35,G:0.20,Eb:0.08",
+   "final_bass=G(beatslots=432-433,433-434,434-435;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -3548,8 +3111,7 @@
    "low_cos=0.688 low_top=G",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "final_bass=G(beatslots=435-436,436-437,437-438)",
-   "final_bass=G(beatslots=435-436,436-437,437-438)"
+   "final_bass=G(beatslots=435-436,436-437,437-438;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -3569,10 +3131,9 @@
    "low_cos=0.661 low_top=G",
    "legacy=GGm7(match)",
    "tones=D,F,G,Bb",
-   "final_bass=G(beatslots=438-439,439-440,440-441)",
    "agentC:add_pc=F+(0.10cos) at mid/8ve;orig_top=F:0.35,G:0.30,F#:0.13",
-   "final_bass=G(beatslots=438-439,439-440,440-441)",
-   "agentC:add_pc=F+(0.10cos) at mid/8ve;orig_top=F:0.35,G:0.30,F#:0.13"
+   "agentC:add_pc=F+(0.10cos) at mid/8ve;orig_top=F:0.35,G:0.30,F#:0.13",
+   "final_bass=G(beatslots=438-439,439-440,440-441;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -3583,7 +3144,7 @@
   "root_pc": 7,
   "quality": "min7",
   "confidence": 0.59,
-  "bass_pc": 5,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.736",
    "mid_top=G:0.34,F:0.26,D:0.09",
@@ -3592,13 +3153,9 @@
    "low_cos=0.670 low_top=G",
    "legacy=GGm7(match)",
    "tones=D,F,G,Bb",
-   "bass_pc_final=F(was G)",
-   "final_bass=F(beatslots=441-442,442-443,443-444)",
-   "final_bass=F(beatslots=441-442,442-443,443-444)"
+   "final_bass=G(beatslots=441-442,442-443,443-444;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 148,
@@ -3607,7 +3164,7 @@
   "root_pc": 7,
   "quality": "min7",
   "confidence": 0.67,
-  "bass_pc": 5,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.654",
    "mid_top=F:0.44,D:0.16,F#:0.10",
@@ -3616,13 +3173,9 @@
    "low_cos=0.673 low_top=G",
    "legacy=GGm7(match)",
    "tones=D,F,G,Bb",
-   "bass_pc_final=F(was G)",
-   "final_bass=F(beatslots=444-445,445-446,446-447)",
-   "final_bass=F(beatslots=444-445,445-446,446-447)"
+   "final_bass=G(beatslots=444-445,445-446,446-447;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 149,
@@ -3631,7 +3184,7 @@
   "root_pc": 7,
   "quality": "min7",
   "confidence": 0.5,
-  "bass_pc": 5,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.606",
    "mid_top=F:0.31,D:0.21,Eb:0.13",
@@ -3640,13 +3193,9 @@
    "low_cos=0.650 low_top=G",
    "legacy=GGm*(match)",
    "tones=D,F,G,Bb",
-   "bass_pc_final=F(was G)",
-   "final_bass=F(beatslots=447-448,448-449,449-450)",
-   "final_bass=F(beatslots=447-448,448-449,449-450)"
+   "final_bass=G(beatslots=447-448,448-449,449-450;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 150,
@@ -3664,10 +3213,9 @@
    "low_cos=0.632 low_top=Bb",
    "legacy=GGm7(match)",
    "tones=D,F,G,Bb",
-   "final_bass=G(beatslots=450-451,451-452,452-453)",
    "agentC:add_pc=F+(0.08cos) at mid/8ve;orig_top=F:0.31,D:0.21,F#:0.09",
-   "final_bass=G(beatslots=450-451,451-452,452-453)",
-   "agentC:add_pc=F+(0.08cos) at mid/8ve;orig_top=F:0.31,D:0.21,F#:0.09"
+   "agentC:add_pc=F+(0.08cos) at mid/8ve;orig_top=F:0.31,D:0.21,F#:0.09",
+   "final_bass=G(beatslots=450-451,451-452,452-453;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -3687,8 +3235,7 @@
    "low_cos=0.702 low_top=Bb",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "final_bass=Eb(beatslots=453-454,454-455,455-456)",
-   "final_bass=Eb(beatslots=453-454,454-455,455-456)"
+   "final_bass=Eb(beatslots=453-454,454-455,455-456;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -3708,10 +3255,9 @@
    "low_cos=0.680 low_top=Bb",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "final_bass=Eb(beatslots=456-457,457-458,458-459)",
    "agentC:add_pc=F+(0.07cos) at mid/8ve;orig_top=E:0.32,D:0.16,Eb:0.14",
-   "final_bass=Eb(beatslots=456-457,457-458,458-459)",
-   "agentC:add_pc=F+(0.07cos) at mid/8ve;orig_top=E:0.32,D:0.16,Eb:0.14"
+   "agentC:add_pc=F+(0.07cos) at mid/8ve;orig_top=E:0.32,D:0.16,Eb:0.14",
+   "final_bass=Eb(beatslots=456-457,457-458,458-459;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -3722,7 +3268,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.8,
-  "bass_pc": 2,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.771",
    "mid_top=D:0.45,Eb:0.26,G:0.12",
@@ -3731,15 +3277,11 @@
    "low_cos=0.684 low_top=Bb",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "final_bass=Eb(beatslots=459-460,460-461,461-462)",
    "agentC:add_pc=D+(0.05cos) at mid/8ve;orig_top=D:0.45,Eb:0.26,G:0.12",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=459-460,460-461,461-462)",
-   "agentC:add_pc=Eb+(0.09cos) at mid/8ve;orig_top=D:0.45,Eb:0.26,G:0.12"
+   "agentC:add_pc=Eb+(0.09cos) at mid/8ve;orig_top=D:0.45,Eb:0.26,G:0.12",
+   "final_bass=Eb(beatslots=459-460,460-461,461-462;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 154,
@@ -3757,10 +3299,9 @@
    "low_cos=0.411 low_top=Eb",
    "legacy=EbE♭(diff)",
    "tones=C,Eb,F,Ab",
-   "final_bass=Eb(beatslots=462-463,463-464,464-465)",
    "agentC:add_pc=D+(0.13cos) at mid/8ve;orig_top=F:0.30,F#:0.23,D:0.18",
-   "final_bass=Eb(beatslots=462-463,463-464,464-465)",
-   "agentC:add_pc=D+(0.13cos) at mid/8ve;orig_top=F:0.30,F#:0.23,D:0.18"
+   "agentC:add_pc=D+(0.13cos) at mid/8ve;orig_top=F:0.30,F#:0.23,D:0.18",
+   "final_bass=Eb(beatslots=462-463,463-464,464-465;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -3774,7 +3315,7 @@
   "root_pc": 2,
   "quality": "min",
   "confidence": 0.47,
-  "bass_pc": 2,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.655",
    "mid_top=D:0.71,C#:0.10,Eb:0.09",
@@ -3783,11 +3324,9 @@
    "low_cos=0.542 low_top=F",
    "legacy=FF*(diff)",
    "tones=D,F,A",
-   "bass_pc_final=D(was F)",
-   "final_bass=D(beatslots=465-466,466-467,467-468)",
    "agentC:add_pc=Eb+(0.05cos) at mid/8ve;orig_top=D:0.71,C#:0.10,Eb:0.09",
-   "final_bass=D(beatslots=465-466,466-467,467-468)",
-   "agentC:add_pc=Eb+(0.05cos) at mid/8ve;orig_top=D:0.71,C#:0.10,Eb:0.09"
+   "agentC:add_pc=Eb+(0.05cos) at mid/8ve;orig_top=D:0.71,C#:0.10,Eb:0.09",
+   "final_bass=F(beatslots=465-466,466-467,467-468;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -3801,7 +3340,7 @@
   "root_pc": 10,
   "quality": "maj",
   "confidence": 0.64,
-  "bass_pc": 2,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.580",
    "mid_top=D:0.54,C#:0.17,Eb:0.08",
@@ -3810,11 +3349,9 @@
    "low_cos=0.532 low_top=F",
    "legacy=FF*(diff)",
    "tones=D,F,Bb",
-   "bass_pc_final=D(was F)",
-   "final_bass=D(beatslots=468-469,469-470,470-471)",
    "agentC:add_pc=Eb+(0.05cos) at mid/8ve;orig_top=D:0.54,C#:0.17,Eb:0.08",
-   "final_bass=D(beatslots=468-469,469-470,470-471)",
-   "agentC:add_pc=Eb+(0.05cos) at mid/8ve;orig_top=D:0.54,C#:0.17,Eb:0.08"
+   "agentC:add_pc=Eb+(0.05cos) at mid/8ve;orig_top=D:0.54,C#:0.17,Eb:0.08",
+   "final_bass=F(beatslots=468-469,469-470,470-471;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -3837,8 +3374,7 @@
    "low_cos=0.414 low_top=D",
    "legacy=CCm*(match)",
    "tones=C,Eb,G",
-   "final_bass=C(beatslots=471-474)",
-   "final_bass=C(beatslots=471-474)"
+   "final_bass=C(beatslots=471-474;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -3849,7 +3385,7 @@
   "root_pc": 0,
   "quality": "min",
   "confidence": 0.24,
-  "bass_pc": 7,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.677",
    "mid_top=C:0.47,C#:0.18,D:0.14",
@@ -3858,14 +3394,12 @@
    "low_cos=0.186 low_top=F",
    "legacy=FF*?(diff)",
    "tones=C,Eb,G",
-   "bass_pc_final=G(was C)",
-   "final_bass=G(beatslots=474-477)",
-   "agentC:add_pc=D+(0.09cos) at mid/8ve;orig_top=C:0.47,C#:0.18,D:0.14"
+   "agentC:add_pc=D+(0.09cos) at mid/8ve;orig_top=C:0.47,C#:0.18,D:0.14",
+   "final_bass=C(beatslots=;supported_bass_v12)"
   ],
   "flags": [
    "guessed",
-   "legacy_root_disagree",
-   "inversion"
+   "legacy_root_disagree"
   ]
  },
  {
@@ -3875,7 +3409,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.75,
-  "bass_pc": 0,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.694",
    "mid_top=C:0.39,C#:0.17,D:0.13",
@@ -3884,15 +3418,11 @@
    "low_cos=0.479 low_top=Ab",
    "legacy=GGm(match)",
    "tones=C,D,G",
-   "bass_pc_final=C(was G)",
-   "final_bass=C(beatslots=477-478,478-479,479-480)",
    "agentC:add_pc=C+(0.06cos) at mid/8ve;orig_top=C:0.39,C#:0.17,D:0.13",
-   "final_bass=C(beatslots=477-478,478-479,479-480)",
-   "agentC:add_pc=C+(0.06cos) at mid/8ve;orig_top=C:0.39,C#:0.17,D:0.13"
+   "agentC:add_pc=C+(0.06cos) at mid/8ve;orig_top=C:0.39,C#:0.17,D:0.13",
+   "final_bass=G(beatslots=477-478,478-479,479-480;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 160,
@@ -3901,7 +3431,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.63,
-  "bass_pc": 0,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.651",
    "mid_top=C:0.45,C#:0.13,D:0.07",
@@ -3910,15 +3440,11 @@
    "low_cos=0.471 low_top=G",
    "legacy=GGm(match)",
    "tones=C,D,G",
-   "bass_pc_final=C(was G)",
-   "final_bass=C(beatslots=480-481,481-482,482-483)",
    "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=C:0.45,C#:0.13,D:0.07",
-   "final_bass=C(beatslots=480-481,481-482,482-483)",
-   "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=C:0.45,C#:0.13,D:0.07"
+   "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=C:0.45,C#:0.13,D:0.07",
+   "final_bass=G(beatslots=480-481,481-482,482-483;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 161,
@@ -3927,7 +3453,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.81,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.773",
    "mid_top=C:0.47,D:0.14,C#:0.13",
@@ -3936,15 +3462,11 @@
    "low_cos=0.458 low_top=Bb",
    "legacy=GGm(match)",
    "tones=C,D,G",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=483-484,484-485,485-486)",
    "agentC:add_pc=C+(0.10cos) at mid/8ve;orig_top=C:0.47,D:0.14,C#:0.13",
-   "final_bass=D(beatslots=483-484,484-485,485-486)",
-   "agentC:add_pc=C+(0.10cos) at mid/8ve;orig_top=C:0.47,D:0.14,C#:0.13"
+   "agentC:add_pc=C+(0.10cos) at mid/8ve;orig_top=C:0.47,D:0.14,C#:0.13",
+   "final_bass=G(beatslots=483-484,484-485,485-486;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 162,
@@ -3953,7 +3475,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.49,
-  "bass_pc": 0,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.649",
    "mid_top=C:0.32,F:0.21,G:0.15",
@@ -3962,15 +3484,11 @@
    "low_cos=0.476 low_top=Bb",
    "legacy=GGm7(match)",
    "tones=C,D,G",
-   "bass_pc_final=C(was G)",
-   "final_bass=C(beatslots=486-487,487-488,488-489)",
    "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=C:0.32,F:0.21,G:0.15",
-   "final_bass=C(beatslots=486-487,487-488,488-489)",
-   "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=C:0.32,F:0.21,G:0.15"
+   "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=C:0.32,F:0.21,G:0.15",
+   "final_bass=G(beatslots=486-487,487-488,488-489;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 163,
@@ -3979,7 +3497,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.65,
-  "bass_pc": 0,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.768",
    "mid_top=C:0.26,D:0.23,G:0.16",
@@ -3988,13 +3506,9 @@
    "low_cos=0.507 low_top=Bb",
    "legacy=GGm7(match)",
    "tones=C,D,G",
-   "bass_pc_final=C(was G)",
-   "final_bass=C(beatslots=489-490,490-491,491-492)",
-   "final_bass=C(beatslots=489-490,490-491,491-492)"
+   "final_bass=G(beatslots=489-490,490-491,491-492;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 164,
@@ -4003,7 +3517,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.55,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.672",
    "mid_top=D:0.31,G:0.19,C#:0.11",
@@ -4012,13 +3526,9 @@
    "low_cos=0.518 low_top=Bb",
    "legacy=GGm7(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=492-493,493-494,494-495)",
-   "final_bass=D(beatslots=492-493,493-494,494-495)"
+   "final_bass=G(beatslots=492-493,493-494,494-495;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 165,
@@ -4027,7 +3537,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.55,
-  "bass_pc": 10,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.661",
    "mid_top=D:0.34,G:0.20,C:0.10",
@@ -4036,15 +3546,11 @@
    "low_cos=0.644 low_top=G",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=Bb(was G)",
-   "final_bass=Bb(beatslots=495-496,496-497,497-498)",
    "agentC:add_pc=D+(0.08cos) at mid/8ve;orig_top=D:0.34,G:0.20,C:0.10",
-   "final_bass=Bb(beatslots=495-496,496-497,497-498)",
-   "agentC:add_pc=D+(0.06cos) at mid/8ve;orig_top=D:0.34,G:0.20,C:0.10"
+   "agentC:add_pc=D+(0.06cos) at mid/8ve;orig_top=D:0.34,G:0.20,C:0.10",
+   "final_bass=G(beatslots=495-496,496-497,497-498;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 166,
@@ -4053,7 +3559,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.51,
-  "bass_pc": 0,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.681",
    "mid_top=C:0.23,D:0.21,F:0.14",
@@ -4062,13 +3568,9 @@
    "low_cos=0.468 low_top=G",
    "legacy=GGm*(match)",
    "tones=C,D,G",
-   "final_bass=G(beatslots=498-499,499-500,500-501)",
-   "bass_pc_final=C(was G)",
-   "final_bass=C(beatslots=498-499,499-500,500-501)"
+   "final_bass=G(beatslots=498-499,499-500,500-501;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 167,
@@ -4077,7 +3579,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.52,
-  "bass_pc": 2,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.663",
    "mid_top=D:0.31,G:0.24,C#:0.09",
@@ -4086,14 +3588,13 @@
    "low_cos=0.603 low_top=Bb",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=501-502,502-503,503-504)",
    "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.31,G:0.24,C#:0.09",
-   "final_bass=D(beatslots=501-502,502-503,503-504)",
-   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.31,G:0.24,C#:0.09"
+   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.31,G:0.24,C#:0.09",
+   "final_bass=C(beatslots=501-502,502-503,503-504;supported_bass_v12)"
   ],
   "flags": [
-   "inversion"
+   "inversion",
+   "non_chord_bass"
   ]
  },
  {
@@ -4103,7 +3604,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.7,
-  "bass_pc": 2,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.653",
    "mid_top=D:0.56,G:0.13,C#:0.12",
@@ -4112,14 +3613,13 @@
    "low_cos=0.578 low_top=B",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=504-505,505-506,506-507)",
    "agentC:add_pc=D+(0.06cos) at mid/8ve;orig_top=D:0.56,G:0.13,C#:0.12",
-   "final_bass=D(beatslots=504-505,505-506,506-507)",
-   "agentC:missing_tones=G"
+   "agentC:missing_tones=G",
+   "final_bass=C(beatslots=504-505,505-506,506-507;supported_bass_v12)"
   ],
   "flags": [
-   "inversion"
+   "inversion",
+   "non_chord_bass"
   ]
  },
  {
@@ -4129,7 +3629,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.53,
-  "bass_pc": 2,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.645",
    "mid_top=C:0.22,G:0.22,C#:0.14",
@@ -4138,14 +3638,13 @@
    "low_cos=0.651 low_top=Bb",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=507-508,508-509,509-510)",
    "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=C:0.22,G:0.22,C#:0.14",
-   "final_bass=D(beatslots=507-508,508-509,509-510)",
-   "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=C:0.22,G:0.22,C#:0.14"
+   "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=C:0.22,G:0.22,C#:0.14",
+   "final_bass=C(beatslots=507-508,508-509,509-510;supported_bass_v12)"
   ],
   "flags": [
-   "inversion"
+   "inversion",
+   "non_chord_bass"
   ]
  },
  {
@@ -4164,13 +3663,10 @@
    "low_cos=0.420 low_top=Eb",
    "legacy=EbE♭(diff)",
    "tones=C,Eb,G",
-   "bass_pc_final=C(was Eb)",
-   "final_bass=C(beatslots=510-511,511-512,512-513)",
-   "final_bass=C(beatslots=510-511,511-512,512-513)",
-   "agentC:add_pc=G+(0.07cos) at mid/8ve;orig_top=C:0.37,G:0.28,C#:0.09"
+   "agentC:add_pc=G+(0.07cos) at mid/8ve;orig_top=C:0.37,G:0.28,C#:0.09",
+   "final_bass=C(beatslots=510-511,511-512,512-513;supported_bass_v12)"
   ],
   "flags": [
-   "inversion",
    "legacy_root_disagree"
   ]
  },
@@ -4181,7 +3677,7 @@
   "root_pc": 0,
   "quality": "sus",
   "confidence": 0.53,
-  "bass_pc": 7,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.640",
    "mid_top=C:0.23,G:0.16,D:0.16",
@@ -4190,13 +3686,9 @@
    "low_cos=0.460 low_top=F",
    "legacy=FF*(diff)",
    "tones=C,F,G",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=513-514,514-515,515-516)",
-   "bass_pc_final=G(was C)",
-   "final_bass=G(beatslots=513-514,514-515,515-516)"
+   "final_bass=C(beatslots=513-514,514-515,515-516;supported_bass_v12)"
   ],
   "flags": [
-   "inversion",
    "legacy_root_disagree"
   ]
  },
@@ -4207,7 +3699,7 @@
   "root_pc": 7,
   "quality": "min7",
   "confidence": 0.47,
-  "bass_pc": 7,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.674",
    "mid_top=G:0.22,E:0.12,D:0.12",
@@ -4216,15 +3708,14 @@
    "low_cos=0.501 low_top=B",
    "legacy=FF*(diff)",
    "tones=D,F,G,Bb",
-   "bass_pc_final=G(was F)",
-   "final_bass=G(beatslots=516-517,517-518,518-519)",
    "agentC:add_pc=Eb+(0.07cos) at mid/8ve;orig_top=G:0.22,E:0.12,D:0.12",
-   "final_bass=G(beatslots=516-517,517-518,518-519)",
-   "agentC:add_pc=Eb+(0.07cos) at mid/8ve;orig_top=G:0.22,E:0.12,D:0.12"
+   "agentC:add_pc=Eb+(0.07cos) at mid/8ve;orig_top=G:0.22,E:0.12,D:0.12",
+   "final_bass=C(beatslots=516-517,517-518,518-519;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
-   "legacy_root_disagree"
+   "legacy_root_disagree",
+   "non_chord_bass"
   ]
  },
  {
@@ -4234,7 +3725,7 @@
   "root_pc": 2,
   "quality": "min",
   "confidence": 0.49,
-  "bass_pc": 2,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.692",
    "mid_top=D:0.57,Eb:0.10,C#:0.09",
@@ -4243,15 +3734,14 @@
    "low_cos=0.428 low_top=Bb",
    "legacy=FF*(diff)",
    "tones=D,F,A",
-   "bass_pc_final=D(was F)",
-   "final_bass=D(beatslots=519-520,520-521,521-522)",
    "agentC:add_pc=Eb+(0.06cos) at mid/8ve;orig_top=D:0.57,Eb:0.10,C#:0.09",
-   "final_bass=D(beatslots=519-520,520-521,521-522)",
-   "agentC:add_pc=Eb+(0.05cos) at mid/8ve;orig_top=D:0.57,Eb:0.10,C#:0.09"
+   "agentC:add_pc=Eb+(0.05cos) at mid/8ve;orig_top=D:0.57,Eb:0.10,C#:0.09",
+   "final_bass=C(beatslots=519-520,520-521,521-522;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
-   "legacy_root_disagree"
+   "legacy_root_disagree",
+   "non_chord_bass"
   ]
  },
  {
@@ -4270,11 +3760,9 @@
    "low_cos=0.438 low_top=E",
    "legacy=FF*(match)",
    "tones=C,F,A",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=522-523,523-524,524-525)",
    "agentC:add_pc=D+(0.21cos) at mid/8ve;orig_top=D:0.37,C:0.14,C#:0.13",
-   "final_bass=C(beatslots=522-523,523-524,524-525)",
-   "agentC:add_pc=D+(0.16cos) at mid/8ve;orig_top=D:0.37,C:0.14,C#:0.13"
+   "agentC:add_pc=D+(0.16cos) at mid/8ve;orig_top=D:0.37,C:0.14,C#:0.13",
+   "final_bass=C(beatslots=522-523,523-524,524-525;supported_bass_v12)"
   ],
   "flags": [
    "audit_worst",
@@ -4288,7 +3776,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.66,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.576",
    "mid_top=G:0.71,F#:0.11,Ab:0.07",
@@ -4297,13 +3785,9 @@
    "low_cos=0.586 low_top=Eb",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=525-526,526-527,527-528)",
-   "final_bass=G(beatslots=525-526,526-527,527-528)"
+   "final_bass=Eb(beatslots=525-526,526-527,527-528;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 176,
@@ -4312,7 +3796,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.64,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.565",
    "mid_top=G:0.79,F#:0.08,Ab:0.07",
@@ -4321,13 +3805,9 @@
    "low_cos=0.483 low_top=Bb",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=528-529,529-530,530-531)",
-   "final_bass=G(beatslots=528-529,529-530,530-531)"
+   "final_bass=Eb(beatslots=528-529,529-530,530-531;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 177,
@@ -4336,7 +3816,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.61,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.577",
    "mid_top=G:0.73,Ab:0.09,F#:0.07",
@@ -4345,13 +3825,9 @@
    "low_cos=0.565 low_top=Bb",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=531-532,532-533,533-534)",
-   "final_bass=G(beatslots=531-532,532-533,533-534)"
+   "final_bass=Eb(beatslots=531-532,532-533,533-534;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 178,
@@ -4360,7 +3836,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.61,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.549",
    "mid_top=G:0.63,F#:0.10,F:0.08",
@@ -4369,13 +3845,9 @@
    "low_cos=0.550 low_top=D",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=534-535,535-536,536-537)",
-   "final_bass=G(beatslots=534-535,535-536,536-537)"
+   "final_bass=Eb(beatslots=534-535,535-536,536-537;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 179,
@@ -4384,7 +3856,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.53,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.488",
    "mid_top=F:0.39,D:0.16,G:0.12",
@@ -4393,13 +3865,9 @@
    "low_cos=0.693 low_top=Eb",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=537-538,538-539,539-540)",
-   "final_bass=G(beatslots=537-538,538-539,539-540)"
+   "final_bass=Eb(beatslots=537-538,538-539,539-540;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 180,
@@ -4408,7 +3876,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.52,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.504",
    "mid_top=F:0.36,D:0.16,F#:0.11",
@@ -4417,13 +3885,9 @@
    "low_cos=0.606 low_top=Bb",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=540-541,541-542,542-543)",
-   "final_bass=G(beatslots=540-541,541-542,542-543)"
+   "final_bass=Eb(beatslots=540-541,541-542,542-543;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 181,
@@ -4432,7 +3896,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.52,
-  "bass_pc": 10,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.587",
    "mid_top=Bb:0.30,G:0.16,F#:0.15",
@@ -4441,15 +3905,11 @@
    "low_cos=0.543 low_top=Bb",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=Bb(was Eb)",
-   "final_bass=Bb(beatslots=543-544,544-545,545-546)",
    "agentC:add_pc=D+(0.05cos) at mid/8ve;orig_top=Bb:0.30,G:0.16,F#:0.15",
-   "final_bass=Bb(beatslots=543-544,544-545,545-546)",
-   "agentC:add_pc=D+(0.05cos) at mid/8ve;orig_top=Bb:0.30,G:0.16,F#:0.15"
+   "agentC:add_pc=D+(0.05cos) at mid/8ve;orig_top=Bb:0.30,G:0.16,F#:0.15",
+   "final_bass=Eb(beatslots=543-544,544-545,545-546;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 182,
@@ -4458,7 +3918,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.59,
-  "bass_pc": 10,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.590",
    "mid_top=Bb:0.47,G:0.12,F:0.10",
@@ -4467,13 +3927,9 @@
    "low_cos=0.548 low_top=Bb",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=Bb(was Eb)",
-   "final_bass=Bb(beatslots=546-547,547-548,548-549)",
-   "final_bass=Bb(beatslots=546-547,547-548,548-549)"
+   "final_bass=Eb(beatslots=546-547,547-548,548-549;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 183,
@@ -4482,7 +3938,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.82,
-  "bass_pc": 2,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.729",
    "mid_top=D:0.58,Eb:0.12,G:0.12",
@@ -4491,14 +3947,10 @@
    "low_cos=0.641 low_top=Eb",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=549-550,550-551,551-552)",
-   "final_bass=D(beatslots=549-550,550-551,551-552)",
-   "agentC:missing_tones=Eb"
+   "agentC:missing_tones=Eb",
+   "final_bass=Eb(beatslots=549-550,550-551,551-552;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 184,
@@ -4507,7 +3959,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.83,
-  "bass_pc": 2,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.634",
    "mid_top=D:0.57,C#:0.12,G:0.08",
@@ -4516,13 +3968,9 @@
    "low_cos=0.709 low_top=D",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=552-553,553-554,554-555)",
-   "final_bass=D(beatslots=552-553,553-554,554-555)"
+   "final_bass=Eb(beatslots=552-553,553-554,554-555;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 185,
@@ -4531,7 +3979,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.85,
-  "bass_pc": 2,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.610",
    "mid_top=D:0.69,C#:0.13,G:0.06",
@@ -4540,13 +3988,9 @@
    "low_cos=0.666 low_top=Bb",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=555-556,556-557,557-558)",
-   "final_bass=D(beatslots=555-556,556-557,557-558)"
+   "final_bass=Eb(beatslots=555-556,556-557,557-558;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 186,
@@ -4555,7 +3999,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.85,
-  "bass_pc": 2,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.673",
    "mid_top=D:0.64,Eb:0.10,C#:0.08",
@@ -4564,13 +4008,9 @@
    "low_cos=0.709 low_top=Eb",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=558-559,559-560,560-561)",
-   "final_bass=D(beatslots=558-559,559-560,560-561)"
+   "final_bass=Eb(beatslots=558-559,559-560,560-561;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 187,
@@ -4579,7 +4019,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.66,
-  "bass_pc": 2,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.638",
    "mid_top=D:0.38,F:0.11,Eb:0.10",
@@ -4588,13 +4028,9 @@
    "low_cos=0.650 low_top=Bb",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=561-562,562-563,563-564)",
-   "final_bass=D(beatslots=561-562,562-563,563-564)"
+   "final_bass=Eb(beatslots=561-562,562-563,563-564;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 188,
@@ -4603,7 +4039,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.58,
-  "bass_pc": 2,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.534",
    "mid_top=D:0.25,C:0.19,F:0.17",
@@ -4612,13 +4048,9 @@
    "low_cos=0.671 low_top=D",
    "legacy=EbE♭(match)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=D(was Eb)",
-   "final_bass=D(beatslots=564-565,565-566,566-567)",
-   "final_bass=D(beatslots=564-565,565-566,566-567)"
+   "final_bass=Eb(beatslots=564-565,565-566,566-567;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 189,
@@ -4627,7 +4059,7 @@
   "root_pc": 2,
   "quality": "min",
   "confidence": 0.51,
-  "bass_pc": 5,
+  "bass_pc": 2,
   "evidence": [
    "mid_cos=0.731",
    "mid_top=D:0.49,Eb:0.12,F:0.10",
@@ -4636,13 +4068,9 @@
    "low_cos=0.609 low_top=D",
    "legacy=DDm(match)",
    "tones=D,F,A",
-   "bass_pc_final=F(was D)",
-   "final_bass=F(beatslots=567-569)",
-   "final_bass=F(beatslots=567-569)"
+   "final_bass=D(beatslots=567-569;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 190,
@@ -4651,7 +4079,7 @@
   "root_pc": 3,
   "quality": "maj7",
   "confidence": 0.69,
-  "bass_pc": 10,
+  "bass_pc": 2,
   "evidence": [
    "mid_cos=0.646",
    "mid_top=D:0.67,Eb:0.17,C#:0.06",
@@ -4660,15 +4088,13 @@
    "low_cos=0.517 low_top=D",
    "legacy=DD(diff)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=Bb(was Eb)",
-   "final_bass=Bb(beatslots=571-572,572-573)",
    "agentC:missing_tones=Eb",
-   "final_bass=Bb(beatslots=571-572,572-573)",
-   "agentC:missing_tones=Eb"
+   "agentC:missing_tones=Eb",
+   "final_bass=D(beatslots=571-572,572-573;supported_bass_v12)"
   ],
   "flags": [
-   "legacy_root_disagree",
-   "inversion"
+   "inversion",
+   "legacy_root_disagree"
   ]
  },
  {
@@ -4678,7 +4104,7 @@
   "root_pc": 0,
   "quality": "sus",
   "confidence": 0.51,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.720",
    "mid_top=C:0.58,C#:0.15,D:0.09",
@@ -4687,9 +4113,7 @@
    "low_cos=0.455 low_top=Bb",
    "legacy=FF(diff)",
    "tones=C,F,G",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=573-574,574-575,575-576)",
-   "final_bass=C(beatslots=573-574,574-575,575-576)"
+   "final_bass=F(beatslots=573-574,574-575,575-576;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -4703,7 +4127,7 @@
   "root_pc": 0,
   "quality": "sus",
   "confidence": 0.47,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.721",
    "mid_top=C:0.51,D:0.11,C#:0.10",
@@ -4712,9 +4136,7 @@
    "low_cos=0.500 low_top=B",
    "legacy=FF(diff)",
    "tones=C,F,G",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=576-577,577-578,578-579)",
-   "final_bass=C(beatslots=576-577,577-578,578-579)"
+   "final_bass=F(beatslots=576-577,577-578,578-579;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -4728,7 +4150,7 @@
   "root_pc": 0,
   "quality": "sus",
   "confidence": 0.49,
-  "bass_pc": 7,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.731",
    "mid_top=C:0.44,G:0.15,C#:0.11",
@@ -4737,9 +4159,7 @@
    "low_cos=0.553 low_top=F",
    "legacy=FF(diff)",
    "tones=C,F,G",
-   "bass_pc_final=G(was F)",
-   "final_bass=G(beatslots=579-580,580-581,581-582)",
-   "final_bass=G(beatslots=579-580,580-581,581-582)"
+   "final_bass=F(beatslots=579-580,580-581,581-582;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -4753,7 +4173,7 @@
   "root_pc": 0,
   "quality": "sus",
   "confidence": 0.47,
-  "bass_pc": 7,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.758",
    "mid_top=G:0.27,C:0.24,F:0.09",
@@ -4762,9 +4182,7 @@
    "low_cos=0.456 low_top=B",
    "legacy=FF(diff)",
    "tones=C,F,G",
-   "bass_pc_final=G(was F)",
-   "final_bass=G(beatslots=582-583,583-584,584-585)",
-   "final_bass=G(beatslots=582-583,583-584,584-585)"
+   "final_bass=F(beatslots=582-583,583-584,584-585;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -4778,7 +4196,7 @@
   "root_pc": 2,
   "quality": "min",
   "confidence": 0.46,
-  "bass_pc": 9,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.681",
    "mid_top=D:0.33,C#:0.13,C:0.13",
@@ -4787,9 +4205,7 @@
    "low_cos=0.455 low_top=Bb",
    "legacy=FF(diff)",
    "tones=D,F,A",
-   "bass_pc_final=A(was F)",
-   "final_bass=A(beatslots=585-586,586-587,587-588)",
-   "final_bass=A(beatslots=585-586,586-587,587-588)"
+   "final_bass=F(beatslots=585-586,586-587,587-588;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -4803,7 +4219,7 @@
   "root_pc": 2,
   "quality": "min",
   "confidence": 0.52,
-  "bass_pc": 2,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.730",
    "mid_top=D:0.61,Eb:0.11,C#:0.10",
@@ -4812,9 +4228,7 @@
    "low_cos=0.487 low_top=Bb",
    "legacy=FF(diff)",
    "tones=D,F,A",
-   "bass_pc_final=D(was F)",
-   "final_bass=D(beatslots=588-589,589-590,590-591)",
-   "final_bass=D(beatslots=588-589,589-590,590-591)"
+   "final_bass=F(beatslots=588-589,589-590,590-591;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -4828,7 +4242,7 @@
   "root_pc": 2,
   "quality": "min",
   "confidence": 0.53,
-  "bass_pc": 9,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.743",
    "mid_top=D:0.63,C#:0.09,Eb:0.08",
@@ -4837,9 +4251,7 @@
    "low_cos=0.444 low_top=F",
    "legacy=FF(diff)",
    "tones=D,F,A",
-   "bass_pc_final=A(was F)",
-   "final_bass=A(beatslots=591-592,592-593,593-594)",
-   "final_bass=A(beatslots=591-592,592-593,593-594)"
+   "final_bass=F(beatslots=591-592,592-593,593-594;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -4853,7 +4265,7 @@
   "root_pc": 2,
   "quality": "min7",
   "confidence": 0.55,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.774",
    "mid_top=D:0.42,C#:0.20,C:0.18",
@@ -4862,9 +4274,7 @@
    "low_cos=0.555 low_top=F",
    "legacy=FF(diff)",
    "tones=C,D,F,A",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=594-595,595-596,596-597)",
-   "final_bass=C(beatslots=594-595,595-596,596-597)"
+   "final_bass=F(beatslots=594-595,595-596,596-597;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -4887,8 +4297,7 @@
    "low_cos=0.480 low_top=Bb",
    "legacy=FF(diff)",
    "tones=C,D,F,A",
-   "final_bass=F(beatslots=597-598,598-599,599-600)",
-   "final_bass=F(beatslots=597-598,598-599,599-600)"
+   "final_bass=F(beatslots=597-598,598-599,599-600;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -4902,7 +4311,7 @@
   "root_pc": 2,
   "quality": "min",
   "confidence": 0.52,
-  "bass_pc": 2,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.756",
    "mid_top=D:0.53,F:0.11,C#:0.11",
@@ -4911,11 +4320,9 @@
    "low_cos=0.460 low_top=Bb",
    "legacy=FF(diff)",
    "tones=D,F,A",
-   "bass_pc_final=D(was F)",
-   "final_bass=D(beatslots=600-601,601-602,602-603)",
    "agentC:missing_tones=F",
-   "final_bass=D(beatslots=600-601,601-602,602-603)",
-   "agentC:missing_tones=F"
+   "agentC:missing_tones=F",
+   "final_bass=F(beatslots=600-601,601-602,602-603;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -4929,7 +4336,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.59,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.667",
    "mid_top=F:0.43,D:0.14,F#:0.08",
@@ -4938,13 +4345,9 @@
    "low_cos=0.505 low_top=B",
    "legacy=FF(match)",
    "tones=C,F,A",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=603-604,604-605,605-606)",
-   "final_bass=C(beatslots=603-604,604-605,605-606)"
+   "final_bass=F(beatslots=603-604,604-605,605-606;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 202,
@@ -4962,8 +4365,7 @@
    "low_cos=0.551 low_top=B",
    "legacy=FF(match)",
    "tones=C,F,A",
-   "final_bass=F(beatslots=606-607,607-608,608-609)",
-   "final_bass=F(beatslots=606-607,607-608,608-609)"
+   "final_bass=F(beatslots=606-607,607-608,608-609;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -4974,7 +4376,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.61,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.527",
    "mid_top=G:0.30,F#:0.17,F:0.16",
@@ -4983,15 +4385,11 @@
    "low_cos=0.565 low_top=Bb",
    "legacy=FF(match)",
    "tones=C,F,A",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=609-610,610-611,611-612)",
    "agentC:add_pc=G+(0.09cos) at mid/8ve;orig_top=G:0.30,F#:0.17,F:0.16",
-   "final_bass=C(beatslots=609-610,610-611,611-612)",
-   "agentC:add_pc=G+(0.09cos) at mid/8ve;orig_top=G:0.30,F#:0.17,F:0.16"
+   "agentC:add_pc=G+(0.09cos) at mid/8ve;orig_top=G:0.30,F#:0.17,F:0.16",
+   "final_bass=F(beatslots=609-610,610-611,611-612;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 204,
@@ -5000,7 +4398,7 @@
   "root_pc": 7,
   "quality": "min7",
   "confidence": 0.49,
-  "bass_pc": 7,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.712",
    "mid_top=G:0.44,D:0.17,F#:0.13",
@@ -5009,10 +4407,8 @@
    "low_cos=0.719 low_top=G",
    "legacy=FF(diff)",
    "tones=D,F,G,Bb",
-   "bass_pc_final=G(was F)",
-   "final_bass=G(beatslots=612-613,613-614,614-615)",
    "agentC:add_pc=G+(0.09cos) at mid/8ve;orig_top=G:0.44,D:0.17,F#:0.13",
-   "final_bass=G(beatslots=612-613,613-614,614-615)"
+   "final_bass=F(beatslots=612-613,613-614,614-615;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -5026,7 +4422,7 @@
   "root_pc": 2,
   "quality": "min7",
   "confidence": 0.48,
-  "bass_pc": 2,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.801",
    "mid_top=D:0.53,A:0.07,C:0.07",
@@ -5035,9 +4431,7 @@
    "low_cos=0.535 low_top=F",
    "legacy=FF*(diff)",
    "tones=C,D,F,A",
-   "bass_pc_final=D(was F)",
-   "final_bass=D(beatslots=615-616)",
-   "final_bass=D(beatslots=615-616)"
+   "final_bass=F(beatslots=615-616;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -5051,7 +4445,7 @@
   "root_pc": 2,
   "quality": "min7",
   "confidence": 0.29,
-  "bass_pc": 9,
+  "bass_pc": 2,
   "evidence": [
    "mid_cos=0.725",
    "mid_top=D:0.24,C:0.12,F#:0.11",
@@ -5060,16 +4454,13 @@
    "low_cos=0.639 low_top=A",
    "legacy=AAm?(diff)",
    "tones=C,D,F,A",
-   "bass_pc_final=A(was D)",
-   "final_bass=A(beatslots=618-621)",
    "agentC:missing_tones=C",
-   "final_bass=A(beatslots=618-621)",
-   "agentC:missing_tones=C"
+   "agentC:missing_tones=C",
+   "final_bass=D(beatslots=;supported_bass_v12)"
   ],
   "flags": [
    "guessed",
-   "legacy_root_disagree",
-   "inversion"
+   "legacy_root_disagree"
   ]
  },
  {
@@ -5079,7 +4470,7 @@
   "root_pc": 5,
   "quality": "min7",
   "confidence": 0.45,
-  "bass_pc": 8,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.735",
    "mid_top=F:0.49,D:0.12,Eb:0.07",
@@ -5088,11 +4479,9 @@
    "low_cos=0.565 low_top=C",
    "legacy=EbE♭(diff)",
    "tones=C,Eb,F,Ab",
-   "bass_pc_final=Ab(was Eb)",
-   "final_bass=Ab(beatslots=621-622,622-623,623-624)",
    "agentC:add_pc=F+(0.05cos) at mid/8ve;orig_top=F:0.49,D:0.12,Eb:0.07",
-   "final_bass=Ab(beatslots=621-622,622-623,623-624)",
-   "agentC:add_pc=F+(0.06cos) at mid/8ve;orig_top=F:0.49,D:0.12,Eb:0.07"
+   "agentC:add_pc=F+(0.06cos) at mid/8ve;orig_top=F:0.49,D:0.12,Eb:0.07",
+   "final_bass=Eb(beatslots=621-622,622-623,623-624;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -5106,7 +4495,7 @@
   "root_pc": 7,
   "quality": "min7",
   "confidence": 0.45,
-  "bass_pc": 5,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.630",
    "mid_top=F:0.57,Bb:0.09,F#:0.07",
@@ -5115,14 +4504,10 @@
    "low_cos=0.548 low_top=Ab",
    "legacy=GGm7(match)",
    "tones=D,F,G,Bb",
-   "bass_pc_final=F(was G)",
-   "final_bass=F(beatslots=626-627)",
    "agentC:add_pc=F+(0.08cos) at mid/8ve;orig_top=F:0.57,Bb:0.09,F#:0.07",
-   "final_bass=F(beatslots=626-627)"
+   "final_bass=G(beatslots=626-627;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 209,
@@ -5140,8 +4525,7 @@
    "low_cos=0.686 low_top=G",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "final_bass=G(beatslots=627-631)",
-   "final_bass=G(beatslots=627-631)"
+   "final_bass=G(beatslots=627-631;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -5161,13 +4545,11 @@
    "low_cos=0.537 low_top=G",
    "legacy=GGm(diff)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=627-631,631-633)",
-   "final_bass=G(beatslots=627-631,631-633)"
+   "final_bass=G(beatslots=627-631,631-633;supported_bass_v12)"
   ],
   "flags": [
-   "legacy_root_disagree",
-   "inversion"
+   "inversion",
+   "legacy_root_disagree"
   ]
  },
  {
@@ -5177,7 +4559,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.58,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.705",
    "mid_top=G:0.43,A:0.12,D:0.10",
@@ -5186,13 +4568,9 @@
    "low_cos=0.452 low_top=Ab",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=633-634)",
-   "final_bass=G(beatslots=633-634)"
+   "final_bass=Eb(beatslots=633-634;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 212,
@@ -5210,8 +4588,7 @@
    "low_cos=0.479 low_top=G",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "final_bass=Eb(beatslots=636-637)",
-   "final_bass=Eb(beatslots=636-637)"
+   "final_bass=Eb(beatslots=636-637;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -5222,7 +4599,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.44,
-  "bass_pc": 5,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.738",
    "mid_top=F:0.58,E:0.14,C:0.06",
@@ -5231,11 +4608,12 @@
    "low_cos=0.125 low_top=G",
    "legacy=GGm*(diff)",
    "tones=C,F,A",
-   "final_bass=F(beatslots=639-641)",
-   "final_bass=F(beatslots=639-641)"
+   "final_bass=G(beatslots=639-641;supported_bass_v12)"
   ],
   "flags": [
-   "legacy_root_disagree"
+   "inversion",
+   "legacy_root_disagree",
+   "non_chord_bass"
   ]
  },
  {
@@ -5245,7 +4623,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.48,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.597",
    "mid_top=D:0.44,C#:0.12,C:0.09",
@@ -5254,13 +4632,9 @@
    "low_cos=0.629 low_top=G",
    "legacy=GGm*(match)",
    "tones=C,D,G",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=643-645)",
-   "final_bass=D(beatslots=643-645)"
+   "final_bass=G(beatslots=643-645;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 215,
@@ -5269,7 +4643,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.52,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.597",
    "mid_top=D:0.50,F:0.10,G:0.09",
@@ -5278,13 +4652,9 @@
    "low_cos=0.466 low_top=C",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=645-648)",
-   "final_bass=D(beatslots=645-648)"
+   "final_bass=G(beatslots=645-648;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 216,
@@ -5293,7 +4663,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.43,
-  "bass_pc": 2,
+  "bass_pc": 8,
   "evidence": [
    "mid_cos=0.510",
    "mid_top=D:0.77,Eb:0.08,C#:0.07",
@@ -5302,14 +4672,13 @@
    "low_cos=0.495 low_top=A",
    "legacy=AbA♭*(diff)",
    "tones=D,G,Bb",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=649-650,650-651)",
-   "final_bass=D(beatslots=649-650,650-651)",
-   "agentC:add_pc=D+(0.05cos) at mid/8ve;orig_top=D:0.77,Eb:0.08,C#:0.07"
+   "agentC:add_pc=D+(0.05cos) at mid/8ve;orig_top=D:0.77,Eb:0.08,C#:0.07",
+   "final_bass=Ab(beatslots=649-650,650-651;supported_bass_v12)"
   ],
   "flags": [
+   "inversion",
    "legacy_root_disagree",
-   "inversion"
+   "non_chord_bass"
   ]
  },
  {
@@ -5319,7 +4688,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.54,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.537",
    "mid_top=D:0.73,C#:0.09,Eb:0.07",
@@ -5328,13 +4697,9 @@
    "low_cos=0.658 low_top=G",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=651-654)",
-   "final_bass=D(beatslots=651-654)"
+   "final_bass=G(beatslots=651-657;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 218,
@@ -5343,7 +4708,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.78,
-  "bass_pc": 0,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.634",
    "mid_top=C:0.39,C#:0.21,D:0.21",
@@ -5352,15 +4717,11 @@
    "low_cos=0.695 low_top=G",
    "legacy=GGm(match)",
    "tones=C,D,G",
-   "bass_pc_final=C(was G)",
-   "final_bass=C(beatslots=654-657)",
    "agentC:add_pc=C+(0.06cos) at mid/8ve;orig_top=C:0.39,C#:0.21,D:0.21",
-   "final_bass=C(beatslots=654-657)",
-   "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=C:0.39,C#:0.21,D:0.21"
+   "agentC:add_pc=C+(0.08cos) at mid/8ve;orig_top=C:0.39,C#:0.21,D:0.21",
+   "final_bass=G(beatslots=651-657;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 219,
@@ -5378,8 +4739,7 @@
    "low_cos=0.512 low_top=Ab",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "final_bass=G(beatslots=657-658,658-659,659-660)",
-   "final_bass=G(beatslots=657-658,658-659,659-660)"
+   "final_bass=G(beatslots=657-658,658-659,659-660;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -5390,7 +4750,7 @@
   "root_pc": 7,
   "quality": "min7",
   "confidence": 0.61,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.685",
    "mid_top=D:0.39,F:0.31,F#:0.07",
@@ -5399,14 +4759,9 @@
    "low_cos=0.669 low_top=G",
    "legacy=GGm7(match)",
    "tones=D,F,G,Bb",
-   "bass_pc_final=F(was G)",
-   "final_bass=F(beatslots=660-663)",
-   "bass_pc_final=D(was F)",
-   "final_bass=D(beatslots=660-663)"
+   "final_bass=G(beatslots=660-663;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 221,
@@ -5415,7 +4770,7 @@
   "root_pc": 2,
   "quality": "min",
   "confidence": 0.48,
-  "bass_pc": 5,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.758",
    "mid_top=D:0.40,F:0.16,Eb:0.08",
@@ -5424,13 +4779,13 @@
    "low_cos=0.386 low_top=F#",
    "legacy=GGm*(diff)",
    "tones=D,F,A",
-   "final_bass=F(beatslots=663-664,664-665)",
-   "final_bass=F(beatslots=663-664,664-665)"
+   "final_bass=G(beatslots=663-664,664-665;supported_bass_v12)"
   ],
   "flags": [
    "bass_pc_model_disagree",
    "inversion",
-   "legacy_root_disagree"
+   "legacy_root_disagree",
+   "non_chord_bass"
   ]
  },
  {
@@ -5440,7 +4795,7 @@
   "root_pc": 2,
   "quality": "min",
   "confidence": 0.41,
-  "bass_pc": 5,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.700",
    "mid_top=F:0.38,D:0.14,G:0.11",
@@ -5449,13 +4804,13 @@
    "low_cos=0.346 low_top=Bb",
    "legacy=BbB♭(diff)",
    "tones=D,F,A",
-   "final_bass=F(beatslots=666-667,667-669)",
-   "final_bass=F(beatslots=666-667,667-669)"
+   "final_bass=G(beatslots=666-667,667-669;supported_bass_v12)"
   ],
   "flags": [
    "bass_pc_model_disagree",
    "inversion",
-   "legacy_root_disagree"
+   "legacy_root_disagree",
+   "non_chord_bass"
   ]
  },
  {
@@ -5465,7 +4820,7 @@
   "root_pc": 0,
   "quality": "min",
   "confidence": 0.53,
-  "bass_pc": 3,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.765",
    "mid_top=C:0.44,G:0.23,C#:0.10",
@@ -5474,13 +4829,9 @@
    "low_cos=0.697 low_top=C",
    "legacy=CCm*(match)",
    "tones=C,Eb,G",
-   "bass_pc_final=Eb(was C)",
-   "final_bass=Eb(beatslots=669-672)",
-   "final_bass=Eb(beatslots=669-672)"
+   "final_bass=C(beatslots=669-674;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 224,
@@ -5498,14 +4849,9 @@
    "low_cos=0.478 low_top=Ab",
    "legacy=CCm*(match)",
    "tones=C,Eb,G",
-   "bass_pc_final=G(was C)",
-   "final_bass=G(beatslots=672-674,674-675)",
-   "bass_pc_final=C(was G)",
-   "final_bass=C(beatslots=672-674,674-675)"
+   "final_bass=C(beatslots=669-674,674-675;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 225,
@@ -5523,8 +4869,7 @@
    "low_cos=0.704 low_top=C",
    "legacy=CCm*(match)",
    "tones=C,Eb,G",
-   "final_bass=C(beatslots=675-680)",
-   "final_bass=C(beatslots=675-680)"
+   "final_bass=C(beatslots=675-680;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -5544,9 +4889,8 @@
    "low_cos=0.493 low_top=C",
    "legacy=CCm*(diff)",
    "tones=C,D,G",
-   "final_bass=C(beatslots=675-680)",
-   "final_bass=C(beatslots=675-680)",
-   "agentC:add_pc=D+(0.06cos) at mid/8ve;orig_top=D:0.36,F:0.17,G:0.14"
+   "agentC:add_pc=D+(0.06cos) at mid/8ve;orig_top=D:0.36,F:0.17,G:0.14",
+   "final_bass=C(beatslots=675-680;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -5560,7 +4904,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.52,
-  "bass_pc": 7,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.743",
    "mid_top=D:0.33,C:0.29,C#:0.16",
@@ -5569,11 +4913,9 @@
    "low_cos=0.565 low_top=D",
    "legacy=CCm*(diff)",
    "tones=C,D,G",
-   "bass_pc_final=G(was C)",
-   "final_bass=G(beatslots=681-682,682-683,683-684)",
    "agentC:add_pc=D+(0.05cos) at mid/8ve;orig_top=D:0.33,C:0.29,C#:0.16",
-   "final_bass=G(beatslots=681-682,682-683,683-684)",
-   "agentC:add_pc=D+(0.05cos) at mid/8ve;orig_top=D:0.33,C:0.29,C#:0.16"
+   "agentC:add_pc=D+(0.05cos) at mid/8ve;orig_top=D:0.33,C:0.29,C#:0.16",
+   "final_bass=C(beatslots=681-682,682-683,683-684;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -5587,7 +4929,7 @@
   "root_pc": 7,
   "quality": "sus",
   "confidence": 0.46,
-  "bass_pc": 2,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.618",
    "mid_top=D:0.36,F:0.20,C#:0.13",
@@ -5596,9 +4938,7 @@
    "low_cos=0.577 low_top=D",
    "legacy=CCm*(diff)",
    "tones=C,D,G",
-   "bass_pc_final=D(was C)",
-   "final_bass=D(beatslots=684-685,685-686,686-687)",
-   "final_bass=D(beatslots=684-685,685-686,686-687)"
+   "final_bass=C(beatslots=684-685,685-686,686-687;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -5612,7 +4952,7 @@
   "root_pc": 10,
   "quality": "maj",
   "confidence": 0.49,
-  "bass_pc": 5,
+  "bass_pc": 2,
   "evidence": [
    "mid_cos=0.749",
    "mid_top=Bb:0.58,A:0.08,B:0.08",
@@ -5621,12 +4961,9 @@
    "low_cos=0.235 low_top=C#",
    "legacy=DDm(diff)",
    "tones=D,F,Bb",
-   "bass_pc_final=Bb(was D)",
-   "final_bass=Bb(beatslots=687-690)",
    "agentC:add_pc=Bb+(0.05cos) at mid/8ve;orig_top=Bb:0.58,A:0.08,B:0.08",
-   "bass_pc_final=F(was Bb)",
-   "final_bass=F(beatslots=687-692)",
-   "agentC:add_pc=Bb+(0.06cos) at mid/8ve;orig_top=Bb:0.58,A:0.08,B:0.08"
+   "agentC:add_pc=Bb+(0.06cos) at mid/8ve;orig_top=Bb:0.58,A:0.08,B:0.08",
+   "final_bass=D(beatslots=687-692;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -5640,7 +4977,7 @@
   "root_pc": 2,
   "quality": "min",
   "confidence": 0.58,
-  "bass_pc": 5,
+  "bass_pc": 2,
   "evidence": [
    "mid_cos=0.578",
    "mid_top=F:0.35,Bb:0.20,A:0.10",
@@ -5649,13 +4986,9 @@
    "low_cos=0.362 low_top=C#",
    "legacy=DDm(match)",
    "tones=D,F,A",
-   "bass_pc_final=F(was D)",
-   "final_bass=F(beatslots=690-692)",
-   "final_bass=F(beatslots=687-692)"
+   "final_bass=D(beatslots=687-692;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 231,
@@ -5664,7 +4997,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.45,
-  "bass_pc": 10,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.589",
    "mid_top=G:0.24,F:0.14,D:0.10",
@@ -5673,13 +5006,9 @@
    "low_cos=0.685 low_top=G",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=Bb(was G)",
-   "final_bass=Bb(beatslots=693-696)",
-   "final_bass=Bb(beatslots=693-696)"
+   "final_bass=G(beatslots=693-698;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 232,
@@ -5697,8 +5026,7 @@
    "low_cos=0.679 low_top=G",
    "legacy=GGm7(match)",
    "tones=D,G,Bb",
-   "final_bass=G(beatslots=696-698,698-699)",
-   "final_bass=G(beatslots=696-698,698-699)"
+   "final_bass=G(beatslots=693-698,698-699;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -5709,7 +5037,7 @@
   "root_pc": 7,
   "quality": "min",
   "confidence": 0.49,
-  "bass_pc": 10,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.629",
    "mid_top=D:0.45,G:0.13,Eb:0.11",
@@ -5718,13 +5046,9 @@
    "low_cos=0.660 low_top=G",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "bass_pc_final=Bb(was G)",
-   "final_bass=Bb(beatslots=699-702)",
-   "final_bass=Bb(beatslots=699-702)"
+   "final_bass=G(beatslots=699-703;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 234,
@@ -5742,14 +5066,12 @@
    "low_cos=0.547 low_top=G",
    "legacy=GGm(diff)",
    "tones=D,Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=702-703,703-705)",
-   "final_bass=G(beatslots=702-703,703-705)",
-   "agentC:missing_tones=Eb"
+   "agentC:missing_tones=Eb",
+   "final_bass=G(beatslots=699-703,703-705;supported_bass_v12)"
   ],
   "flags": [
-   "legacy_root_disagree",
-   "inversion"
+   "inversion",
+   "legacy_root_disagree"
   ]
  },
  {
@@ -5768,8 +5090,7 @@
    "low_cos=0.594 low_top=F",
    "legacy=FF(match)",
    "tones=C,F,A",
-   "final_bass=F(beatslots=705-707,707-708)",
-   "final_bass=F(beatslots=705-707,707-708)"
+   "final_bass=F(beatslots=705-707,707-708;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -5780,7 +5101,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.67,
-  "bass_pc": 9,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.781",
    "mid_top=A:0.39,F:0.16,C:0.13",
@@ -5789,13 +5110,9 @@
    "low_cos=0.571 low_top=F",
    "legacy=FF(match)",
    "tones=C,F,A",
-   "bass_pc_final=A(was F)",
-   "final_bass=A(beatslots=708-711)",
-   "final_bass=A(beatslots=708-711)"
+   "final_bass=F(beatslots=708-711;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 237,
@@ -5813,8 +5130,7 @@
    "low_cos=0.635 low_top=F",
    "legacy=FF(match)",
    "tones=C,F,A",
-   "final_bass=F(beatslots=711-713,713-715)",
-   "final_bass=F(beatslots=711-713,713-714)"
+   "final_bass=F(beatslots=711-713,713-715;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -5825,7 +5141,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.63,
-  "bass_pc": 9,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.799",
    "mid_top=C:0.30,F:0.27,Bb:0.12",
@@ -5834,13 +5150,9 @@
    "low_cos=0.604 low_top=F",
    "legacy=FF(match)",
    "tones=C,F,A",
-   "final_bass=F(beatslots=713-715,715-717)",
-   "bass_pc_final=A(was F)",
-   "final_bass=A(beatslots=714-715,715-717)"
+   "final_bass=F(beatslots=713-715,715-717;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 239,
@@ -5849,7 +5161,7 @@
   "root_pc": 7,
   "quality": "min7",
   "confidence": 0.47,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.617",
    "mid_top=F:0.34,D:0.17,C:0.12",
@@ -5858,13 +5170,9 @@
    "low_cos=0.498 low_top=F#",
    "legacy=GGm*(match)",
    "tones=D,F,G,Bb",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=717-719)",
-   "final_bass=D(beatslots=717-719)"
+   "final_bass=G(beatslots=717-719;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 240,
@@ -5873,7 +5181,7 @@
   "root_pc": 7,
   "quality": "min7",
   "confidence": 0.51,
-  "bass_pc": 2,
+  "bass_pc": 7,
   "evidence": [
    "mid_cos=0.618",
    "mid_top=F:0.46,D:0.23,Eb:0.08",
@@ -5882,14 +5190,10 @@
    "low_cos=0.538 low_top=Ab",
    "legacy=GGm7(match)",
    "tones=D,F,G,Bb",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=722-723)",
    "agentC:missing_tones=D",
-   "final_bass=D(beatslots=722-723)"
+   "final_bass=G(beatslots=722-723;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 241,
@@ -5907,8 +5211,7 @@
    "low_cos=0.626 low_top=G",
    "legacy=GGm*(match)",
    "tones=D,G,Bb",
-   "final_bass=G(beatslots=723-727)",
-   "final_bass=G(beatslots=723-727)"
+   "final_bass=G(beatslots=723-727;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -5928,8 +5231,7 @@
    "low_cos=0.656 low_top=G",
    "legacy=GGm(match)",
    "tones=D,G,Bb",
-   "final_bass=G(beatslots=723-727,727-729)",
-   "final_bass=G(beatslots=723-727,727-729)"
+   "final_bass=G(beatslots=723-727,727-729;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -5940,7 +5242,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.58,
-  "bass_pc": 9,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.636",
    "mid_top=C:0.42,F:0.13,D:0.11",
@@ -5949,13 +5251,9 @@
    "low_cos=0.416 low_top=F#",
    "legacy=FF*(match)",
    "tones=C,F,A",
-   "bass_pc_final=A(was F)",
-   "final_bass=A(beatslots=729-731)",
-   "final_bass=A(beatslots=729-731)"
+   "final_bass=F(beatslots=729-731;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 244,
@@ -5964,7 +5262,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.56,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.709",
    "mid_top=C:0.38,F:0.25,C#:0.11",
@@ -5973,14 +5271,9 @@
    "low_cos=0.527 low_top=F",
    "legacy=FF(match)",
    "tones=C,F,A",
-   "bass_pc_final=A(was F)",
-   "final_bass=A(beatslots=732-734,734-735)",
-   "bass_pc_final=C(was A)",
-   "final_bass=C(beatslots=732-734,734-735)"
+   "final_bass=F(beatslots=732-734,734-735;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 245,
@@ -5998,8 +5291,7 @@
    "low_cos=0.704 low_top=F",
    "legacy=FF(match)",
    "tones=C,F,Bb",
-   "final_bass=F(beatslots=735-738)",
-   "final_bass=F(beatslots=735-738)"
+   "final_bass=F(beatslots=735-738;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -6010,7 +5302,7 @@
   "root_pc": 5,
   "quality": "sus",
   "confidence": 0.53,
-  "bass_pc": 10,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.702",
    "mid_top=Bb:0.54,F:0.09,D:0.08",
@@ -6019,14 +5311,9 @@
    "low_cos=0.655 low_top=F",
    "legacy=FF(match)",
    "tones=C,F,Bb",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=738-739,739-741)",
-   "bass_pc_final=Bb(was C)",
-   "final_bass=Bb(beatslots=738-739,739-741)"
+   "final_bass=F(beatslots=738-739,739-741;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 247,
@@ -6035,7 +5322,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.59,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.585",
    "mid_top=G:0.56,Ab:0.10,C:0.09",
@@ -6044,13 +5331,9 @@
    "low_cos=0.380 low_top=Ab",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=741-742,742-743,743-744)",
-   "final_bass=G(beatslots=741-742,742-743,743-744)"
+   "final_bass=Eb(beatslots=741-742,742-743,743-744;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 248,
@@ -6059,7 +5342,7 @@
   "root_pc": 3,
   "quality": "maj",
   "confidence": 0.67,
-  "bass_pc": 7,
+  "bass_pc": 3,
   "evidence": [
    "mid_cos=0.586",
    "mid_top=G:0.64,Ab:0.14,F#:0.08",
@@ -6068,13 +5351,9 @@
    "low_cos=0.293 low_top=F",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=744-745,746-747)",
-   "final_bass=G(beatslots=744-745,746-747)"
+   "final_bass=Eb(beatslots=744-745,746-747;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 249,
@@ -6092,8 +5371,7 @@
    "low_cos=0.621 low_top=Eb",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "final_bass=Eb(beatslots=747-749,749-750)",
-   "final_bass=Eb(beatslots=747-749,749-750)"
+   "final_bass=Eb(beatslots=747-749,749-750;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -6113,14 +5391,9 @@
    "low_cos=0.661 low_top=Eb",
    "legacy=EbE♭(match)",
    "tones=Eb,G,Bb",
-   "bass_pc_final=G(was Eb)",
-   "final_bass=G(beatslots=750-751,751-752)",
-   "bass_pc_final=Eb(was G)",
-   "final_bass=Eb(beatslots=750-751,751-752)"
+   "final_bass=Eb(beatslots=750-751,751-752;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 251,
@@ -6138,8 +5411,7 @@
    "low_cos=0.561 low_top=Eb",
    "legacy=DDm(match)",
    "tones=D,G,A",
-   "final_bass=D(beatslots=753-755,755-756)",
-   "final_bass=D(beatslots=753-755,755-756)"
+   "final_bass=D(beatslots=753-755,755-756;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -6159,8 +5431,7 @@
    "low_cos=0.463 low_top=Eb",
    "legacy=DDm(match)",
    "tones=D,G,A",
-   "final_bass=D(beatslots=756-759)",
-   "final_bass=D(beatslots=756-759)"
+   "final_bass=D(beatslots=756-759;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -6171,7 +5442,7 @@
   "root_pc": 2,
   "quality": "min",
   "confidence": 0.58,
-  "bass_pc": 5,
+  "bass_pc": 2,
   "evidence": [
    "mid_cos=0.528",
    "mid_top=F:0.37,G:0.25,F#:0.10",
@@ -6180,13 +5451,9 @@
    "low_cos=0.534 low_top=G",
    "legacy=DDm(match)",
    "tones=D,F,A",
-   "bass_pc_final=F(was D)",
-   "final_bass=F(beatslots=759-761,761-762)",
-   "final_bass=F(beatslots=759-761,761-762)"
+   "final_bass=D(beatslots=759-761,761-762;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 254,
@@ -6204,8 +5471,7 @@
    "low_cos=0.533 low_top=F",
    "legacy=DDm(match)",
    "tones=D,F,A",
-   "final_bass=D(beatslots=762-763,763-764)",
-   "final_bass=D(beatslots=762-763,763-764)"
+   "final_bass=D(beatslots=762-763,763-764;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -6216,7 +5482,7 @@
   "root_pc": 0,
   "quality": "7",
   "confidence": 0.5,
-  "bass_pc": 4,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.621",
    "mid_top=Bb:0.33,D:0.17,C:0.14",
@@ -6225,13 +5491,9 @@
    "low_cos=0.598 low_top=A",
    "legacy=CCm*(match)",
    "tones=C,E,G,Bb",
-   "bass_pc_final=E(was C)",
-   "final_bass=E(beatslots=765-766,766-767,767-768)",
-   "final_bass=E(beatslots=765-766,766-767,767-768)"
+   "final_bass=C(beatslots=765-766,766-767,767-768;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 256,
@@ -6240,7 +5502,7 @@
   "root_pc": 0,
   "quality": "7",
   "confidence": 0.5,
-  "bass_pc": 4,
+  "bass_pc": 0,
   "evidence": [
    "mid_cos=0.575",
    "mid_top=Bb:0.63,B:0.08,C:0.08",
@@ -6249,13 +5511,9 @@
    "low_cos=0.623 low_top=F",
    "legacy=CCm*(match)",
    "tones=C,E,G,Bb",
-   "bass_pc_final=E(was C)",
-   "final_bass=E(beatslots=768-769,769-770,770-771)",
-   "final_bass=E(beatslots=768-769,769-770,770-771)"
+   "final_bass=C(beatslots=768-769,769-770,770-771;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 257,
@@ -6273,8 +5531,7 @@
    "low_cos=0.745 low_top=C",
    "legacy=CCm*(match)",
    "tones=C,G",
-   "final_bass=C(beatslots=771-773,773-774)",
-   "final_bass=C(beatslots=771-773,773-774)"
+   "final_bass=C(beatslots=771-773,773-774;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -6294,8 +5551,7 @@
    "low_cos=0.753 low_top=C",
    "legacy=CCm*(match)",
    "tones=C,G",
-   "final_bass=C(beatslots=774-775,775-776,776-777)",
-   "final_bass=C(beatslots=774-775,775-776,776-777)"
+   "final_bass=C(beatslots=774-775,775-776,776-777;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -6306,7 +5562,7 @@
   "root_pc": 10,
   "quality": "maj",
   "confidence": 0.67,
-  "bass_pc": 5,
+  "bass_pc": 10,
   "evidence": [
    "mid_cos=0.566",
    "mid_top=D:0.35,C:0.21,F:0.14",
@@ -6315,15 +5571,11 @@
    "low_cos=0.296 low_top=C#",
    "legacy=BbB♭(match)",
    "tones=D,F,Bb",
-   "bass_pc_final=F(was Bb)",
-   "final_bass=F(beatslots=777-779,779-780)",
    "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=D:0.35,C:0.21,F:0.14",
-   "final_bass=F(beatslots=777-779,779-780)",
-   "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=D:0.35,C:0.21,F:0.14"
+   "agentC:add_pc=C+(0.07cos) at mid/8ve;orig_top=D:0.35,C:0.21,F:0.14",
+   "final_bass=Bb(beatslots=777-779,779-780;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 260,
@@ -6332,7 +5584,7 @@
   "root_pc": 10,
   "quality": "maj",
   "confidence": 0.63,
-  "bass_pc": 5,
+  "bass_pc": 10,
   "evidence": [
    "mid_cos=0.605",
    "mid_top=D:0.28,C:0.14,F:0.13",
@@ -6341,15 +5593,11 @@
    "low_cos=0.348 low_top=C#",
    "legacy=BbB♭(match)",
    "tones=D,F,Bb",
-   "bass_pc_final=F(was Bb)",
-   "final_bass=F(beatslots=780-782,782-783)",
    "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.28,C:0.14,F:0.13",
-   "final_bass=F(beatslots=780-782,782-783)",
-   "agentC:add_pc=C+(0.06cos) at mid/8ve;orig_top=D:0.28,C:0.14,F:0.13"
+   "agentC:add_pc=C+(0.06cos) at mid/8ve;orig_top=D:0.28,C:0.14,F:0.13",
+   "final_bass=Bb(beatslots=780-782,782-783;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 261,
@@ -6358,7 +5606,7 @@
   "root_pc": 10,
   "quality": "maj",
   "confidence": 0.63,
-  "bass_pc": 5,
+  "bass_pc": 10,
   "evidence": [
    "mid_cos=0.684",
    "mid_top=F:0.24,D:0.21,C:0.11",
@@ -6367,14 +5615,10 @@
    "low_cos=0.103 low_top=C",
    "legacy=BbB♭(match)",
    "tones=D,F,Bb",
-   "bass_pc_final=F(was Bb)",
-   "final_bass=F(beatslots=783-785)",
    "agentC:missing_tones=D",
-   "final_bass=F(beatslots=783-785)"
+   "final_bass=Bb(beatslots=783-785;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 262,
@@ -6383,7 +5627,7 @@
   "root_pc": 10,
   "quality": "maj",
   "confidence": 0.66,
-  "bass_pc": 2,
+  "bass_pc": 10,
   "evidence": [
    "mid_cos=0.597",
    "mid_top=D:0.60,C#:0.11,Eb:0.09",
@@ -6392,16 +5636,12 @@
    "low_cos=0.363 low_top=C#",
    "legacy=BbB♭(match)",
    "tones=D,F,Bb",
-   "bass_pc_final=F(was Bb)",
-   "final_bass=F(beatslots=786-787,787-788,788-789)",
    "agentC:add_pc=D+(0.10cos) at mid/8ve;orig_top=D:0.60,C#:0.11,Eb:0.09",
-   "bass_pc_final=D(was F)",
-   "final_bass=D(beatslots=786-787,787-788,788-789)",
-   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.60,C#:0.11,Eb:0.09"
+   "agentC:add_pc=D+(0.07cos) at mid/8ve;orig_top=D:0.60,C#:0.11,Eb:0.09",
+   "final_bass=Bb(beatslots=786-787,787-788,788-789;supported_bass_v12)"
   ],
   "flags": [
-   "audit_worst",
-   "inversion"
+   "audit_worst"
   ]
  },
  {
@@ -6420,8 +5660,7 @@
    "low_cos=0.421 low_top=F",
    "legacy=FF*(diff)",
    "tones=D,F,Bb",
-   "final_bass=F(beatslots=789-791,791-792)",
-   "final_bass=F(beatslots=789-791,791-792)"
+   "final_bass=F(beatslots=789-791,791-792;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -6444,8 +5683,7 @@
    "low_cos=0.430 low_top=F",
    "legacy=FF*(diff)",
    "tones=D,F,Bb",
-   "final_bass=F(beatslots=792-793,793-795)",
-   "final_bass=F(beatslots=792-793,793-795)"
+   "final_bass=F(beatslots=792-793,793-795;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -6468,8 +5706,7 @@
    "low_cos=0.673 low_top=G",
    "legacy=GGm(match)",
    "tones=D,F,G,Bb",
-   "final_bass=G(beatslots=795-799)",
-   "final_bass=G(beatslots=795-799)"
+   "final_bass=G(beatslots=795-799;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -6489,8 +5726,7 @@
    "low_cos=0.685 low_top=G",
    "legacy=GGm7(match)",
    "tones=D,F,G,Bb",
-   "final_bass=G(beatslots=795-799,799-801)",
-   "final_bass=G(beatslots=795-799,799-801)"
+   "final_bass=G(beatslots=795-799,799-801;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -6510,8 +5746,7 @@
    "low_cos=0.590 low_top=F",
    "legacy=FF(match)",
    "tones=C,F,A",
-   "final_bass=F(beatslots=801-803,803-804)",
-   "final_bass=F(beatslots=801-803,803-804)"
+   "final_bass=F(beatslots=801-803,803-804;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -6522,7 +5757,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.67,
-  "bass_pc": 9,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.798",
    "mid_top=C:0.29,A:0.20,F:0.19",
@@ -6531,13 +5766,9 @@
    "low_cos=0.581 low_top=F",
    "legacy=FF(match)",
    "tones=C,F,A",
-   "bass_pc_final=A(was F)",
-   "final_bass=A(beatslots=804-807)",
-   "final_bass=A(beatslots=804-807)"
+   "final_bass=F(beatslots=804-809;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 269,
@@ -6546,7 +5777,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.57,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.731",
    "mid_top=C:0.44,F:0.28,C#:0.06",
@@ -6555,13 +5786,9 @@
    "low_cos=0.638 low_top=F",
    "legacy=FF*(match)",
    "tones=C,F,A",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=807-809,809-811)",
-   "final_bass=C(beatslots=807-809,809-811)"
+   "final_bass=F(beatslots=804-809,809-811;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 270,
@@ -6570,7 +5797,7 @@
   "root_pc": 5,
   "quality": "maj",
   "confidence": 0.56,
-  "bass_pc": 0,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.668",
    "mid_top=C:0.47,F:0.17,C#:0.10",
@@ -6579,13 +5806,9 @@
    "low_cos=0.596 low_top=F",
    "legacy=FF(match)",
    "tones=C,F,A",
-   "bass_pc_final=C(was F)",
-   "final_bass=C(beatslots=809-811,811-813)",
-   "final_bass=C(beatslots=809-811,811-813)"
+   "final_bass=F(beatslots=809-811,811-813;supported_bass_v12)"
   ],
-  "flags": [
-   "inversion"
-  ]
+  "flags": []
  },
  {
   "beat": 271,
@@ -6594,7 +5817,7 @@
   "root_pc": 7,
   "quality": "7",
   "confidence": 0.48,
-  "bass_pc": 7,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.724",
    "mid_top=G:0.49,C:0.12,F#:0.08",
@@ -6603,9 +5826,7 @@
    "low_cos=0.540 low_top=F#",
    "legacy=FF*(diff)",
    "tones=D,F,G,B",
-   "bass_pc_final=G(was F)",
-   "final_bass=G(beatslots=813-823)",
-   "final_bass=G(beatslots=813-823)"
+   "final_bass=F(beatslots=813-823;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -6619,7 +5840,7 @@
   "root_pc": 7,
   "quality": "7",
   "confidence": 0.47,
-  "bass_pc": 7,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.726",
    "mid_top=G:0.81,Ab:0.07,F#:0.07",
@@ -6628,10 +5849,8 @@
    "low_cos=0.376 low_top=F",
    "legacy=FF*(diff)",
    "tones=D,F,G,B",
-   "bass_pc_final=G(was F)",
-   "final_bass=G(beatslots=813-823)",
    "agentC:add_pc=G+(0.09cos) at mid/8ve;orig_top=G:0.81,Ab:0.07,F#:0.07",
-   "final_bass=G(beatslots=813-823)"
+   "final_bass=F(beatslots=813-823;supported_bass_v12)"
   ],
   "flags": [
    "audit_worst",
@@ -6646,7 +5865,7 @@
   "root_pc": 7,
   "quality": "7",
   "confidence": 0.46,
-  "bass_pc": 7,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.684",
    "mid_top=G:0.86,Ab:0.08,F#:0.04",
@@ -6655,10 +5874,8 @@
    "low_cos=0.386 low_top=E",
    "legacy=FF*(diff)",
    "tones=D,F,G,B",
-   "bass_pc_final=G(was F)",
-   "final_bass=G(beatslots=813-823)",
    "agentC:add_pc=G+(0.10cos) at mid/8ve;orig_top=G:0.86,Ab:0.08,F#:0.04",
-   "final_bass=G(beatslots=813-823)"
+   "final_bass=F(beatslots=813-823;supported_bass_v12)"
   ],
   "flags": [
    "audit_worst",
@@ -6673,7 +5890,7 @@
   "root_pc": 7,
   "quality": "7",
   "confidence": 0.46,
-  "bass_pc": 7,
+  "bass_pc": 5,
   "evidence": [
    "mid_cos=0.715",
    "mid_top=G:0.82,Ab:0.07,F#:0.05",
@@ -6682,10 +5899,8 @@
    "low_cos=0.419 low_top=Ab",
    "legacy=FF*(diff)",
    "tones=D,F,G,B",
-   "bass_pc_final=G(was F)",
-   "final_bass=G(beatslots=813-823,823-825)",
    "agentC:add_pc=G+(0.08cos) at mid/8ve;orig_top=G:0.82,Ab:0.07,F#:0.05",
-   "final_bass=G(beatslots=813-823,823-825)"
+   "final_bass=F(beatslots=813-823,823-825;supported_bass_v12)"
   ],
   "flags": [
    "inversion",
@@ -6708,8 +5923,7 @@
    "low_cos=0.269 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "final_bass=G(beatslots=825-837)",
-   "final_bass=G(beatslots=825-837)"
+   "final_bass=G(beatslots=825-837;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -6729,8 +5943,7 @@
    "low_cos=0.365 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "final_bass=G(beatslots=825-837)",
-   "final_bass=G(beatslots=825-837)"
+   "final_bass=G(beatslots=825-837;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -6750,8 +5963,7 @@
    "low_cos=0.330 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "final_bass=G(beatslots=825-837)",
-   "final_bass=G(beatslots=825-837)"
+   "final_bass=G(beatslots=825-837;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -6771,8 +5983,7 @@
    "low_cos=0.292 low_top=F",
    "legacy=GGm*(match)",
    "tones=D,G",
-   "final_bass=G(beatslots=825-837)",
-   "final_bass=G(beatslots=825-837)"
+   "final_bass=G(beatslots=825-837;supported_bass_v12)"
   ],
   "flags": []
  },
@@ -6792,14 +6003,10 @@
    "low_cos=0.391 low_top=A",
    "legacy=EbE♭?(diff)",
    "tones=D,G,Bb",
-   "bass_pc_final=D(was G)",
-   "final_bass=D(beatslots=837-838)",
-   "bass_pc_final=G(was D)",
-   "final_bass=G(beatslots=837-838)"
+   "final_bass=G(beatslots=837-838;supported_bass_v12)"
   ],
   "flags": [
-   "legacy_root_disagree",
-   "inversion"
+   "legacy_root_disagree"
   ]
  },
  {
@@ -6818,8 +6025,7 @@
    "low_cos=0.169 low_top=F",
    "legacy=FF*?(diff)",
    "tones=D,G,Bb",
-   "final_bass=G(beatslots=840-843)",
-   "final_bass=G(beatslots=840-843)"
+   "final_bass=G(beatslots=;supported_bass_v12)"
   ],
   "flags": [
    "guessed",
@@ -6837,7 +6043,8 @@
   "evidence": [
    "orig_beat_energy_ratio=0.01028",
    "no_audio_evidence=beat_below_2pct_median_energy",
-   "tonic_prior=G_minor_fallback"
+   "tonic_prior=G_minor_fallback",
+   "final_bass=G(beatslots=;supported_bass_v12)"
   ],
   "flags": [
    "guessed",
@@ -6856,7 +6063,8 @@
   "evidence": [
    "orig_beat_energy_ratio=0.00124",
    "no_audio_evidence=beat_below_2pct_median_energy",
-   "tonic_prior=G_minor_fallback"
+   "tonic_prior=G_minor_fallback",
+   "final_bass=G(beatslots=;supported_bass_v12)"
   ],
   "flags": [
    "guessed",
@@ -6875,7 +6083,8 @@
   "evidence": [
    "orig_beat_energy_ratio=0.00008",
    "no_audio_evidence=beat_below_2pct_median_energy",
-   "tonic_prior=G_minor_fallback"
+   "tonic_prior=G_minor_fallback",
+   "final_bass=G(beatslots=;supported_bass_v12)"
   ],
   "flags": [
    "guessed",
@@ -6894,7 +6103,8 @@
   "evidence": [
    "orig_beat_energy_ratio=0.00002",
    "no_audio_evidence=beat_below_2pct_median_energy",
-   "tonic_prior=G_minor_fallback"
+   "tonic_prior=G_minor_fallback",
+   "final_bass=G(beatslots=;supported_bass_v12)"
   ],
   "flags": [
    "guessed",
@@ -6913,7 +6123,8 @@
   "evidence": [
    "orig_beat_energy_ratio=0.00000",
    "no_audio_evidence=beat_below_2pct_median_energy",
-   "tonic_prior=G_minor_fallback"
+   "tonic_prior=G_minor_fallback",
+   "final_bass=G(beatslots=;supported_bass_v12)"
   ],
   "flags": [
    "guessed",
@@ -6932,7 +6143,8 @@
   "evidence": [
    "orig_beat_energy_ratio=0.00000",
    "no_audio_evidence=beat_below_2pct_median_energy",
-   "tonic_prior=G_minor_fallback"
+   "tonic_prior=G_minor_fallback",
+   "final_bass=G(beatslots=;supported_bass_v12)"
   ],
   "flags": [
    "guessed",
@@ -6951,7 +6163,8 @@
   "evidence": [
    "orig_beat_energy_ratio=0.00000",
    "no_audio_evidence=beat_below_2pct_median_energy",
-   "tonic_prior=G_minor_fallback"
+   "tonic_prior=G_minor_fallback",
+   "final_bass=G(beatslots=;supported_bass_v12)"
   ],
   "flags": [
    "guessed",

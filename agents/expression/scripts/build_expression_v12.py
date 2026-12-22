@@ -591,6 +591,12 @@ def build_meta(by_part, summary_stats):
     # Piano pedal guidance at first pedal bar
     text_dirs.append({"part": PIANO, "bar": 0, "text": "Pedal: change at harmony",
                       "placement": "below", "font_size": 8})
+    # Guitar high-register air accents above 24th-fret E6 (MIDI 88): integration note — these are
+    # playable as octave artificial harmonics (+12) with base notes at frets 13-18 (MIDI 77-82).
+    for gb in (2, 51):
+        text_dirs.append({"part": GUITAR, "bar": gb,
+                          "text": "High accents (MIDI 89-94): octave artificial harmonics (+12), base frets 13-18",
+                          "placement": "above", "font_size": 7})
 
     return {
         "generator": "agents/expression/scripts/build_expression_v12.py",

@@ -20,7 +20,7 @@
 | v11_layer_counts | PASS | {'melody': 232, 'harmony_bass': 394, 'accompaniment': 1999, 'drums': 1186} expected {'melody': 232, 'accompaniment': 1999, 'harmony_bass': 394, 'drums': 1186} |
 | v11_expression_counts | PASS | dyn=23 dir=92 marks=281 |
 | v11_strict_contract_fails_known_overlaps | PASS | overlapping same-pitch notes in 1 Lead Melody midi 67: [501,514) vs [507,510) |
-| recompose_expression_targets | PASS | {'dynamics': 23, 'directives': 92, 'note_marks': 281, 'missing_targets': 0} |
+| recompose_expression_targets | PASS | {'dynamics': 23, 'directives': 92, 'note_marks': 281, 'missing_targets': 0, 'rehearsals': 0, 'text_directions': 0} |
 | recompose_notes_counts | PASS | {'1 Lead Melody': 232, '2 Strings': 303, '3 Piano': 1015, '4 Guitar': 528, '5 Banjo Pluck': 153, '6 Bass': 394, '7 Drums': 1186} |
 | recompose_pitched_events_identical | PASS | {'1 Lead Melody': (232, 232), '2 Strings': (303, 303), '3 Piano': (1015, 1015), '4 Guitar': (519, 519), '5 Banjo Pluck': (153, 153), '6 Bass': (394, 394)} |
 | recompose_drums_identical | PASS | (1186, 1186) |

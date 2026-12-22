@@ -148,14 +148,17 @@ def main():
     # conflict metric
     conf = HB.compute_bass_conflict(v12, chords)
     check("bass.bass_root_conflict_zero", conf["bass_root_conflict_count"] == 0, str(conf["bass_root_conflicts"]))
-    check("bass.chord_tone_mismatch_only_fill", conf["chord_tone_mismatch_count"] == 1
-          and conf["chord_tone_mismatches"][0]["beat"] == 2, str(conf["chord_tone_mismatches"]))
+    # default v12 layer is the evidence-conservative supported variant: v11 bass notes stay
+    # untouched, so non-chord-tone mismatches vs Agent A chords are those of v11 (15), not the
+    # harmony-driven aggressive layer's single fill.
+    check("bass.chord_tone_mismatch_bounded", conf["chord_tone_mismatch_count"] <= 15,
+          str(conf["chord_tone_mismatches"]))
     check("bass.model_disagreement_small", conf["bass_model_disagreement_beats"] <= 10)
     # embedded chords == facts
     check("bass.embedded_chords_equal_facts",
           [c.to_dict() for c in layer.chords] == chords)
-    # reproducibility of bass build from v11 base
-    layer2, _ = HB.compute_bass_layer(ROOT / "layers", chords, "v11", "v12")
+    # reproducibility of the default (supported) bass variant from v11 base + current layers
+    layer2, _ = HB.compute_bass_variant(ROOT / "layers", chords, mode="supported", out_version="v12")
     check("bass.reproducible", [n.to_dict() for n in layer2.notes] == v12)
 
     # ------------------------------------------------------------ follow-up variants (supported / balanced)
@@ -233,11 +236,15 @@ def main():
         neg_ok = False
     except C.ContractError:
         pass
-    # conflict detector must catch a tampered bass note
-    tampered = [dict(n) for n in chords]
-    tampered[10] = dict(tampered[10]); tampered[10]["bass_pc"] = 7
-    tampered[10]["root_pc"] = 7  # chord Gmin, bass_pc G, but note at beat 10 is D
+    # conflict detector must catch a tampered bass note (choose a chord root/bass pc differing
+    # from the actual first bass pc at beat 10, independent of which variant is default)
     notes_bad = [n for n in v12 if max(n["start_e8"], 30) < min(n["end_e8"], 33)]
+    notes_bad_sorted = sorted(notes_bad, key=lambda n: (n["start_e8"], n["end_e8"]))
+    actual_pc = int(notes_bad_sorted[0]["midi"]) % 12
+    bad_pc = (actual_pc + 1) % 12
+    tampered = [dict(n) for n in chords]
+    tampered[10] = dict(tampered[10]); tampered[10]["bass_pc"] = bad_pc
+    tampered[10]["root_pc"] = bad_pc
     conf_bad = HB.compute_bass_conflict(notes_bad, tampered)
     neg_ok &= (conf_bad["bass_root_conflict_count"] >= 1)
     check("negative_controls", neg_ok)

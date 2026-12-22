@@ -180,3 +180,151 @@ def apply_expression_v9(xml_path):
             '"http://www.musicxml.org/dtds/partwise.dtd">\n')
     xml_path.write_text(head + raw, encoding="utf-8")
     return stats
+
+
+# ================================================================ explicit expression spec (W0 scaffold)
+# Expression layers are JSON (layers/expression_<version>.json) holding ALL markings:
+#   dynamics:   [{"part","bar","name","sound"|null,"where":"start"|"end", optional placement/default_x/default_y}]
+#   directives: [{"kind":"pedal"|"wedge","part","bar", ...attrs..., "where"}]
+#   note_marks: [{"part","bar","slot","midi","mark":"slur"|"articulation", ...}]
+# Applying a spec never changes pitches/durations; it only inserts <direction>/<notations>.
+DEFAULT_EXPR_SOUND = {"ppp": 16, "pp": 33, "p": 44, "mp": 57, "mf": 69, "f": 88, "ff": 107, "fff": 120}
+
+
+def _collect_notes_with_el(part_el):
+    out = []
+    div = 1
+    bar = 0
+    for meas in part_el.findall("measure"):
+        cur = 0.0; last = 0.0
+        for el in list(meas):
+            if el.tag == "attributes":
+                d = el.findtext("divisions")
+                if d: div = int(d)
+            elif el.tag == "backup":
+                cur -= float(el.findtext("duration") or 0)
+            elif el.tag == "forward":
+                cur += float(el.findtext("duration") or 0)
+            elif el.tag == "note":
+                ch = el.find("chord") is not None
+                rest = el.find("rest") is not None
+                dur = float(el.findtext("duration") or 0)
+                onset = last if ch else cur
+                if not ch:
+                    last = cur; cur += dur
+                if rest:
+                    continue
+                pe = el.find("pitch")
+                if pe is None:
+                    continue
+                midi = 12 * (int(pe.findtext("octave")) + 1) + STEPS[pe.findtext("step")] + int(float(pe.findtext("alter") or 0))
+                ties = [t.get("type") for t in el.findall("tie")]
+                out.append({"el": el, "bar": bar, "slot": round(onset / div / 0.5, 4),
+                            "dur_slots": dur / div / 0.5, "midi": midi,
+                            "attack": "stop" not in ties})
+        bar += 1
+    return out
+
+
+def _first_note_index(meas):
+    for i, c in enumerate(list(meas)):
+        if c.tag == "note":
+            return i
+    return None
+
+
+def _insert_direction(meas, el, where):
+    if where == "end":
+        meas.append(el)
+        return
+    idx = _first_note_index(meas)
+    if idx is None:
+        meas.append(el)
+    else:
+        meas.insert(idx, el)
+
+
+def apply_expression_spec(xml_path, spec):
+    """Apply an explicit expression-layer JSON spec to a MusicXML file (post-process)."""
+    xml_path = Path(xml_path)
+    tree = ET.parse(str(xml_path)); root = tree.getroot()
+    names = _part_names(root)
+    parts = {names.get(p.get("id"), p.get("id")): p for p in root.findall("part")}
+    measures = {nm: pel.findall("measure") for nm, pel in parts.items()}
+    stats = {"dynamics": 0, "directives": 0, "note_marks": 0, "missing_targets": 0}
+
+    # 1) dynamics
+    for ev in spec.get("dynamics", []):
+        nm, bar = ev["part"], int(ev["bar"])
+        if nm not in measures or bar >= len(measures[nm]):
+            stats["missing_targets"] += 1; continue
+        d = ET.Element("direction")
+        if ev.get("placement"):
+            d.set("placement", str(ev["placement"]))
+        dt = ET.SubElement(d, "direction-type")
+        da = {}
+        if ev.get("default_x") is not None:
+            da["default-x"] = str(ev["default_x"])
+        if ev.get("default_y") is not None:
+            da["default-y"] = str(ev["default_y"])
+        dy = ET.SubElement(dt, "dynamics", da)
+        ET.SubElement(dy, ev["name"])
+        if "sound" in ev:
+            sound = ev["sound"]
+        else:
+            sound = DEFAULT_EXPR_SOUND.get(ev["name"])
+        if sound is not None:
+            ET.SubElement(d, "sound", {"dynamics": str(sound)})
+        _insert_direction(measures[nm][bar], d, ev.get("where", "start"))
+        stats["dynamics"] += 1
+
+    # 2) bar-level directives (pedal / wedge)
+    for ev in spec.get("directives", []):
+        nm, bar, kind = ev["part"], int(ev["bar"]), ev["kind"]
+        if nm not in measures or bar >= len(measures[nm]):
+            stats["missing_targets"] += 1; continue
+        d = ET.Element("direction", {"placement": str(ev.get("placement", "below"))})
+        dt = ET.SubElement(d, "direction-type")
+        if kind == "pedal":
+            attrs = {"type": str(ev["type"])}
+            if ev.get("line", "yes") is not None:
+                attrs["line"] = str(ev.get("line", "yes"))
+            ET.SubElement(dt, "pedal", attrs)
+        elif kind == "wedge":
+            ET.SubElement(dt, "wedge", {"type": str(ev["type"])})
+        else:
+            stats["missing_targets"] += 1; continue
+        _insert_direction(measures[nm][bar], d, ev.get("where", "start"))
+        stats["directives"] += 1
+
+    # 3) note-level marks (slur / articulations)
+    by_part = {}
+    for ev in spec.get("note_marks", []):
+        nm = ev["part"]
+        if nm not in parts:
+            stats["missing_targets"] += 1; continue
+        if nm not in by_part:
+            by_part[nm] = _collect_notes_with_el(parts[nm])
+        key_bar = int(ev["bar"]); key_slot = round(float(ev["slot"]), 4)
+        key_midi = int(round(float(ev["midi"]))); want_attack = ev.get("attack", True)
+        target = None
+        for n in by_part[nm]:
+            if n["bar"] == key_bar and abs(n["slot"] - key_slot) < 1e-3 and n["midi"] == key_midi \
+                    and (n["attack"] == want_attack or not want_attack):
+                target = n["el"]; break
+        if target is None:
+            stats["missing_targets"] += 1; continue
+        if ev["mark"] == "slur":
+            add_slur(target, str(ev["type"]), int(ev.get("number", 1)))
+        elif ev["mark"] == "articulation":
+            add_articulation(target, str(ev["name"]))
+        else:
+            stats["missing_targets"] += 1; continue
+        stats["note_marks"] += 1
+
+    raw = ET.tostring(root, encoding="unicode")
+    head = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" '
+            '"http://www.musicxml.org/dtds/partwise.dtd">\n')
+    xml_path.write_text(head + raw, encoding="utf-8")
+    return stats

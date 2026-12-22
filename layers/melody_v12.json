@@ -1,0 +1,3276 @@
+{
+ "layer": "melody",
+ "version": "v12",
+ "notes": [
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 9,
+   "end_e8": 22,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 23,
+   "end_e8": 24,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 28,
+   "end_e8": 33,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 38,
+   "end_e8": 41,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 42,
+   "end_e8": 45,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 45,
+   "end_e8": 52,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 52,
+   "end_e8": 57,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 57,
+   "end_e8": 69,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 69,
+   "end_e8": 70,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 77,
+   "end_e8": 78,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 81,
+   "end_e8": 89,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 89,
+   "end_e8": 93,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 93,
+   "end_e8": 99,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 99,
+   "end_e8": 105,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 106,
+   "end_e8": 107,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 107,
+   "end_e8": 108,
+   "midi": 63,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 108,
+   "end_e8": 109,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 110,
+   "end_e8": 111,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 111,
+   "end_e8": 112,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 112,
+   "end_e8": 113,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 113,
+   "end_e8": 115,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 115,
+   "end_e8": 116,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 119,
+   "end_e8": 120,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 121,
+   "end_e8": 122,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 122,
+   "end_e8": 123,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 123,
+   "end_e8": 124,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 124,
+   "end_e8": 125,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 125,
+   "end_e8": 126,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 127,
+   "end_e8": 128,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 129,
+   "end_e8": 130,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 130,
+   "end_e8": 131,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 132,
+   "end_e8": 133,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 133,
+   "end_e8": 134,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 134,
+   "end_e8": 135,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 135,
+   "end_e8": 136,
+   "midi": 64,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 136,
+   "end_e8": 137,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 137,
+   "end_e8": 138,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 138,
+   "end_e8": 141,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 141,
+   "end_e8": 144,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 144,
+   "end_e8": 146,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 146,
+   "end_e8": 147,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 147,
+   "end_e8": 148,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 150,
+   "end_e8": 152,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 152,
+   "end_e8": 153,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 165,
+   "end_e8": 167,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 167,
+   "end_e8": 168,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 177,
+   "end_e8": 178,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 180,
+   "end_e8": 183,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 183,
+   "end_e8": 186,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 186,
+   "end_e8": 189,
+   "midi": 69,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 189,
+   "end_e8": 192,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 192,
+   "end_e8": 195,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 195,
+   "end_e8": 198,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 198,
+   "end_e8": 201,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 201,
+   "end_e8": 204,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 204,
+   "end_e8": 207,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 210,
+   "end_e8": 213,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 213,
+   "end_e8": 216,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 222,
+   "end_e8": 223,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 224,
+   "end_e8": 225,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 225,
+   "end_e8": 231,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 231,
+   "end_e8": 237,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 237,
+   "end_e8": 240,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 240,
+   "end_e8": 241,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 243,
+   "end_e8": 244,
+   "midi": 64,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 246,
+   "end_e8": 249,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 249,
+   "end_e8": 251,
+   "midi": 63,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 251,
+   "end_e8": 261,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 261,
+   "end_e8": 262,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 267,
+   "end_e8": 273,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 273,
+   "end_e8": 279,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 279,
+   "end_e8": 283,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 283,
+   "end_e8": 284,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 285,
+   "end_e8": 289,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 289,
+   "end_e8": 290,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 291,
+   "end_e8": 294,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 294,
+   "end_e8": 297,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 297,
+   "end_e8": 298,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 298,
+   "end_e8": 299,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 299,
+   "end_e8": 309,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 309,
+   "end_e8": 320,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 321,
+   "end_e8": 324,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 324,
+   "end_e8": 327,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 327,
+   "end_e8": 328,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 333,
+   "end_e8": 339,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 339,
+   "end_e8": 340,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 345,
+   "end_e8": 346,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 346,
+   "end_e8": 347,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 347,
+   "end_e8": 351,
+   "midi": 79,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 351,
+   "end_e8": 357,
+   "midi": 79,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 357,
+   "end_e8": 363,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 363,
+   "end_e8": 368,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 369,
+   "end_e8": 375,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 375,
+   "end_e8": 381,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 381,
+   "end_e8": 387,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 387,
+   "end_e8": 388,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 388,
+   "end_e8": 393,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 393,
+   "end_e8": 394,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 394,
+   "end_e8": 395,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 396,
+   "end_e8": 399,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 399,
+   "end_e8": 402,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 402,
+   "end_e8": 405,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 405,
+   "end_e8": 411,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 411,
+   "end_e8": 417,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 417,
+   "end_e8": 418,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 429,
+   "end_e8": 432,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 437,
+   "end_e8": 438,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 438,
+   "end_e8": 439,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 440,
+   "end_e8": 441,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 443,
+   "end_e8": 444,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 444,
+   "end_e8": 445,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 446,
+   "end_e8": 447,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 447,
+   "end_e8": 448,
+   "midi": 63,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 450,
+   "end_e8": 453,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 453,
+   "end_e8": 456,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 456,
+   "end_e8": 459,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 459,
+   "end_e8": 460,
+   "midi": 63,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 462,
+   "end_e8": 465,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 468,
+   "end_e8": 474,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 474,
+   "end_e8": 480,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 480,
+   "end_e8": 486,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 486,
+   "end_e8": 489,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 489,
+   "end_e8": 492,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 495,
+   "end_e8": 496,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 497,
+   "end_e8": 498,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 501,
+   "end_e8": 514,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 504,
+   "end_e8": 507,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 507,
+   "end_e8": 510,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 510,
+   "end_e8": 513,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 513,
+   "end_e8": 516,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 519,
+   "end_e8": 520,
+   "midi": 64,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 525,
+   "end_e8": 535,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 535,
+   "end_e8": 536,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 537,
+   "end_e8": 543,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 543,
+   "end_e8": 549,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 549,
+   "end_e8": 559,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 559,
+   "end_e8": 560,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 561,
+   "end_e8": 567,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 567,
+   "end_e8": 573,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 573,
+   "end_e8": 582,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 582,
+   "end_e8": 585,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 585,
+   "end_e8": 587,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 587,
+   "end_e8": 591,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 591,
+   "end_e8": 593,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 593,
+   "end_e8": 596,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 597,
+   "end_e8": 600,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 600,
+   "end_e8": 603,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 603,
+   "end_e8": 609,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 609,
+   "end_e8": 611,
+   "midi": 77,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 611,
+   "end_e8": 613,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 613,
+   "end_e8": 614,
+   "midi": 79,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 614,
+   "end_e8": 615,
+   "midi": 75,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 615,
+   "end_e8": 617,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 617,
+   "end_e8": 619,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 619,
+   "end_e8": 621,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 621,
+   "end_e8": 626,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 626,
+   "end_e8": 627,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 627,
+   "end_e8": 629,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 629,
+   "end_e8": 631,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 633,
+   "end_e8": 635,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 635,
+   "end_e8": 637,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 637,
+   "end_e8": 638,
+   "midi": 63,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 639,
+   "end_e8": 641,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 641,
+   "end_e8": 642,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 642,
+   "end_e8": 645,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 645,
+   "end_e8": 646,
+   "midi": 77,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 646,
+   "end_e8": 647,
+   "midi": 79,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 647,
+   "end_e8": 648,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 648,
+   "end_e8": 653,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 653,
+   "end_e8": 654,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 657,
+   "end_e8": 660,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 660,
+   "end_e8": 663,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 663,
+   "end_e8": 664,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 666,
+   "end_e8": 668,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 668,
+   "end_e8": 669,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 669,
+   "end_e8": 671,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 671,
+   "end_e8": 672,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 673,
+   "end_e8": 674,
+   "midi": 60,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 675,
+   "end_e8": 678,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 678,
+   "end_e8": 679,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 681,
+   "end_e8": 682,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 684,
+   "end_e8": 685,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 687,
+   "end_e8": 690,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 690,
+   "end_e8": 691,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 693,
+   "end_e8": 694,
+   "midi": 77,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 699,
+   "end_e8": 701,
+   "midi": 79,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 701,
+   "end_e8": 702,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 705,
+   "end_e8": 710,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 710,
+   "end_e8": 711,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 711,
+   "end_e8": 715,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 715,
+   "end_e8": 717,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 717,
+   "end_e8": 718,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 723,
+   "end_e8": 725,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 725,
+   "end_e8": 726,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 727,
+   "end_e8": 728,
+   "midi": 79,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 729,
+   "end_e8": 731,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 731,
+   "end_e8": 735,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 735,
+   "end_e8": 739,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 739,
+   "end_e8": 740,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 741,
+   "end_e8": 742,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 742,
+   "end_e8": 743,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 743,
+   "end_e8": 747,
+   "midi": 79,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 747,
+   "end_e8": 750,
+   "midi": 79,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 750,
+   "end_e8": 753,
+   "midi": 77,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 753,
+   "end_e8": 758,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 758,
+   "end_e8": 759,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 759,
+   "end_e8": 761,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 761,
+   "end_e8": 764,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 764,
+   "end_e8": 765,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 765,
+   "end_e8": 768,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 768,
+   "end_e8": 769,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 771,
+   "end_e8": 777,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 777,
+   "end_e8": 778,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 781,
+   "end_e8": 783,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 783,
+   "end_e8": 785,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 785,
+   "end_e8": 786,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 787,
+   "end_e8": 789,
+   "midi": 62,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 789,
+   "end_e8": 792,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 792,
+   "end_e8": 793,
+   "midi": 74,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 794,
+   "end_e8": 795,
+   "midi": 70,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 795,
+   "end_e8": 797,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 797,
+   "end_e8": 798,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 799,
+   "end_e8": 800,
+   "midi": 69,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 800,
+   "end_e8": 803,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 803,
+   "end_e8": 804,
+   "midi": 65,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 804,
+   "end_e8": 805,
+   "midi": 69,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 807,
+   "end_e8": 809,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 809,
+   "end_e8": 811,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 811,
+   "end_e8": 813,
+   "midi": 72,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 823,
+   "end_e8": 825,
+   "midi": 79,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 825,
+   "end_e8": 837,
+   "midi": 79,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "1 Lead Melody",
+   "start_e8": 828,
+   "end_e8": 840,
+   "midi": 67,
+   "layer": "melody",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  }
+ ],
+ "metadata": {
+  "owner": "Agent B (melody)",
+  "exported_from": "build_full_score_v11.py pipeline",
+  "known_bug": "audio_fallback overlaps sustained bar-boundary notes at bars 41/42 & 68/69",
+  "known_contract_exceptions": {
+   "same_pitch_overlaps": [
+    {
+     "part": "1 Lead Melody",
+     "midi": 67,
+     "a": [
+      501,
+      514
+     ],
+     "b": [
+      507,
+      510
+     ]
+    }
+   ]
+  },
+  "starting_point": "copied from v11 baseline for v12 work"
+ }
+}

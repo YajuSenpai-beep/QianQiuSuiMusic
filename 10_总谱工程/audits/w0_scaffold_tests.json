@@ -1,0 +1,117 @@
+{
+ "n_tests": 22,
+ "n_pass": 22,
+ "n_fail": 0,
+ "tests": [
+  {
+   "test": "contract_valid_note_accepted",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "contract_rejects_wrong_layer",
+   "pass": true,
+   "detail": "part '2 Strings' belongs to layer 'accompaniment', not 'melody'"
+  },
+  {
+   "test": "contract_rejects_bad_midi",
+   "pass": true,
+   "detail": "midi out of range 0..127: 200"
+  },
+  {
+   "test": "contract_rejects_bad_interval",
+   "pass": true,
+   "detail": "invalid interval [5, 5)"
+  },
+  {
+   "test": "contract_rejects_bad_confidence",
+   "pass": true,
+   "detail": "confidence out of range [0, 1]: 1.5"
+  },
+  {
+   "test": "contract_rejects_drum_duration",
+   "pass": true,
+   "detail": "drum event must span exactly 1 eighth slot: 0..2"
+  },
+  {
+   "test": "contract_strict_rejects_overlap",
+   "pass": true,
+   "detail": "overlapping same-pitch notes in 1 Lead Melody midi 60: [0,4) vs [2,5)"
+  },
+  {
+   "test": "contract_allow_overlap_baseline_exception",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "test": "contract_expression_rejects_notes",
+   "pass": true,
+   "detail": "expression layer must not contain 'notes'"
+  },
+  {
+   "test": "evidence_cache_cqt_shape",
+   "pass": true,
+   "detail": "(864, 96)"
+  },
+  {
+   "test": "evidence_cache_rel_rank",
+   "pass": true,
+   "detail": "rel=0.9999999992482256 rank=1"
+  },
+  {
+   "test": "evidence_cache_beat_arrays",
+   "pass": true,
+   "detail": "((288, 12), (288,))"
+  },
+  {
+   "test": "evidence_cache_models",
+   "pass": true,
+   "detail": "['dettato', 'muscriptor', 'muscriptor_condA', 'midi07']"
+  },
+  {
+   "test": "v11_layer_counts",
+   "pass": true,
+   "detail": "{'melody': 232, 'harmony_bass': 394, 'accompaniment': 1999, 'drums': 1186} expected {'melody': 232, 'accompaniment': 1999, 'harmony_bass': 394, 'drums': 1186}"
+  },
+  {
+   "test": "v11_expression_counts",
+   "pass": true,
+   "detail": "dyn=23 dir=92 marks=281"
+  },
+  {
+   "test": "v11_strict_contract_fails_known_overlaps",
+   "pass": true,
+   "detail": "overlapping same-pitch notes in 1 Lead Melody midi 67: [501,514) vs [507,510)"
+  },
+  {
+   "test": "recompose_expression_targets",
+   "pass": true,
+   "detail": "{'dynamics': 23, 'directives': 92, 'note_marks': 281, 'missing_targets': 0}"
+  },
+  {
+   "test": "recompose_notes_counts",
+   "pass": true,
+   "detail": "{'1 Lead Melody': 232, '2 Strings': 303, '3 Piano': 1015, '4 Guitar': 528, '5 Banjo Pluck': 153, '6 Bass': 394, '7 Drums': 1186}"
+  },
+  {
+   "test": "recompose_pitched_events_identical",
+   "pass": true,
+   "detail": "{'1 Lead Melody': (232, 232), '2 Strings': (303, 303), '3 Piano': (1015, 1015), '4 Guitar': (519, 519), '5 Banjo Pluck': (153, 153), '6 Bass': (394, 394)}"
+  },
+  {
+   "test": "recompose_drums_identical",
+   "pass": true,
+   "detail": "(1186, 1186)"
+  },
+  {
+   "test": "recompose_expression_identical",
+   "pass": true,
+   "detail": "{'dynamics': 23, 'directives': 92, 'note_marks': 281}"
+  },
+  {
+   "test": "recompose_drum_kit_first",
+   "pass": true,
+   "detail": "Drum Kit"
+  }
+ ]
+}

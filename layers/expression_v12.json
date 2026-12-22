@@ -1,0 +1,3682 @@
+{
+ "layer": "expression",
+ "version": "v12",
+ "dynamics": [
+  {
+   "part": "1 Lead Melody",
+   "bar": 0,
+   "name": "mf",
+   "sound": 69,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 5,
+   "name": "f",
+   "sound": 88,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 19,
+   "name": "ff",
+   "sound": 107,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 35,
+   "name": "mf",
+   "sound": 69,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 44,
+   "name": "ff",
+   "sound": 107,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 68,
+   "name": "mf",
+   "sound": 69,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "2 Strings",
+   "bar": 0,
+   "name": "p",
+   "sound": 44,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "2 Strings",
+   "bar": 5,
+   "name": "mp",
+   "sound": 57,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "2 Strings",
+   "bar": 51,
+   "name": "mf",
+   "sound": 69,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "3 Piano",
+   "bar": 0,
+   "name": "mf",
+   "sound": 69,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "3 Piano",
+   "bar": 35,
+   "name": "mp",
+   "sound": null,
+   "where": "start",
+   "placement": "below"
+  },
+  {
+   "part": "3 Piano",
+   "bar": 51,
+   "name": "mf",
+   "sound": null,
+   "where": "start",
+   "placement": "below"
+  },
+  {
+   "part": "4 Guitar",
+   "bar": 0,
+   "name": "p",
+   "sound": 44,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "4 Guitar",
+   "bar": 19,
+   "name": "mp",
+   "sound": null,
+   "where": "start",
+   "placement": "below"
+  },
+  {
+   "part": "4 Guitar",
+   "bar": 51,
+   "name": "mp",
+   "sound": 57,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "4 Guitar",
+   "bar": 51,
+   "name": "mf",
+   "sound": null,
+   "where": "start",
+   "placement": "below"
+  },
+  {
+   "part": "5 Banjo Pluck",
+   "bar": 0,
+   "name": "mp",
+   "sound": 57,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "6 Bass",
+   "bar": 0,
+   "name": "f",
+   "sound": 88,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "7 Drums",
+   "bar": 0,
+   "name": "ff",
+   "sound": 100,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "7 Drums",
+   "bar": 1,
+   "name": "ff",
+   "sound": 100,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "7 Drums",
+   "bar": 5,
+   "name": "mf",
+   "sound": 69,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "7 Drums",
+   "bar": 19,
+   "name": "f",
+   "sound": 88,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  },
+  {
+   "part": "7 Drums",
+   "bar": 51,
+   "name": "ff",
+   "sound": 100,
+   "where": "start",
+   "default_x": -36,
+   "default_y": -80
+  }
+ ],
+ "directives": [
+  {
+   "kind": "wedge",
+   "part": "2 Strings",
+   "bar": 51,
+   "where": "start",
+   "type": "crescendo",
+   "placement": "below"
+  },
+  {
+   "kind": "wedge",
+   "part": "2 Strings",
+   "bar": 60,
+   "where": "start",
+   "type": "stop",
+   "placement": "below"
+  },
+  {
+   "kind": "wedge",
+   "part": "2 Strings",
+   "bar": 60,
+   "where": "start",
+   "type": "diminuendo",
+   "placement": "below"
+  },
+  {
+   "kind": "wedge",
+   "part": "2 Strings",
+   "bar": 68,
+   "where": "start",
+   "type": "stop",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 19,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 19,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 23,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 23,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 24,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 24,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 25,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 25,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 28,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 28,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 29,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 29,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 30,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 30,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 31,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 31,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 32,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 32,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 35,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 35,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 36,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 36,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 37,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 37,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 38,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 38,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 39,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 39,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 40,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 40,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 41,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 41,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 42,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 42,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 43,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 43,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 44,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 44,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 45,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 45,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 46,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 46,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 47,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 47,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 48,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 48,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 49,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 49,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 50,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 50,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 51,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 51,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 52,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 52,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 53,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 53,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 54,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 54,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 55,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 55,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 56,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 56,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 57,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 57,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 58,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 58,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 59,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 59,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 60,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 60,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 61,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 61,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 62,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 62,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 63,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 63,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 64,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 64,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 65,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 65,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 66,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 66,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 67,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 67,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 68,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 68,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 70,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 70,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  }
+ ],
+ "note_marks": [
+  {
+   "part": "1 Lead Melody",
+   "bar": 0,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 0,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 1,
+   "slot": 11.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 2,
+   "slot": 4.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 2,
+   "slot": 4.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 3,
+   "slot": 2.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 3,
+   "slot": 2.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 3,
+   "slot": 2.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 3,
+   "slot": 6.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 3,
+   "slot": 9.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 3,
+   "slot": 9.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 4,
+   "slot": 4.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 4,
+   "slot": 4.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 4,
+   "slot": 4.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 4,
+   "slot": 9.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 4,
+   "slot": 9.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 5,
+   "slot": 9.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 6,
+   "slot": 5.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 6,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 6,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 7,
+   "slot": 5.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 7,
+   "slot": 5.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 7,
+   "slot": 5.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 7,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 7,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 8,
+   "slot": 3.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 8,
+   "slot": 3.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 8,
+   "slot": 3.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 9,
+   "slot": 3.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 9,
+   "slot": 4.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 9,
+   "slot": 4.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 9,
+   "slot": 7.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 9,
+   "slot": 11.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 9,
+   "slot": 11.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 10,
+   "slot": 5.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 10,
+   "slot": 7.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 10,
+   "slot": 7.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 11,
+   "slot": 2.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 11,
+   "slot": 3.0,
+   "midi": 64,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 11,
+   "slot": 3.0,
+   "midi": 64,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 11,
+   "slot": 6.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 11,
+   "slot": 9.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 12,
+   "slot": 0.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 12,
+   "slot": 2.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 12,
+   "slot": 2.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 12,
+   "slot": 8.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 13,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 13,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 13,
+   "slot": 11.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 14,
+   "slot": 9.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 15,
+   "slot": 0.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 15,
+   "slot": 0.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 15,
+   "slot": 0.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 15,
+   "slot": 3.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 15,
+   "slot": 6.0,
+   "midi": 69,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 15,
+   "slot": 9.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 15,
+   "slot": 9.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 16,
+   "slot": 0.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 16,
+   "slot": 0.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 16,
+   "slot": 0.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 16,
+   "slot": 3.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 16,
+   "slot": 6.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 16,
+   "slot": 6.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 16,
+   "slot": 9.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 16,
+   "slot": 9.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 17,
+   "slot": 0.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 17,
+   "slot": 0.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 17,
+   "slot": 6.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 17,
+   "slot": 6.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 17,
+   "slot": 6.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 17,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 17,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 18,
+   "slot": 6.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 18,
+   "slot": 6.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 18,
+   "slot": 9.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 18,
+   "slot": 9.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 19,
+   "slot": 3.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 19,
+   "slot": 3.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 19,
+   "slot": 3.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 19,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 20,
+   "slot": 6.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 20,
+   "slot": 9.0,
+   "midi": 63,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 20,
+   "slot": 11.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 21,
+   "slot": 9.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 22,
+   "slot": 3.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 22,
+   "slot": 3.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 22,
+   "slot": 3.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 22,
+   "slot": 9.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 22,
+   "slot": 9.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 23,
+   "slot": 3.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 23,
+   "slot": 3.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 23,
+   "slot": 3.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 23,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 24,
+   "slot": 3.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 24,
+   "slot": 6.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 24,
+   "slot": 6.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 24,
+   "slot": 9.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 24,
+   "slot": 9.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 24,
+   "slot": 11.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 25,
+   "slot": 9.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 25,
+   "slot": 9.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 26,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 26,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 26,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 27,
+   "slot": 0.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 27,
+   "slot": 3.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 27,
+   "slot": 9.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 27,
+   "slot": 9.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 28,
+   "slot": 3.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 28,
+   "slot": 9.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 28,
+   "slot": 9.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 28,
+   "slot": 11.0,
+   "midi": 79,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 29,
+   "slot": 3.0,
+   "midi": 79,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 29,
+   "slot": 3.0,
+   "midi": 79,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 29,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 29,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 30,
+   "slot": 3.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 30,
+   "slot": 3.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 30,
+   "slot": 3.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 30,
+   "slot": 9.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 30,
+   "slot": 9.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 31,
+   "slot": 3.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 31,
+   "slot": 3.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 31,
+   "slot": 3.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 31,
+   "slot": 9.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 31,
+   "slot": 9.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 32,
+   "slot": 3.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 32,
+   "slot": 3.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 32,
+   "slot": 4.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 33,
+   "slot": 0.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 33,
+   "slot": 3.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 33,
+   "slot": 3.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 33,
+   "slot": 6.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 33,
+   "slot": 6.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 33,
+   "slot": 6.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 33,
+   "slot": 9.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 33,
+   "slot": 9.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 34,
+   "slot": 3.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 34,
+   "slot": 3.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 34,
+   "slot": 3.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 34,
+   "slot": 9.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 35,
+   "slot": 9.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 35,
+   "slot": 9.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 36,
+   "slot": 5.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 36,
+   "slot": 5.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 37,
+   "slot": 2.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 37,
+   "slot": 3.0,
+   "midi": 63,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 37,
+   "slot": 3.0,
+   "midi": 63,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 37,
+   "slot": 6.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 37,
+   "slot": 9.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 38,
+   "slot": 0.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 38,
+   "slot": 6.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 38,
+   "slot": 6.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 39,
+   "slot": 0.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 39,
+   "slot": 0.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 39,
+   "slot": 0.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 39,
+   "slot": 6.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 40,
+   "slot": 0.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 40,
+   "slot": 6.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 40,
+   "slot": 9.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 40,
+   "slot": 9.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 41,
+   "slot": 3.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 41,
+   "slot": 3.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 41,
+   "slot": 5.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 41,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 41,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 41,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 42,
+   "slot": 0.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 42,
+   "slot": 3.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 42,
+   "slot": 6.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 42,
+   "slot": 6.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 42,
+   "slot": 9.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 42,
+   "slot": 9.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 43,
+   "slot": 3.0,
+   "midi": 64,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 43,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 43,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 44,
+   "slot": 7.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 44,
+   "slot": 7.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 44,
+   "slot": 9.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 44,
+   "slot": 9.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 45,
+   "slot": 3.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 45,
+   "slot": 3.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 45,
+   "slot": 3.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 45,
+   "slot": 9.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 45,
+   "slot": 9.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 46,
+   "slot": 7.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 46,
+   "slot": 7.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 46,
+   "slot": 9.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 46,
+   "slot": 9.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 47,
+   "slot": 3.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 47,
+   "slot": 3.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 47,
+   "slot": 3.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 47,
+   "slot": 9.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 47,
+   "slot": 9.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 48,
+   "slot": 6.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 48,
+   "slot": 6.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 48,
+   "slot": 6.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 48,
+   "slot": 9.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 48,
+   "slot": 11.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 49,
+   "slot": 3.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 49,
+   "slot": 3.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 49,
+   "slot": 5.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 49,
+   "slot": 9.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 50,
+   "slot": 0.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 50,
+   "slot": 3.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 50,
+   "slot": 9.0,
+   "midi": 77,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 50,
+   "slot": 11.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 50,
+   "slot": 11.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 51,
+   "slot": 7.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 51,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 51,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 51,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 52,
+   "slot": 11.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 53,
+   "slot": 1.0,
+   "midi": 63,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 53,
+   "slot": 1.0,
+   "midi": 63,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 53,
+   "slot": 6.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 53,
+   "slot": 6.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 53,
+   "slot": 9.0,
+   "midi": 77,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 53,
+   "slot": 9.0,
+   "midi": 77,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 53,
+   "slot": 11.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 54,
+   "slot": 0.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 54,
+   "slot": 0.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 54,
+   "slot": 0.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 54,
+   "slot": 5.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 54,
+   "slot": 9.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 54,
+   "slot": 9.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 54,
+   "slot": 9.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 55,
+   "slot": 0.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 55,
+   "slot": 9.0,
+   "midi": 60,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 55,
+   "slot": 11.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 55,
+   "slot": 11.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 56,
+   "slot": 3.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 57,
+   "slot": 0.0,
+   "midi": 62,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 57,
+   "slot": 3.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 57,
+   "slot": 3.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 57,
+   "slot": 3.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 57,
+   "slot": 9.0,
+   "midi": 77,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 58,
+   "slot": 3.0,
+   "midi": 79,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 58,
+   "slot": 3.0,
+   "midi": 79,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 58,
+   "slot": 5.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 58,
+   "slot": 9.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 58,
+   "slot": 9.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 58,
+   "slot": 9.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 59,
+   "slot": 3.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 59,
+   "slot": 9.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 60,
+   "slot": 3.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 60,
+   "slot": 3.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 60,
+   "slot": 11.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 61,
+   "slot": 3.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 61,
+   "slot": 3.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 61,
+   "slot": 3.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 61,
+   "slot": 11.0,
+   "midi": 79,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 62,
+   "slot": 3.0,
+   "midi": 79,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 62,
+   "slot": 3.0,
+   "midi": 79,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 62,
+   "slot": 3.0,
+   "midi": 79,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 62,
+   "slot": 6.0,
+   "midi": 77,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 62,
+   "slot": 9.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 63,
+   "slot": 5.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 63,
+   "slot": 5.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 63,
+   "slot": 8.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 63,
+   "slot": 8.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 63,
+   "slot": 9.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 64,
+   "slot": 3.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 64,
+   "slot": 9.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 65,
+   "slot": 1.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 65,
+   "slot": 1.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 65,
+   "slot": 9.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 66,
+   "slot": 0.0,
+   "midi": 74,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 66,
+   "slot": 2.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 66,
+   "slot": 2.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 66,
+   "slot": 8.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 66,
+   "slot": 11.0,
+   "midi": 65,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 67,
+   "slot": 0.0,
+   "midi": 69,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 67,
+   "slot": 0.0,
+   "midi": 69,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 67,
+   "slot": 7.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 68,
+   "slot": 7.0,
+   "midi": 79,
+   "attack": true,
+   "mark": "slur",
+   "type": "start",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 68,
+   "slot": 7.0,
+   "midi": 79,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 68,
+   "slot": 9.0,
+   "midi": 79,
+   "attack": true,
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 68,
+   "slot": 9.0,
+   "midi": 79,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 69,
+   "slot": 0.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 69,
+   "slot": 0.0,
+   "midi": 67,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  }
+ ],
+ "metadata": {
+  "skipped": {
+   "other_directions": 7,
+   "other_notations": 0
+  },
+  "source": "exported from frozen 千秋岁_总谱_v11.musicxml",
+  "starting_point": "copied from v11 baseline for v12 work"
+ }
+}

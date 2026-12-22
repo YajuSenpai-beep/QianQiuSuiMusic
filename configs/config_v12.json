@@ -1,0 +1,60 @@
+{
+  "version": "v12",
+  "title": "千秋岁 - 总谱 v12",
+  "composer": "原曲 Erik Couttolenc / VISION SOUND / Vapestor / MSR · 机器扒谱草稿 v12",
+  "key": "g minor",
+  "meter": "12/8",
+  "tempo_bpm_q": 139.5,
+  "n_bars": 72,
+  "parts": [
+    {
+      "name": "1 Lead Melody",
+      "clef": "treble",
+      "instrument": "Flute",
+      "layer": "melody",
+      "display": "1 Lead Melody"
+    },
+    {
+      "name": "2 Strings",
+      "clef": "treble",
+      "instrument": "StringInstrument",
+      "layer": "accompaniment",
+      "display": "2 Strings"
+    },
+    {
+      "name": "3 Piano",
+      "clef": "treble",
+      "instrument": "Piano",
+      "layer": "accompaniment",
+      "display": "3 Piano"
+    },
+    {
+      "name": "4 Guitar",
+      "clef": "treble",
+      "instrument": "ElectricGuitar",
+      "layer": "accompaniment",
+      "display": "4 Guitar"
+    },
+    {
+      "name": "5 Banjo Pluck",
+      "clef": "treble",
+      "instrument": "Banjo",
+      "layer": "accompaniment",
+      "display": "5 Banjo Pluck"
+    },
+    {
+      "name": "6 Bass",
+      "clef": "bass",
+      "instrument": "ElectricBass",
+      "layer": "harmony_bass",
+      "display": "6 Bass"
+    },
+    {
+      "name": "7 Drums",
+      "clef": "percussion",
+      "instrument": "Drums",
+      "layer": "drums",
+      "display": "7 Drums"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+ "n_tests": 49,
+ "n_pass": 49,
+ "n_fail": 0,
+ "tests": [
+  {
+   "test": "legacy_v10_reproduces_v11_layer",
+   "pass": true,
+   "detail": "232 vs 232"
+  },
+  {
+   "test": "legacy_v8_default_210",
+   "pass": true,
+   "detail": "210"
+  },
+  {
+   "test": "legacy_keeps_known_v11_overlap_bug",
+   "pass": true,
+   "detail": "[((501, 514, 67), (504, 507, 74)), ((825, 837, 79), (828, 840, 67))]"
+  },
+  {
+   "test": "main_strict_contract",
+   "pass": true,
+   "detail": "notes=231"
+  },
+  {
+   "test": "main_monophonic_lead",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "test": "main_provenance_complete",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "main_range_flute",
+   "pass": true,
+   "detail": "(60, 79)"
+  },
+  {
+   "test": "main_leaps_match_metadata",
+   "pass": true,
+   "detail": "(10, 12, 10, 12)"
+  },
+  {
+   "test": "main_empty_bars_le5",
+   "pass": true,
+   "detail": "[70, 71]"
+  },
+  {
+   "test": "main_empty_match_meta",
+   "pass": true,
+   "detail": "[70, 71]"
+  },
+  {
+   "test": "main_no_doubled_same_midi",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "test": "main_fallback_provenance",
+   "pass": true,
+   "detail": "22 fallback notes"
+  },
+  {
+   "test": "main_no_overlap_at_old_bug_bars",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "smooth_strict_contract",
+   "pass": true,
+   "detail": "notes=229"
+  },
+  {
+   "test": "smooth_monophonic_lead",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "test": "smooth_provenance_complete",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "smooth_range_flute",
+   "pass": true,
+   "detail": "(60, 79)"
+  },
+  {
+   "test": "smooth_leaps_match_metadata",
+   "pass": true,
+   "detail": "(8, 12, 8, 12)"
+  },
+  {
+   "test": "smooth_empty_bars_le5",
+   "pass": true,
+   "detail": "[70, 71]"
+  },
+  {
+   "test": "smooth_empty_match_meta",
+   "pass": true,
+   "detail": "[70, 71]"
+  },
+  {
+   "test": "smooth_no_doubled_same_midi",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "test": "smooth_fallback_provenance",
+   "pass": true,
+   "detail": "22 fallback notes"
+  },
+  {
+   "test": "smooth_no_overlap_at_old_bug_bars",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "conservative_strict_contract",
+   "pass": true,
+   "detail": "notes=232"
+  },
+  {
+   "test": "conservative_monophonic_lead",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "test": "conservative_provenance_complete",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "conservative_range_flute",
+   "pass": true,
+   "detail": "(60, 79)"
+  },
+  {
+   "test": "conservative_leaps_match_metadata",
+   "pass": true,
+   "detail": "(14, 15, 14, 15)"
+  },
+  {
+   "test": "conservative_empty_bars_le5",
+   "pass": true,
+   "detail": "[70, 71]"
+  },
+  {
+   "test": "conservative_empty_match_meta",
+   "pass": true,
+   "detail": "[70, 71]"
+  },
+  {
+   "test": "conservative_no_doubled_same_midi",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "test": "conservative_fallback_provenance",
+   "pass": true,
+   "detail": "22 fallback notes"
+  },
+  {
+   "test": "conservative_no_overlap_at_old_bug_bars",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "main_leaps_le10",
+   "pass": true,
+   "detail": "10"
+  },
+  {
+   "test": "main_max_leap_le12",
+   "pass": true,
+   "detail": "12"
+  },
+  {
+   "test": "main_no_new_empty_bars",
+   "pass": true,
+   "detail": "[70, 71]"
+  },
+  {
+   "test": "main_fallback_bars_expected",
+   "pass": true,
+   "detail": "[15, 16, 17, 35, 39, 40, 42, 68, 69]"
+  },
+  {
+   "test": "main_bar42_sustain_truncated_no_overlap",
+   "pass": true,
+   "detail": "[{'part': '1 Lead Melody', 'start_e8': 495, 'end_e8': 496, 'midi': 67, 'layer': 'melody', 'source': 'viterbi_v12:audio_top1', 'confidence': 0.98, 'evidence': ['viterbi_em=2.50', 'model_sources=audio_top1', 'cqt_rel=1.00', 'cqt_rank=1', 'cqt_top1=true', 'chord_root_pc=7', 'chord_tone=true', 'in_g_min"
+  },
+  {
+   "test": "main_bar69_reconciled_67",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "main_no_guessed_low_conf",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "test": "main_fallback_15_40_kept",
+   "pass": true,
+   "detail": "[(180, 183, 70, 0.8), (183, 186, 72, 0.8), (186, 189, 69, 0.8), (189, 192, 65, 0.5), (192, 195, 70, 0.8), (195, 198, 65, 0.8), (198, 204, 72, 0.68), (204, 207, 70, 0.8), (210, 213, 65, 0.8), (213, 216, 67, 0.8), (429, 432, 70, 0.7), (468, 474, 62, 0.75), (474, 480, 60, 0.8), (480, 486, 60, 0.8), (48"
+  },
+  {
+   "test": "smooth_leaps_le10_and_le_main",
+   "pass": true,
+   "detail": "8"
+  },
+  {
+   "test": "smooth_max_leap_le12",
+   "pass": true,
+   "detail": "12"
+  },
+  {
+   "test": "smooth_differs_from_main",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "conservative_keeps_legacy_fallback_picks_15_17",
+   "pass": true,
+   "detail": "[(180, 183, 70), (183, 186, 72), (186, 189, 69), (189, 192, 60), (192, 195, 70), (195, 198, 65), (198, 201, 72), (201, 204, 60), (204, 207, 70), (210, 213, 65), (213, 216, 67)]"
+  },
+  {
+   "test": "conservative_bar42_fallback_kept_long_note_truncated",
+   "pass": true,
+   "detail": "[(180, 183, 70), (183, 186, 72), (186, 189, 69), (189, 192, 60), (192, 195, 70), (195, 198, 65), (198, 201, 72), (201, 204, 60), (204, 207, 70), (210, 213, 65), (213, 216, 67), (429, 432, 70), (468, 474, 62), (474, 480, 60), (480, 486, 60), (486, 489, 65), (489, 492, 62), (504, 507, 74), (507, 510, "
+  },
+  {
+   "test": "conservative_bar69_long_note_truncated_fallback_kept",
+   "pass": true,
+   "detail": "[(180, 183, 70), (183, 186, 72), (186, 189, 69), (189, 192, 60), (192, 195, 70), (195, 198, 65), (198, 201, 72), (201, 204, 60), (204, 207, 70), (210, 213, 65), (213, 216, 67), (429, 432, 70), (468, 474, 62), (474, 480, 60), (480, 486, 60), (486, 489, 65), (489, 492, 62), (504, 507, 74), (507, 510, "
+  },
+  {
+   "test": "conservative_leaps_not_worse_than_v11_14",
+   "pass": true,
+   "detail": "14"
+  },
+  {
+   "test": "negative_overlap_rejected",
+   "pass": true,
+   "detail": "1 Lead Melody must be monophonic: overlap [501,514) vs [504,507)"
+  }
+ ]
+}

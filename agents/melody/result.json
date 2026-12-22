@@ -1,0 +1,868 @@
+{
+ "role": "Agent B（主旋律验证与细化）",
+ "branch": "agent/melody",
+ "base_commit": "030a179",
+ "commit": "1d8925c06ad4e284e1bd0e9417ad2c95be08e122",
+ "changed_files": [
+  "10_总谱工程/scripts/flow/melody_layer.py",
+  "layers/melody_v12.json",
+  "layers/melody_v12_smooth.json",
+  "layers/melody_v12_conservative.json",
+  "agents/melody/report.md",
+  "agents/melody/result.json",
+  "agents/melody/test_melody_v12.py",
+  "agents/melody/test_melody_v12_result.json",
+  "agents/melody/build_melody_v12.py",
+  "agents/melody/explore_v12.py",
+  "agents/melody/out/audits/v12_melody_main_audit.json",
+  "agents/melody/out/audits/v12_melody_main_审计.md",
+  "agents/melody/out/audits/v12_melody_smooth_audit.json",
+  "agents/melody/out/audits/v12_melody_smooth_审计.md",
+  "agents/melody/out/audits/v12_melody_conservative_audit.json",
+  "agents/melody/out/audits/v12_melody_conservative_审计.md",
+  "agents/melody/out/audits/v12_melody_main_gates.json",
+  "agents/melody/out/audits/v12_melody_main_gates.md"
+ ],
+ "metrics_before": {
+  "notes": 232,
+  "top1_pct": 69.4,
+  "lead_mean_rel": 0.931,
+  "lead_rel_lt_0.15_pct": 0.0,
+  "doubled_same_midi_pct": 0.0,
+  "empty_bars": 2,
+  "empty_bar_list": [
+   70,
+   71
+  ],
+  "leaps_ge9": 14,
+  "max_leap": 15,
+  "gaps_ge1beat": 25,
+  "section_counts": {
+   "Intro": 8,
+   "A": 53,
+   "B": 44,
+   "C": 27,
+   "D": 18,
+   "E": 79,
+   "Outro": 3
+  },
+  "section_melody_support": {
+   "Intro": {
+    "notes": 8,
+    "top1_pct": 62.5,
+    "mean_rel": 0.917
+   },
+   "A": {
+    "notes": 53,
+    "top1_pct": 77.4,
+    "mean_rel": 0.964
+   },
+   "B": {
+    "notes": 44,
+    "top1_pct": 65.9,
+    "mean_rel": 0.936
+   },
+   "C": {
+    "notes": 27,
+    "top1_pct": 66.7,
+    "mean_rel": 0.949
+   },
+   "D": {
+    "notes": 18,
+    "top1_pct": 61.1,
+    "mean_rel": 0.883
+   },
+   "E": {
+    "notes": 79,
+    "top1_pct": 69.6,
+    "mean_rel": 0.914
+   },
+   "Outro": {
+    "notes": 3,
+    "top1_pct": 66.7,
+    "mean_rel": 0.884
+   }
+  },
+  "weak_support_pct": 13.4,
+  "weak_support_rel_lt_0.15_pct": 0.8,
+  "harmony_mean_cos_nonempty": 0.701,
+  "harmony_section_mean_cos": {
+   "Intro": 0.532,
+   "A": 0.656,
+   "B": 0.73,
+   "C": 0.658,
+   "D": 0.772,
+   "E": 0.748,
+   "Outro": 0.706
+  },
+  "expression_marks": {
+   "dynamics_direction": 23,
+   "wedge": 4,
+   "articulations": 133,
+   "staccato": 0,
+   "accent": 76,
+   "tenuto": 97,
+   "slur": 108,
+   "pedal": 88,
+   "fermata": 0,
+   "tie_start": 956,
+   "tie_stop": 892
+  },
+  "checks": {
+   "小节结构：每声部 72 小节 × 6 ql": {
+    "status": "PASS",
+    "value": true
+   },
+   "鼓 MusicXML 键位映射": {
+    "status": "PASS",
+    "value": true
+   },
+   "鼓槽物理合理性（单槽叠键 ≤6 且 ≥5 键槽数=0）": {
+    "status": "PASS",
+    "value": "max_keys_per_slot=4, slots_ge5=0"
+   },
+   "鼓键位均在常规鼓组 GM35–59（无拉丁/装饰类临键）": {
+    "status": "PASS",
+    "value": "non_kit={}"
+   },
+   "有音高音符弱音频证据比例 (rel<0.25)": {
+    "status": "PASS",
+    "value": "13.4%"
+   },
+   "主旋律音为原曲中音区最强峰比例 (top1)": {
+    "status": "PASS",
+    "value": "69.4%"
+   },
+   "旋律被伴奏同音叠奏比例": {
+    "status": "PASS",
+    "value": "0.0%"
+   },
+   "旋律空小节数": {
+    "status": "PASS",
+    "value": 2
+   },
+   "和声逐拍余弦（非空拍均值 ≥0.75）": {
+    "status": "WARN",
+    "value": 0.701
+   },
+   "谱面空白拍对应原曲有声（能量>10%中位）": {
+    "status": "PASS",
+    "value": 0
+   },
+   "声部冗余（同时发声 p90 ≤12 且 Piano×Guitar 同度槽 ≤200）": {
+    "status": "PASS",
+    "value": "p90=12.0, P×G=0"
+   },
+   "表情/奏法记号（wedge/slur/pedal/articulations）": {
+    "status": "PASS",
+    "value": true
+   },
+   "全局频带平衡（各带 |diff|≤3 dB，仅全局不是结论）": {
+    "status": "PASS",
+    "value": true
+   },
+   "分段频带平衡（每段每带 |diff|≤3 dB）": {
+    "status": "FAIL",
+    "value": "3 段不合格"
+   },
+   "分段 RMS（每段 |diff|≤2 dB）": {
+    "status": "PASS",
+    "value": "0 段不合格"
+   },
+   "最差 4 小节窗口频带 MAE ≤4 dB": {
+    "status": "PASS",
+    "value": "2.79 dB (bars 4–7)"
+   },
+   "响度包络相关 ≥0.90": {
+    "status": "PASS",
+    "value": 0.95
+   },
+   "onset 包络相关 ≥0.75": {
+    "status": "PASS",
+    "value": 0.791
+   },
+   "立体声宽度（corr_LR 接近原曲 ±0.15）": {
+    "status": "WARN",
+    "value": 0.761
+   }
+  }
+ },
+ "metrics_after": {
+  "notes": 231,
+  "top1_pct": 68.8,
+  "lead_mean_rel": 0.928,
+  "lead_rel_lt_0.15_pct": 0.0,
+  "doubled_same_midi_pct": 0.0,
+  "empty_bars": 2,
+  "empty_bar_list": [
+   70,
+   71
+  ],
+  "leaps_ge9": 10,
+  "max_leap": 12,
+  "gaps_ge1beat": 25,
+  "section_counts": {
+   "Intro": 8,
+   "A": 52,
+   "B": 44,
+   "C": 27,
+   "D": 18,
+   "E": 79,
+   "Outro": 3
+  },
+  "section_melody_support": {
+   "Intro": {
+    "notes": 8,
+    "top1_pct": 62.5,
+    "mean_rel": 0.917
+   },
+   "A": {
+    "notes": 52,
+    "top1_pct": 75.0,
+    "mean_rel": 0.956
+   },
+   "B": {
+    "notes": 44,
+    "top1_pct": 65.9,
+    "mean_rel": 0.936
+   },
+   "C": {
+    "notes": 27,
+    "top1_pct": 66.7,
+    "mean_rel": 0.949
+   },
+   "D": {
+    "notes": 18,
+    "top1_pct": 61.1,
+    "mean_rel": 0.883
+   },
+   "E": {
+    "notes": 79,
+    "top1_pct": 68.4,
+    "mean_rel": 0.908
+   },
+   "Outro": {
+    "notes": 3,
+    "top1_pct": 100.0,
+    "mean_rel": 1.0
+   }
+  },
+  "weak_support_pct": 13.4,
+  "weak_support_rel_lt_0.15_pct": 0.8,
+  "harmony_mean_cos_nonempty": 0.7,
+  "harmony_section_mean_cos": {
+   "Intro": 0.532,
+   "A": 0.654,
+   "B": 0.73,
+   "C": 0.655,
+   "D": 0.772,
+   "E": 0.748,
+   "Outro": 0.703
+  },
+  "expression_marks": {
+   "dynamics_direction": 23,
+   "wedge": 4,
+   "articulations": 129,
+   "staccato": 0,
+   "accent": 74,
+   "tenuto": 94,
+   "slur": 105,
+   "pedal": 88,
+   "fermata": 0,
+   "tie_start": 948,
+   "tie_stop": 884
+  },
+  "checks": {
+   "小节结构：每声部 72 小节 × 6 ql": {
+    "status": "PASS",
+    "value": true
+   },
+   "鼓 MusicXML 键位映射": {
+    "status": "PASS",
+    "value": true
+   },
+   "鼓槽物理合理性（单槽叠键 ≤6 且 ≥5 键槽数=0）": {
+    "status": "PASS",
+    "value": "max_keys_per_slot=4, slots_ge5=0"
+   },
+   "鼓键位均在常规鼓组 GM35–59（无拉丁/装饰类临键）": {
+    "status": "PASS",
+    "value": "non_kit={}"
+   },
+   "有音高音符弱音频证据比例 (rel<0.25)": {
+    "status": "PASS",
+    "value": "13.4%"
+   },
+   "主旋律音为原曲中音区最强峰比例 (top1)": {
+    "status": "PASS",
+    "value": "68.8%"
+   },
+   "旋律被伴奏同音叠奏比例": {
+    "status": "PASS",
+    "value": "0.0%"
+   },
+   "旋律空小节数": {
+    "status": "PASS",
+    "value": 2
+   },
+   "和声逐拍余弦（非空拍均值 ≥0.75）": {
+    "status": "WARN",
+    "value": 0.7
+   },
+   "谱面空白拍对应原曲有声（能量>10%中位）": {
+    "status": "PASS",
+    "value": 0
+   },
+   "声部冗余（同时发声 p90 ≤12 且 Piano×Guitar 同度槽 ≤200）": {
+    "status": "PASS",
+    "value": "p90=12.0, P×G=0"
+   },
+   "表情/奏法记号（wedge/slur/pedal/articulations）": {
+    "status": "PASS",
+    "value": true
+   },
+   "全局频带平衡（各带 |diff|≤3 dB，仅全局不是结论）": {
+    "status": "PASS",
+    "value": true
+   },
+   "分段频带平衡（每段每带 |diff|≤3 dB）": {
+    "status": "FAIL",
+    "value": "3 段不合格"
+   },
+   "分段 RMS（每段 |diff|≤2 dB）": {
+    "status": "PASS",
+    "value": "0 段不合格"
+   },
+   "最差 4 小节窗口频带 MAE ≤4 dB": {
+    "status": "PASS",
+    "value": "2.79 dB (bars 4–7)"
+   },
+   "响度包络相关 ≥0.90": {
+    "status": "PASS",
+    "value": 0.95
+   },
+   "onset 包络相关 ≥0.75": {
+    "status": "PASS",
+    "value": 0.792
+   },
+   "立体声宽度（corr_LR 接近原曲 ±0.15）": {
+    "status": "WARN",
+    "value": 0.761
+   }
+  }
+ },
+ "metrics_alternatives": {
+  "smooth": {
+   "notes": 229,
+   "top1_pct": 67.7,
+   "lead_mean_rel": 0.925,
+   "lead_rel_lt_0.15_pct": 0.0,
+   "doubled_same_midi_pct": 0.0,
+   "empty_bars": 2,
+   "empty_bar_list": [
+    70,
+    71
+   ],
+   "leaps_ge9": 8,
+   "max_leap": 12,
+   "gaps_ge1beat": 25,
+   "section_counts": {
+    "Intro": 8,
+    "A": 52,
+    "B": 44,
+    "C": 27,
+    "D": 18,
+    "E": 77,
+    "Outro": 3
+   },
+   "section_melody_support": {
+    "Intro": {
+     "notes": 8,
+     "top1_pct": 62.5,
+     "mean_rel": 0.917
+    },
+    "A": {
+     "notes": 52,
+     "top1_pct": 75.0,
+     "mean_rel": 0.956
+    },
+    "B": {
+     "notes": 44,
+     "top1_pct": 61.4,
+     "mean_rel": 0.912
+    },
+    "C": {
+     "notes": 27,
+     "top1_pct": 66.7,
+     "mean_rel": 0.949
+    },
+    "D": {
+     "notes": 18,
+     "top1_pct": 61.1,
+     "mean_rel": 0.883
+    },
+    "E": {
+     "notes": 77,
+     "top1_pct": 67.5,
+     "mean_rel": 0.912
+    },
+    "Outro": {
+     "notes": 3,
+     "top1_pct": 100.0,
+     "mean_rel": 1.0
+    }
+   },
+   "weak_support_pct": 13.4,
+   "weak_support_rel_lt_0.15_pct": 0.8,
+   "harmony_mean_cos_nonempty": 0.699,
+   "harmony_section_mean_cos": {
+    "Intro": 0.532,
+    "A": 0.654,
+    "B": 0.728,
+    "C": 0.655,
+    "D": 0.772,
+    "E": 0.747,
+    "Outro": 0.703
+   },
+   "expression_marks": {
+    "dynamics_direction": 23,
+    "wedge": 4,
+    "articulations": 125,
+    "staccato": 0,
+    "accent": 71,
+    "tenuto": 91,
+    "slur": 102,
+    "pedal": 88,
+    "fermata": 0,
+    "tie_start": 950,
+    "tie_stop": 886
+   },
+   "checks": {
+    "小节结构：每声部 72 小节 × 6 ql": {
+     "status": "PASS",
+     "value": true
+    },
+    "鼓 MusicXML 键位映射": {
+     "status": "PASS",
+     "value": true
+    },
+    "鼓槽物理合理性（单槽叠键 ≤6 且 ≥5 键槽数=0）": {
+     "status": "PASS",
+     "value": "max_keys_per_slot=4, slots_ge5=0"
+    },
+    "鼓键位均在常规鼓组 GM35–59（无拉丁/装饰类临键）": {
+     "status": "PASS",
+     "value": "non_kit={}"
+    },
+    "有音高音符弱音频证据比例 (rel<0.25)": {
+     "status": "PASS",
+     "value": "13.4%"
+    },
+    "主旋律音为原曲中音区最强峰比例 (top1)": {
+     "status": "PASS",
+     "value": "67.7%"
+    },
+    "旋律被伴奏同音叠奏比例": {
+     "status": "PASS",
+     "value": "0.0%"
+    },
+    "旋律空小节数": {
+     "status": "PASS",
+     "value": 2
+    },
+    "和声逐拍余弦（非空拍均值 ≥0.75）": {
+     "status": "WARN",
+     "value": 0.699
+    },
+    "谱面空白拍对应原曲有声（能量>10%中位）": {
+     "status": "PASS",
+     "value": 0
+    },
+    "声部冗余（同时发声 p90 ≤12 且 Piano×Guitar 同度槽 ≤200）": {
+     "status": "PASS",
+     "value": "p90=12.0, P×G=0"
+    },
+    "表情/奏法记号（wedge/slur/pedal/articulations）": {
+     "status": "PASS",
+     "value": true
+    },
+    "全局频带平衡（各带 |diff|≤3 dB，仅全局不是结论）": {
+     "status": "PASS",
+     "value": true
+    },
+    "分段频带平衡（每段每带 |diff|≤3 dB）": {
+     "status": "FAIL",
+     "value": "3 段不合格"
+    },
+    "分段 RMS（每段 |diff|≤2 dB）": {
+     "status": "PASS",
+     "value": "0 段不合格"
+    },
+    "最差 4 小节窗口频带 MAE ≤4 dB": {
+     "status": "PASS",
+     "value": "2.79 dB (bars 4–7)"
+    },
+    "响度包络相关 ≥0.90": {
+     "status": "PASS",
+     "value": 0.95
+    },
+    "onset 包络相关 ≥0.75": {
+     "status": "PASS",
+     "value": 0.791
+    },
+    "立体声宽度（corr_LR 接近原曲 ±0.15）": {
+     "status": "WARN",
+     "value": 0.761
+    }
+   }
+  },
+  "conservative": {
+   "notes": 232,
+   "top1_pct": 69.4,
+   "lead_mean_rel": 0.931,
+   "lead_rel_lt_0.15_pct": 0.0,
+   "doubled_same_midi_pct": 0.0,
+   "empty_bars": 2,
+   "empty_bar_list": [
+    70,
+    71
+   ],
+   "leaps_ge9": 14,
+   "max_leap": 15,
+   "gaps_ge1beat": 25,
+   "section_counts": {
+    "Intro": 8,
+    "A": 53,
+    "B": 44,
+    "C": 27,
+    "D": 18,
+    "E": 79,
+    "Outro": 3
+   },
+   "section_melody_support": {
+    "Intro": {
+     "notes": 8,
+     "top1_pct": 62.5,
+     "mean_rel": 0.917
+    },
+    "A": {
+     "notes": 53,
+     "top1_pct": 77.4,
+     "mean_rel": 0.964
+    },
+    "B": {
+     "notes": 44,
+     "top1_pct": 65.9,
+     "mean_rel": 0.936
+    },
+    "C": {
+     "notes": 27,
+     "top1_pct": 66.7,
+     "mean_rel": 0.949
+    },
+    "D": {
+     "notes": 18,
+     "top1_pct": 61.1,
+     "mean_rel": 0.883
+    },
+    "E": {
+     "notes": 79,
+     "top1_pct": 69.6,
+     "mean_rel": 0.914
+    },
+    "Outro": {
+     "notes": 3,
+     "top1_pct": 66.7,
+     "mean_rel": 0.884
+    }
+   },
+   "weak_support_pct": 13.4,
+   "weak_support_rel_lt_0.15_pct": 0.8,
+   "harmony_mean_cos_nonempty": 0.701,
+   "harmony_section_mean_cos": {
+    "Intro": 0.532,
+    "A": 0.656,
+    "B": 0.73,
+    "C": 0.655,
+    "D": 0.772,
+    "E": 0.748,
+    "Outro": 0.703
+   },
+   "expression_marks": {
+    "dynamics_direction": 23,
+    "wedge": 4,
+    "articulations": 133,
+    "staccato": 0,
+    "accent": 76,
+    "tenuto": 97,
+    "slur": 108,
+    "pedal": 88,
+    "fermata": 0,
+    "tie_start": 948,
+    "tie_stop": 884
+   },
+   "checks": {
+    "小节结构：每声部 72 小节 × 6 ql": {
+     "status": "PASS",
+     "value": true
+    },
+    "鼓 MusicXML 键位映射": {
+     "status": "PASS",
+     "value": true
+    },
+    "鼓槽物理合理性（单槽叠键 ≤6 且 ≥5 键槽数=0）": {
+     "status": "PASS",
+     "value": "max_keys_per_slot=4, slots_ge5=0"
+    },
+    "鼓键位均在常规鼓组 GM35–59（无拉丁/装饰类临键）": {
+     "status": "PASS",
+     "value": "non_kit={}"
+    },
+    "有音高音符弱音频证据比例 (rel<0.25)": {
+     "status": "PASS",
+     "value": "13.4%"
+    },
+    "主旋律音为原曲中音区最强峰比例 (top1)": {
+     "status": "PASS",
+     "value": "69.4%"
+    },
+    "旋律被伴奏同音叠奏比例": {
+     "status": "PASS",
+     "value": "0.0%"
+    },
+    "旋律空小节数": {
+     "status": "PASS",
+     "value": 2
+    },
+    "和声逐拍余弦（非空拍均值 ≥0.75）": {
+     "status": "WARN",
+     "value": 0.701
+    },
+    "谱面空白拍对应原曲有声（能量>10%中位）": {
+     "status": "PASS",
+     "value": 0
+    },
+    "声部冗余（同时发声 p90 ≤12 且 Piano×Guitar 同度槽 ≤200）": {
+     "status": "PASS",
+     "value": "p90=12.0, P×G=0"
+    },
+    "表情/奏法记号（wedge/slur/pedal/articulations）": {
+     "status": "PASS",
+     "value": true
+    },
+    "全局频带平衡（各带 |diff|≤3 dB，仅全局不是结论）": {
+     "status": "PASS",
+     "value": true
+    },
+    "分段频带平衡（每段每带 |diff|≤3 dB）": {
+     "status": "FAIL",
+     "value": "3 段不合格"
+    },
+    "分段 RMS（每段 |diff|≤2 dB）": {
+     "status": "PASS",
+     "value": "0 段不合格"
+    },
+    "最差 4 小节窗口频带 MAE ≤4 dB": {
+     "status": "PASS",
+     "value": "2.79 dB (bars 4–7)"
+    },
+    "响度包络相关 ≥0.90": {
+     "status": "PASS",
+     "value": 0.95
+    },
+    "onset 包络相关 ≥0.75": {
+     "status": "PASS",
+     "value": 0.792
+    },
+    "立体声宽度（corr_LR 接近原曲 ±0.15）": {
+     "status": "WARN",
+     "value": 0.761
+    }
+   }
+  }
+ },
+ "gate_delta": {
+  "exit_code": 0,
+  "blocking": [],
+  "warnings": [
+   "1 pre-existing baseline FAIL(s) allowed"
+  ],
+  "contract": {
+   "status": "PASS",
+   "notes": {
+    "melody": 231,
+    "harmony_bass": 394,
+    "accompaniment": 1999,
+    "drums": 1186
+   },
+   "expression": "present"
+  },
+  "structure_issues": [],
+  "regressions": [],
+  "improvements": [],
+  "changed_checks": [
+   {
+    "name": "主旋律音为原曲中音区最强峰比例 (top1)",
+    "baseline": "PASS",
+    "candidate": "PASS",
+    "baseline_value": "69.4%",
+    "candidate_value": "68.8%"
+   },
+   {
+    "name": "和声逐拍余弦（非空拍均值 ≥0.75）",
+    "baseline": "WARN",
+    "candidate": "WARN",
+    "baseline_value": 0.701,
+    "candidate_value": 0.7
+   },
+   {
+    "name": "onset 包络相关 ≥0.75",
+    "baseline": "PASS",
+    "candidate": "PASS",
+    "baseline_value": 0.791,
+    "candidate_value": 0.792
+   }
+  ],
+  "new_fails_vs_baseline": [],
+  "pre_existing_baseline_fails": [
+   "分段频带平衡（每段每带 |diff|≤3 dB）"
+  ],
+  "strict_contract_note": "layers/melody_v12{,_smooth,_conservative}.json each PASS contracts.py validate without --allow-overlap; local compose/gates used --allow-overlap only because accompaniment_v12 still carries v11 overlaps."
+ },
+ "tests": {
+  "script": "agents/melody/test_melody_v12.py",
+  "n_tests": 49,
+  "n_pass": 49,
+  "n_fail": 0,
+  "coverage": [
+   "extract_melody_v8 default (210 notes) and audio_fallback=True reproduce layers/melody_v11.json exactly (legacy bug preserved)",
+   "strict monophony / zero overlap for main, smooth, conservative",
+   "provenance completeness, no guessed, no confidence<0.4",
+   "fallback bars expected (15,16,17,35,39,40,42,68,69), bar42 truncation + fallback, bar69 reconciliation",
+   "leaps/empty bars/doubling thresholds, negative overlap contract test"
+  ],
+  "other_checks": [
+   "D:/Python/python.exe 10_总谱工程/scripts/flow/contracts.py validate layers/melody_v12.json layers/melody_v12_smooth.json layers/melody_v12_conservative.json -> OK (strict)",
+   "compose_score + MuseScore mp3 + audit_score + run_gates --allow-overlap --allow-baseline-fails (local other layers still v11 overlap) -> exit_code=0"
+  ]
+ },
+ "layer_provenance_summary": {
+  "main": {
+   "note_count": 231,
+   "origin_counts": {
+    "viterbi": 209,
+    "fallback": 20,
+    "fallback_reconcile": 2
+   },
+   "flag_counts": {
+    "audio_fallback": 22,
+    "fallback_leap_smoothed": 2,
+    "cross_bar_truncated": 1,
+    "leap_smoothed": 1,
+    "v12_reconciled": 2
+   },
+   "fallback_notes": 22,
+   "leaps_ge9": 10,
+   "max_leap": 12,
+   "empty_bars": [
+    70,
+    71
+   ],
+   "low_confidence_notes": [
+    {
+     "start_e8": 189,
+     "end_e8": 192,
+     "midi": 65,
+     "confidence": 0.5,
+     "flags": [
+      "audio_fallback",
+      "fallback_leap_smoothed"
+     ]
+    },
+    {
+     "start_e8": 645,
+     "end_e8": 646,
+     "midi": 74,
+     "confidence": 0.57,
+     "flags": [
+      "leap_smoothed"
+     ]
+    },
+    {
+     "start_e8": 198,
+     "end_e8": 204,
+     "midi": 72,
+     "confidence": 0.68,
+     "flags": [
+      "audio_fallback",
+      "fallback_leap_smoothed"
+     ]
+    },
+    {
+     "start_e8": 429,
+     "end_e8": 432,
+     "midi": 70,
+     "confidence": 0.7,
+     "flags": [
+      "audio_fallback"
+     ]
+    }
+   ],
+   "guessed_notes": []
+  },
+  "smooth_notes": 229,
+  "conservative_notes": 232
+ },
+ "listening_cues": [
+  {
+   "t_start_s": 39.19,
+   "t_end_s": 46.94,
+   "bars": "15-17",
+   "section": "A",
+   "expected": "v12 main fallback phrase 70-72-69-65-70-65-72(198-204)-70-65-67 (v11 was 70-72-69-60-70-65-72-60-70-65-67)",
+   "suspicion": "Check 189 (changed 60->65) and 201 (changed 60->72, merged with 198); also 177(60)->180(70) 10-semitone rise."
+  },
+  {
+   "t_start_s": 92.74,
+   "t_end_s": 93.39,
+   "bars": "35",
+   "section": "C",
+   "expected": "single fallback note 70 (Bb4) conf 0.70",
+   "suspicion": "Cached CQT top1 is 70 but audit CQT top1 is 72 (70 rank4 rel .837); confirm Bb vs C."
+  },
+  {
+   "t_start_s": 108.23,
+   "t_end_s": 111.45,
+   "bars": "41-42",
+   "section": "C",
+   "expected": "sustained G4 501-504 truncated + fallback beats 504:74, 507:67, 510:72, 513:60",
+   "suspicion": "Model leads (dettato synth lead, 07 Lead) sustain G4 501-513.6; CQT beat tops give D-G-C-C. Switch bar_conflict_mode=keep_sustain if sustained G4 is right."
+  },
+  {
+   "t_start_s": 139.2,
+   "t_end_s": 139.63,
+   "bars": "53 (slot 645)",
+   "section": "E",
+   "expected": "smoothed short note 74 (D5) instead of v11 77 (F5) to cap max leap at 12",
+   "suspicion": "CQT top1 at slot 645 is 77 (audit amp 2.04); 74 is a pool alternative (dstr/mstr)."
+  },
+  {
+   "t_start_s": 177.91,
+   "t_end_s": 181.13,
+   "bars": "68-69",
+   "section": "Outro",
+   "expected": "G4 (67) 825-828 and 828-840 replacing Viterbi G5 (79) octave fold",
+   "suspicion": "Confirm octave: CQT all four bar69 beats top1=67 amp>=2.0; condA/midi07 lead=67; Viterbi 79 came from mstr 67+12."
+  }
+ ],
+ "unresolved": [
+  "No gold standard: top1/leap are heuristic; bar42 (sustain G4 vs beat tops D-G-C-C) and bar53 (77 vs 74) need listening confirmation.",
+  "Main A-section melody support slightly lower than v11 (n 53->52, top1 77.4->75.0, mean_rel .964->.956) as the cost of cutting >=9 semitone leaps from 14 to 10; C section unchanged.",
+  "Expression layer (v11 marks) has 8 missing note_marks targets for main (273/281 applied; smooth 17); gate still PASS, needs Agent D/integrator regeneration/remap.",
+  "Integration: local compose/audit used --allow-overlap because accompaniment_v12 still has v11 overlaps; after merging Agent A/C re-run compose/audit strict and re-check melody unisons (avoid_active used current accompaniment_v12; main doubled=0/231 now).",
+  "Pre-existing section-band FAIL remains (3 segments); Outro band shape changed from lowmid -3.3/high +3.4 to mid -3.7, no new FAIL and no threshold changes.",
+  "CQT cache vs audit CQT discrepancy (cached cqt_o_max top1 ~79% on v11 notes vs official audit 69.4%); fallback/smoothing follows cached CQT per existing pipeline.",
+  "Smoothed/reconciled notes (189->65, 201->72, 645->74, bar69 79->67) are evidence trade-offs and can be individually disabled via params; conservative variant keeps all v11 pitches/fallback choices and only truncates the two overlapping sustained notes.",
+  "Bar-boundary truncations (501-504 and 825-828) become separate attacks in MusicXML rather than tied continuations; tie handling would belong to composer/expression layers."
+ ]
+}

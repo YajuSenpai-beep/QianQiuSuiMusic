@@ -3,7 +3,7 @@
   "agent": "Agent E (评测/金标/对抗/CI 独立验收)",
   "branch": "agent/eval",
   "base_commit": "030a179",
-  "commit": "",
+  "commit": "1aeeb9e2afab142e79f2483a83ac3f9c0c30fda1",
   "changed_files": [
     "golden/README.md",
     "golden/schema.json",

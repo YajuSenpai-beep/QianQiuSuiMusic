@@ -1,0 +1,2611 @@
+{
+ "schema_version": "arrangement_facts_v12",
+ "source": {
+  "chords": "facts/chords_v12.json",
+  "score_baseline_layers": "layers/*_v11.json (frozen v11 voice/texture baseline)",
+  "original_stems": "evidence_cache.stem(bass|drums|other|vocals)",
+  "original_audio_slot": "evidence_cache.slot_audio() o_rms/o_centroid/o_band_p/o_flux",
+  "audit": "10_总谱工程/audits/v11_audit.json"
+ },
+ "grid": {
+  "e8_s": 0.21506,
+  "bar0_s": 0.48331999999999997,
+  "bar_s": 2.58072,
+  "n_bars": 72,
+  "sections": [
+   {
+    "name": "Intro",
+    "first_bar": 0,
+    "last_bar": 4,
+    "first_slot": 0,
+    "last_slot": 60,
+    "start_s": 0.483,
+    "end_s": 13.387
+   },
+   {
+    "name": "A",
+    "first_bar": 5,
+    "last_bar": 18,
+    "first_slot": 60,
+    "last_slot": 228,
+    "start_s": 13.387,
+    "end_s": 49.517
+   },
+   {
+    "name": "B",
+    "first_bar": 19,
+    "last_bar": 34,
+    "first_slot": 228,
+    "last_slot": 420,
+    "start_s": 49.517,
+    "end_s": 90.809
+   },
+   {
+    "name": "C",
+    "first_bar": 35,
+    "last_bar": 43,
+    "first_slot": 420,
+    "last_slot": 528,
+    "start_s": 90.809,
+    "end_s": 114.035
+   },
+   {
+    "name": "D",
+    "first_bar": 44,
+    "last_bar": 50,
+    "first_slot": 528,
+    "last_slot": 612,
+    "start_s": 114.035,
+    "end_s": 132.1
+   },
+   {
+    "name": "E",
+    "first_bar": 51,
+    "last_bar": 67,
+    "first_slot": 612,
+    "last_slot": 816,
+    "start_s": 132.1,
+    "end_s": 175.972
+   },
+   {
+    "name": "Outro",
+    "first_bar": 68,
+    "last_bar": 71,
+    "first_slot": 816,
+    "last_slot": 864,
+    "start_s": 175.972,
+    "end_s": 186.295
+   }
+  ]
+ },
+ "part_global_baseline_v11": {
+  "1 Lead Melody": {
+   "attacks": 232,
+   "active_slots": 643,
+   "midi_range": [
+    60,
+    79
+   ],
+   "rhythm_onset_hist12": [
+    22,
+    7,
+    11,
+    45,
+    6,
+    18,
+    22,
+    13,
+    6,
+    59,
+    7,
+    16
+   ]
+  },
+  "2 Strings": {
+   "attacks": 303,
+   "active_slots": 461,
+   "midi_range": [
+    41,
+    91
+   ],
+   "rhythm_onset_hist12": [
+    17,
+    11,
+    9,
+    80,
+    0,
+    17,
+    18,
+    24,
+    12,
+    98,
+    4,
+    13
+   ]
+  },
+  "3 Piano": {
+   "attacks": 1015,
+   "active_slots": 462,
+   "midi_range": [
+    36,
+    79
+   ],
+   "rhythm_onset_hist12": [
+    96,
+    68,
+    60,
+    137,
+    53,
+    65,
+    68,
+    84,
+    62,
+    176,
+    71,
+    75
+   ]
+  },
+  "4 Guitar": {
+   "attacks": 528,
+   "active_slots": 609,
+   "midi_range": [
+    41,
+    82
+   ],
+   "rhythm_onset_hist12": [
+    43,
+    17,
+    23,
+    75,
+    28,
+    31,
+    54,
+    29,
+    33,
+    134,
+    22,
+    39
+   ]
+  },
+  "5 Banjo Pluck": {
+   "attacks": 153,
+   "active_slots": 143,
+   "midi_range": [
+    46,
+    79
+   ],
+   "rhythm_onset_hist12": [
+    14,
+    7,
+    15,
+    12,
+    10,
+    8,
+    16,
+    12,
+    15,
+    16,
+    14,
+    14
+   ]
+  },
+  "6 Bass": {
+   "attacks": 394,
+   "active_slots": 743,
+   "midi_range": [
+    29,
+    43
+   ],
+   "rhythm_onset_hist12": [
+    38,
+    25,
+    32,
+    48,
+    18,
+    24,
+    33,
+    36,
+    22,
+    67,
+    22,
+    29
+   ]
+  }
+ },
+ "sections": [
+  {
+   "section": "Intro",
+   "first_bar": 0,
+   "last_bar": 4,
+   "start_slot": 0,
+   "end_slot": 60,
+   "start_s": 0.483,
+   "end_s": 13.387,
+   "original": {
+    "stems": {
+     "bass": {
+      "rms_db": -68.43,
+      "mean_rms": 0.0003,
+      "centroid_hz": 292.1,
+      "flux_mean": 5.55,
+      "band_power_db": [
+       -19.64,
+       -13.99,
+       -15.86,
+       -25.9,
+       -33.57
+      ]
+     },
+     "drums": {
+      "rms_db": -19.99,
+      "mean_rms": 0.087,
+      "centroid_hz": 93.8,
+      "flux_mean": 120.51,
+      "band_power_db": [
+       38.03,
+       29.56,
+       23.88,
+       11.71,
+       3.76
+      ]
+     },
+     "other": {
+      "rms_db": -20.85,
+      "mean_rms": 0.0667,
+      "centroid_hz": 484.8,
+      "flux_mean": 74.23,
+      "band_power_db": [
+       25.59,
+       36.99,
+       29.96,
+       20.02,
+       8.33
+      ]
+     },
+     "vocals": {
+      "rms_db": -29.65,
+      "mean_rms": 0.0226,
+      "centroid_hz": 762.8,
+      "flux_mean": 47.36,
+      "band_power_db": [
+       -14.19,
+       16.57,
+       28.93,
+       13.95,
+       -0.31
+      ]
+     }
+    },
+    "audio": {
+     "rms_db": -16.62,
+     "centroid_hz": 825.6,
+     "flux_mean": 147.2,
+     "band_power_db": [
+      38.67,
+      38.23,
+      34.02,
+      22.74,
+      11.16
+     ]
+    }
+   },
+   "score_v11_parts": {
+    "1 Lead Melody": {
+     "attacks": 8,
+     "attacks_per_bar": 1.6,
+     "active_slots": 40,
+     "midi_range": [
+      67,
+      74
+     ],
+     "pitch_classes": [
+      "Bb",
+      "C",
+      "D",
+      "G"
+     ],
+     "onset_hist12": [
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      3,
+      0,
+      1
+     ]
+    },
+    "2 Strings": {
+     "attacks": 0,
+     "active_slots": 0
+    },
+    "3 Piano": {
+     "attacks": 0,
+     "active_slots": 0
+    },
+    "4 Guitar": {
+     "attacks": 24,
+     "attacks_per_bar": 4.8,
+     "active_slots": 51,
+     "midi_range": [
+      43,
+      67
+     ],
+     "pitch_classes": [
+      "C",
+      "D",
+      "G"
+     ],
+     "onset_hist12": [
+      0,
+      0,
+      0,
+      1,
+      5,
+      0,
+      4,
+      0,
+      0,
+      10,
+      0,
+      4
+     ]
+    },
+    "5 Banjo Pluck": {
+     "attacks": 0,
+     "active_slots": 0
+    },
+    "6 Bass": {
+     "attacks": 7,
+     "attacks_per_bar": 1.4,
+     "active_slots": 47,
+     "midi_range": [
+      31,
+      31
+     ],
+     "pitch_classes": [
+      "G"
+     ],
+     "onset_hist12": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      3,
+      0,
+      1
+     ]
+    },
+    "7 Drums": {
+     "attacks": 15,
+     "attacks_per_bar": 3.0,
+     "active_slots": 7,
+     "midi_range": [
+      36,
+      45
+     ],
+     "pitch_classes": [
+      "A",
+      "C",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0,
+      9,
+      0,
+      0
+     ]
+    }
+   },
+   "harmony_v11_section_cos_from_audit": 0.532,
+   "harmony_v11_section_mean_bar_cos": 0.483,
+   "v11_band_diffs_dB_from_audit": {
+    "low_30_150": -1.1,
+    "lowmid_150_500": -4.3,
+    "mid_500_2k": 0.0,
+    "high_2_6k": -2.8,
+    "air_6_11k": -7.2
+   },
+   "chord_progression_by_bar": [
+    "Gmin/Fmaj/G5",
+    "G5/Gsus",
+    "Gsus/Gmin",
+    "Gsus/Gmin",
+    "Gmin"
+   ],
+   "chord_quality_counts": {
+    "min": 10,
+    "maj": 1,
+    "5": 4,
+    "sus": 5
+   },
+   "chord_root_counts": {
+    "G": 19,
+    "F": 1
+   },
+   "score_texture_counts": {
+    "no-sustained-pad": 5,
+    "sparse": 1,
+    "no-bass-attack": 1
+   },
+   "register_hist_score_total": {
+    "low_le47": 21,
+    "mid_48_71": 33,
+    "high_ge72": 3
+   },
+   "agent_c_recommendations": [
+    "no Strings/Piano pad: add sustained mid-register chord tones",
+    "add/strengthen C,Eb,Bb,F in mid register",
+    "orig-dominant pcs missing in score: C#,C,F#",
+    "bass attack gap: add root/chord-tone bass (or cue Agent A)",
+    "add/strengthen D,Eb in mid register",
+    "v11 band gaps (mock-orig dB): lowmid_150_500:-4.3, high_2_6k:-2.8, air_6_11k:-7.2",
+    "low harmony bars (<0.65): [0, 2, 3, 4]"
+   ]
+  },
+  {
+   "section": "A",
+   "first_bar": 5,
+   "last_bar": 18,
+   "start_slot": 60,
+   "end_slot": 228,
+   "start_s": 13.387,
+   "end_s": 49.517,
+   "original": {
+    "stems": {
+     "bass": {
+      "rms_db": -23.46,
+      "mean_rms": 0.0567,
+      "centroid_hz": 66.4,
+      "flux_mean": 15.86,
+      "band_power_db": [
+       33.22,
+       7.0,
+       -6.76,
+       -18.68,
+       -23.73
+      ]
+     },
+     "drums": {
+      "rms_db": -22.5,
+      "mean_rms": 0.0663,
+      "centroid_hz": 105.7,
+      "flux_mean": 183.87,
+      "band_power_db": [
+       34.79,
+       28.15,
+       22.48,
+       12.29,
+       2.35
+      ]
+     },
+     "other": {
+      "rms_db": -22.67,
+      "mean_rms": 0.0668,
+      "centroid_hz": 633.7,
+      "flux_mean": 126.3,
+      "band_power_db": [
+       24.31,
+       33.54,
+       31.97,
+       21.67,
+       5.68
+      ]
+     },
+     "vocals": {
+      "rms_db": -31.57,
+      "mean_rms": 0.0143,
+      "centroid_hz": 532.9,
+      "flux_mean": 30.94,
+      "band_power_db": [
+       -18.59,
+       17.78,
+       26.63,
+       14.15,
+       0.72
+      ]
+     }
+    },
+    "audio": {
+     "rms_db": -16.82,
+     "centroid_hz": 313.6,
+     "flux_mean": 191.26,
+     "band_power_db": [
+      38.46,
+      35.8,
+      34.39,
+      23.93,
+      9.85
+     ]
+    }
+   },
+   "score_v11_parts": {
+    "1 Lead Melody": {
+     "attacks": 53,
+     "attacks_per_bar": 3.79,
+     "active_slots": 114,
+     "midi_range": [
+      60,
+      72
+     ],
+     "pitch_classes": [
+      "A",
+      "Bb",
+      "C",
+      "D",
+      "E",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      6,
+      2,
+      4,
+      7,
+      3,
+      5,
+      6,
+      2,
+      2,
+      11,
+      2,
+      3
+     ]
+    },
+    "2 Strings": {
+     "attacks": 6,
+     "attacks_per_bar": 0.43,
+     "active_slots": 7,
+     "midi_range": [
+      72,
+      84
+     ],
+     "pitch_classes": [
+      "Bb",
+      "C",
+      "F"
+     ],
+     "onset_hist12": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      3,
+      1,
+      0,
+      0
+     ]
+    },
+    "3 Piano": {
+     "attacks": 0,
+     "active_slots": 0
+    },
+    "4 Guitar": {
+     "attacks": 245,
+     "attacks_per_bar": 17.5,
+     "active_slots": 168,
+     "midi_range": [
+      41,
+      82
+     ],
+     "pitch_classes": [
+      "A",
+      "Bb",
+      "C",
+      "D",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      21,
+      13,
+      17,
+      24,
+      15,
+      16,
+      25,
+      17,
+      21,
+      47,
+      13,
+      16
+     ]
+    },
+    "5 Banjo Pluck": {
+     "attacks": 122,
+     "attacks_per_bar": 8.71,
+     "active_slots": 97,
+     "midi_range": [
+      46,
+      79
+     ],
+     "pitch_classes": [
+      "Bb",
+      "C",
+      "D",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      13,
+      7,
+      11,
+      11,
+      10,
+      6,
+      14,
+      11,
+      12,
+      8,
+      10,
+      9
+     ]
+    },
+    "6 Bass": {
+     "attacks": 19,
+     "attacks_per_bar": 1.36,
+     "active_slots": 150,
+     "midi_range": [
+      29,
+      39
+     ],
+     "pitch_classes": [
+      "Bb",
+      "C",
+      "D",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      2,
+      1,
+      0,
+      13,
+      0,
+      0
+     ]
+    },
+    "7 Drums": {
+     "attacks": 182,
+     "attacks_per_bar": 13.0,
+     "active_slots": 126,
+     "midi_range": [
+      36,
+      46
+     ],
+     "pitch_classes": [
+      "Bb",
+      "C",
+      "D",
+      "F#"
+     ],
+     "onset_hist12": [
+      15,
+      11,
+      12,
+      16,
+      10,
+      13,
+      23,
+      11,
+      11,
+      38,
+      11,
+      11
+     ]
+    }
+   },
+   "harmony_v11_section_cos_from_audit": 0.656,
+   "harmony_v11_section_mean_bar_cos": 0.652,
+   "v11_band_diffs_dB_from_audit": {
+    "low_30_150": -2.1,
+    "lowmid_150_500": 0.7,
+    "mid_500_2k": 1.3,
+    "high_2_6k": 0.4,
+    "air_6_11k": 2.3
+   },
+   "chord_progression_by_bar": [
+    "Gmin/Gsus",
+    "Dsus/Cmin/Gsus",
+    "G5",
+    "G5/Gsus",
+    "Gmin/G7/Dsus",
+    "Dsus/Dmin/Dsus/Ebmaj",
+    "Ebmaj/Cmin",
+    "C7/Dmin/Gsus",
+    "Gmin7/Gsus/Dsus",
+    "Dmin/Dsus/Bbmaj",
+    "Bbmaj/Fmaj",
+    "Fsus/F5",
+    "Fsus/Fmaj/Csus",
+    "Fsus/Fmaj/Gmin7"
+   ],
+   "chord_quality_counts": {
+    "min": 13,
+    "sus": 19,
+    "5": 8,
+    "7": 2,
+    "maj": 12,
+    "min7": 2
+   },
+   "chord_root_counts": {
+    "G": 21,
+    "D": 11,
+    "C": 6,
+    "Eb": 4,
+    "Bb": 4,
+    "F": 10
+   },
+   "score_texture_counts": {
+    "sparse": 1,
+    "no-bass-attack": 1,
+    "no-sustained-pad": 11,
+    "balanced": 2,
+    "banjo-pluck": 5,
+    "dense-guitar": 2
+   },
+   "register_hist_score_total": {
+    "low_le47": 92,
+    "mid_48_71": 334,
+    "high_ge72": 65
+   },
+   "agent_c_recommendations": [
+    "no Strings/Piano pad: add sustained mid-register chord tones",
+    "add/strengthen C in mid register",
+    "add/strengthen Bb,D,C,A in mid register",
+    "bass attack gap: add root/chord-tone bass (or cue Agent A)",
+    "orig-dominant pcs missing in score: C,C#",
+    "v11 band gaps (mock-orig dB): low_30_150:-2.1, air_6_11k:+2.3",
+    "low harmony bars (<0.65): [5, 6, 8, 9, 10, 13, 14, 15]"
+   ]
+  },
+  {
+   "section": "B",
+   "first_bar": 19,
+   "last_bar": 34,
+   "start_slot": 228,
+   "end_slot": 420,
+   "start_s": 49.517,
+   "end_s": 90.809,
+   "original": {
+    "stems": {
+     "bass": {
+      "rms_db": -23.35,
+      "mean_rms": 0.0656,
+      "centroid_hz": 41.3,
+      "flux_mean": 21.17,
+      "band_power_db": [
+       34.22,
+       11.32,
+       -3.76,
+       -14.45,
+       -21.65
+      ]
+     },
+     "drums": {
+      "rms_db": -21.24,
+      "mean_rms": 0.0817,
+      "centroid_hz": 157.3,
+      "flux_mean": 377.95,
+      "band_power_db": [
+       36.84,
+       28.25,
+       23.84,
+       16.5,
+       10.37
+      ]
+     },
+     "other": {
+      "rms_db": -18.59,
+      "mean_rms": 0.1161,
+      "centroid_hz": 920.4,
+      "flux_mean": 137.63,
+      "band_power_db": [
+       27.9,
+       35.51,
+       37.37,
+       30.8,
+       15.9
+      ]
+     },
+     "vocals": {
+      "rms_db": -31.97,
+      "mean_rms": 0.0109,
+      "centroid_hz": 879.2,
+      "flux_mean": 23.6,
+      "band_power_db": [
+       -20.39,
+       6.53,
+       26.9,
+       6.74,
+       -1.01
+      ]
+     }
+    },
+    "audio": {
+     "rms_db": -14.64,
+     "centroid_hz": 552.9,
+     "flux_mean": 227.09,
+     "band_power_db": [
+      40.52,
+      37.29,
+      38.81,
+      31.67,
+      18.55
+     ]
+    }
+   },
+   "score_v11_parts": {
+    "1 Lead Melody": {
+     "attacks": 44,
+     "attacks_per_bar": 2.75,
+     "active_slots": 166,
+     "midi_range": [
+      60,
+      79
+     ],
+     "pitch_classes": [
+      "Bb",
+      "C",
+      "D",
+      "E",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      3,
+      1,
+      0,
+      13,
+      1,
+      0,
+      3,
+      1,
+      0,
+      16,
+      3,
+      3
+     ]
+    },
+    "2 Strings": {
+     "attacks": 25,
+     "attacks_per_bar": 1.56,
+     "active_slots": 140,
+     "midi_range": [
+      72,
+      89
+     ],
+     "pitch_classes": [
+      "Bb",
+      "C",
+      "D",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      1,
+      0,
+      0,
+      11,
+      2,
+      1
+     ]
+    },
+    "3 Piano": {
+     "attacks": 19,
+     "attacks_per_bar": 1.19,
+     "active_slots": 58,
+     "midi_range": [
+      46,
+      67
+     ],
+     "pitch_classes": [
+      "Bb",
+      "C",
+      "D",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      3,
+      1,
+      0,
+      5,
+      0,
+      2,
+      2,
+      0,
+      2,
+      4,
+      0,
+      0
+     ]
+    },
+    "4 Guitar": {
+     "attacks": 136,
+     "attacks_per_bar": 8.5,
+     "active_slots": 191,
+     "midi_range": [
+      41,
+      79
+     ],
+     "pitch_classes": [
+      "A",
+      "Bb",
+      "C",
+      "D",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      7,
+      0,
+      0,
+      31,
+      2,
+      6,
+      14,
+      7,
+      1,
+      59,
+      4,
+      5
+     ]
+    },
+    "5 Banjo Pluck": {
+     "attacks": 1,
+     "attacks_per_bar": 0.06,
+     "active_slots": 1,
+     "midi_range": [
+      58,
+      58
+     ],
+     "pitch_classes": [
+      "Bb"
+     ],
+     "onset_hist12": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "6 Bass": {
+     "attacks": 87,
+     "attacks_per_bar": 5.44,
+     "active_slots": 163,
+     "midi_range": [
+      29,
+      41
+     ],
+     "pitch_classes": [
+      "A",
+      "Bb",
+      "C",
+      "D",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      11,
+      5,
+      6,
+      14,
+      3,
+      6,
+      10,
+      7,
+      6,
+      16,
+      1,
+      2
+     ]
+    },
+    "7 Drums": {
+     "attacks": 333,
+     "attacks_per_bar": 20.81,
+     "active_slots": 167,
+     "midi_range": [
+      36,
+      51
+     ],
+     "pitch_classes": [
+      "C",
+      "C#",
+      "D",
+      "Eb",
+      "F#"
+     ],
+     "onset_hist12": [
+      36,
+      18,
+      22,
+      48,
+      10,
+      36,
+      30,
+      37,
+      22,
+      52,
+      3,
+      19
+     ]
+    }
+   },
+   "harmony_v11_section_cos_from_audit": 0.73,
+   "harmony_v11_section_mean_bar_cos": 0.727,
+   "v11_band_diffs_dB_from_audit": {
+    "low_30_150": -1.1,
+    "lowmid_150_500": 1.7,
+    "mid_500_2k": 2.5,
+    "high_2_6k": -2.3,
+    "air_6_11k": -1.5
+   },
+   "chord_progression_by_bar": [
+    "Gmin7/G5",
+    "G5/A5/Bbmaj/Ebmaj7",
+    "Ebmaj7",
+    "Ebmaj7/Dmaj7/Cmin",
+    "Cmin",
+    "Cmin/Dmin/Fmaj",
+    "Dmin/F5",
+    "F5/G7",
+    "G7/G5/Fmaj",
+    "Fmaj/Fsus/Ebmaj7",
+    "Ebmaj/Dmin",
+    "Dmin/C7",
+    "C7/C5/Fsus",
+    "Fsus/Bbmaj",
+    "Bbmaj/Gmin7/Fmaj",
+    "Fmaj"
+   ],
+   "chord_quality_counts": {
+    "min7": 3,
+    "5": 12,
+    "maj": 16,
+    "maj7": 9,
+    "min": 15,
+    "7": 5,
+    "sus": 4
+   },
+   "chord_root_counts": {
+    "G": 11,
+    "A": 1,
+    "Bb": 5,
+    "Eb": 10,
+    "D": 11,
+    "C": 10,
+    "F": 16
+   },
+   "score_texture_counts": {
+    "balanced": 14,
+    "no-sustained-pad": 2
+   },
+   "register_hist_score_total": {
+    "low_le47": 142,
+    "mid_48_71": 214,
+    "high_ge72": 58
+   },
+   "agent_c_recommendations": [
+    "add/strengthen C in mid register",
+    "add/strengthen F in mid register",
+    "orig-dominant pcs missing in score: C#",
+    "orig-dominant pcs missing in score: F,F#",
+    "orig-dominant pcs missing in score: F,E",
+    "v11 band gaps (mock-orig dB): mid_500_2k:+2.5, high_2_6k:-2.3",
+    "low harmony bars (<0.65): [32]"
+   ]
+  },
+  {
+   "section": "C",
+   "first_bar": 35,
+   "last_bar": 43,
+   "start_slot": 420,
+   "end_slot": 528,
+   "start_s": 90.809,
+   "end_s": 114.035,
+   "original": {
+    "stems": {
+     "bass": {
+      "rms_db": -23.51,
+      "mean_rms": 0.0625,
+      "centroid_hz": 75.8,
+      "flux_mean": 73.62,
+      "band_power_db": [
+       35.01,
+       24.2,
+       11.58,
+       -3.14,
+       -22.22
+      ]
+     },
+     "drums": {
+      "rms_db": -21.0,
+      "mean_rms": 0.0753,
+      "centroid_hz": 254.8,
+      "flux_mean": 338.24,
+      "band_power_db": [
+       37.38,
+       25.35,
+       20.67,
+       18.35,
+       11.2
+      ]
+     },
+     "other": {
+      "rms_db": -24.79,
+      "mean_rms": 0.0549,
+      "centroid_hz": 480.4,
+      "flux_mean": 167.14,
+      "band_power_db": [
+       25.63,
+       31.44,
+       28.87,
+       17.68,
+       2.33
+      ]
+     },
+     "vocals": {
+      "rms_db": -31.12,
+      "mean_rms": 0.0177,
+      "centroid_hz": 902.8,
+      "flux_mean": 50.05,
+      "band_power_db": [
+       -18.51,
+       11.51,
+       27.62,
+       11.89,
+       -0.7
+      ]
+     }
+    },
+    "audio": {
+     "rms_db": -16.57,
+     "centroid_hz": 274.3,
+     "flux_mean": 285.85,
+     "band_power_db": [
+      40.52,
+      34.88,
+      33.53,
+      23.84,
+      13.37
+     ]
+    }
+   },
+   "score_v11_parts": {
+    "1 Lead Melody": {
+     "attacks": 27,
+     "attacks_per_bar": 3.0,
+     "active_slots": 68,
+     "midi_range": [
+      60,
+      74
+     ],
+     "pitch_classes": [
+      "Bb",
+      "C",
+      "D",
+      "E",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      5,
+      0,
+      1,
+      5,
+      0,
+      2,
+      6,
+      0,
+      1,
+      6,
+      0,
+      1
+     ]
+    },
+    "2 Strings": {
+     "attacks": 3,
+     "attacks_per_bar": 0.33,
+     "active_slots": 5,
+     "midi_range": [
+      77,
+      79
+     ],
+     "pitch_classes": [
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    "3 Piano": {
+     "attacks": 187,
+     "attacks_per_bar": 20.78,
+     "active_slots": 92,
+     "midi_range": [
+      36,
+      74
+     ],
+     "pitch_classes": [
+      "Bb",
+      "C",
+      "D",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      23,
+      11,
+      8,
+      19,
+      13,
+      13,
+      13,
+      14,
+      11,
+      29,
+      15,
+      18
+     ]
+    },
+    "4 Guitar": {
+     "attacks": 21,
+     "attacks_per_bar": 2.33,
+     "active_slots": 54,
+     "midi_range": [
+      50,
+      65
+     ],
+     "pitch_classes": [
+      "Bb",
+      "C",
+      "D",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      1,
+      0,
+      0,
+      7,
+      0,
+      2,
+      1,
+      0,
+      1,
+      6,
+      0,
+      3
+     ]
+    },
+    "5 Banjo Pluck": {
+     "attacks": 22,
+     "attacks_per_bar": 2.44,
+     "active_slots": 29,
+     "midi_range": [
+      51,
+      58
+     ],
+     "pitch_classes": [
+      "Bb",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      0,
+      0,
+      3,
+      1,
+      0,
+      1,
+      2,
+      0,
+      3,
+      4,
+      4,
+      4
+     ]
+    },
+    "6 Bass": {
+     "attacks": 94,
+     "attacks_per_bar": 10.44,
+     "active_slots": 100,
+     "midi_range": [
+      29,
+      43
+     ],
+     "pitch_classes": [
+      "C",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      8,
+      8,
+      8,
+      8,
+      7,
+      7,
+      7,
+      7,
+      7,
+      9,
+      9,
+      9
+     ]
+    },
+    "7 Drums": {
+     "attacks": 177,
+     "attacks_per_bar": 19.67,
+     "active_slots": 94,
+     "midi_range": [
+      36,
+      54
+     ],
+     "pitch_classes": [
+      "C",
+      "D",
+      "F#"
+     ],
+     "onset_hist12": [
+      20,
+      11,
+      15,
+      23,
+      7,
+      11,
+      22,
+      10,
+      9,
+      28,
+      11,
+      10
+     ]
+    }
+   },
+   "harmony_v11_section_cos_from_audit": 0.658,
+   "harmony_v11_section_mean_bar_cos": 0.657,
+   "v11_band_diffs_dB_from_audit": {
+    "low_30_150": -1.3,
+    "lowmid_150_500": 1.9,
+    "mid_500_2k": -0.6,
+    "high_2_6k": -1.3,
+    "air_6_11k": 2.5
+   },
+   "chord_progression_by_bar": [
+    "Fmaj/Gmin",
+    "Gmin/Gmin7",
+    "Gmin7/Ebmaj7",
+    "Ebmaj7/Fmin7/Dmin",
+    "Bbmaj/Cmin/Gsus",
+    "Gsus",
+    "Gmin/Gsus/Ebmaj7",
+    "Ebmaj7/Cmin/Csus",
+    "Gmin7/Dmin/Fmaj/Ebmaj"
+   ],
+   "chord_quality_counts": {
+    "maj": 6,
+    "min": 10,
+    "min7": 7,
+    "maj7": 6,
+    "sus": 7
+   },
+   "chord_root_counts": {
+    "F": 5,
+    "G": 17,
+    "Eb": 7,
+    "D": 2,
+    "Bb": 1,
+    "C": 4
+   },
+   "score_texture_counts": {
+    "balanced": 9
+   },
+   "register_hist_score_total": {
+    "low_le47": 154,
+    "mid_48_71": 207,
+    "high_ge72": 8
+   },
+   "agent_c_recommendations": [
+    "add/strengthen F,Eb in mid register",
+    "orig-dominant pcs missing in score: F",
+    "add/strengthen F in mid register",
+    "add/strengthen D in mid register",
+    "orig-dominant pcs missing in score: C#",
+    "v11 band gaps (mock-orig dB): air_6_11k:+2.5",
+    "low harmony bars (<0.65): [35, 39, 40, 43]"
+   ]
+  },
+  {
+   "section": "D",
+   "first_bar": 44,
+   "last_bar": 50,
+   "start_slot": 528,
+   "end_slot": 612,
+   "start_s": 114.035,
+   "end_s": 132.1,
+   "original": {
+    "stems": {
+     "bass": {
+      "rms_db": -25.51,
+      "mean_rms": 0.0471,
+      "centroid_hz": 90.7,
+      "flux_mean": 26.53,
+      "band_power_db": [
+       33.21,
+       16.35,
+       -2.11,
+       -14.38,
+       -23.25
+      ]
+     },
+     "drums": {
+      "rms_db": -19.29,
+      "mean_rms": 0.0989,
+      "centroid_hz": 121.8,
+      "flux_mean": 417.0,
+      "band_power_db": [
+       39.26,
+       26.7,
+       18.79,
+       17.34,
+       11.56
+      ]
+     },
+     "other": {
+      "rms_db": -19.81,
+      "mean_rms": 0.1014,
+      "centroid_hz": 762.1,
+      "flux_mean": 139.73,
+      "band_power_db": [
+       28.54,
+       35.37,
+       35.55,
+       25.8,
+       13.62
+      ]
+     },
+     "vocals": {
+      "rms_db": -22.13,
+      "mean_rms": 0.0739,
+      "centroid_hz": 999.3,
+      "flux_mean": 77.28,
+      "band_power_db": [
+       -16.55,
+       17.35,
+       36.7,
+       18.61,
+       8.97
+      ]
+     }
+    },
+    "audio": {
+     "rms_db": -13.63,
+     "centroid_hz": 584.9,
+     "flux_mean": 266.45,
+     "band_power_db": [
+      41.62,
+      37.58,
+      40.94,
+      29.04,
+      18.08
+     ]
+    }
+   },
+   "score_v11_parts": {
+    "1 Lead Melody": {
+     "attacks": 18,
+     "attacks_per_bar": 2.57,
+     "active_slots": 81,
+     "midi_range": [
+      62,
+      77
+     ],
+     "pitch_classes": [
+      "C",
+      "D",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      1,
+      0,
+      0,
+      4,
+      0,
+      1,
+      1,
+      2,
+      0,
+      7,
+      0,
+      2
+     ]
+    },
+    "2 Strings": {
+     "attacks": 30,
+     "attacks_per_bar": 4.29,
+     "active_slots": 84,
+     "midi_range": [
+      57,
+      91
+     ],
+     "pitch_classes": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      1,
+      3,
+      0,
+      17,
+      0,
+      1
+     ]
+    },
+    "3 Piano": {
+     "attacks": 281,
+     "attacks_per_bar": 40.14,
+     "active_slots": 84,
+     "midi_range": [
+      39,
+      74
+     ],
+     "pitch_classes": [
+      "A",
+      "Bb",
+      "C",
+      "D",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      22,
+      19,
+      20,
+      26,
+      21,
+      20,
+      22,
+      27,
+      22,
+      38,
+      22,
+      22
+     ]
+    },
+    "4 Guitar": {
+     "attacks": 44,
+     "attacks_per_bar": 6.29,
+     "active_slots": 55,
+     "midi_range": [
+      51,
+      65
+     ],
+     "pitch_classes": [
+      "Bb",
+      "C",
+      "D",
+      "Eb",
+      "F"
+     ],
+     "onset_hist12": [
+      4,
+      4,
+      3,
+      2,
+      3,
+      2,
+      6,
+      2,
+      4,
+      8,
+      2,
+      4
+     ]
+    },
+    "5 Banjo Pluck": {
+     "attacks": 1,
+     "attacks_per_bar": 0.14,
+     "active_slots": 6,
+     "midi_range": [
+      62,
+      62
+     ],
+     "pitch_classes": [
+      "D"
+     ],
+     "onset_hist12": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    "6 Bass": {
+     "attacks": 81,
+     "attacks_per_bar": 11.57,
+     "active_slots": 82,
+     "midi_range": [
+      29,
+      39
+     ],
+     "pitch_classes": [
+      "D",
+      "Eb",
+      "F"
+     ],
+     "onset_hist12": [
+      7,
+      7,
+      7,
+      7,
+      6,
+      6,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7
+     ]
+    },
+    "7 Drums": {
+     "attacks": 174,
+     "attacks_per_bar": 24.86,
+     "active_slots": 78,
+     "midi_range": [
+      36,
+      54
+     ],
+     "pitch_classes": [
+      "Bb",
+      "C",
+      "D",
+      "F#"
+     ],
+     "onset_hist12": [
+      22,
+      9,
+      14,
+      23,
+      4,
+      17,
+      18,
+      13,
+      14,
+      21,
+      9,
+      10
+     ]
+    }
+   },
+   "harmony_v11_section_cos_from_audit": 0.772,
+   "harmony_v11_section_mean_bar_cos": 0.768,
+   "v11_band_diffs_dB_from_audit": {
+    "low_30_150": -1.2,
+    "lowmid_150_500": 1.5,
+    "mid_500_2k": 1.1,
+    "high_2_6k": -1.1,
+    "air_6_11k": -0.4
+   },
+   "chord_progression_by_bar": [
+    "Ebmaj/Ebmaj7",
+    "Ebmaj7/Ebmaj/Ebmaj7",
+    "Ebmaj7",
+    "Ebmaj7/Dmin/Ebmaj7/Csus",
+    "Csus/Dmin",
+    "Dmin/Dmin7",
+    "Dmin/Fmaj"
+   ],
+   "chord_quality_counts": {
+    "maj": 8,
+    "maj7": 9,
+    "min": 5,
+    "sus": 4,
+    "min7": 2
+   },
+   "chord_root_counts": {
+    "Eb": 14,
+    "D": 7,
+    "C": 4,
+    "F": 3
+   },
+   "score_texture_counts": {
+    "dense-piano": 3,
+    "balanced": 4
+   },
+   "register_hist_score_total": {
+    "low_le47": 205,
+    "mid_48_71": 238,
+    "high_ge72": 52
+   },
+   "agent_c_recommendations": [
+    "add/strengthen G in mid register",
+    "add/strengthen Eb,D in mid register",
+    "orig-dominant pcs missing in score: C#"
+   ]
+  },
+  {
+   "section": "E",
+   "first_bar": 51,
+   "last_bar": 67,
+   "start_slot": 612,
+   "end_slot": 816,
+   "start_s": 132.1,
+   "end_s": 175.972,
+   "original": {
+    "stems": {
+     "bass": {
+      "rms_db": -17.88,
+      "mean_rms": 0.1169,
+      "centroid_hz": 83.8,
+      "flux_mean": 29.72,
+      "band_power_db": [
+       40.94,
+       20.4,
+       2.87,
+       -11.16,
+       -20.69
+      ]
+     },
+     "drums": {
+      "rms_db": -18.78,
+      "mean_rms": 0.099,
+      "centroid_hz": 437.0,
+      "flux_mean": 414.02,
+      "band_power_db": [
+       39.61,
+       29.25,
+       22.75,
+       20.05,
+       17.75
+      ]
+     },
+     "other": {
+      "rms_db": -16.46,
+      "mean_rms": 0.1482,
+      "centroid_hz": 908.2,
+      "flux_mean": 151.0,
+      "band_power_db": [
+       28.4,
+       37.86,
+       39.73,
+       31.76,
+       16.58
+      ]
+     },
+     "vocals": {
+      "rms_db": -24.82,
+      "mean_rms": 0.0475,
+      "centroid_hz": 1314.4,
+      "flux_mean": 91.15,
+      "band_power_db": [
+       -9.49,
+       20.06,
+       33.79,
+       19.54,
+       9.37
+      ]
+     }
+    },
+    "audio": {
+     "rms_db": -11.52,
+     "centroid_hz": 584.8,
+     "flux_mean": 240.27,
+     "band_power_db": [
+      44.26,
+      39.62,
+      42.17,
+      33.78,
+      22.82
+     ]
+    }
+   },
+   "score_v11_parts": {
+    "1 Lead Melody": {
+     "attacks": 79,
+     "attacks_per_bar": 4.65,
+     "active_slots": 157,
+     "midi_range": [
+      60,
+      79
+     ],
+     "pitch_classes": [
+      "A",
+      "Bb",
+      "C",
+      "D",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      6,
+      4,
+      5,
+      16,
+      0,
+      10,
+      5,
+      7,
+      3,
+      15,
+      2,
+      6
+     ]
+    },
+    "2 Strings": {
+     "attacks": 235,
+     "attacks_per_bar": 13.82,
+     "active_slots": 204,
+     "midi_range": [
+      41,
+      89
+     ],
+     "pitch_classes": [
+      "A",
+      "Bb",
+      "C",
+      "D",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      17,
+      11,
+      9,
+      62,
+      0,
+      16,
+      14,
+      19,
+      9,
+      65,
+      2,
+      11
+     ]
+    },
+    "3 Piano": {
+     "attacks": 517,
+     "attacks_per_bar": 30.41,
+     "active_slots": 204,
+     "midi_range": [
+      36,
+      79
+     ],
+     "pitch_classes": [
+      "A",
+      "Bb",
+      "C",
+      "D",
+      "E",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      46,
+      37,
+      32,
+      87,
+      19,
+      30,
+      31,
+      39,
+      27,
+      100,
+      34,
+      35
+     ]
+    },
+    "4 Guitar": {
+     "attacks": 58,
+     "attacks_per_bar": 3.41,
+     "active_slots": 90,
+     "midi_range": [
+      41,
+      77
+     ],
+     "pitch_classes": [
+      "A",
+      "Bb",
+      "C",
+      "D",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      10,
+      0,
+      3,
+      10,
+      3,
+      5,
+      4,
+      3,
+      6,
+      4,
+      3,
+      7
+     ]
+    },
+    "5 Banjo Pluck": {
+     "attacks": 7,
+     "attacks_per_bar": 0.41,
+     "active_slots": 10,
+     "midi_range": [
+      55,
+      60
+     ],
+     "pitch_classes": [
+      "Bb",
+      "C",
+      "G"
+     ],
+     "onset_hist12": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      3,
+      0,
+      1
+     ]
+    },
+    "6 Bass": {
+     "attacks": 103,
+     "attacks_per_bar": 6.06,
+     "active_slots": 179,
+     "midi_range": [
+      29,
+      39
+     ],
+     "pitch_classes": [
+      "Ab",
+      "Bb",
+      "C",
+      "D",
+      "Eb",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      12,
+      5,
+      11,
+      16,
+      1,
+      5,
+      6,
+      13,
+      2,
+      17,
+      5,
+      10
+     ]
+    },
+    "7 Drums": {
+     "attacks": 300,
+     "attacks_per_bar": 17.65,
+     "active_slots": 136,
+     "midi_range": [
+      36,
+      51
+     ],
+     "pitch_classes": [
+      "C",
+      "C#",
+      "D",
+      "Eb",
+      "F#"
+     ],
+     "onset_hist12": [
+      33,
+      19,
+      25,
+      52,
+      4,
+      37,
+      7,
+      37,
+      9,
+      51,
+      1,
+      25
+     ]
+    }
+   },
+   "harmony_v11_section_cos_from_audit": 0.748,
+   "harmony_v11_section_mean_bar_cos": 0.748,
+   "v11_band_diffs_dB_from_audit": {
+    "low_30_150": -3.2,
+    "lowmid_150_500": 1.2,
+    "mid_500_2k": -0.2,
+    "high_2_6k": -1.6,
+    "air_6_11k": -3.2
+   },
+   "chord_progression_by_bar": [
+    "Gmin7/Dmin7/Fmin7",
+    "Gmin7/Gmin/Ebmaj",
+    "Ebmaj/Fmaj/Gsus/Gmin",
+    "Gmin/Gsus/Gmin",
+    "Gmin7/Dmin/Cmin",
+    "Cmin/Gsus",
+    "Gsus/Bbmaj/Dmin/Gmin",
+    "Gmin/Ebmaj7/Fmaj",
+    "Fmaj/Gmin7",
+    "Gmin7/Gmin/Fmaj",
+    "Fmaj/Fsus/Ebmaj",
+    "Ebmaj/Dsus",
+    "Dsus/Dmin/C7",
+    "C7/C5/Bbmaj",
+    "Bbmaj",
+    "Bbmaj/Gmin7/Fmaj",
+    "Fmaj/G7"
+   ],
+   "chord_quality_counts": {
+    "min7": 10,
+    "min": 18,
+    "maj": 25,
+    "sus": 9,
+    "maj7": 1,
+    "7": 3,
+    "5": 2
+   },
+   "chord_root_counts": {
+    "G": 23,
+    "D": 9,
+    "F": 14,
+    "Eb": 8,
+    "C": 7,
+    "Bb": 7
+   },
+   "score_texture_counts": {
+    "dense-piano": 4,
+    "balanced": 13
+   },
+   "register_hist_score_total": {
+    "low_le47": 226,
+    "mid_48_71": 756,
+    "high_ge72": 121
+   },
+   "agent_c_recommendations": [
+    "add/strengthen G in mid register",
+    "orig-dominant pcs missing in score: C#",
+    "orig-dominant pcs missing in score: G",
+    "add/strengthen D,Eb,C in mid register",
+    "add/strengthen D in mid register",
+    "v11 band gaps (mock-orig dB): low_30_150:-3.2, air_6_11k:-3.2",
+    "low harmony bars (<0.65): [65]"
+   ]
+  },
+  {
+   "section": "Outro",
+   "first_bar": 68,
+   "last_bar": 71,
+   "start_slot": 816,
+   "end_slot": 864,
+   "start_s": 175.972,
+   "end_s": 186.295,
+   "original": {
+    "stems": {
+     "bass": {
+      "rms_db": -72.0,
+      "mean_rms": 0.0002,
+      "centroid_hz": 440.6,
+      "flux_mean": 2.91,
+      "band_power_db": [
+       -20.24,
+       -18.25,
+       -19.47,
+       -25.46,
+       -34.7
+      ]
+     },
+     "drums": {
+      "rms_db": -26.03,
+      "mean_rms": 0.0338,
+      "centroid_hz": 59.4,
+      "flux_mean": 36.75,
+      "band_power_db": [
+       32.28,
+       23.12,
+       14.42,
+       3.95,
+       -2.1
+      ]
+     },
+     "other": {
+      "rms_db": -22.44,
+      "mean_rms": 0.0454,
+      "centroid_hz": 448.6,
+      "flux_mean": 50.77,
+      "band_power_db": [
+       24.58,
+       35.42,
+       28.18,
+       17.0,
+       5.14
+      ]
+     },
+     "vocals": {
+      "rms_db": -23.38,
+      "mean_rms": 0.0367,
+      "centroid_hz": 732.1,
+      "flux_mean": 28.37,
+      "band_power_db": [
+       -27.16,
+       13.8,
+       35.46,
+       18.07,
+       3.27
+      ]
+     }
+    },
+    "audio": {
+     "rms_db": -18.48,
+     "centroid_hz": 441.4,
+     "flux_mean": 71.34,
+     "band_power_db": [
+      33.58,
+      36.0,
+      36.73,
+      21.75,
+      9.01
+     ]
+    }
+   },
+   "score_v11_parts": {
+    "1 Lead Melody": {
+     "attacks": 3,
+     "attacks_per_bar": 0.75,
+     "active_slots": 17,
+     "midi_range": [
+      67,
+      79
+     ],
+     "pitch_classes": [
+      "G"
+     ],
+     "onset_hist12": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    "2 Strings": {
+     "attacks": 4,
+     "attacks_per_bar": 1.0,
+     "active_slots": 21,
+     "midi_range": [
+      43,
+      67
+     ],
+     "pitch_classes": [
+      "D",
+      "G"
+     ],
+     "onset_hist12": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3,
+      0,
+      0
+     ]
+    },
+    "3 Piano": {
+     "attacks": 11,
+     "attacks_per_bar": 2.75,
+     "active_slots": 24,
+     "midi_range": [
+      41,
+      67
+     ],
+     "pitch_classes": [
+      "A",
+      "Bb",
+      "C",
+      "D",
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      5,
+      0,
+      0
+     ]
+    },
+    "4 Guitar": {
+     "attacks": 0,
+     "active_slots": 0
+    },
+    "5 Banjo Pluck": {
+     "attacks": 0,
+     "active_slots": 0
+    },
+    "6 Bass": {
+     "attacks": 3,
+     "attacks_per_bar": 0.75,
+     "active_slots": 22,
+     "midi_range": [
+      29,
+      31
+     ],
+     "pitch_classes": [
+      "F",
+      "G"
+     ],
+     "onset_hist12": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    "7 Drums": {
+     "attacks": 5,
+     "attacks_per_bar": 1.25,
+     "active_slots": 2,
+     "midi_range": [
+      36,
+      42
+     ],
+     "pitch_classes": [
+      "C",
+      "D",
+      "F#"
+     ],
+     "onset_hist12": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0
+     ]
+    }
+   },
+   "harmony_v11_section_cos_from_audit": 0.706,
+   "harmony_v11_section_mean_bar_cos": 0.398,
+   "v11_band_diffs_dB_from_audit": {
+    "low_30_150": 0.9,
+    "lowmid_150_500": -3.3,
+    "mid_500_2k": -2.7,
+    "high_2_6k": 3.4,
+    "air_6_11k": -2.1
+   },
+   "chord_progression_by_bar": [
+    "G7/G5",
+    "G5/Gmin",
+    "Gmin",
+    "Gmin"
+   ],
+   "chord_quality_counts": {
+    "7": 3,
+    "5": 4,
+    "min": 9
+   },
+   "chord_root_counts": {
+    "G": 16
+   },
+   "score_texture_counts": {
+    "balanced": 1,
+    "sparse": 3,
+    "no-sustained-pad": 2,
+    "no-bass-attack": 2
+   },
+   "register_hist_score_total": {
+    "low_le47": 10,
+    "mid_48_71": 23,
+    "high_ge72": 3
+   },
+   "agent_c_recommendations": [
+    "add/strengthen G in mid register",
+    "bass attack gap: add root/chord-tone bass (or cue Agent A)",
+    "orig-dominant pcs missing in score: D,G",
+    "v11 band gaps (mock-orig dB): lowmid_150_500:-3.3, mid_500_2k:-2.7, high_2_6k:+3.4, air_6_11k:-2.1",
+    "low harmony bars (<0.65): [68, 70, 71]"
+   ]
+  }
+ ],
+ "worst_windows_v11": [
+  {
+   "w0": 4,
+   "band_mae_dB": 2.79,
+   "rms_diff_dB": -1.9,
+   "centroid_orig": 376.0,
+   "centroid_mock": 583.0,
+   "centroid_log2_ratio": 0.63,
+   "band_diffs_dB": [
+    -2.6,
+    -2.6,
+    0.6,
+    -2.9,
+    -5.2
+   ],
+   "score": 4.4
+  },
+  {
+   "w0": 12,
+   "band_mae_dB": 2.72,
+   "rms_diff_dB": -1.2,
+   "centroid_orig": 270.0,
+   "centroid_mock": 486.0,
+   "centroid_log2_ratio": 0.85,
+   "band_diffs_dB": [
+    -2.6,
+    1.9,
+    0.6,
+    2.6,
+    5.9
+   ],
+   "score": 3.8
+  },
+  {
+   "w0": 68,
+   "band_mae_dB": 2.49,
+   "rms_diff_dB": -1.7,
+   "centroid_orig": 364.0,
+   "centroid_mock": 544.0,
+   "centroid_log2_ratio": 0.58,
+   "band_diffs_dB": [
+    0.9,
+    -3.3,
+    -2.7,
+    3.4,
+    -2.2
+   ],
+   "score": 3.19
+  },
+  {
+   "w0": 8,
+   "band_mae_dB": 2.21,
+   "rms_diff_dB": -1.7,
+   "centroid_orig": 292.0,
+   "centroid_mock": 493.0,
+   "centroid_log2_ratio": 0.75,
+   "band_diffs_dB": [
+    -4.4,
+    1.5,
+    0.7,
+    0.2,
+    4.3
+   ],
+   "score": 3.14
+  },
+  {
+   "w0": 0,
+   "band_mae_dB": 3.18,
+   "rms_diff_dB": -1.7,
+   "centroid_orig": 373.0,
+   "centroid_mock": 376.0,
+   "centroid_log2_ratio": 0.01,
+   "band_diffs_dB": [
+    -0.8,
+    -4.5,
+    0.4,
+    -3.1,
+    -7.1
+   ],
+   "score": 2.78
+  },
+  {
+   "w0": 52,
+   "band_mae_dB": 2.54,
+   "rms_diff_dB": -1.4,
+   "centroid_orig": 461.0,
+   "centroid_mock": 534.0,
+   "centroid_log2_ratio": 0.21,
+   "band_diffs_dB": [
+    -3.9,
+    1.7,
+    -0.3,
+    -3.2,
+    -3.5
+   ],
+   "score": 1.49
+  },
+  {
+   "w0": 60,
+   "band_mae_dB": 2.2,
+   "rms_diff_dB": -1.5,
+   "centroid_orig": 667.0,
+   "centroid_mock": 671.0,
+   "centroid_log2_ratio": 0.01,
+   "band_diffs_dB": [
+    -4.3,
+    1.4,
+    -0.7,
+    -0.8,
+    -3.8
+   ],
+   "score": 0.18
+  },
+  {
+   "w0": 64,
+   "band_mae_dB": 1.92,
+   "rms_diff_dB": -1.5,
+   "centroid_orig": 573.0,
+   "centroid_mock": 552.0,
+   "centroid_log2_ratio": -0.06,
+   "band_diffs_dB": [
+    -2.4,
+    -0.1,
+    -1.0,
+    -1.9,
+    -4.2
+   ],
+   "score": -0.28
+  },
+  {
+   "w0": 32,
+   "band_mae_dB": 2.21,
+   "rms_diff_dB": 1.0,
+   "centroid_orig": 474.0,
+   "centroid_mock": 458.0,
+   "centroid_log2_ratio": -0.05,
+   "band_diffs_dB": [
+    -0.6,
+    2.0,
+    3.3,
+    -2.5,
+    -2.6
+   ],
+   "score": -0.52
+  },
+  {
+   "w0": 48,
+   "band_mae_dB": 1.32,
+   "rms_diff_dB": 1.0,
+   "centroid_orig": 605.0,
+   "centroid_mock": 474.0,
+   "centroid_log2_ratio": -0.35,
+   "band_diffs_dB": [
+    1.3,
+    0.6,
+    1.1,
+    -2.1,
+    -1.4
+   ],
+   "score": -1.51
+  }
+ ],
+ "agent_c_notes": [
+  "All score activity numbers describe frozen v11 baseline layers, so Agent C can compare its v12 accompaniment against the starting point.",
+  "score_pitched_register_hist uses midi<=47 low, 48..71 mid, >=72 high; compare with v11_band_diffs_dB_from_audit to balance body/air.",
+  "harmony_v11_bar_cos / beat_cos are computed with the same CQT beat chroma and slot-overlap formula as audit_score.harmony_audit.",
+  "suggested_add_pcs come from the residual pc that most increases score-vs-orig beat-chroma cosine if added with weight 3 (= one held eighth in mid register), restricted to G natural-minor scale + chord tones; treat as triage hints, verify against chords + listening.",
+  "Caveat: cached demucs stem_bass is near-silent in Intro (RMS -68 dB) and Outro (-73 dB) even though CQT low bins / model bass tracks show low content; treat stem_bass Intro/Outro as unreliable (separation/alignment artifact) and use CQT low evidence + chords_v12 instead."
+ ]
+}

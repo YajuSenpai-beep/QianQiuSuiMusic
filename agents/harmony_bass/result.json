@@ -1,0 +1,445 @@
+{
+ "role": "Agent A (facts + harmony/bass)",
+ "branch": "agent/harmony-bass",
+ "base_commit": "030a179",
+ "commit": "4c94ab4",
+ "changed_files": [
+  "10_总谱工程/scripts/flow/harmony_bass.py",
+  "layers/harmony_bass_v12.json",
+  "facts/grid.json",
+  "facts/chords_v12.json",
+  "facts/arrangement_facts.json",
+  "facts/activity_map.json",
+  "agents/harmony_bass/report.md",
+  "agents/harmony_bass/result.json",
+  "agents/harmony_bass/test_harmony_bass.py",
+  "agents/harmony_bass/chords_meta.json",
+  "agents/harmony_bass/bass_changes.json",
+  "agents/harmony_bass/audits/audit_runs/a_bass_v12_audit.json",
+  "agents/harmony_bass/audits/audit_runs/a_bass_v12_审计.md",
+  "agents/harmony_bass/audits/gates/a_bass_v12_gates.json",
+  "agents/harmony_bass/audits/gates/a_bass_v12_gates.md",
+  "agents/harmony_bass/audits/gates/audit_runs/a_bass_v12_audit.json",
+  "agents/harmony_bass/audits/gates/audit_runs/a_bass_v12_审计.md"
+ ],
+ "metrics_before": {
+  "baseline": "10_总谱工程/audits/v11_audit.json",
+  "harmony_mean_cos_nonempty": 0.701,
+  "harmony_section_mean_cos": {
+   "Intro": 0.532,
+   "A": 0.656,
+   "B": 0.73,
+   "C": 0.658,
+   "D": 0.772,
+   "E": 0.748,
+   "Outro": 0.706
+  },
+  "harmony_check_status": "WARN",
+  "bass_weak_pct_rel_lt_0.25": 7.9,
+  "overall_weak_pct_rel_lt_0.25": 13.4,
+  "redundancy": {
+   "simultaneous_p90": 12.0,
+   "piano_guitar_unison": 0,
+   "mean": 7.27
+  },
+  "section_rms_fail_count": 0,
+  "worst_window_mae_dB": 2.79,
+  "worst_window_bars": "4-7",
+  "loudness_corr": 0.95,
+  "onset_corr": 0.791,
+  "stereo_corr_LR": 0.761,
+  "global_bands_diff_dB": {
+   "low_30_150": -2.1,
+   "lowmid_150_500": 1.0,
+   "mid_500_2k": 0.7,
+   "high_2_6k": -1.6,
+   "air_6_11k": -1.9
+  },
+  "section_band_fail_count": 3,
+  "gate_counts": {
+   "PASS": 16,
+   "WARN": 2,
+   "FAIL": 1
+  }
+ },
+ "metrics_after": {
+  "candidate": "a_bass_v12 (only 6 Bass replaced; other v12 layers = v11 copies; compose --allow-overlap for W1 only)",
+  "audit_json": "agents/harmony_bass/audits/audit_runs/a_bass_v12_audit.json",
+  "harmony_mean_cos_nonempty": 0.759,
+  "harmony_section_mean_cos": {
+   "Intro": 0.68,
+   "A": 0.725,
+   "B": 0.778,
+   "C": 0.721,
+   "D": 0.817,
+   "E": 0.778,
+   "Outro": 0.83
+  },
+  "harmony_check_status": "PASS",
+  "bass_weak_pct_rel_lt_0.25": 7.4,
+  "overall_weak_pct_rel_lt_0.25": 13.2,
+  "redundancy": {
+   "simultaneous_p90": 12.0,
+   "piano_guitar_unison": 0,
+   "mean": 7.3
+  },
+  "section_rms_fail_count": 0,
+  "worst_window_mae_dB": 2.7,
+  "worst_window_bars": "4-7",
+  "loudness_corr": 0.95,
+  "loudness_mock_dyn_range_dB": 8.5,
+  "onset_corr": 0.79,
+  "stereo_corr_LR": 0.761,
+  "global_bands_diff_dB": {
+   "low_30_150": -2.0,
+   "lowmid_150_500": 1.0,
+   "mid_500_2k": 0.8,
+   "high_2_6k": -1.6,
+   "air_6_11k": -1.9
+  },
+  "section_band_fail_count": 3,
+  "section_band_detail": {
+   "Intro": {
+    "lowmid_150_500": -3.1,
+    "air_6_11k": -7.2
+   },
+   "E": {
+    "low_30_150": -3.2,
+    "air_6_11k": -3.2
+   },
+   "Outro": {
+    "high_2_6k": 3.4
+   }
+  },
+  "gate_counts": {
+   "PASS": 17,
+   "WARN": 2,
+   "FAIL": 1
+  }
+ },
+ "gate_delta": {
+  "command": "run_gates.py --xml candidate/a_bass_v12.musicxml --name a_bass_v12 --render candidate/a_bass_v12.mp3 --stems-dir 10_总谱工程/renders/parts_v11 --layers layers --version v12 --allow-overlap --baseline 10_总谱工程/audits/v11_audit.json --out-dir agents/harmony_bass/audits/gates --allow-baseline-fails",
+  "exit_code": 0,
+  "blocking": [],
+  "regressions": [],
+  "improvements": [
+   {
+    "name": "和声逐拍余弦（非空拍均值 ≥0.75）",
+    "baseline": "WARN",
+    "candidate": "PASS",
+    "baseline_value": 0.701,
+    "candidate_value": 0.759
+   }
+  ],
+  "changed": [
+   {
+    "name": "有音高音符弱音频证据比例 (rel<0.25)",
+    "baseline": "13.4%",
+    "candidate": "13.2%"
+   },
+   {
+    "name": "最差 4 小节窗口频带 MAE ≤4 dB",
+    "baseline": "2.79 dB (bars 4–7)",
+    "candidate": "2.7 dB (bars 4–7)"
+   },
+   {
+    "name": "onset 包络相关 ≥0.75",
+    "baseline": 0.791,
+    "candidate": 0.79
+   }
+  ],
+  "new_fails_vs_baseline": [],
+  "pre_existing_baseline_fails": [
+   "分段频带平衡（每段每带 |diff|≤3 dB）"
+  ],
+  "note": "--allow-baseline-fails only tolerates the pre-existing v11 section-band FAIL; other layers in layers/ still carry v11 overlaps hence --allow-overlap for W1 candidate compose/gates only."
+ },
+ "tests": {
+  "script": "agents/harmony_bass/test_harmony_bass.py",
+  "command": "D:\\Python\\python.exe agents/harmony_bass/test_harmony_bass.py",
+  "pass": 46,
+  "fail": 0,
+  "strict_contract": "OK layers/harmony_bass_v12.json: layer=harmony_bass version=v12 notes=432 chords=288 parts=['6 Bass']",
+  "determinism": "facts/layers hash identical across two full `harmony_bass.py all` runs",
+  "check_all": {
+   "ok": true,
+   "issues": [],
+   "bass_root_conflict_count": 0,
+   "chord_tone_mismatch_count": 1,
+   "bass_weak_pct": 6.94
+  }
+ },
+ "bass_layer": {
+  "notes": 432,
+  "v11_notes": 394,
+  "midi_range": [
+   28,
+   46
+  ],
+  "v11_fill_preserved": [
+   6,
+   9,
+   31
+  ],
+  "instrument_preserved": "ElectricBass",
+  "musical_bass_changes": {
+   "kept_unchanged": 110,
+   "preserved_fill": 1,
+   "revoiced_or_split_events": 313,
+   "revoiced_pc_note_events": 305,
+   "split_same_pc_note_events": 8,
+   "fills_added": 8,
+   "changed_beats": 194,
+   "beats_with_bass": 269,
+   "beats_pc_changed_pct": 72.1,
+   "action_counts_beats": {
+    "revoiced_cqt_supported": 150,
+    "revoiced_weak_budget": 39,
+    "revised_to_chord_tone": 5
+   }
+  },
+  "weak_notes_internal": 30,
+  "weak_pct_internal": 6.94,
+  "weak_pct_audit_bass_part": 7.4,
+  "weak_budget_cap_internal_pct": 7.1,
+  "weak_selected_count": 35,
+  "bass_root_conflict": {
+   "definition": "earliest sounding bass pc per beat must be in {chord root_pc, chord bass_pc}",
+   "active_beats": 269,
+   "conflict_count": 0,
+   "strict_chord_tone_mismatch_count": 1,
+   "strict_mismatch_beats": [
+    2
+   ],
+   "strict_mismatch_reason": "v11 fill (6,9,31) G1 preserved per task; chord Fmaj/G with flag non_chord_bass",
+   "chord_bass_pc_model_disagree_flag_beats": 2
+  },
+  "honest_disclosure": "Final bass pc differs from v11/model bass consensus on all 194 changed beats (mostly mid-chroma-supported chord-tone inversions/fifths/thirds; 39 beats selected via weak-CQT budget and flagged weak_cqt_evidence/guessed); listening review required."
+ },
+ "chords": {
+  "file": "facts/chords_v12.json",
+  "n_beats": 288,
+  "quality_counts": {
+   "min": 80,
+   "maj": 68,
+   "sus": 48,
+   "5": 30,
+   "maj7": 25,
+   "min7": 24,
+   "7": 13
+  },
+  "root_counts": {
+   "G": 107,
+   "F": 49,
+   "Eb": 43,
+   "D": 40,
+   "C": 31,
+   "Bb": 17,
+   "A": 1
+  },
+  "confidence_median": 0.545,
+  "guessed_count": 16,
+  "guessed_beats": [
+   0,
+   1,
+   2,
+   140,
+   141,
+   142,
+   158,
+   206,
+   280,
+   281,
+   282,
+   283,
+   284,
+   285,
+   286,
+   287
+  ],
+  "inversion_count": 206,
+  "agent_c_suggestion_beats": 151
+ },
+ "grid": {
+  "file": "facts/grid.json",
+  "grid_sufficient": true,
+  "global_lag_ms": 37.5,
+  "onset_peaks_total": 542,
+  "within_20ms": {
+   "eighth_pct": 89.3,
+   "sixteenth_pct": 3.5,
+   "triplet_pct": 2.4
+  },
+  "window_lag_range_ms": [
+   20.0,
+   45.0
+  ],
+  "drift_slope_ms_per_s": -0.0555,
+  "total_drift_ms_over_song": -10.3,
+  "bpm_relative_error_pct": 0.0055,
+  "confidence": 0.93,
+  "conclusion": "fixed 12/8 eighth-slot grid sufficient; no 16th/triplet subdivision; no significant local BPM drift"
+ },
+ "facts": {
+  "arrangement_facts": "facts/arrangement_facts.json (7 sections, v11 baseline activity + original stems/audio + Agent C recs)",
+  "activity_map": "facts/activity_map.json (72 bars, per-part activity, chords, harmony cos, gaps, hints; 57/72 bars have hints)",
+  "caveat": "cached demucs stem_bass near-silent in Intro/Outro (-68/-72 dB) despite CQT low content; flagged in agent_c_notes"
+ },
+ "harmony_ceiling_attribution": {
+  "delivered_direct_layer_mean": 0.7595,
+  "chord_tone_bass_ceiling_mean": 0.7693,
+  "supported_cqt_only_chord_tone_ceiling_mean": 0.7292,
+  "any_pc_bass_ceiling_mean": 0.7896,
+  "gap_attribution": "remaining gap is mid-register accompaniment/chord-tone coverage in Intro/A/C (and worst bars 0,2,3,5,8,14,43,65,70); see chords_v12 evidence agentC:* and activity_map gap/suggested_add_pcs/agent_c_hints"
+ },
+ "listening_cues": [
+  {
+   "id": 1,
+   "time_orig_s": [
+    1.77,
+    2.42
+   ],
+   "bar": 0,
+   "beat": 3,
+   "slots": [
+    6,
+    9
+   ],
+   "expect": "preserved v11 fill G1 (midi31); first two beats near silent; chord Fmaj/G non_chord_bass exception",
+   "reason": "verify fill G1 thump and intro onset/C-vs-G"
+  },
+  {
+   "id": 2,
+   "time_orig_s": [
+    6.29,
+    8.01
+   ],
+   "bar": 2,
+   "beat": "2-4",
+   "slots": [
+    27,
+    35
+   ],
+   "expect": "bass v11 G -> D2 (midi38), Gmin/D second inversion; orig mid-chroma D dominant .75-.90 but 4 bass models say G",
+   "reason": "weak-budget change; revert 3 beats if D not heard"
+  },
+  {
+   "id": 3,
+   "time_orig_s": [
+    12.74,
+    14.68
+   ],
+   "bar": 4,
+   "beat": "4 (bar4) - beat 2 (bar5)",
+   "slots": [
+    57,
+    66
+   ],
+   "expect": "bass G -> Bb1 (midi34), Gmin/Bb first inversion; orig Bb energy .73-.92",
+   "reason": "judge Bb inversion vs root G"
+  },
+  {
+   "id": 4,
+   "time_orig_s": [
+    15.97,
+    16.61
+   ],
+   "bar": 6,
+   "beat": 1,
+   "slots": [
+    72,
+    75
+   ],
+   "expect": "added weak fill D2 (midi38), Dsus/D, cqt_rel=.236 guessed, cos gain +.508",
+   "reason": "verify real bass D entry vs v11 gap"
+  },
+  {
+   "id": 5,
+   "time_orig_s": [
+    112.1,
+    113.39
+   ],
+   "bar": 43,
+   "beat": "2-3",
+   "slots": [
+    519,
+    525
+   ],
+   "expect": "bass v11 C/F -> D2 (beat2) / C2 (beat3); Dmin/D, Fmaj/C; orig D dominant .57-.37; agentC add D",
+   "reason": "worst C-section beats; verify D/C bass and accompaniment D"
+  },
+  {
+   "id": 6,
+   "time_orig_s": [
+    168.23,
+    169.52
+   ],
+   "bar": 65,
+   "beat": "1-3",
+   "slots": [
+    780,
+    789
+   ],
+   "expect": "bass v11 Bb34 -> F1/F2 pedal (midi29), Bbmaj/F; beat3 orig D dominant needs Agent C D",
+   "reason": "E-section low harmony; verify F pedal"
+  },
+  {
+   "id": 7,
+   "time_orig_s": [
+    175.32,
+    177.91
+   ],
+   "bar": 68,
+   "beat": "1-3",
+   "slots": [
+    813,
+    825
+   ],
+   "expect": "bass v11 F -> G1 (midi31), G7/G tonic arrival; orig G .82-.86, model non-bass G .92, bass model F",
+   "reason": "most salient outro change; verify G vs model F"
+  },
+  {
+   "id": 8,
+   "time_orig_s": [
+    181.13,
+    181.78
+   ],
+   "bar": 70,
+   "beat": 1,
+   "slots": [
+    840,
+    843
+   ],
+   "expect": "added weak fill G1 (cqt_rel=.182 guessed), Gmin/G; piano D4/G4 fill also at beat1",
+   "reason": "verify whether fade beat1 should have bass G or stay empty"
+  }
+ ],
+ "unresolved": [
+  "194/269 bass beats re-voiced to chord tones differing from v11/model bass consensus; 39 beats + 2 weak fills depend on weak-CQT budget and are flagged guessed/weak_cqt_evidence; requires listening approval or rollback to supported-only variant (ceiling ~0.729)",
+  "Section band FAIL persists (pre-existing, Agent C scope): Intro lowmid -3.1/air -7.2, E low -3.2/air -3.2, Outro high +3.4",
+  "Intro/A/C harmony still below 0.75 (.680/.725/.721); needs Agent C mid-register accompaniment tones (per-beat agentC suggestions in chords_v12 and activity_map hints)",
+  "Chord estimation is heuristic (confidence median .545, 16 guessed beats; low-register CQT polluted by kick; model octave/root disagreements)",
+  "Loudness mock dynamic range dropped 10.1 -> 8.5 dB (corr unchanged .95); possible perceptual effect of sustained/neutral bass fills",
+  "Bass MIDI range widened to 28-46 (v11 29-43); octave selection CQT-driven may cause register jumps",
+  "No human golden-truth F1; all metrics automatic; S0 grid offset includes +37.5 ms onset/performance lag",
+  "Cached demucs stem_bass near-silent in Intro/Outro; arrangement facts flag it but upstream stems may need checking",
+  "Local candidate composed with --allow-overlap because other agents' v12 layers still inherit v11 overlaps; final integration must re-compose/audit after Agents B/C merge"
+ ],
+ "artifacts": {
+  "script": "10_总谱工程/scripts/flow/harmony_bass.py",
+  "test": "agents/harmony_bass/test_harmony_bass.py",
+  "report": "agents/harmony_bass/report.md",
+  "layer": "layers/harmony_bass_v12.json",
+  "facts": [
+   "facts/grid.json",
+   "facts/chords_v12.json",
+   "facts/arrangement_facts.json",
+   "facts/activity_map.json"
+  ],
+  "audit": "agents/harmony_bass/audits/audit_runs/a_bass_v12_audit.json",
+  "gates": "agents/harmony_bass/audits/gates/a_bass_v12_gates.json",
+  "chords_meta": "agents/harmony_bass/chords_meta.json",
+  "bass_changes": "agents/harmony_bass/bass_changes.json"
+ },
+ "commit_note": "content commit 4c94ab4; this metadata-only follow-up commit records the hash in result.json"
+}

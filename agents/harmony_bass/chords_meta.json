@@ -1,0 +1,57 @@
+{
+ "n_beats": 288,
+ "quality_vocab": [
+  "maj",
+  "min",
+  "dim",
+  "sus",
+  "5",
+  "7",
+  "min7",
+  "maj7"
+ ],
+ "weights": {
+  "wmid": 1.2,
+  "wbass": 1.0,
+  "wnon": 0.45,
+  "wlow": 0.25,
+  "wleg": 0.12,
+  "wkey": 0.04,
+  "wq": 0.07,
+  "trans": 0.06,
+  "tq": 0.03,
+  "inv": 0.05,
+  "q7pen": 0.02
+ },
+ "low_energy_beats": [
+  0,
+  1,
+  140,
+  141,
+  281,
+  282,
+  283,
+  284,
+  285,
+  286,
+  287
+ ],
+ "worst_beats_referenced": [
+  2,
+  10,
+  11,
+  12,
+  14,
+  15,
+  19,
+  20,
+  21,
+  24,
+  34,
+  174,
+  262,
+  272,
+  273
+ ],
+ "method": "beat Viterbi over Root x quality x chord-tone bass_pc using orig mid chroma, CQT low-region chroma, 4 model-track bass consensus, model non-bass chroma, legacy 07 beat_chords (weak) with key/transition priors"
+}

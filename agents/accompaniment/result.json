@@ -1,0 +1,361 @@
+{
+ "role": "accompaniment (Agent C)",
+ "branch": "agent/accompaniment",
+ "commit": "2c7534eaaf08f3a16e09c7947b9f6ff62aa0a44e",
+ "changed_files": [
+  "10_总谱工程/scripts/flow/accompaniment.py",
+  "layers/accompaniment_v12.json",
+  "agents/accompaniment/report.md",
+  "agents/accompaniment/result.json",
+  "agents/accompaniment/test_accompaniment.py",
+  "agents/accompaniment/tests_result.json",
+  "agents/accompaniment/build_report.json",
+  "agents/accompaniment/build_summary.json",
+  "agents/accompaniment/overlap_cleanup.json",
+  "agents/accompaniment/weak_guitar_cleanup.json",
+  "agents/accompaniment/deletion_manifest.json",
+  "agents/accompaniment/exp/quick_bands.py",
+  "agents/accompaniment/exp/run_candidate.py",
+  "agents/accompaniment/exp/static_metrics.py",
+  "agents/accompaniment/final/千秋岁_总谱_v12_candidate.musicxml",
+  "agents/accompaniment/final/compose_summary.json",
+  "agents/accompaniment/final/final_v12_gates.json",
+  "agents/accompaniment/final/final_v12_gates.md",
+  "agents/accompaniment/final/audit_runs/final_v12_audit.json",
+  "agents/accompaniment/final/audit_runs/final_v12_审计.md"
+ ],
+ "metrics_before": {
+  "contract": "FAIL (140 overlaps/dup)",
+  "section_band_bad_sections": 3,
+  "section_band_detail": [
+   {
+    "Intro": {
+     "lowmid_150_500": -4.3,
+     "air_6_11k": -7.2
+    }
+   },
+   {
+    "E": {
+     "low_30_150": -3.2,
+     "air_6_11k": -3.2
+    }
+   },
+   {
+    "Outro": {
+     "lowmid_150_500": -3.3,
+     "high_2_6k": 3.4
+    }
+   }
+  ],
+  "section_band_diffs_db": {
+   "Intro": {
+    "low_30_150": -1.1,
+    "lowmid_150_500": -4.3,
+    "mid_500_2k": 0.0,
+    "high_2_6k": -2.8,
+    "air_6_11k": -7.2
+   },
+   "A": {
+    "low_30_150": -2.1,
+    "lowmid_150_500": 0.7,
+    "mid_500_2k": 1.3,
+    "high_2_6k": 0.4,
+    "air_6_11k": 2.3
+   },
+   "B": {
+    "low_30_150": -1.1,
+    "lowmid_150_500": 1.7,
+    "mid_500_2k": 2.5,
+    "high_2_6k": -2.3,
+    "air_6_11k": -1.5
+   },
+   "C": {
+    "low_30_150": -1.3,
+    "lowmid_150_500": 1.9,
+    "mid_500_2k": -0.6,
+    "high_2_6k": -1.3,
+    "air_6_11k": 2.5
+   },
+   "D": {
+    "low_30_150": -1.2,
+    "lowmid_150_500": 1.5,
+    "mid_500_2k": 1.1,
+    "high_2_6k": -1.1,
+    "air_6_11k": -0.4
+   },
+   "E": {
+    "low_30_150": -3.2,
+    "lowmid_150_500": 1.2,
+    "mid_500_2k": -0.2,
+    "high_2_6k": -1.6,
+    "air_6_11k": -3.2
+   },
+   "Outro": {
+    "low_30_150": 0.9,
+    "lowmid_150_500": -3.3,
+    "mid_500_2k": -2.7,
+    "high_2_6k": 3.4,
+    "air_6_11k": -2.1
+   }
+  },
+  "section_rms_bad": 0,
+  "section_rms_diff_db": {
+   "Intro": -2.0,
+   "A": -1.1,
+   "B": 0.6,
+   "C": -0.5,
+   "D": 0.2,
+   "E": -1.2,
+   "Outro": -1.6
+  },
+  "global_bands_diff_db": {
+   "low_30_150": -2.1,
+   "lowmid_150_500": 1.0,
+   "mid_500_2k": 0.7,
+   "high_2_6k": -1.6,
+   "air_6_11k": -1.9
+  },
+  "worst_window_mae_db": 2.79,
+  "worst_window_bars": "4-7",
+  "loudness_corr": 0.95,
+  "onset_corr": 0.791,
+  "weak_overall_pct": 13.4,
+  "weak_per_part_pct": {
+   "1 Lead Melody": 0.0,
+   "2 Strings": 12.9,
+   "3 Piano": 12.2,
+   "4 Guitar": 26.1,
+   "5 Banjo Pluck": 13.7,
+   "6 Bass": 7.9
+  },
+  "redundancy_p90": 12.0,
+  "redundancy_PxG": 0,
+  "unison_slot_instances": 1712,
+  "simultaneous_max": 20,
+  "simultaneous_mean": 7.27,
+  "simultaneous_section_mean": {
+   "Intro": 4.13,
+   "A": 5.36,
+   "B": 6.36,
+   "C": 5.12,
+   "D": 9.98,
+   "E": 11.43,
+   "Outro": 3.92
+  },
+  "harmony_mean_cos": 0.701,
+  "harmony_section_mean_cos": {
+   "Intro": 0.532,
+   "A": 0.656,
+   "B": 0.73,
+   "C": 0.658,
+   "D": 0.772,
+   "E": 0.748,
+   "Outro": 0.706
+  },
+  "accompaniment_attacks_total": 1985,
+  "melody_notes": 232,
+  "bass_notes": 394,
+  "drum_notes": 1186,
+  "stereo_corr_LR": 0.761,
+  "rms_db": {
+   "orig": -14.2,
+   "mock": -14.8
+  }
+ },
+ "metrics_after": {
+  "contract": "PASS (strict, no --allow-overlap)",
+  "section_band_bad_sections": 0,
+  "section_band_detail": [],
+  "section_band_diffs_db": {
+   "Intro": {
+    "low_30_150": -1.1,
+    "lowmid_150_500": -2.3,
+    "mid_500_2k": 0.6,
+    "high_2_6k": -1.0,
+    "air_6_11k": -1.6
+   },
+   "A": {
+    "low_30_150": -2.1,
+    "lowmid_150_500": 0.4,
+    "mid_500_2k": 1.2,
+    "high_2_6k": 0.7,
+    "air_6_11k": 2.3
+   },
+   "B": {
+    "low_30_150": -1.1,
+    "lowmid_150_500": 1.1,
+    "mid_500_2k": 2.4,
+    "high_2_6k": -2.0,
+    "air_6_11k": -1.5
+   },
+   "C": {
+    "low_30_150": -1.3,
+    "lowmid_150_500": 1.9,
+    "mid_500_2k": -1.0,
+    "high_2_6k": -0.6,
+    "air_6_11k": 2.5
+   },
+   "D": {
+    "low_30_150": -1.2,
+    "lowmid_150_500": 1.1,
+    "mid_500_2k": 1.1,
+    "high_2_6k": -0.6,
+    "air_6_11k": -0.4
+   },
+   "E": {
+    "low_30_150": -2.4,
+    "lowmid_150_500": 1.6,
+    "mid_500_2k": -0.6,
+    "high_2_6k": -2.2,
+    "air_6_11k": -1.7
+   },
+   "Outro": {
+    "low_30_150": 0.9,
+    "lowmid_150_500": -1.5,
+    "mid_500_2k": -2.2,
+    "high_2_6k": 2.0,
+    "air_6_11k": 2.0
+   }
+  },
+  "section_rms_bad": 0,
+  "section_rms_diff_db": {
+   "Intro": -1.3,
+   "A": -1.2,
+   "B": 0.4,
+   "C": -0.6,
+   "D": 0.1,
+   "E": -1.0,
+   "Outro": -1.1
+  },
+  "global_bands_diff_db": {
+   "low_30_150": -1.8,
+   "lowmid_150_500": 1.0,
+   "mid_500_2k": 0.5,
+   "high_2_6k": -1.7,
+   "air_6_11k": -1.1
+  },
+  "worst_window_mae_db": 2.77,
+  "worst_window_bars": "4-7",
+  "loudness_corr": 0.949,
+  "onset_corr": 0.796,
+  "weak_overall_pct": 9.6,
+  "weak_per_part_pct": {
+   "1 Lead Melody": 0.0,
+   "2 Strings": 19.3,
+   "3 Piano": 12.2,
+   "4 Guitar": 2.7,
+   "5 Banjo Pluck": 13.8,
+   "6 Bass": 7.9
+  },
+  "redundancy_p90": 12.0,
+  "redundancy_PxG": 0,
+  "unison_slot_instances": 1527,
+  "simultaneous_max": 14,
+  "simultaneous_mean": 7.43,
+  "simultaneous_section_mean": {
+   "Intro": 8.02,
+   "A": 4.93,
+   "B": 6.09,
+   "C": 5.12,
+   "D": 9.8,
+   "E": 11.56,
+   "Outro": 4.27
+  },
+  "harmony_mean_cos": 0.728,
+  "harmony_section_mean_cos": {
+   "Intro": 0.669,
+   "A": 0.678,
+   "B": 0.742,
+   "C": 0.666,
+   "D": 0.781,
+   "E": 0.772,
+   "Outro": 0.811
+  },
+  "accompaniment_attacks_total": 2124,
+  "melody_notes": 232,
+  "bass_notes": 394,
+  "drum_notes": 1186,
+  "stereo_corr_LR": 0.769,
+  "rms_db": {
+   "orig": -14.2,
+   "mock": -14.7
+  }
+ },
+ "gate_delta": {
+  "run_gates_exit_code": 0,
+  "blocking": 0,
+  "regressions": 0,
+  "improvements": 1,
+  "improvement": "分段频带平衡（每段每带 |diff|≤3 dB）: FAIL (3 段不合格) -> PASS (0 段不合格)",
+  "check_counts_before": {
+   "PASS": 16,
+   "WARN": 2,
+   "FAIL": 1
+  },
+  "check_counts_after": {
+   "PASS": 17,
+   "WARN": 2,
+   "FAIL": 0
+  },
+  "contract_my_layer_strict": "PASS (contracts.py validate layers/accompaniment_v12.json, no --allow-overlap)",
+  "contract_gates_temp_layers": "PASS (used --allow-overlap only for other layers' inherited v11 melody/overlap bugs)",
+  "tests": "33/33 PASS (agents/accompaniment/test_accompaniment.py)",
+  "expression_missing_targets": 0
+ },
+ "tests": {
+  "script": "agents/accompaniment/test_accompaniment.py",
+  "result_file": "agents/accompaniment/tests_result.json",
+  "total": 33,
+  "passed": 33,
+  "failed": 0
+ },
+ "listening_cues": [
+  {
+   "time_s": "0.48-13.39",
+   "bars": "Intro 0-4",
+   "expect": "Guitar 低中音八分分解 + Strings/Piano 长垫补 lowmid；2.20s 高把位 Eb6(87)、7.15/9.52s A6(93)、7.58s D6(86) 点缀补 air；核对低音分解密度与高把位音色"
+  },
+  {
+   "time_s": "132.10-138.70",
+   "bars": "E 51-53",
+   "expect": "Strings 低音 root/fifth/third 长垫补 low；132.10/132.32s G6(91)、136.19s Bb6(94) 等高把位点缀补 air；核对低频是否过闷、高频点缀是否自然"
+  },
+  {
+   "time_s": "149.95-175.97",
+   "bars": "E 57-68",
+   "expect": "逐小节 Guitar 高把位 G6/A6 点缀与 E 低音长垫（含 31 条低置信长垫）；核对与鼓/镲高频叠加是否刺耳"
+  },
+  {
+   "time_s": "175.97-180.70",
+   "bars": "Outro 68-69",
+   "expect": "175.97s 单个高把位 G6(91) + Piano 分解和弦（G3/D4/G4/D5/G5）；核对 Outro 开头高频是否突兀、淡出 bars 70-71 不做补音是否自然"
+  },
+  {
+   "time_s": "19.19-90.16",
+   "bars": "A/B/D 弱 Guitar 重配示例",
+   "expect": "19.19s(60→72)、45.22s(41→57)、72.74s(53→69)、82.42s(53→69)、89.73s(41→57)、90.16s(53→69)：核对 16 半音内和弦音重配的旋律跳变与音区"
+  },
+  {
+   "time_s": "3.06-173.39",
+   "bars": "低置信长垫（54 条 guessed）",
+   "expect": "Intro 3.06-10.81s 与 E 132.10-173.39s 的 Strings/Piano 长垫（CQT rel<0.25，confidence=0.39）；核对是否与低音/和声冲突，必要时调高 E_low_pad.min_rel 或减少 pad 声部"
+  }
+ ],
+ "unresolved": [
+  "facts/chords_v12.json 未就绪：当前用 legacy beat_chords + 原曲 beat chroma 的 G 小调自然和弦回退；集成 Agent A chords 后必须用 --chords facts/chords_v12.json 重跑 accompaniment.py 并重跑 audit/run_gates，当前频带余量约 0.6-1.0 dB。",
+  "Guitar 高把位点缀 MIDI 86-94（28 条，带 high_register_extension）超出 v11 guitar 上限 84，用于补 6-11kHz air；需听校音色是否过亮/人工。",
+  "54 条低置信 guessed 长垫音（confidence=0.39）：Strings 弱证据 12.9%→19.3%，总体 9.6% 仍达标；若不接受某段低音垫需在 policy 调参（会收窄 E low/Intro lowmid 余量）。",
+  "冗余预算裁掉 103 条延音尾 + 丢弃 15 条弱/同度起音以保 p90=12.0；A/B/D 段伴奏起音分别降 5.4%/7.5%/1.7%，仍 ≥85%；若认为削薄可放宽 max_slots_gt 或联合其它层降密度。",
+  "Outro air 灵敏度高：单个 G6(91) 把 Outro air 从 -3.4 拉到 +2.0；若集成渲染偏差导致偏移，调 high_guitar.sections.Outro.max_notes(0/1/2)。",
+  "E low −2.4 dB、Intro lowmid −2.3 dB、Outro mid −2.2 dB / high +2.0 dB / air +2.0 dB 余量均约 0.6–1.0 dB，其它层或 chords 改变后需复核 0 段 FAIL。",
+  "立体声 corr_LR 0.761→0.769 仍为基线 WARN（side/mid 0.130 vs 原曲 0.389），属 Agent F 空间化范围。",
+  "无人工金标/音符级 F1（Agent E 负责）；结论基于原曲 CQT/chroma 与音频启发式审计，最终需用户按听校点确认。",
+  "段内单声部密度：Guitar B 115/128=89.8%、D 38/42=90.5%，Banjo D 1→0；段合计 ≥85%，若要求逐声部逐段 ≥85% 需放宽重配或补音。"
+ ],
+ "assumptions": [
+  "facts/chords_v12.json absent -> legacy beat_chords + original beat chroma diatonic fallback (G natural minor); parameterized --chords for Agent A integration.",
+  "q=139.5, MOCK_LAT=0.046s, BAR0=0.48332s, E8=0.21506s as in audit_score.py.",
+  "outro_trim_boundary disabled: v11 Outro high +3.4 dB included overlapping duplicates removed by strict cleanup; strict Outro high is +2.0 dB without trim.",
+  "Guitar high accents allowed up to MIDI 96 (actual max 94), flagged high_register_extension."
+ ]
+}

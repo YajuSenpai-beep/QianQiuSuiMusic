@@ -1,0 +1,2841 @@
+{
+ "summary": {
+  "initial": {
+   "stage": "initial_v11_cleanup",
+   "dropped": 20,
+   "exact_duplicates": 9,
+   "same_start_conflicts": 11,
+   "trimmed": 120
+  },
+  "post_additions": {
+   "stage": "post_additions",
+   "dropped": 5,
+   "exact_duplicates": 0,
+   "same_start_conflicts": 5,
+   "trimmed": 6
+  },
+  "total_dropped": 25,
+  "total_trimmed": 126
+ },
+ "entries": [
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 77,
+   "old": [
+    759,
+    764
+   ],
+   "new": [
+    759,
+    761
+   ],
+   "trimmed_by": [
+    761,
+    764
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 77,
+   "old": [
+    801,
+    813
+   ],
+   "new": [
+    801,
+    807
+   ],
+   "trimmed_by": [
+    807,
+    813
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 82,
+   "old": [
+    630,
+    633
+   ],
+   "new": [
+    630,
+    631
+   ],
+   "trimmed_by": [
+    631,
+    633
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 74,
+   "old": [
+    642,
+    645
+   ],
+   "new": [
+    642,
+    643
+   ],
+   "trimmed_by": [
+    643,
+    645
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 74,
+   "old": [
+    643,
+    645
+   ],
+   "new": [
+    643,
+    644
+   ],
+   "trimmed_by": [
+    644,
+    645
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 62,
+   "old": [
+    693,
+    705
+   ],
+   "new": [
+    693,
+    699
+   ],
+   "trimmed_by": [
+    699,
+    705
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 67,
+   "old": [
+    741,
+    744
+   ],
+   "new": [
+    741,
+    743
+   ],
+   "trimmed_by": [
+    743,
+    744
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 69,
+   "old": [
+    705,
+    716
+   ],
+   "new": [
+    705,
+    711
+   ],
+   "trimmed_by": [
+    711,
+    716
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    501,
+    507
+   ],
+   "new": [
+    501,
+    504
+   ],
+   "trimmed_by": [
+    504,
+    507
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    525,
+    530
+   ],
+   "new": [
+    525,
+    529
+   ],
+   "trimmed_by": [
+    529,
+    530
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    543,
+    549
+   ],
+   "new": [
+    543,
+    546
+   ],
+   "trimmed_by": [
+    546,
+    549
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    648,
+    653
+   ],
+   "new": [
+    648,
+    651
+   ],
+   "trimmed_by": [
+    651,
+    653
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    657,
+    663
+   ],
+   "new": [
+    657,
+    662
+   ],
+   "trimmed_by": [
+    662,
+    663
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    735,
+    741
+   ],
+   "new": [
+    735,
+    739
+   ],
+   "trimmed_by": [
+    739,
+    741
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    765,
+    768
+   ],
+   "new": [
+    765,
+    767
+   ],
+   "trimmed_by": [
+    767,
+    768
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    768,
+    771
+   ],
+   "new": [
+    768,
+    769
+   ],
+   "trimmed_by": [
+    769,
+    771
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    769,
+    771
+   ],
+   "new": [
+    769,
+    770
+   ],
+   "trimmed_by": [
+    770,
+    771
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    783,
+    788
+   ],
+   "new": [
+    783,
+    786
+   ],
+   "trimmed_by": [
+    786,
+    788
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    789,
+    791
+   ],
+   "new": [
+    789,
+    790
+   ],
+   "trimmed_by": [
+    790,
+    791
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    792,
+    794
+   ],
+   "new": [
+    792,
+    793
+   ],
+   "trimmed_by": [
+    793,
+    794
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    795,
+    800
+   ],
+   "new": [
+    795,
+    798
+   ],
+   "trimmed_by": [
+    798,
+    800
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 65,
+   "old": [
+    609,
+    611
+   ],
+   "new": [
+    609,
+    610
+   ],
+   "trimmed_by": [
+    610,
+    611
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 65,
+   "old": [
+    615,
+    622
+   ],
+   "new": [
+    615,
+    621
+   ],
+   "trimmed_by": [
+    621,
+    622
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 65,
+   "old": [
+    693,
+    698
+   ],
+   "new": [
+    693,
+    697
+   ],
+   "trimmed_by": [
+    697,
+    698
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 65,
+   "old": [
+    711,
+    713
+   ],
+   "new": [
+    711,
+    712
+   ],
+   "trimmed_by": [
+    712,
+    713
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 65,
+   "old": [
+    729,
+    732
+   ],
+   "new": [
+    729,
+    731
+   ],
+   "trimmed_by": [
+    731,
+    732
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 65,
+   "old": [
+    807,
+    809
+   ],
+   "new": [
+    807,
+    808
+   ],
+   "trimmed_by": [
+    808,
+    809
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 67,
+   "old": [
+    603,
+    605
+   ],
+   "new": [
+    603,
+    604
+   ],
+   "trimmed_by": [
+    604,
+    605
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 67,
+   "old": [
+    693,
+    696
+   ],
+   "new": [
+    693,
+    695
+   ],
+   "trimmed_by": [
+    695,
+    696
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 67,
+   "old": [
+    771,
+    777
+   ],
+   "new": [
+    771,
+    773
+   ],
+   "trimmed_by": [
+    773,
+    777
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 60,
+   "old": [
+    621,
+    628
+   ],
+   "new": [
+    621,
+    627
+   ],
+   "trimmed_by": [
+    627,
+    628
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 60,
+   "old": [
+    639,
+    642
+   ],
+   "new": [
+    639,
+    641
+   ],
+   "trimmed_by": [
+    641,
+    642
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 60,
+   "old": [
+    642,
+    644
+   ],
+   "new": [
+    642,
+    643
+   ],
+   "trimmed_by": [
+    643,
+    644
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 60,
+   "old": [
+    729,
+    734
+   ],
+   "new": [
+    729,
+    733
+   ],
+   "trimmed_by": [
+    733,
+    734
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 60,
+   "old": [
+    801,
+    804
+   ],
+   "new": [
+    801,
+    803
+   ],
+   "trimmed_by": [
+    803,
+    804
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 60,
+   "old": [
+    807,
+    809
+   ],
+   "new": [
+    807,
+    808
+   ],
+   "trimmed_by": [
+    808,
+    809
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    447,
+    449
+   ],
+   "new": [
+    447,
+    448
+   ],
+   "trimmed_by": [
+    448,
+    449
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    459,
+    461
+   ],
+   "new": [
+    459,
+    460
+   ],
+   "trimmed_by": [
+    460,
+    461
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    567,
+    573
+   ],
+   "new": [
+    567,
+    568
+   ],
+   "trimmed_by": [
+    568,
+    573
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    568,
+    573
+   ],
+   "new": [
+    568,
+    571
+   ],
+   "trimmed_by": [
+    571,
+    573
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    634,
+    636
+   ],
+   "new": [
+    634,
+    635
+   ],
+   "trimmed_by": [
+    635,
+    636
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    663,
+    666
+   ],
+   "new": [
+    663,
+    664
+   ],
+   "trimmed_by": [
+    664,
+    666
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    687,
+    689
+   ],
+   "new": [
+    687,
+    688
+   ],
+   "trimmed_by": [
+    688,
+    689
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    690,
+    692
+   ],
+   "new": [
+    690,
+    691
+   ],
+   "trimmed_by": [
+    691,
+    692
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    699,
+    703
+   ],
+   "new": [
+    699,
+    700
+   ],
+   "trimmed_by": [
+    700,
+    703
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    700,
+    703
+   ],
+   "new": [
+    700,
+    701
+   ],
+   "trimmed_by": [
+    701,
+    703
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    705,
+    707
+   ],
+   "new": [
+    705,
+    706
+   ],
+   "trimmed_by": [
+    706,
+    707
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    717,
+    720
+   ],
+   "new": [
+    717,
+    719
+   ],
+   "trimmed_by": [
+    719,
+    720
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    723,
+    728
+   ],
+   "new": [
+    723,
+    726
+   ],
+   "trimmed_by": [
+    726,
+    728
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    736,
+    738
+   ],
+   "new": [
+    736,
+    737
+   ],
+   "trimmed_by": [
+    737,
+    738
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    754,
+    756
+   ],
+   "new": [
+    754,
+    755
+   ],
+   "trimmed_by": [
+    755,
+    756
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    765,
+    767
+   ],
+   "new": [
+    765,
+    766
+   ],
+   "trimmed_by": [
+    766,
+    767
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    771,
+    777
+   ],
+   "new": [
+    771,
+    772
+   ],
+   "trimmed_by": [
+    772,
+    777
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    777,
+    779
+   ],
+   "new": [
+    777,
+    778
+   ],
+   "trimmed_by": [
+    778,
+    779
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    789,
+    794
+   ],
+   "new": [
+    789,
+    791
+   ],
+   "trimmed_by": [
+    791,
+    794
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    791,
+    794
+   ],
+   "new": [
+    791,
+    793
+   ],
+   "trimmed_by": [
+    793,
+    794
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    795,
+    800
+   ],
+   "new": [
+    795,
+    798
+   ],
+   "trimmed_by": [
+    798,
+    800
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 53,
+   "old": [
+    705,
+    707
+   ],
+   "new": [
+    705,
+    706
+   ],
+   "trimmed_by": [
+    706,
+    707
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 55,
+   "old": [
+    507,
+    510
+   ],
+   "new": [
+    507,
+    509
+   ],
+   "trimmed_by": [
+    509,
+    510
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 55,
+   "old": [
+    521,
+    523
+   ],
+   "new": [
+    521,
+    522
+   ],
+   "trimmed_by": [
+    522,
+    523
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 55,
+   "old": [
+    723,
+    729
+   ],
+   "new": [
+    723,
+    728
+   ],
+   "trimmed_by": [
+    728,
+    729
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 57,
+   "old": [
+    598,
+    600
+   ],
+   "new": [
+    598,
+    599
+   ],
+   "trimmed_by": [
+    599,
+    600
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 69,
+   "old": [
+    705,
+    710
+   ],
+   "new": [
+    705,
+    709
+   ],
+   "trimmed_by": [
+    709,
+    710
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    45,
+    57
+   ],
+   "new": [
+    45,
+    52
+   ],
+   "trimmed_by": [
+    52,
+    57
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    93,
+    105
+   ],
+   "new": [
+    93,
+    99
+   ],
+   "trimmed_by": [
+    99,
+    105
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    105,
+    116
+   ],
+   "new": [
+    105,
+    113
+   ],
+   "trimmed_by": [
+    113,
+    116
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    225,
+    241
+   ],
+   "new": [
+    225,
+    235
+   ],
+   "trimmed_by": [
+    235,
+    241
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    235,
+    241
+   ],
+   "new": [
+    235,
+    237
+   ],
+   "trimmed_by": [
+    237,
+    241
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    321,
+    327
+   ],
+   "new": [
+    321,
+    324
+   ],
+   "trimmed_by": [
+    324,
+    327
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    105,
+    112
+   ],
+   "new": [
+    105,
+    111
+   ],
+   "trimmed_by": [
+    111,
+    112
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 117,
+    "end": 129,
+    "rel": 0.204
+   },
+   "dropped": {
+    "start": 117,
+    "end": 129,
+    "rel": 0.204
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 147,
+    "end": 153,
+    "rel": 0.208
+   },
+   "dropped": {
+    "start": 147,
+    "end": 151,
+    "rel": 0.208
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    147,
+    153
+   ],
+   "new": [
+    147,
+    150
+   ],
+   "trimmed_by": [
+    150,
+    151
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 165,
+    "end": 174,
+    "rel": 0.309
+   },
+   "dropped": {
+    "start": 165,
+    "end": 173,
+    "rel": 0.309
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    165,
+    174
+   ],
+   "new": [
+    165,
+    168
+   ],
+   "trimmed_by": [
+    168,
+    174
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 168,
+    "end": 174,
+    "rel": 0.164
+   },
+   "dropped": {
+    "start": 168,
+    "end": 173,
+    "rel": 0.164
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    168,
+    174
+   ],
+   "new": [
+    168,
+    173
+   ],
+   "trimmed_by": [
+    173,
+    174
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    225,
+    243
+   ],
+   "new": [
+    225,
+    237
+   ],
+   "trimmed_by": [
+    237,
+    243
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 267,
+    "end": 273,
+    "rel": 0.306
+   },
+   "dropped": {
+    "start": 267,
+    "end": 273,
+    "rel": 0.306
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 291,
+    "end": 294,
+    "rel": 0.372
+   },
+   "dropped": {
+    "start": 291,
+    "end": 294,
+    "rel": 0.372
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 294,
+    "end": 297,
+    "rel": 0.356
+   },
+   "dropped": {
+    "start": 294,
+    "end": 297,
+    "rel": 0.356
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    321,
+    327
+   ],
+   "new": [
+    321,
+    324
+   ],
+   "trimmed_by": [
+    324,
+    327
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 357,
+    "end": 369,
+    "rel": 0.387
+   },
+   "dropped": {
+    "start": 357,
+    "end": 369,
+    "rel": 0.387
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    695,
+    697
+   ],
+   "new": [
+    695,
+    696
+   ],
+   "trimmed_by": [
+    696,
+    697
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    93,
+    104
+   ],
+   "new": [
+    93,
+    99
+   ],
+   "trimmed_by": [
+    99,
+    104
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    105,
+    107
+   ],
+   "new": [
+    105,
+    106
+   ],
+   "trimmed_by": [
+    106,
+    107
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    129,
+    132
+   ],
+   "new": [
+    129,
+    131
+   ],
+   "trimmed_by": [
+    131,
+    132
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    153,
+    156
+   ],
+   "new": [
+    153,
+    155
+   ],
+   "trimmed_by": [
+    155,
+    156
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    189,
+    192
+   ],
+   "new": [
+    189,
+    191
+   ],
+   "trimmed_by": [
+    191,
+    192
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    225,
+    240
+   ],
+   "new": [
+    225,
+    235
+   ],
+   "trimmed_by": [
+    235,
+    240
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    235,
+    240
+   ],
+   "new": [
+    235,
+    239
+   ],
+   "trimmed_by": [
+    239,
+    240
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    249,
+    266
+   ],
+   "new": [
+    249,
+    261
+   ],
+   "trimmed_by": [
+    261,
+    266
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    273,
+    280
+   ],
+   "new": [
+    273,
+    279
+   ],
+   "trimmed_by": [
+    279,
+    280
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    321,
+    327
+   ],
+   "new": [
+    321,
+    324
+   ],
+   "trimmed_by": [
+    324,
+    327
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    369,
+    381
+   ],
+   "new": [
+    369,
+    375
+   ],
+   "trimmed_by": [
+    375,
+    381
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 60,
+   "old": [
+    69,
+    81
+   ],
+   "new": [
+    69,
+    78
+   ],
+   "trimmed_by": [
+    78,
+    81
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 60,
+   "old": [
+    405,
+    417
+   ],
+   "new": [
+    405,
+    413
+   ],
+   "trimmed_by": [
+    413,
+    417
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 60,
+   "old": [
+    671,
+    673
+   ],
+   "new": [
+    671,
+    672
+   ],
+   "trimmed_by": [
+    672,
+    673
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 67,
+   "old": [
+    346,
+    353
+   ],
+   "new": [
+    346,
+    347
+   ],
+   "trimmed_by": [
+    347,
+    353
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 67,
+   "old": [
+    347,
+    353
+   ],
+   "new": [
+    347,
+    352
+   ],
+   "trimmed_by": [
+    352,
+    353
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 67,
+   "old": [
+    393,
+    395
+   ],
+   "new": [
+    393,
+    394
+   ],
+   "trimmed_by": [
+    394,
+    395
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 62,
+   "old": [
+    291,
+    293
+   ],
+   "new": [
+    291,
+    292
+   ],
+   "trimmed_by": [
+    292,
+    293
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 62,
+   "old": [
+    393,
+    399
+   ],
+   "new": [
+    393,
+    395
+   ],
+   "trimmed_by": [
+    395,
+    399
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 62,
+   "old": [
+    395,
+    399
+   ],
+   "new": [
+    395,
+    396
+   ],
+   "trimmed_by": [
+    396,
+    399
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 51,
+   "kept": {
+    "start": 249,
+    "end": 266,
+    "rel": 0.247
+   },
+   "dropped": {
+    "start": 249,
+    "end": 264,
+    "rel": 0.247
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 51,
+   "old": [
+    249,
+    266
+   ],
+   "new": [
+    249,
+    261
+   ],
+   "trimmed_by": [
+    261,
+    266
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 51,
+   "kept": {
+    "start": 261,
+    "end": 266,
+    "rel": 0.274
+   },
+   "dropped": {
+    "start": 261,
+    "end": 264,
+    "rel": 0.274
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 51,
+   "old": [
+    261,
+    266
+   ],
+   "new": [
+    261,
+    263
+   ],
+   "trimmed_by": [
+    263,
+    264
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 51,
+   "kept": {
+    "start": 345,
+    "end": 357,
+    "rel": 0.273
+   },
+   "dropped": {
+    "start": 345,
+    "end": 357,
+    "rel": 0.273
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 51,
+   "kept": {
+    "start": 525,
+    "end": 527,
+    "rel": 0.203
+   },
+   "dropped": {
+    "start": 525,
+    "end": 526,
+    "rel": 0.203
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 51,
+   "kept": {
+    "start": 532,
+    "end": 533,
+    "rel": 0.167
+   },
+   "dropped": {
+    "start": 532,
+    "end": 533,
+    "rel": 0.167
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 51,
+   "kept": {
+    "start": 559,
+    "end": 560,
+    "rel": 0.578
+   },
+   "dropped": {
+    "start": 559,
+    "end": 560,
+    "rel": 0.578
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 51,
+   "kept": {
+    "start": 561,
+    "end": 567,
+    "rel": 0.192
+   },
+   "dropped": {
+    "start": 561,
+    "end": 562,
+    "rel": 0.192
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 51,
+   "old": [
+    561,
+    567
+   ],
+   "new": [
+    561,
+    562
+   ],
+   "trimmed_by": [
+    562,
+    563
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 46,
+   "kept": {
+    "start": 177,
+    "end": 188,
+    "rel": 0.239
+   },
+   "dropped": {
+    "start": 177,
+    "end": 184,
+    "rel": 0.239
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 46,
+   "old": [
+    177,
+    188
+   ],
+   "new": [
+    177,
+    180
+   ],
+   "trimmed_by": [
+    180,
+    184
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 46,
+   "old": [
+    249,
+    266
+   ],
+   "new": [
+    249,
+    261
+   ],
+   "trimmed_by": [
+    261,
+    266
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 48,
+   "kept": {
+    "start": 141,
+    "end": 147,
+    "rel": 0.312
+   },
+   "dropped": {
+    "start": 141,
+    "end": 147,
+    "rel": 0.312
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 48,
+   "old": [
+    189,
+    191
+   ],
+   "new": [
+    189,
+    190
+   ],
+   "trimmed_by": [
+    190,
+    191
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 48,
+   "kept": {
+    "start": 273,
+    "end": 283,
+    "rel": 0.205
+   },
+   "dropped": {
+    "start": 273,
+    "end": 279,
+    "rel": 0.205
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 48,
+   "kept": {
+    "start": 283,
+    "end": 291,
+    "rel": 0.238
+   },
+   "dropped": {
+    "start": 283,
+    "end": 287,
+    "rel": 0.238
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 48,
+   "old": [
+    283,
+    291
+   ],
+   "new": [
+    283,
+    284
+   ],
+   "trimmed_by": [
+    284,
+    287
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 48,
+   "old": [
+    284,
+    287
+   ],
+   "new": [
+    284,
+    285
+   ],
+   "trimmed_by": [
+    285,
+    287
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 48,
+   "old": [
+    285,
+    287
+   ],
+   "new": [
+    285,
+    286
+   ],
+   "trimmed_by": [
+    286,
+    287
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 48,
+   "old": [
+    333,
+    339
+   ],
+   "new": [
+    333,
+    336
+   ],
+   "trimmed_by": [
+    336,
+    339
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 48,
+   "kept": {
+    "start": 369,
+    "end": 381,
+    "rel": 0.543
+   },
+   "dropped": {
+    "start": 369,
+    "end": 380,
+    "rel": 0.543
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 48,
+   "old": [
+    369,
+    381
+   ],
+   "new": [
+    369,
+    375
+   ],
+   "trimmed_by": [
+    375,
+    381
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 48,
+   "old": [
+    405,
+    417
+   ],
+   "new": [
+    405,
+    413
+   ],
+   "trimmed_by": [
+    413,
+    417
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 53,
+   "old": [
+    177,
+    182
+   ],
+   "new": [
+    177,
+    181
+   ],
+   "trimmed_by": [
+    181,
+    182
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 53,
+   "old": [
+    291,
+    297
+   ],
+   "new": [
+    291,
+    294
+   ],
+   "trimmed_by": [
+    294,
+    297
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 53,
+   "old": [
+    333,
+    339
+   ],
+   "new": [
+    333,
+    336
+   ],
+   "trimmed_by": [
+    336,
+    339
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 53,
+   "old": [
+    381,
+    392
+   ],
+   "new": [
+    381,
+    387
+   ],
+   "trimmed_by": [
+    387,
+    392
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 53,
+   "old": [
+    405,
+    417
+   ],
+   "new": [
+    405,
+    413
+   ],
+   "trimmed_by": [
+    413,
+    417
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 41,
+   "old": [
+    189,
+    191
+   ],
+   "new": [
+    189,
+    190
+   ],
+   "trimmed_by": [
+    190,
+    191
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 41,
+   "old": [
+    207,
+    209
+   ],
+   "new": [
+    207,
+    208
+   ],
+   "trimmed_by": [
+    208,
+    209
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 41,
+   "old": [
+    333,
+    339
+   ],
+   "new": [
+    333,
+    336
+   ],
+   "trimmed_by": [
+    336,
+    339
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 41,
+   "old": [
+    393,
+    405
+   ],
+   "new": [
+    393,
+    399
+   ],
+   "trimmed_by": [
+    399,
+    405
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 41,
+   "old": [
+    405,
+    417
+   ],
+   "new": [
+    405,
+    413
+   ],
+   "trimmed_by": [
+    413,
+    417
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 41,
+   "old": [
+    413,
+    417
+   ],
+   "new": [
+    413,
+    415
+   ],
+   "trimmed_by": [
+    415,
+    417
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "5 Banjo Pluck",
+   "midi": 67,
+   "old": [
+    153,
+    164
+   ],
+   "new": [
+    153,
+    163
+   ],
+   "trimmed_by": [
+    163,
+    164
+   ]
+  },
+  {
+   "stage": "post_additions",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "3 Piano",
+   "midi": 62,
+   "kept": {
+    "start": 825,
+    "end": 837,
+    "rel": 0.607
+   },
+   "dropped": {
+    "start": 825,
+    "end": 826,
+    "rel": 0.607
+   }
+  },
+  {
+   "stage": "post_additions",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    825,
+    837
+   ],
+   "new": [
+    825,
+    827
+   ],
+   "trimmed_by": [
+    827,
+    828
+   ]
+  },
+  {
+   "stage": "post_additions",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 55,
+   "old": [
+    825,
+    837
+   ],
+   "new": [
+    825,
+    826
+   ],
+   "trimmed_by": [
+    826,
+    827
+   ]
+  },
+  {
+   "stage": "post_additions",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 43,
+   "kept": {
+    "start": 9,
+    "end": 28,
+    "rel": 0.358
+   },
+   "dropped": {
+    "start": 9,
+    "end": 10,
+    "rel": 0.358
+   }
+  },
+  {
+   "stage": "post_additions",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    9,
+    28
+   ],
+   "new": [
+    9,
+    10
+   ],
+   "trimmed_by": [
+    10,
+    11
+   ]
+  },
+  {
+   "stage": "post_additions",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 43,
+   "kept": {
+    "start": 45,
+    "end": 52,
+    "rel": 0.386
+   },
+   "dropped": {
+    "start": 45,
+    "end": 46,
+    "rel": 0.386
+   }
+  },
+  {
+   "stage": "post_additions",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    45,
+    52
+   ],
+   "new": [
+    45,
+    46
+   ],
+   "trimmed_by": [
+    46,
+    47
+   ]
+  },
+  {
+   "stage": "post_additions",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 43,
+   "kept": {
+    "start": 52,
+    "end": 57,
+    "rel": 0.423
+   },
+   "dropped": {
+    "start": 52,
+    "end": 53,
+    "rel": 0.423
+   }
+  },
+  {
+   "stage": "post_additions",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    52,
+    57
+   ],
+   "new": [
+    52,
+    53
+   ],
+   "trimmed_by": [
+    53,
+    54
+   ]
+  },
+  {
+   "stage": "post_additions",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 52,
+    "end": 57,
+    "rel": 0.312
+   },
+   "dropped": {
+    "start": 52,
+    "end": 53,
+    "rel": 0.312
+   }
+  },
+  {
+   "stage": "post_additions",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    52,
+    57
+   ],
+   "new": [
+    52,
+    53
+   ],
+   "trimmed_by": [
+    53,
+    54
+   ]
+  }
+ ]
+}

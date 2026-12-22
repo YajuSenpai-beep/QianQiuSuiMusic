@@ -1,0 +1,172 @@
+{
+ "total": 33,
+ "passed": 33,
+ "failed": 0,
+ "tests": [
+  {
+   "test": "strict_contract_pass",
+   "pass": true,
+   "detail": "notes=2124"
+  },
+  {
+   "test": "v11_baseline_strict_fails_as_documented",
+   "pass": true,
+   "detail": "duplicate event ('4 Guitar', 117, 129, 50)"
+  },
+  {
+   "test": "overlap_unit_duplicate_dropped",
+   "pass": true,
+   "detail": "{'stage': 'unit', 'dropped': 1, 'exact_duplicates': 1, 'same_start_conflicts': 0, 'trimmed': 0}"
+  },
+  {
+   "test": "overlap_unit_trim_earlier_to_next_onset",
+   "pass": true,
+   "detail": "[(100, 105), (105, 108)]"
+  },
+  {
+   "test": "overlap_unit_cross_part_same_pitch_kept",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "test": "overlap_unit_resolved_passes_contract",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "rebuild_deterministic_notes_identical",
+   "pass": true,
+   "detail": "2124 vs 2124"
+  },
+  {
+   "test": "rebuild_dropped_overlaps_positive",
+   "pass": true,
+   "detail": "{'stage': 'initial_v11_cleanup', 'dropped': 20, 'exact_duplicates': 9, 'same_start_conflicts': 11, 'trimmed': 120}"
+  },
+  {
+   "test": "owned_parts_only",
+   "pass": true,
+   "detail": "['2 Strings', '3 Piano', '4 Guitar', '5 Banjo Pluck']"
+  },
+  {
+   "test": "all_notes_have_valid_provenance",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "test": "added_notes_have_evidence",
+   "pass": true,
+   "detail": "321"
+  },
+  {
+   "test": "guessed_notes_conf_below_0.4",
+   "pass": true,
+   "detail": "54"
+  },
+  {
+   "test": "high_guitar_extension_flagged",
+   "pass": true,
+   "detail": "28"
+  },
+  {
+   "test": "instrument_ranges_within_documented",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "test": "instrument_types_unchanged_config",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "weak_overall_under_15_and_target_13",
+   "pass": true,
+   "detail": "9.5% (v11 13.7%)"
+  },
+  {
+   "test": "guitar_weak_large_drop",
+   "pass": true,
+   "detail": "v11 27.1% -> v12 2.1%"
+  },
+  {
+   "test": "redundancy_p90_le_12_and_PxG_le_200",
+   "pass": true,
+   "detail": "p90=12.0 P×G=0"
+  },
+  {
+   "test": "unison_slot_instances_not_up_vs_v11",
+   "pass": true,
+   "detail": "1712 -> 1527"
+  },
+  {
+   "test": "melody_not_doubled_same_midi",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "test": "added_notes_avoid_melody_midi_conflict",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "test": "density_attacks_each_section_ge_85pct",
+   "pass": true,
+   "detail": "{'Intro': (24, 144, 6.0), 'A': (369, 349, 0.946), 'B': (173, 160, 0.925), 'C': (233, 232, 0.996), 'D': (354, 348, 0.983), 'E': (817, 838, 1.026), 'Outro': (15, 53, 3.533)}"
+  },
+  {
+   "test": "density_simultaneous_each_section_ge_85pct",
+   "pass": true,
+   "detail": "{'Intro': (4.13, 8.02), 'A': (5.36, 4.93), 'B': (6.36, 6.09), 'C': (5.12, 5.12), 'D': (9.98, 9.8), 'E': (11.43, 11.56), 'Outro': (3.92, 4.27)}"
+  },
+  {
+   "test": "source_present_guitar_intro_lowmid_arp_v12",
+   "pass": true,
+   "detail": "71"
+  },
+  {
+   "test": "source_present_strings_intro_lowmid_pad_v12",
+   "pass": true,
+   "detail": "29"
+  },
+  {
+   "test": "source_present_piano_intro_lowmid_pad_v12",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "test": "source_present_guitar_high_air_accent_v12",
+   "pass": true,
+   "detail": "28"
+  },
+  {
+   "test": "source_present_strings_low_pad_v12",
+   "pass": true,
+   "detail": "51"
+  },
+  {
+   "test": "source_present_piano_outro_arpeggio_v12",
+   "pass": true,
+   "detail": "37"
+  },
+  {
+   "test": "source_present_guitar_weak_revoice_v12",
+   "pass": true,
+   "detail": "88"
+  },
+  {
+   "test": "all_added_sources_known",
+   "pass": true,
+   "detail": "['guitar_high_air_accent_v12', 'guitar_intro_lowmid_arp_v12', 'guitar_weak_revoice_v12', 'piano_intro_lowmid_pad_v12', 'piano_outro_arpeggio_v12', 'strings_intro_lowmid_pad_v12', 'strings_low_pad_v12']"
+  },
+  {
+   "test": "external_chords_adapter",
+   "pass": true,
+   "detail": "('external_chord_facts', [7, 10, 2])"
+  },
+  {
+   "test": "external_chords_build_valid",
+   "pass": true,
+   "detail": "1931"
+  }
+ ]
+}

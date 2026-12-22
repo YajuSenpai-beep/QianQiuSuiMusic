@@ -180,7 +180,7 @@ try:
         check("external_chords_adapter",
               meta["kind"] == "external_chord_facts" and len(chords) == EC.N_BEATS
               and chords[0]["tones"] == [7, 10, 2] and chords[0]["source"] == "facts/chords_v12.json",
-              (meta, chords[0]["tones"]))
+              (meta["kind"], chords[0]["tones"]))
         # external chord plumbing through build (balanced disabled to keep it fast & focused)
         pol = copy.deepcopy(A.DEFAULT_POLICY); pol["enabled"] = False
         out = Path(td) / "acc_ext.json"

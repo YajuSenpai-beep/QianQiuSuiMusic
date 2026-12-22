@@ -161,7 +161,7 @@
   {
    "test": "external_chords_adapter",
    "pass": true,
-   "detail": "({'source': 'C:\\\\Users\\\\lappland\\\\AppData\\\\Local\\\\Temp\\\\tmpi08whbm4\\\\chords.json', 'kind': 'external_chord_facts', 'n': 288}, [7, 10, 2])"
+   "detail": "('external_chord_facts', [7, 10, 2])"
   },
   {
    "test": "external_chords_build_valid",

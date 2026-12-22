@@ -1,0 +1,30 @@
+{
+  "schema": "qianqiugolden/v1",
+  "label": "human",
+  "annotator": "",
+  "date": "",
+  "notes": "人工覆盖模板：复制为 golden/human/A_bars09-16.json 或 golden/human/E_bars52-59.json 后填写。按小节覆盖银标：某分量在某一小节只要提供了条目，该小节的银标条目就被人工条目替换；replace_bars 可清空指定小节的该分量。留空表示沿用银标。字段说明见 golden/README.md 与 golden/schema.json。",
+  "section": "A",
+  "bars": [9, 16],
+  "targets": {
+    "melody": {
+      "part": "1 Lead Melody",
+      "replace_bars": [],
+      "notes": []
+    },
+    "bass": {
+      "part": "6 Bass",
+      "replace_bars": [],
+      "notes": []
+    },
+    "chords": {
+      "replace_bars": [],
+      "chords": []
+    },
+    "drums": {
+      "replace_bars": [],
+      "slots": [],
+      "hits": []
+    }
+  }
+}

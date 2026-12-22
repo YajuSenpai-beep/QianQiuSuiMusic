@@ -1,0 +1,134 @@
+{
+  "role": "eval",
+  "agent": "Agent E (评测/金标/对抗/CI 独立验收)",
+  "branch": "agent/eval",
+  "base_commit": "030a179",
+  "commit": "",
+  "changed_files": [
+    "golden/README.md",
+    "golden/schema.json",
+    "golden/build_silver.py",
+    "golden/silver/A_bars09-16.json",
+    "golden/silver/E_bars52-59.json",
+    "golden/review_list.json",
+    "golden/review_list.md",
+    "golden/silver_summary.json",
+    "golden/human/README.md",
+    "golden/human/template.json",
+    "10_总谱工程/scripts/flow/eval_golden.py",
+    "10_总谱工程/scripts/flow/test_audit_gate_v2.py",
+    "10_总谱工程/scripts/flow/test_run_gates.py",
+    "10_总谱工程/scripts/flow/test_eval_golden.py",
+    "10_总谱工程/scripts/flow/audit_score.py",
+    "10_总谱工程/scripts/flow/run_adversarial.py",
+    "10_总谱工程/audits/audit_changelog.md",
+    "agents/eval/v11_baseline_score.json",
+    "agents/eval/v11_silver_f1.md",
+    "agents/eval/adversarial_report.md",
+    "agents/eval/adversarial_v11_adversarial.json",
+    "agents/eval/v11_scorecard.md",
+    "agents/eval/v12_compare_template.md",
+    "agents/eval/audit_gate_v2_tests.json",
+    "agents/eval/audit_gate_v2_tests.md",
+    "agents/eval/run_gates_tests.json",
+    "agents/eval/run_gates_tests.md",
+    "agents/eval/eval_golden_tests.json",
+    "agents/eval/result.json"
+  ],
+  "report_md_note": "Agent SDK 的 Write 工具按系统策略拦截了 agents/eval/report.md（report/summary .md 文件）；完整报告内容由最终回复提交，并见 v11_scorecard.md / v11_silver_f1.md / adversarial_report.md / audit_changelog.md。",
+  "metrics_before": {
+    "v11_audit": {
+      "checks": 19,
+      "PASS": 16,
+      "WARN": 2,
+      "FAIL": 1,
+      "harmony_mean_cos_nonempty": 0.701,
+      "melody_top1_pct": 69.4,
+      "melody_doubled_pct": 0.0,
+      "melody_empty_bars": 2,
+      "melody_leaps_ge9": 14,
+      "weak_support_rel_lt_0_25_pct": 13.4,
+      "redundancy_p90": 12.0,
+      "piano_guitar_unison_slots": 0,
+      "worst_window_band_mae_db": 2.79,
+      "loudness_corr": 0.95,
+      "onset_corr": 0.791,
+      "stereo_corr_LR": 0.761,
+      "section_band_failed_sections": 3
+    },
+    "silver_f1_v11": {
+      "A": {"melody_f1": 0.1565, "melody_octave_equiv_f1": 0.3826, "bass_f1": 0.1379, "bass_octave_equiv_f1": 0.4138, "chord_root_acc": 1.0, "chord_quality_acc": 0.3125, "drum_f1": 0.9458},
+      "E": {"melody_f1": 0.225, "melody_octave_equiv_f1": 0.375, "bass_f1": 0.6731, "bass_octave_equiv_f1": 0.7115, "chord_root_acc": 0.875, "chord_quality_acc": 0.5938, "drum_f1": 0.8289},
+      "overall": {"melody_f1": 0.1846, "melody_octave_equiv_f1": 0.3795, "bass_f1": 0.5564, "bass_octave_equiv_f1": 0.6466, "chord_root_acc": 0.9375, "chord_quality_acc": 0.4531, "drum_f1": 0.8786}
+    },
+    "adversarial_base_production": {"loud_env_corr": 0.95, "onset_best_corr": 0.791, "chroma_cos": 0.875}
+  },
+  "metrics_after": {
+    "note": "未改任何正式谱面/层音频；指标与 before 相同（独立验收方）。仅新增诊断门禁第 20 项在 v11 上 PASS，原 19 项完全一致。",
+    "v11_audit_original_19_identical": true,
+    "v11_audit_full_rerun": {"original_19": "PASS16/WARN2/FAIL1 identical", "new_check_20": "PASS (0 段低于 50%; ratios A .750 B .870 C .870 D .929 E .667)"},
+    "silver_f1_v11": "same as metrics_before.silver_f1_v11",
+    "trusted_subset": {
+      "A": {"melody_f1": 0.1765, "bass_f1": 0.087, "chord_root_acc": 1.0, "drum_f1": 0.9163},
+      "E": {"melody_f1": 0.2642, "bass_f1": 0.3947, "chord_root_acc": 0.9375, "drum_f1": 0.8535},
+      "overall": {"melody_f1": 0.2149, "bass_f1": 0.3232, "chord_root_acc": 0.9706, "drum_f1": 0.8814}
+    }
+  },
+  "gate_delta": {
+    "original_19": {"changed": 0, "regressions": 0, "improvements": 0, "identical_name_status_value_detail": true},
+    "added_checks": [
+      {"name": "鼓分段落活跃槽密度（A–E 各段 ≥50% 八分槽，诊断门禁）", "v11_status": "PASS", "v11_value": "0 段低于 50%", "negative_controls": "删 bars52–59 鼓 FAIL；删 1 小节/1 击 PASS；原 26 单元测试仍 26/26"}
+    ],
+    "audit_check_count": {"before": 19, "after": 20},
+    "run_gates": {"usable": true, "tests": "10/10", "patch_suggestions": ["missing_in_candidate 在非 --skip-audio 时应阻塞", "baseline 文件缺失应阻塞或显式 --no-baseline", "compare_checks 增加 extra_in_candidate", "推荐默认带 regression-test 四项", "run_gates.py 未修改（不在写权限）"]}
+  },
+  "tests": [
+    {"script": "10_总谱工程/scripts/flow/test_audit_checks.py", "pass": 26, "total": 26, "note": "原有未改"},
+    {"script": "10_总谱工程/scripts/flow/test_audit_gate_v2.py", "pass": 24, "total": 24, "note": "真实 v11 谱面 + audit_score 真函数 + evidence_cache 音频"},
+    {"script": "10_总谱工程/scripts/flow/test_run_gates.py", "pass": 10, "total": 10, "note": "临时目录 + --skip-audio；退出码 0/1/2"},
+    {"script": "10_总谱工程/scripts/flow/test_eval_golden.py", "pass": 8, "total": 8, "note": "D:\\Python 与 MinerU Python 双环境通过"},
+    {"script": "10_总谱工程/scripts/flow/test_w0_scaffold.py", "pass": 22, "total": 22, "note": "需 MinerU Python + PYTHONPATH=D:\\transcribe_work\\pkgs（W0 既有）"},
+    {"script": "v11 full audit rerun", "pass": 19, "total": 19, "note": "原 19 项与 v11_audit.json 逐项一致；新第 20 项 PASS"}
+  ],
+  "silver_coverage": {
+    "ranges": ["A bars 9-16 (slots 108-203)", "E bars 52-59 (slots 624-719)"],
+    "A": {"melody": 76, "bass": 18, "chords": 32, "drum_slots": 96, "drum_hits": 146, "review_items": 93},
+    "E": {"melody": 44, "bass": 64, "chords": 32, "drum_slots": 71, "drum_hits": 219, "review_items": 142},
+    "review_total": 235,
+    "human_override": "golden/human/*.json（label=human）按小节×分量覆盖银标；模板 golden/human/template.json"
+  },
+  "adversarial": {
+    "shuffle": {"loud_env_corr": 0.937, "onset_best_corr": 0.78, "chroma_cos": 0.791, "melody_top1_pct": 0.4, "weak_pct": 32.9, "harmony_cos": 0.554, "golden_overall_melody_f1": 0.0205, "golden_overall_bass_f1": 0.0301, "golden_overall_root_acc": 0.1406, "golden_overall_drum_f1": 0.8786},
+    "transpose": {"loud_env_corr": 0.952, "onset_best_corr": 0.79, "chroma_cos": 0.717, "melody_top1_pct": 0.4, "weak_pct": 31.5, "harmony_cos": 0.363, "golden_overall_melody_f1": 0.0205, "golden_overall_bass_f1": 0.0, "golden_overall_root_acc": 0.0, "golden_overall_drum_f1": 0.8786},
+    "conclusion": "Production 几乎不变；Notation 与金/银标 F1 明显区分；鼓不变（分量解耦）"
+  },
+  "listening_cues": [
+    {"id": 1, "t_orig_s": 23.71, "location": "A bar 9.1 (slot 108)", "cue": "银标旋律 Bb3(58)（dettato banjo + midi07 Guitar/Banjo + muscriptor guitar + condA synth lead 共识；CQT 中音区峰为 Bb4 高八度泛音）vs v11 Lead Bb4(70)。确认 A 段主旋律动机八度记谱。", "silver_confidence": 0.673, "review": false, "flags": ["cqt_mid_peak_is_octave"]},
+    {"id": 2, "t_orig_s": 135.33, "location": "E bar 52.3 (slot 627)", "cue": "银标旋律 G5(79)（midi07 Lead + dettato string ensemble + 07 analysis）vs 原曲 CQT 中音区峰 G4(67) / v11 Lead G4(67)。确认旋律是 G5 还是 G4。", "silver_confidence": 0.701, "review": true, "review_reasons": ["conflict", "octave_ambiguity"]},
+    {"id": 3, "t_orig_s": 134.68, "location": "E bar 52.1-52.2 (slots 624-626)", "cue": "Bass 银标 624-625 Eb1(27)（muscriptor/condA，低置信）/ 627 起 G1(31)（dettato/midi07+CQT低区峰）；和弦银标 52.1 Bb5（与旧07 Gm冲突、三源根音分歧）、52.2 Gm。确认低音根音与和弦。", "silver_confidence": 0.577, "review": true, "review_reasons": ["low_cqt", "root_disagreement", "bass_root_differs", "legacy_root_differs", "quality_ambiguous", "low_confidence"]},
+    {"id": 4, "t_orig_s": 138.55, "location": "E bar 53.6 (slot 642)", "cue": "银标旋律 D5(74)（07 analysis + condA string + midi07 Lead）vs dettato synth lead / v11 Lead D4(62)。确认八度。", "silver_confidence": 0.672, "review": true, "review_reasons": ["conflict"]},
+    {"id": 5, "t_orig_s": 142.64, "location": "E bar 55.2 (slot 661)", "cue": "银标旋律 F4(65)（dettato synth lead + midi07 Lead）vs 弦乐/07 analysis F5(77)。确认旋律音高。", "silver_confidence": 0.718, "review": true, "review_reasons": ["conflict"]},
+    {"id": 6, "t_orig_s": 137.91, "location": "E bar 53.3 (slot 639)", "cue": "银标旋律 F5(77)（模型共识）vs CQT 峰/v11 Lead F4(65)；和弦银标 F5 与 Bass G1/旧07 Gm 分歧。", "silver_confidence": 0.679, "review": true, "review_reasons": ["conflict", "octave_ambiguity", "root_disagreement"]}
+  ],
+  "findings": [
+    "原 19 项门禁不抓“删整段鼓”；已追加鼓分段活跃槽密度诊断门禁（v11 PASS，删 bars52-59 鼓 FAIL，负对照不误伤）。",
+    "Production 指标对音高乱序/移调不敏感（loudness/onset Δ≤0.013）；Notation + 金标 F1 能明显区分；Production 不可用于谱面正确性验收。",
+    "v11 银标 F1 低主要来自八度/旋律走向：A 段 Lead 高八度写拨弦动机（同音级 .383 vs exact .157）；E 段模型共识高八度 vs CQT 低八度峰（.375 vs .225，27/44 条 review octave_ambiguity）。",
+    "v11 A 段 Bass 低音被范围规则高八度（exact .138，同音级 .414）；E 段 Bass 较好（.673）。",
+    "和弦根音稳（.938）但性质弱（.453）；银标性质存在模糊/旧猜测冲突，性质准确率只宜诊断。",
+    "鼓 F1 高（.879）但存在循环性：银标鼓与 v11 鼓层同用 dettato 模型轨基座，且未覆盖细分/装饰击。",
+    "audit_score 鼓 midi-unpitched 1-based 口径与 golden/eval_golden 的 GM=raw-1 不一致（仅记录，未改）。",
+    "evidence_cache cqt 与 audit_score 现场 CQT r≈0.997 但 top1 聚合有差（79.3 vs 69.4），测试/对抗用缓存口径需注明。",
+    "run_gates.py 可用（10/10），但 missing_in_candidate 与 baseline 缺失不阻塞；建议 patch。",
+    "银标仅覆盖 A9-16/E52-59 共 16 小节；无人工金标覆盖；W0 test_w0_scaffold recompose 需 MinerU Python + PYTHONPATH=D:\\transcribe_work\\pkgs。"
+  ],
+  "unresolved": [
+    "人工金标仍为空（golden/human/ 仅模板）；需用户听校后按小节覆盖银标。",
+    "E 段旋律系统性八度分歧（模型 G5/Bb5 vs CQT 峰 G4）与 A 段动机八度定位未裁决；v11 旋律 F1 偏低不能直接等同于 v11 旋律全错。",
+    "和弦性质银标质量弱（模板拟合 + 07 旧猜测冲突），需人工确认后才能升为金标。",
+    "鼓银标循环性偏乐观且不覆盖 16 分/装饰击；需人工鼓谱或 stem 细分证据。",
+    "run_gates.py patch 未实施（不在写权限）；需集成者评审。",
+    "audit_score 鼓 1-based 口径与 MusicXML GM 键差异未统一（会改 detail 数字，未动）。",
+    "golden 覆盖只有 A9-16/E52-59，其他段无金/银标，不能外推全曲结论；时值容差固定 ±槽数，长音时值分歧敏感。"
+  ]
+}

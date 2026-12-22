@@ -1,0 +1,313 @@
+{
+ "name": "adversarial_v11",
+ "xml": "10_总谱工程\\千秋岁_总谱_v11.musicxml",
+ "base": {
+  "rms_dB": -14.8,
+  "band_diff_dB": [
+   -2.1,
+   1.0,
+   0.7,
+   -1.6,
+   -1.9
+  ],
+  "loud_env_corr": 0.95,
+  "onset_best_corr": 0.791,
+  "onset_best_lag_s": 0.0,
+  "chroma_cos": 0.875
+ },
+ "notation": {
+  "base": {
+   "melody_notes": 232,
+   "melody_mean_rel": 0.943,
+   "melody_top1_pct": 79.3,
+   "melody_doubled_pct": 0.0,
+   "melody_empty_bars": 2,
+   "melody_leaps_ge9": 14,
+   "weak_support_pct": 13.6,
+   "harmony_cos_nonempty": 0.701,
+   "redundancy_p90": 12.0,
+   "checks": {
+    "小节结构：每声部 72 小节 × 6 ql": {
+     "status": "PASS",
+     "value": true
+    },
+    "鼓 MusicXML 键位映射": {
+     "status": "PASS",
+     "value": true
+    },
+    "鼓槽物理合理性（单槽叠键 ≤6 且 ≥5 键槽数=0）": {
+     "status": "PASS",
+     "value": "max_keys_per_slot=4, slots_ge5=0"
+    },
+    "鼓键位均在常规鼓组 GM35–59（无拉丁/装饰类临键）": {
+     "status": "PASS",
+     "value": "non_kit={}"
+    },
+    "有音高音符弱音频证据比例 (rel<0.25)": {
+     "status": "PASS",
+     "value": "13.6%"
+    },
+    "主旋律音为原曲中音区最强峰比例 (top1)": {
+     "status": "PASS",
+     "value": "79.3%"
+    },
+    "旋律被伴奏同音叠奏比例": {
+     "status": "PASS",
+     "value": "0.0%"
+    },
+    "旋律空小节数": {
+     "status": "PASS",
+     "value": 2
+    },
+    "和声逐拍余弦（非空拍均值 ≥0.75）": {
+     "status": "WARN",
+     "value": 0.701
+    },
+    "谱面空白拍对应原曲有声（能量>10%中位）": {
+     "status": "PASS",
+     "value": 0
+    },
+    "声部冗余（同时发声 p90 ≤12 且 Piano×Guitar 同度槽 ≤200）": {
+     "status": "PASS",
+     "value": "p90=12.0, P×G=0"
+    },
+    "表情/奏法记号（wedge/slur/pedal/articulations）": {
+     "status": "PASS",
+     "value": true
+    },
+    "鼓分段落活跃槽密度（A–E 各段 ≥50% 八分槽，诊断门禁）": {
+     "status": "PASS",
+     "value": "0 段低于 50%"
+    }
+   },
+   "golden_f1": {
+    "A": {
+     "melody_f1": 0.1565,
+     "bass_f1": 0.1379,
+     "chord_root_acc": 1.0,
+     "drum_f1": 0.9458
+    },
+    "E": {
+     "melody_f1": 0.225,
+     "bass_f1": 0.6731,
+     "chord_root_acc": 0.875,
+     "drum_f1": 0.8289
+    },
+    "overall": {
+     "melody_f1": 0.1846,
+     "bass_f1": 0.5564,
+     "chord_root_acc": 0.9375,
+     "drum_f1": 0.8786
+    }
+   }
+  },
+  "shuffle": {
+   "melody_notes": 232,
+   "melody_mean_rel": 0.451,
+   "melody_top1_pct": 0.4,
+   "melody_doubled_pct": 13.4,
+   "melody_empty_bars": 2,
+   "melody_leaps_ge9": 39,
+   "weak_support_pct": 32.9,
+   "harmony_cos_nonempty": 0.554,
+   "redundancy_p90": 12.0,
+   "checks": {
+    "小节结构：每声部 72 小节 × 6 ql": {
+     "status": "PASS",
+     "value": true
+    },
+    "鼓 MusicXML 键位映射": {
+     "status": "PASS",
+     "value": true
+    },
+    "鼓槽物理合理性（单槽叠键 ≤6 且 ≥5 键槽数=0）": {
+     "status": "PASS",
+     "value": "max_keys_per_slot=4, slots_ge5=0"
+    },
+    "鼓键位均在常规鼓组 GM35–59（无拉丁/装饰类临键）": {
+     "status": "PASS",
+     "value": "non_kit={}"
+    },
+    "有音高音符弱音频证据比例 (rel<0.25)": {
+     "status": "FAIL",
+     "value": "32.9%"
+    },
+    "主旋律音为原曲中音区最强峰比例 (top1)": {
+     "status": "FAIL",
+     "value": "0.4%"
+    },
+    "旋律被伴奏同音叠奏比例": {
+     "status": "WARN",
+     "value": "13.4%"
+    },
+    "旋律空小节数": {
+     "status": "PASS",
+     "value": 2
+    },
+    "和声逐拍余弦（非空拍均值 ≥0.75）": {
+     "status": "FAIL",
+     "value": 0.554
+    },
+    "谱面空白拍对应原曲有声（能量>10%中位）": {
+     "status": "PASS",
+     "value": 0
+    },
+    "声部冗余（同时发声 p90 ≤12 且 Piano×Guitar 同度槽 ≤200）": {
+     "status": "PASS",
+     "value": "p90=12.0, P×G=63"
+    },
+    "表情/奏法记号（wedge/slur/pedal/articulations）": {
+     "status": "PASS",
+     "value": true
+    },
+    "鼓分段落活跃槽密度（A–E 各段 ≥50% 八分槽，诊断门禁）": {
+     "status": "PASS",
+     "value": "0 段低于 50%"
+    }
+   },
+   "golden_f1": {
+    "A": {
+     "melody_f1": 0.0174,
+     "bass_f1": 0.0,
+     "chord_root_acc": 0.0,
+     "drum_f1": 0.9458
+    },
+    "E": {
+     "melody_f1": 0.025,
+     "bass_f1": 0.0385,
+     "chord_root_acc": 0.2812,
+     "drum_f1": 0.8289
+    },
+    "overall": {
+     "melody_f1": 0.0205,
+     "bass_f1": 0.0301,
+     "chord_root_acc": 0.1406,
+     "drum_f1": 0.8786
+    }
+   }
+  },
+  "transpose": {
+   "melody_notes": 232,
+   "melody_mean_rel": 0.435,
+   "melody_top1_pct": 0.4,
+   "melody_doubled_pct": 0.0,
+   "melody_empty_bars": 2,
+   "melody_leaps_ge9": 14,
+   "weak_support_pct": 31.5,
+   "harmony_cos_nonempty": 0.363,
+   "redundancy_p90": 12.0,
+   "checks": {
+    "小节结构：每声部 72 小节 × 6 ql": {
+     "status": "PASS",
+     "value": true
+    },
+    "鼓 MusicXML 键位映射": {
+     "status": "PASS",
+     "value": true
+    },
+    "鼓槽物理合理性（单槽叠键 ≤6 且 ≥5 键槽数=0）": {
+     "status": "PASS",
+     "value": "max_keys_per_slot=4, slots_ge5=0"
+    },
+    "鼓键位均在常规鼓组 GM35–59（无拉丁/装饰类临键）": {
+     "status": "PASS",
+     "value": "non_kit={}"
+    },
+    "有音高音符弱音频证据比例 (rel<0.25)": {
+     "status": "FAIL",
+     "value": "31.5%"
+    },
+    "主旋律音为原曲中音区最强峰比例 (top1)": {
+     "status": "FAIL",
+     "value": "0.4%"
+    },
+    "旋律被伴奏同音叠奏比例": {
+     "status": "PASS",
+     "value": "0.0%"
+    },
+    "旋律空小节数": {
+     "status": "PASS",
+     "value": 2
+    },
+    "和声逐拍余弦（非空拍均值 ≥0.75）": {
+     "status": "FAIL",
+     "value": 0.363
+    },
+    "谱面空白拍对应原曲有声（能量>10%中位）": {
+     "status": "PASS",
+     "value": 0
+    },
+    "声部冗余（同时发声 p90 ≤12 且 Piano×Guitar 同度槽 ≤200）": {
+     "status": "PASS",
+     "value": "p90=12.0, P×G=0"
+    },
+    "表情/奏法记号（wedge/slur/pedal/articulations）": {
+     "status": "PASS",
+     "value": true
+    },
+    "鼓分段落活跃槽密度（A–E 各段 ≥50% 八分槽，诊断门禁）": {
+     "status": "PASS",
+     "value": "0 段低于 50%"
+    }
+   },
+   "golden_f1": {
+    "A": {
+     "melody_f1": 0.0348,
+     "bass_f1": 0.0,
+     "chord_root_acc": 0.0,
+     "drum_f1": 0.9458
+    },
+    "E": {
+     "melody_f1": 0.0,
+     "bass_f1": 0.0,
+     "chord_root_acc": 0.0,
+     "drum_f1": 0.8289
+    },
+    "overall": {
+     "melody_f1": 0.0205,
+     "bass_f1": 0.0,
+     "chord_root_acc": 0.0,
+     "drum_f1": 0.8786
+    }
+   }
+  }
+ },
+ "shuffle": {
+  "rms_dB": -15.2,
+  "band_diff_dB": [
+   -3.7,
+   0.7,
+   1.1,
+   -1.1,
+   -1.7
+  ],
+  "loud_env_corr": 0.937,
+  "onset_best_corr": 0.78,
+  "onset_best_lag_s": 0.0,
+  "chroma_cos": 0.791
+ },
+ "transpose": {
+  "rms_dB": -15.0,
+  "band_diff_dB": [
+   -3.3,
+   1.2,
+   0.9,
+   -1.3,
+   -1.8
+  ],
+  "loud_env_corr": 0.952,
+  "onset_best_corr": 0.79,
+  "onset_best_lag_s": 0.0,
+  "chroma_cos": 0.717
+ },
+ "shuffle_delta": {
+  "chroma_cos": -0.084,
+  "loud_env_corr": -0.013,
+  "onset_best_corr": -0.011
+ },
+ "transpose_delta": {
+  "chroma_cos": -0.158,
+  "loud_env_corr": 0.002,
+  "onset_best_corr": -0.001
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "ranges": [
+  {
+   "section": "A",
+   "bars": [
+    9,
+    16
+   ],
+   "melody_notes": 76,
+   "bass_notes": 18,
+   "chords": 32,
+   "drum_slots": 96,
+   "drum_hits": 146,
+   "review_items": 93,
+   "total_review": 93
+  },
+  {
+   "section": "E",
+   "bars": [
+    52,
+    59
+   ],
+   "melody_notes": 44,
+   "bass_notes": 64,
+   "chords": 32,
+   "drum_slots": 71,
+   "drum_hits": 219,
+   "review_items": 142,
+   "total_review": 142
+  }
+ ],
+ "review_items": 235
+}

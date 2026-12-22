@@ -1,7 +1,7 @@
 {
  "role": "expression",
  "branch": "agent/expression",
- "commit": "",
+ "commit": "7098341",
  "base_commit": "363d72b",
  "changed_files": [
   "10_总谱工程/scripts/flow/expression_layer.py",

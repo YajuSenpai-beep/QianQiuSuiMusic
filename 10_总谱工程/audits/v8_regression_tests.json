@@ -1,0 +1,77 @@
+{
+ "n_tests": 14,
+ "n_pass": 14,
+ "n_fail": 0,
+ "tests": [
+  {
+   "test": "drums_identical_v7_v8",
+   "pass": true,
+   "detail": "n7=1186 n8=1186"
+  },
+  {
+   "test": "bass_identical_v7_v8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "v8_melody_count_210",
+   "pass": true,
+   "detail": "210"
+  },
+  {
+   "test": "v8_melody_range_flute_60_84",
+   "pass": true,
+   "detail": "(60, 79)"
+  },
+  {
+   "test": "v8_melody_monophonic_grid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "v8_melody_not_old_fold_register",
+   "pass": true,
+   "detail": "(60, 79)"
+  },
+  {
+   "test": "dedupe_reduced:2 Strings",
+   "pass": true,
+   "detail": "379->324"
+  },
+  {
+   "test": "dedupe_reduced:3 Piano",
+   "pass": true,
+   "detail": "1180->1103"
+  },
+  {
+   "test": "dedupe_reduced:4 Guitar",
+   "pass": true,
+   "detail": "1162->1099"
+  },
+  {
+   "test": "dedupe_reduced:5 Banjo Pluck",
+   "pass": true,
+   "detail": "201->194"
+  },
+  {
+   "test": "v8_melody_doubling_zero",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "test": "v8_drums_same_stats",
+   "pass": true,
+   "detail": "1186"
+  },
+  {
+   "test": "v8_measures_ok",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "v8_part_count_7",
+   "pass": true,
+   "detail": "7"
+  }
+ ]
+}

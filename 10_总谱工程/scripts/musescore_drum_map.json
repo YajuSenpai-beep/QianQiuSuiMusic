@@ -1,0 +1,248 @@
+{
+ "35": {
+  "midi_unpitched": 36,
+  "name": "Acoustic Bass Drum",
+  "display": "E4",
+  "notehead": "normal"
+ },
+ "36": {
+  "midi_unpitched": 37,
+  "name": "Bass Drum 1",
+  "display": "F4",
+  "notehead": "normal"
+ },
+ "37": {
+  "midi_unpitched": 38,
+  "name": "Side Stick",
+  "display": "C5",
+  "notehead": "slashed"
+ },
+ "38": {
+  "midi_unpitched": 39,
+  "name": "Acoustic Snare",
+  "display": "C5",
+  "notehead": "normal"
+ },
+ "39": {
+  "midi_unpitched": 40,
+  "name": "Hand Clap",
+  "display": "A5",
+  "notehead": "cross"
+ },
+ "40": {
+  "midi_unpitched": 41,
+  "name": "Electric Snare",
+  "display": "C5",
+  "notehead": "slash"
+ },
+ "41": {
+  "midi_unpitched": 42,
+  "name": "Low Floor Tom",
+  "display": "G4",
+  "notehead": "normal"
+ },
+ "42": {
+  "midi_unpitched": 43,
+  "name": "Closed Hi-Hat",
+  "display": "G5",
+  "notehead": "x"
+ },
+ "43": {
+  "midi_unpitched": 44,
+  "name": "High Floor Tom",
+  "display": "A4",
+  "notehead": "normal"
+ },
+ "44": {
+  "midi_unpitched": 45,
+  "name": "Pedal Hi-Hat",
+  "display": "D4",
+  "notehead": "x"
+ },
+ "45": {
+  "midi_unpitched": 46,
+  "name": "Low Tom",
+  "display": "B4",
+  "notehead": "normal"
+ },
+ "46": {
+  "midi_unpitched": 47,
+  "name": "Open Hi-Hat",
+  "display": "G5",
+  "notehead": "circle-x"
+ },
+ "47": {
+  "midi_unpitched": 48,
+  "name": "Low-Mid Tom",
+  "display": "D5",
+  "notehead": "normal"
+ },
+ "48": {
+  "midi_unpitched": 49,
+  "name": "Hi-Mid Tom",
+  "display": "E5",
+  "notehead": "normal"
+ },
+ "49": {
+  "midi_unpitched": 50,
+  "name": "Crash Cymbal 1",
+  "display": "A5",
+  "notehead": "x"
+ },
+ "50": {
+  "midi_unpitched": 51,
+  "name": "High Tom",
+  "display": "F5",
+  "notehead": "normal"
+ },
+ "51": {
+  "midi_unpitched": 52,
+  "name": "Ride Cymbal 1",
+  "display": "F5",
+  "notehead": "x"
+ },
+ "52": {
+  "midi_unpitched": 53,
+  "name": "Chinese Cymbal",
+  "display": "B5",
+  "notehead": "other"
+ },
+ "53": {
+  "midi_unpitched": 54,
+  "name": "Ride Bell",
+  "display": "F5",
+  "notehead": "diamond"
+ },
+ "54": {
+  "midi_unpitched": 55,
+  "name": "Tambourine",
+  "display": "G4",
+  "notehead": "diamond"
+ },
+ "55": {
+  "midi_unpitched": 56,
+  "name": "Splash Cymbal",
+  "display": "C6",
+  "notehead": "x"
+ },
+ "56": {
+  "midi_unpitched": 57,
+  "name": "Cowbell",
+  "display": "F5",
+  "notehead": "inverted triangle"
+ },
+ "57": {
+  "midi_unpitched": 58,
+  "name": "Crash Cymbal 2",
+  "display": "B5",
+  "notehead": "x"
+ },
+ "58": {
+  "midi_unpitched": 59,
+  "name": "Vibraslap",
+  "display": "F5",
+  "notehead": "ti"
+ },
+ "59": {
+  "midi_unpitched": 60,
+  "name": "Ride Cymbal 2",
+  "display": "D5",
+  "notehead": "x"
+ },
+ "60": {
+  "midi_unpitched": 61,
+  "name": "Hi Bongo",
+  "display": "G5",
+  "notehead": "normal"
+ },
+ "61": {
+  "midi_unpitched": 62,
+  "name": "Low Bongo",
+  "display": "F5",
+  "notehead": "normal"
+ },
+ "62": {
+  "midi_unpitched": 63,
+  "name": "Mute Hi Conga",
+  "display": "E5",
+  "notehead": "other"
+ },
+ "63": {
+  "midi_unpitched": 64,
+  "name": "Open Hi Conga",
+  "display": "E5",
+  "notehead": "normal"
+ },
+ "64": {
+  "midi_unpitched": 65,
+  "name": "Low Conga",
+  "display": "D5",
+  "notehead": "normal"
+ },
+ "65": {
+  "midi_unpitched": 66,
+  "name": "High Timbale",
+  "display": "A4",
+  "notehead": "normal"
+ },
+ "66": {
+  "midi_unpitched": 67,
+  "name": "Low Timbale",
+  "display": "F4",
+  "notehead": "normal"
+ },
+ "67": {
+  "midi_unpitched": 68,
+  "name": "High Agogo",
+  "display": "A5",
+  "notehead": "inverted triangle"
+ },
+ "68": {
+  "midi_unpitched": 69,
+  "name": "Low Agogo",
+  "display": "G5",
+  "notehead": "inverted triangle"
+ },
+ "69": {
+  "midi_unpitched": 70,
+  "name": "Cabasa",
+  "display": "D5",
+  "notehead": "diamond"
+ },
+ "70": {
+  "midi_unpitched": 71,
+  "name": "Maracas",
+  "display": "B4",
+  "notehead": "diamond"
+ },
+ "71": {
+  "midi_unpitched": 72,
+  "name": "Short Whistle",
+  "display": "B5",
+  "notehead": "x"
+ },
+ "72": {
+  "midi_unpitched": 73,
+  "name": "Long Whistle",
+  "display": "B5",
+  "notehead": "ti"
+ },
+ "73": {
+  "midi_unpitched": 74,
+  "name": "Short Güiro",
+  "display": "G5",
+  "notehead": "x"
+ },
+ "74": {
+  "midi_unpitched": 75,
+  "name": "Long Güiro",
+  "display": "G5",
+  "notehead": "slashed"
+ },
+ "75": {
+  "midi_unpitched": 76,
+  "name": "Claves",
+  "display": "F5",
+  "notehead": "la"
+ }
+}

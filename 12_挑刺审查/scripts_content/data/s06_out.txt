@@ -1,0 +1,129 @@
+recomputing energy-weighted centroid/flatness...
+
+== corrected section timbre: ORIG vs MOCK (energy-weighted centroid Hz, active-frame median flatness, RMS dB) ==
+  Intro ORIG c=  750 flat=0.0025 rms=  9.2 | MOCK c=  329 flat=0.0000 rms=  5.4
+  A     ORIG c=  308 flat=0.0017 rms=  9.0 | MOCK c=  677 flat=0.0026 rms=  6.7
+  B     ORIG c=  537 flat=0.0087 rms= 11.2 | MOCK c=  708 flat=0.0018 rms=  9.5
+  C     ORIG c=  260 flat=0.0025 rms=  9.3 | MOCK c=  538 flat=0.0020 rms=  9.0
+  D     ORIG c=  558 flat=0.0044 rms= 12.2 | MOCK c=  617 flat=0.0028 rms= 11.2
+  E     ORIG c=  570 flat=0.0099 rms= 14.3 | MOCK c=  793 flat=0.0037 rms= 12.5
+  Outro ORIG c=  438 flat=0.0006 rms=  7.4 | MOCK c=  588 flat=0.0004 rms=  6.5
+  whole ORIG c=  477 flat=0.0052 rms= 11.6 | MOCK c=  659 flat=0.0023 rms=  9.9
+
+== worst 4-bar windows (corrected centroid/flatness) ==
+   1.  0- 3 Intro score  7.75 | bandMAE 4.03 | rms -3.8 | cent  846-> 301 | chromaDist 0.48 | fluxCorr 0.93 | flatD 1.24 | banddiff [-2.4, -5.4, -5.2, -3.4, -3.6] | parts {'1': 2, '2': 0, '3': 0, '4': 23, '5': 0, '6': 5, '7': 10}
+   2.  8-11 A     score  4.96 | bandMAE 5.13 | rms -3.1 | cent  289-> 687 | chromaDist 0.21 | fluxCorr 0.57 | flatD 0.27 | banddiff [-4.4, -0.4, -4.2, 7.5, 9.2] | parts {'1': 1, '2': 1, '3': 0, '4': 57, '5': 37, '6': 4, '7': 60}
+   3. 12-15 A     score  4.79 | bandMAE 4.73 | rms -1.8 | cent  272-> 872 | chromaDist 0.20 | fluxCorr 0.45 | flatD 0.30 | banddiff [-3.4, 0.5, -0.5, 8.8, 10.5] | parts {'1': 5, '2': 2, '3': 0, '4': 106, '5': 61, '6': 7, '7': 70}
+   4.  4- 7 Intro score  4.00 | bandMAE 2.93 | rms -4.0 | cent  417-> 460 | chromaDist 0.45 | fluxCorr 0.82 | flatD 1.23 | banddiff [-2.3, -5.8, -5.4, 0.1, 1.1] | parts {'1': 1, '2': 0, '3': 0, '4': 20, '5': 0, '6': 3, '7': 23}
+   5. 20-23 B     score -0.01 | bandMAE 1.52 | rms -2.4 | cent  531-> 740 | chromaDist 0.17 | fluxCorr 0.40 | flatD 0.75 | banddiff [-4.9, -0.9, -1.0, -0.6, -0.2] | parts {'1': 8, '2': 3, '3': 7, '4': 44, '5': 2, '6': 29, '7': 88}
+   6. 68-71 Outro score -0.03 | bandMAE 2.72 | rms -0.5 | cent  438-> 588 | chromaDist 0.48 | fluxCorr 0.82 | flatD 0.18 | banddiff [0.7, -1.5, -2.0, 5.8, 3.7] | parts {'1': 0, '2': 5, '3': 12, '4': 1, '5': 0, '6': 3, '7': 9}
+   7. 60-63 E     score -0.22 | bandMAE 2.37 | rms -2.4 | cent  640-> 775 | chromaDist 0.21 | fluxCorr 0.53 | flatD 0.47 | banddiff [-5.6, 1.0, -2.3, 1.4, -1.6] | parts {'1': 15, '2': 47, '3': 133, '4': 103, '5': 4, '6': 28, '7': 85}
+   8. 36-39 C     score -0.57 | bandMAE 3.34 | rms -0.5 | cent  243-> 541 | chromaDist 0.17 | fluxCorr 0.67 | flatD 0.14 | banddiff [-1.7, 0.3, 2.6, 7.1, 5.0] | parts {'1': 4, '2': 2, '3': 67, '4': 16, '5': 12, '6': 43, '7': 86}
+   9. 52-55 E     score -0.78 | bandMAE 1.94 | rms -2.0 | cent  476-> 820 | chromaDist 0.16 | fluxCorr 0.59 | flatD 0.40 | banddiff [-5.7, -0.4, 0.4, 2.0, -1.2] | parts {'1': 18, '2': 51, '3': 186, '4': 96, '5': 1, '6': 20, '7': 84}
+  10. 44-47 D     score -1.17 | bandMAE 2.99 | rms -1.8 | cent  551-> 718 | chromaDist 0.14 | fluxCorr 0.52 | flatD 0.09 | banddiff [-5.2, 1.7, -1.9, 4.1, 2.0] | parts {'1': 8, '2': 19, '3': 156, '4': 107, '5': 4, '6': 45, '7': 143}
+  11. 56-59 E     score -1.26 | bandMAE 1.70 | rms -1.6 | cent  497-> 870 | chromaDist 0.20 | fluxCorr 0.63 | flatD 0.31 | banddiff [-4.9, 0.3, 0.4, 2.6, -0.3] | parts {'1': 13, '2': 43, '3': 159, '4': 79, '5': 2, '6': 20, '7': 90}
+  12. 24-27 B     score -1.40 | bandMAE 1.02 | rms -1.1 | cent  503-> 613 | chromaDist 0.18 | fluxCorr 0.22 | flatD 0.65 | banddiff [-0.8, -3.1, 0.5, -0.1, 0.6] | parts {'1': 7, '2': 11, '3': 5, '4': 43, '5': 0, '6': 29, '7': 95}
+  best 3 windows: [(40, 'C', -1.73), (32, 'B', -4.72), (48, 'D', -4.79)]
+
+== drums corrected ==
+isolated rendered-drum onsets n=21 ; mean pairwise spectral cosine 0.837 ; min 0.062
+rendered isolated hit at slot 33: rms env decay to -20dB after ~1219 ms; energy 0-50ms vs 50-200ms vs 200-600ms: -22.9 / -25.8 / -31.9 dB
+demucs drums band rel dB: [0.0, -9.6, -15.3, -20.5, -24.7]
+render drums band rel dB: [0.0, -7.5, -16.0, -1.5, -13.2]
+per-section drums stem (demucs) rel band [150-500,500-2k,2-6k,6-11k] minus low:
+  Intro [0.0, -8.5, -14.2, -26.3, -34.3] | rms -20.0
+  A     [0.0, -6.6, -12.3, -22.5, -32.4] | rms -22.5
+  B     [0.0, -8.6, -13.0, -20.3, -26.5] | rms -21.2
+  C     [0.0, -12.0, -16.7, -19.0, -26.2] | rms -21.0
+  D     [0.0, -12.6, -20.5, -21.9, -27.7] | rms -19.3
+  E     [0.0, -10.4, -16.9, -19.6, -21.9] | rms -18.8
+  Outro [0.0, -9.2, -17.9, -28.3, -34.4] | rms -26.0
+
+== intro bars 0-4: orig vs mock RMS per slot, score events ==
+  s 0 (bar 0 pos  0, t_orig  0.48): orig  -87.3 mock -153.1 diff -65.8 | score: -
+  s 1 (bar 0 pos  1, t_orig  0.70): orig  -87.3 mock -153.1 diff -65.8 | score: -
+  s 2 (bar 0 pos  2, t_orig  0.91): orig  -87.5 mock -153.1 diff -65.6 | score: -
+  s 3 (bar 0 pos  3, t_orig  1.13): orig  -87.3 mock -153.1 diff -65.8 | score: -
+  s 4 (bar 0 pos  4, t_orig  1.34): orig  -87.4 mock -153.1 diff -65.7 | score: -
+  s 5 (bar 0 pos  5, t_orig  1.56): orig   -7.1 mock   -7.9 diff  -0.7 | score: -
+  s 6 (bar 0 pos  6, t_orig  1.77): orig    9.6 mock    8.9 diff  -0.6 | score: 7,7,7
+  s 7 (bar 0 pos  7, t_orig  1.99): orig    5.9 mock    1.5 diff  -4.4 | score: -
+  s 8 (bar 0 pos  8, t_orig  2.20): orig    9.2 mock   -0.3 diff  -9.4 | score: -
+  s 9 (bar 0 pos  9, t_orig  2.42): orig   14.2 mock    8.9 diff  -5.3 | score: 1:67,4:43,4:50,4:55,4:67,6:31,7
+  s10 (bar 0 pos 10, t_orig  2.63): orig   12.0 mock    8.2 diff  -3.7 | score: -
+  s11 (bar 0 pos 11, t_orig  2.85): orig   12.1 mock    7.7 diff  -4.4 | score: -
+  s12 (bar 1 pos  0, t_orig  3.06): orig   11.2 mock    6.3 diff  -4.9 | score: 1:67,4:43,4:50,4:55,4:67,6:31
+  s13 (bar 1 pos  1, t_orig  3.28): orig   10.0 mock    5.4 diff  -4.6 | score: -
+  s14 (bar 1 pos  2, t_orig  3.49): orig   11.3 mock    5.3 diff  -6.1 | score: -
+  s15 (bar 1 pos  3, t_orig  3.71): orig   10.0 mock    4.4 diff  -5.6 | score: -
+  s16 (bar 1 pos  4, t_orig  3.92): orig   10.3 mock    3.6 diff  -6.7 | score: -
+  s17 (bar 1 pos  5, t_orig  4.14): orig    9.9 mock    3.8 diff  -6.2 | score: -
+  s18 (bar 1 pos  6, t_orig  4.35): orig    9.7 mock    3.6 diff  -6.0 | score: -
+  s19 (bar 1 pos  7, t_orig  4.57): orig    9.7 mock    2.9 diff  -6.8 | score: -
+  s20 (bar 1 pos  8, t_orig  4.78): orig   10.6 mock    1.7 diff  -8.8 | score: 1:67,6:31
+  s21 (bar 1 pos  9, t_orig  5.00): orig   14.1 mock    2.5 diff -11.6 | score: 4:60,7
+  s22 (bar 1 pos 10, t_orig  5.21): orig    9.3 mock   -3.1 diff -12.4 | score: -
+  s23 (bar 1 pos 11, t_orig  5.43): orig    7.7 mock   -5.4 diff -13.0 | score: -
+  s24 (bar 2 pos  0, t_orig  5.64): orig    7.8 mock   -5.6 diff -13.5 | score: 4:43,4:50,4:55,4:67
+  s25 (bar 2 pos  1, t_orig  5.86): orig    6.5 mock   -5.6 diff -12.1 | score: -
+  s26 (bar 2 pos  2, t_orig  6.07): orig    5.8 mock   -5.5 diff -11.3 | score: -
+  s27 (bar 2 pos  3, t_orig  6.29): orig    4.2 mock   -4.8 diff  -9.0 | score: -
+  s36 (bar 3 pos  0, t_orig  8.23): orig   -0.2 mock    7.3 diff  +7.5 | score: 4:43,4:50,4:55,4:67,6:31
+  s37 (bar 3 pos  1, t_orig  8.44): orig   -0.0 mock    6.3 diff  +6.4 | score: -
+  s38 (bar 3 pos  2, t_orig  8.66): orig   -1.1 mock    5.3 diff  +6.3 | score: -
+  s49 (bar 4 pos  1, t_orig 11.02): orig   11.0 mock    5.8 diff  -5.2 | score: -
+  s50 (bar 4 pos  2, t_orig 11.24): orig   11.2 mock    5.2 diff  -6.1 | score: -
+  s51 (bar 4 pos  3, t_orig 11.45): orig   10.6 mock    5.0 diff  -5.6 | score: -
+  s56 (bar 4 pos  8, t_orig 12.53): orig   10.3 mock    3.6 diff  -6.7 | score: 4:43,4:50,4:55,4:70,4:43,6:31
+intro slots with orig-mock>+5 dB (mock too loud): [36, 37, 38]
+intro slots with orig-mock<-5 dB (mock too quiet): [(0, np.float64(-65.8)), (1, np.float64(-65.8)), (2, np.float64(-65.6)), (3, np.float64(-65.8)), (4, np.float64(-65.7)), (8, np.float64(-9.4)), (9, np.float64(-5.3)), (14, np.float64(-6.1)), (15, np.float64(-5.6)), (16, np.float64(-6.7)), (17, np.float64(-6.2)), (18, np.float64(-6.0)), (19, np.float64(-6.8)), (20, np.float64(-8.8)), (21, np.float64(-11.6)), (22, np.float64(-12.4)), (23, np.float64(-13.0)), (24, np.float64(-13.5)), (25, np.float64(-12.1)), (26, np.float64(-11.3)), (27, np.float64(-9.0)), (49, np.float64(-5.2)), (50, np.float64(-6.1)), (51, np.float64(-5.6)), (56, np.float64(-6.7))]
+intro bars 0-4 mean |diff| dB: 10.22 ; mean diff -8.96
+first slot with rms>-35dB: orig slot [5], mock slot [5]
+
+== extras ==
+07 root_pc vs score bass pc mismatches: 31 beats; bars: [0, 1, 2, 5, 6, 24, 35, 39, 41, 42, 43, 51, 55, 69, 70, 71]
+  examples (bar, beat, 07 display, 07 root, score bass): [(0, 1, 'A*?', 'A', None), (0, 2, 'A*?', 'A', None), (0, 3, 'F*?', 'F', None), (1, 4, 'Gm*', 'G', None), (2, 1, 'Gm*', 'G', None), (5, 4, 'F*?', 'F', None), (6, 1, 'F*?', 'F', None), (6, 2, 'Gm*?', 'G', None), (6, 3, 'E♭*?', 'Eb', None), (24, 3, 'Dm', 'D', 'Bb'), (35, 3, 'F*?', 'F', None), (39, 3, 'F*?', 'F', None), (41, 4, 'E♭', 'Eb', 'C'), (42, 1, 'E♭', 'Eb', 'C'), (42, 2, 'E♭', 'Eb', 'C')]
+score bass pc == own orig low-band CQT chroma top pc: 52.8% (142/269)
+07 root_pc == own low chroma top: 53.9% ; score bass pc in own low-chroma top-2: 63.9% ; 07 root in top-2: 65.1%
+worst bars (score bass vs orig low-chroma top):
+  bar  0 (Intro) agree 0% score ['G'] orig-low-top ['F']
+  bar  1 (Intro) agree 0% score ['G', 'G', 'G'] orig-low-top ['F', 'F', 'F']
+  bar  2 (Intro) agree 0% score ['G', 'G', 'G'] orig-low-top ['F', 'F', 'Ab']
+  bar  3 (Intro) agree 0% score ['G', 'G', 'G', 'G'] orig-low-top ['F#', 'F#', 'F#', 'Ab']
+  bar  4 (Intro) agree 0% score ['G', 'G', 'G', 'G'] orig-low-top ['F', 'F', 'F', 'F']
+  bar  5 (A) agree 0% score ['G', 'G', 'G'] orig-low-top ['F', 'F', 'F']
+  bar  6 (A) agree 0% score ['G'] orig-low-top ['F#']
+  bar  7 (A) agree 0% score ['G', 'G', 'G', 'G'] orig-low-top ['F', 'F', 'F', 'F']
+  bar 29 (B) agree 0% score ['Eb', 'Eb', 'Eb', 'D'] orig-low-top ['F', 'F', 'E', 'Eb']
+  bar 42 (C) agree 0% score ['C', 'C', 'C', 'C'] orig-low-top ['B', 'Bb', 'Eb', 'F']
+  bar 50 (D) agree 0% score ['F', 'F', 'F', 'F'] orig-low-top ['Bb', 'B', 'B', 'Bb']
+  bar 63 (E) agree 0% score ['D', 'D', 'D', 'C'] orig-low-top ['Eb', 'G', 'F', 'A']
+own low-chroma top pc vs evidence low_beat top pc agreement: 77.8%
+
+model source track note counts per section:
+  dettato
+    electric guitar          {'Intro': 5, 'A': 58, 'B': 116, 'C': 65, 'D': 198, 'E': 396, 'Outro': 1}
+    synth bass               {'Intro': 2, 'A': 20, 'B': 82, 'C': 127, 'D': 90, 'E': 98, 'Outro': 1}
+    piano                    {'Intro': 0, 'A': 0, 'B': 21, 'C': 76, 'D': 30, 'E': 212, 'Outro': 0}
+    banjo                    {'Intro': 0, 'A': 158, 'B': 2, 'C': 30, 'D': 4, 'E': 7, 'Outro': 0}
+    synth lead               {'Intro': 2, 'A': 7, 'B': 16, 'C': 10, 'D': 22, 'E': 73, 'Outro': 0}
+    string ensemble          {'Intro': 0, 'A': 28, 'B': 31, 'C': 3, 'D': 15, 'E': 59, 'Outro': 0}
+  muscriptor-small
+    distorted electric guitar {'Intro': 28, 'A': 298, 'B': 128, 'C': 0, 'D': 0, 'E': 0, 'Outro': 0}
+    electric bass            {'Intro': 7, 'A': 41, 'B': 131, 'C': 93, 'D': 83, 'E': 160, 'Outro': 3}
+    acoustic piano           {'Intro': 0, 'A': 0, 'B': 0, 'C': 171, 'D': 272, 'E': 464, 'Outro': 18}
+    string ensemble          {'Intro': 0, 'A': 0, 'B': 0, 'C': 2, 'D': 25, 'E': 254, 'Outro': 9}
+
+melody match by section (same/octave/miss within +-1 slot):
+  Intro n= 2: det_synthlead 2/0/0 det_str 0/0/2 mus_str 0/0/2
+  A     n=10: det_synthlead 4/1/5 det_str 3/1/3 mus_str 0/0/10
+  B     n=28: det_synthlead 5/8/13 det_str 12/9/7 mus_str 0/0/28
+  C     n= 9: det_synthlead 4/2/3 det_str 3/0/6 mus_str 1/0/8
+  D     n=13: det_synthlead 10/0/2 det_str 0/5/3 mus_str 6/0/5
+  E     n=65: det_synthlead 31/7/15 det_str 19/15/20 mus_str 31/5/17
+
+dynamics: bar RMS p5..p95 (active bars), orig mix: [-19.4, -10.9]
+Traceback (most recent call last):
+  File "C:\Users\lappland\Desktop\扒谱\QianqiuSui_Orchestral\12_挑刺审查\scripts_content\s06_fix.py", line 233, in <module>
+    print("  %-12s active bars %2d | p5..p95 %s | range %.1f dB" % (k, len(act), [round(float(x), 1) for x in rms_db(np.percentile(act, 5)) ][0:1] + [round(float(x), 1) for x in rms_db(np.percentile(act, 95))], float(rms_db(np.percentile(act, 95)) - rms_db(np.percentile(act, 5)))))
+TypeError: 'numpy.float64' object is not iterable

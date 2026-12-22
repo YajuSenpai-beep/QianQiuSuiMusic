@@ -1,0 +1,202 @@
+{
+ "keys": [
+  36,
+  38,
+  41,
+  42,
+  43,
+  45,
+  46,
+  49,
+  51,
+  54
+ ],
+ "features": [
+  {
+   "gm": 36,
+   "name": "Bass Drum 1",
+   "onset_s": 0.025,
+   "rms_dB": -27.4,
+   "centroid_Hz": 104.0,
+   "flatness": 0.0026,
+   "band_dB": [
+    30.2,
+    18.2,
+    10.9,
+    6.2,
+    -0.1
+   ]
+  },
+  {
+   "gm": 38,
+   "name": "Acoustic Snare",
+   "onset_s": 1.016,
+   "rms_dB": -35.0,
+   "centroid_Hz": 689.0,
+   "flatness": 0.0402,
+   "band_dB": [
+    8.4,
+    21.7,
+    13.8,
+    11.1,
+    5.6
+   ]
+  },
+  {
+   "gm": 41,
+   "name": "Low Floor Tom",
+   "onset_s": 2.014,
+   "rms_dB": -31.7,
+   "centroid_Hz": 178.0,
+   "flatness": 0.0042,
+   "band_dB": [
+    25.5,
+    19.8,
+    12.6,
+    8.3,
+    -5.9
+   ]
+  },
+  {
+   "gm": 42,
+   "name": "Closed Hi-Hat",
+   "onset_s": 3.013,
+   "rms_dB": -45.2,
+   "centroid_Hz": 6249.0,
+   "flatness": 0.2896,
+   "band_dB": [
+    -10.4,
+    -1.8,
+    -0.4,
+    9.5,
+    10.4
+   ]
+  },
+  {
+   "gm": 43,
+   "name": "High Floor Tom",
+   "onset_s": 4.011,
+   "rms_dB": -30.2,
+   "centroid_Hz": 207.0,
+   "flatness": 0.0048,
+   "band_dB": [
+    27.0,
+    20.9,
+    15.6,
+    9.2,
+    -1.8
+   ]
+  },
+  {
+   "gm": 45,
+   "name": "Low Tom",
+   "onset_s": 5.016,
+   "rms_dB": -33.4,
+   "centroid_Hz": 121.0,
+   "flatness": 0.0022,
+   "band_dB": [
+    24.7,
+    13.6,
+    5.9,
+    0.3,
+    -7.9
+   ]
+  },
+  {
+   "gm": 46,
+   "name": "Open Hi-Hat",
+   "onset_s": 6.014,
+   "rms_dB": -41.6,
+   "centroid_Hz": 5216.0,
+   "flatness": 0.1461,
+   "band_dB": [
+    -7.0,
+    4.0,
+    10.3,
+    11.8,
+    13.3
+   ]
+  },
+  {
+   "gm": 49,
+   "name": "Crash Cymbal 1",
+   "onset_s": 7.024,
+   "rms_dB": -35.8,
+   "centroid_Hz": 4222.0,
+   "flatness": 0.1237,
+   "band_dB": [
+    -20.0,
+    3.9,
+    14.7,
+    20.8,
+    15.6
+   ]
+  },
+  {
+   "gm": 51,
+   "name": "Ride Cymbal 1",
+   "onset_s": 8.076,
+   "rms_dB": -43.7,
+   "centroid_Hz": 4812.0,
+   "flatness": 0.1609,
+   "band_dB": [
+    -22.9,
+    -2.3,
+    2.4,
+    12.8,
+    9.6
+   ]
+  },
+  {
+   "gm": 54,
+   "name": "Tambourine",
+   "onset_s": 9.021,
+   "rms_dB": -39.3,
+   "centroid_Hz": 5929.0,
+   "flatness": 0.0477,
+   "band_dB": [
+    -20.8,
+    -15.7,
+    -7.1,
+    16.3,
+    15.5
+   ]
+  }
+ ],
+ "pairwise_cosine": {
+  "min": 0.039,
+  "median": 0.296,
+  "max": 0.966
+ },
+ "clusters_cos_ge_0.90": [
+  [
+   "Bass Drum 1(36)"
+  ],
+  [
+   "Acoustic Snare(38)"
+  ],
+  [
+   "Low Floor Tom(41)"
+  ],
+  [
+   "Closed Hi-Hat(42)"
+  ],
+  [
+   "High Floor Tom(43)",
+   "Low Tom(45)"
+  ],
+  [
+   "Open Hi-Hat(46)"
+  ],
+  [
+   "Crash Cymbal 1(49)"
+  ],
+  [
+   "Ride Cymbal 1(51)"
+  ],
+  [
+   "Tambourine(54)"
+  ]
+ ],
+ "n_clusters": 9
+}

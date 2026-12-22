@@ -1,0 +1,324 @@
+pos_e8 fractional distribution: [(0.0, 5522)]
+noteheads: {'1 Lead Melody': 127, '2 Strings': 379, '3 Piano': 1180, '4 Guitar': 1162, '5 Banjo Pluck': 201, '6 Bass': 393, '7 Drums': 1442}
+
+================ 1. ARRANGEMENT ================
+
+--- Section Intro bars 0-4 (5 bars) ---
+  1 Lead Melody    notes=   2 active_bars= 2/5 notes/bar= 0.40 range=(67, 70) med_dur_ql=1.5
+  2 Strings        notes=   0 active_bars= 0/5 notes/bar= 0.00 range=None med_dur_ql=0
+  3 Piano          notes=   0 active_bars= 0/5 notes/bar= 0.00 range=None med_dur_ql=0
+  4 Guitar         notes=  31 active_bars= 5/5 notes/bar= 6.20 range=(43, 70) med_dur_ql=1.5
+  5 Banjo Pluck    notes=   0 active_bars= 0/5 notes/bar= 0.00 range=None med_dur_ql=0
+  6 Bass           notes=   6 active_bars= 4/5 notes/bar= 1.20 range=(31, 31) med_dur_ql=1.5
+  7 Drums          notes=  13 active_bars= 5/5 notes/bar= 2.60 range=None med_dur_ql=0.5
+  ORIG mix bands dB [30-150,150-500,500-2k,2-6k,6-11k]: [38.7, 38.2, 34.0, 22.7, 11.2]  centroid=826 rms=-16.6 flat=0.0497
+  MOCK mix bands dB: [36.1, 32.9, 29.6, 19.9, 7.5]  centroid=321 rms=-20.5 flat=0.0979
+  ORIG demucs stems rms dB: {'drums': -19.98621013921246} ; drums-band [38.0, 29.6, 23.9, 11.7, 3.8]
+  ORIG slot max-flux by band: [4.5, 9.3, 32.5, 60.7, 51.2] ; MOCK: [3.4, 9.1, 32.5, 71.3, 43.5]
+  ORIG slot mean RMS dB range p10..p90: -27.1..-13.7; MOCK -31.4..-17.3
+
+--- Section A bars 5-18 (14 bars) ---
+  1 Lead Melody    notes=  10 active_bars= 6/14 notes/bar= 0.71 range=(67, 82) med_dur_ql=0.75
+  2 Strings        notes=   6 active_bars= 3/14 notes/bar= 0.43 range=(72, 84) med_dur_ql=0.5
+  3 Piano          notes=   0 active_bars= 0/14 notes/bar= 0.00 range=None med_dur_ql=0
+  4 Guitar         notes= 310 active_bars=14/14 notes/bar=22.14 range=(41, 82) med_dur_ql=0.5
+  5 Banjo Pluck    notes= 158 active_bars=10/14 notes/bar=11.29 range=(46, 79) med_dur_ql=0.5
+  6 Bass           notes=  19 active_bars=13/14 notes/bar= 1.36 range=(29, 39) med_dur_ql=1.5
+  7 Drums          notes= 204 active_bars=14/14 notes/bar=14.57 range=None med_dur_ql=0.5
+  ORIG mix bands dB [30-150,150-500,500-2k,2-6k,6-11k]: [38.5, 35.8, 34.4, 23.9, 9.8]  centroid=314 rms=-16.8 flat=0.0027
+  MOCK mix bands dB: [36.2, 34.3, 32.1, 30.1, 17.0]  centroid=647 rms=-19.2 flat=0.0034
+  ORIG demucs stems rms dB: {'drums': -22.497579233001815} ; drums-band [34.8, 28.2, 22.5, 12.3, 2.3]
+  ORIG slot max-flux by band: [4.2, 10.0, 35.4, 83.3, 67.3] ; MOCK: [3.9, 10.7, 46.7, 129.2, 136.4]
+  ORIG slot mean RMS dB range p10..p90: -20.1..-14.5; MOCK -24.1..-16.4
+
+--- Section B bars 19-34 (16 bars) ---
+  1 Lead Melody    notes=  28 active_bars=14/16 notes/bar= 1.75 range=(67, 82) med_dur_ql=1.5
+  2 Strings        notes=  30 active_bars=13/16 notes/bar= 1.88 range=(67, 89) med_dur_ql=1.5
+  3 Piano          notes=  21 active_bars=10/16 notes/bar= 1.31 range=(46, 67) med_dur_ql=1.0
+  4 Guitar         notes= 168 active_bars=16/16 notes/bar=10.50 range=(41, 79) med_dur_ql=1.5
+  5 Banjo Pluck    notes=   2 active_bars= 1/16 notes/bar= 0.12 range=(53, 58) med_dur_ql=0.5
+  6 Bass           notes=  87 active_bars=16/16 notes/bar= 5.44 range=(29, 41) med_dur_ql=0.5
+  7 Drums          notes= 369 active_bars=16/16 notes/bar=23.06 range=None med_dur_ql=0.5
+  ORIG mix bands dB [30-150,150-500,500-2k,2-6k,6-11k]: [40.5, 37.3, 38.8, 31.7, 18.6]  centroid=553 rms=-14.6 flat=0.0103
+  MOCK mix bands dB: [38.0, 35.2, 38.5, 31.4, 18.4]  centroid=709 rms=-16.4 flat=0.0030
+  ORIG demucs stems rms dB: {'drums': -21.2426603771916} ; drums-band [36.8, 28.2, 23.8, 16.5, 10.4]
+  ORIG slot max-flux by band: [4.6, 10.1, 34.7, 85.1, 98.9] ; MOCK: [4.4, 11.7, 45.9, 156.2, 184.5]
+  ORIG slot mean RMS dB range p10..p90: -16.4..-13.3; MOCK -19.0..-14.9
+
+--- Section C bars 35-43 (9 bars) ---
+  1 Lead Melody    notes=   9 active_bars= 5/9 notes/bar= 1.00 range=(67, 79) med_dur_ql=1.0
+  2 Strings        notes=   4 active_bars= 2/9 notes/bar= 0.44 range=(67, 79) med_dur_ql=1.0
+  3 Piano          notes= 212 active_bars= 9/9 notes/bar=23.56 range=(36, 74) med_dur_ql=0.5
+  4 Guitar         notes=  64 active_bars= 8/9 notes/bar= 7.11 range=(41, 67) med_dur_ql=1.0
+  5 Banjo Pluck    notes=  30 active_bars= 8/9 notes/bar= 3.33 range=(51, 58) med_dur_ql=0.5
+  6 Bass           notes=  94 active_bars= 9/9 notes/bar=10.44 range=(29, 43) med_dur_ql=0.5
+  7 Drums          notes= 225 active_bars= 9/9 notes/bar=25.00 range=None med_dur_ql=0.5
+  ORIG mix bands dB [30-150,150-500,500-2k,2-6k,6-11k]: [40.5, 34.9, 33.5, 23.8, 13.4]  centroid=274 rms=-16.6 flat=0.0048
+  MOCK mix bands dB: [38.8, 36.4, 34.6, 30.3, 18.6]  centroid=516 rms=-16.9 flat=0.0034
+  ORIG demucs stems rms dB: {'drums': -20.995738080609637} ; drums-band [37.4, 25.3, 20.7, 18.3, 11.2]
+  ORIG slot max-flux by band: [5.2, 10.9, 41.3, 121.3, 115.6] ; MOCK: [4.4, 12.8, 51.0, 178.6, 191.7]
+  ORIG slot mean RMS dB range p10..p90: -19.3..-14.0; MOCK -19.7..-15.0
+
+--- Section D bars 44-50 (7 bars) ---
+  1 Lead Melody    notes=  13 active_bars= 7/7 notes/bar= 1.86 range=(70, 77) med_dur_ql=1.5
+  2 Strings        notes=  39 active_bars= 7/7 notes/bar= 5.57 range=(57, 91) med_dur_ql=1.5
+  3 Piano          notes= 297 active_bars= 7/7 notes/bar=42.43 range=(39, 74) med_dur_ql=0.5
+  4 Guitar         notes= 196 active_bars= 7/7 notes/bar=28.00 range=(41, 65) med_dur_ql=0.5
+  5 Banjo Pluck    notes=   4 active_bars= 3/7 notes/bar= 0.57 range=(53, 62) med_dur_ql=0.5
+  6 Bass           notes=  81 active_bars= 7/7 notes/bar=11.57 range=(29, 39) med_dur_ql=0.5
+  7 Drums          notes= 252 active_bars= 7/7 notes/bar=36.00 range=None med_dur_ql=0.5
+  ORIG mix bands dB [30-150,150-500,500-2k,2-6k,6-11k]: [41.6, 37.6, 40.9, 29.0, 18.1]  centroid=585 rms=-13.6 flat=0.0065
+  MOCK mix bands dB: [39.8, 38.3, 39.4, 32.4, 19.9]  centroid=612 rms=-14.7 flat=0.0046
+  ORIG demucs stems rms dB: {'drums': -19.29470803712367} ; drums-band [39.3, 26.7, 18.8, 17.3, 11.6]
+  ORIG slot max-flux by band: [4.7, 10.2, 33.1, 105.4, 120.3] ; MOCK: [3.9, 12.8, 43.8, 173.4, 217.3]
+  ORIG slot mean RMS dB range p10..p90: -15.1..-12.2; MOCK -16.1..-13.5
+
+--- Section E bars 51-67 (17 bars) ---
+  1 Lead Melody    notes=  65 active_bars=17/17 notes/bar= 3.82 range=(67, 82) med_dur_ql=1.5
+  2 Strings        notes= 295 active_bars=17/17 notes/bar=17.35 range=(41, 89) med_dur_ql=1.0
+  3 Piano          notes= 638 active_bars=17/17 notes/bar=37.53 range=(36, 79) med_dur_ql=0.5
+  4 Guitar         notes= 392 active_bars=17/17 notes/bar=23.06 range=(41, 79) med_dur_ql=0.5
+  5 Banjo Pluck    notes=   7 active_bars= 4/17 notes/bar= 0.41 range=(55, 60) med_dur_ql=0.5
+  6 Bass           notes= 103 active_bars=17/17 notes/bar= 6.06 range=(29, 39) med_dur_ql=0.5
+  7 Drums          notes= 370 active_bars=17/17 notes/bar=21.76 range=None med_dur_ql=0.5
+  ORIG mix bands dB [30-150,150-500,500-2k,2-6k,6-11k]: [44.3, 39.6, 42.2, 33.8, 22.8]  centroid=585 rms=-11.5 flat=0.0140
+  MOCK mix bands dB: [39.6, 40.0, 41.2, 35.6, 21.9]  centroid=786 rms=-13.4 flat=0.0043
+  ORIG demucs stems rms dB: {'drums': -18.780624705706668} ; drums-band [39.6, 29.2, 22.8, 20.1, 17.8]
+  ORIG slot max-flux by band: [4.5, 10.7, 34.6, 89.1, 112.6] ; MOCK: [4.0, 10.8, 39.6, 139.1, 203.0]
+  ORIG slot mean RMS dB range p10..p90: -13.3..-10.3; MOCK -15.1..-12.0
+
+--- Section Outro bars 68-71 (4 bars) ---
+  1 Lead Melody    notes=   0 active_bars= 0/4 notes/bar= 0.00 range=None med_dur_ql=0
+  2 Strings        notes=   5 active_bars= 1/4 notes/bar= 1.25 range=(43, 67) med_dur_ql=1.5
+  3 Piano          notes=  12 active_bars= 1/4 notes/bar= 3.00 range=(41, 67) med_dur_ql=1.25
+  4 Guitar         notes=   1 active_bars= 1/4 notes/bar= 0.25 range=(43, 43) med_dur_ql=1.5
+  5 Banjo Pluck    notes=   0 active_bars= 0/4 notes/bar= 0.00 range=None med_dur_ql=0
+  6 Bass           notes=   3 active_bars= 2/4 notes/bar= 0.75 range=(29, 31) med_dur_ql=1.0
+  7 Drums          notes=   9 active_bars= 2/4 notes/bar= 2.25 range=None med_dur_ql=0.5
+  ORIG mix bands dB [30-150,150-500,500-2k,2-6k,6-11k]: [33.6, 36.0, 36.7, 21.8, 9.0]  centroid=441 rms=-18.5 flat=0.0014
+  MOCK mix bands dB: [34.3, 34.5, 34.7, 27.6, 12.7]  centroid=567 rms=-19.4 flat=0.1151
+  ORIG demucs stems rms dB: {'drums': -26.031058232310297} ; drums-band [32.3, 23.1, 14.4, 3.9, -2.1]
+  ORIG slot max-flux by band: [2.5, 5.8, 17.4, 29.2, 24.7] ; MOCK: [1.9, 5.2, 18.0, 36.7, 30.1]
+  ORIG slot mean RMS dB range p10..p90: -180.0..-14.6; MOCK -127.5..-15.3
+
+4-bar windows: notehead counts per part (row=window start bar) and total-slots-with-notes
+  bars  0- 3: 1=  2 2=  0 3=  0 4= 23 5=  0 6=  5 7= 10
+  bars  4- 7: 1=  1 2=  0 3=  0 4= 20 5=  0 6=  3 7= 23
+  bars  8-11: 1=  1 2=  1 3=  0 4= 57 5= 37 6=  4 7= 60
+  bars 12-15: 1=  5 2=  2 3=  0 4=106 5= 61 6=  7 7= 70
+  bars 16-19: 1=  4 2=  4 3=  2 4=146 5= 60 6= 10 7= 78
+  bars 20-23: 1=  8 2=  3 3=  7 4= 44 5=  2 6= 29 7= 88
+  bars 24-27: 1=  7 2= 11 3=  5 4= 43 5=  0 6= 29 7= 95
+  bars 28-31: 1=  8 2= 10 3=  6 4= 40 5=  0 6= 16 7=104
+  bars 32-35: 1=  4 2=  5 3= 11 4= 33 5=  0 6= 12 7= 65
+  bars 36-39: 1=  4 2=  2 3= 67 4= 16 5= 12 6= 43 7= 86
+  bars 40-43: 1=  5 2=  2 3=135 4= 45 5= 18 6= 48 7=132
+  bars 44-47: 1=  8 2= 19 3=156 4=107 5=  4 6= 45 7=143
+  bars 48-51: 1= 10 2= 29 3=196 4=109 5=  0 6= 43 7=119
+  bars 52-55: 1= 18 2= 51 3=186 4= 96 5=  1 6= 20 7= 84
+  bars 56-59: 1= 13 2= 43 3=159 4= 79 5=  2 6= 20 7= 90
+  bars 60-63: 1= 15 2= 47 3=133 4=103 5=  4 6= 28 7= 85
+  bars 64-67: 1= 14 2=145 3=105 4= 94 5=  0 6= 28 7=101
+  bars 68-71: 1=  0 2=  5 3= 12 4=  1 5=  0 6=  3 7=  9
+
+parts-with-notes per bar histogram: Counter({6: 34, 5: 10, 4: 9, 7: 8, 3: 6, 2: 3, 0: 2})
+  1 Lead Melody    active bar runs: [(0, 0), (3, 3), (6, 6), (11, 14), (18, 20), (22, 33), (36, 38), (41, 41), (43, 67)]
+  2 Strings        active bar runs: [(11, 12), (18, 20), (22, 28), (30, 33), (36, 36), (43, 68)]
+  3 Piano          active bar runs: [(19, 19), (23, 25), (27, 32), (35, 68)]
+  4 Guitar         active bar runs: [(0, 35), (37, 68)]
+  5 Banjo Pluck    active bar runs: [(9, 18), (20, 20), (36, 46), (54, 54), (58, 58), (62, 63)]
+  6 Bass           active bar runs: [(0, 0), (2, 4), (6, 69)]
+  7 Drums          active bar runs: [(0, 69)]
+
+================ 2. MELODY ================
+melody notes: 127 pitch range: 67 82 G4 Bb5
+duration(slots) hist: [(1, 31), (2, 19), (3, 20), (4, 7), (6, 27), (7, 1), (8, 4), (9, 5), (10, 3), (11, 1), (12, 2), (13, 3), (14, 1), (15, 1), (20, 1), (24, 1)]
+intervals: mean|d| 4.35 max 14, >=7: 29, >=9: 15, ==0 (repeat): 1, leaps>=12: 5
+rest gaps >=1 beat: (end_bar, end_pos_bar, next_bar, gap_slots): [(0, 1.8, 3, 23), (3, 5.0, 6, 21), (6, 7.8, 11, 45), (11, 12.2, 12, 3), (12, 12.8, 13, 12), (13, 14.0, 14, 9), (14, 15.8, 18, 33), (20, 20.1, 20, 5), (23, 23.8, 24, 4), (28, 28.9, 29, 10), (33, 34.8, 36, 20), (36, 37.2, 37, 6), (37, 37.8, 38, 8), (38, 38.8, 41, 30), (41, 41.5, 41, 3), (41, 42.8, 43, 5), (43, 43.4, 43, 4)]
+melody notes per section: {'Intro': 2, 'A': 10, 'B': 28, 'C': 9, 'D': 13, 'E': 65, 'Outro': 0}
+own-CQT rel: mean 0.635 median 0.632; <0.25: 7, <0.15: 0, rank==1: 25, rank<=3: 44
+sal_beat rel: mean 0.580 median 0.522; <0.35: 36, <0.20: 23
+possible octave error (adjacent octave >1.2x own salience, own<0.6): 43
+   bar 12 pos  6 F5 cqt_rel 0.41  oct_lo 0.91 oct_hi 0.21 top=D4
+   bar 12 pos  8 C5 cqt_rel 0.33  oct_lo 0.52 oct_hi 0.22 top=Bb4
+   bar 13 pos  9 G5 cqt_rel 0.46  oct_lo 0.62 oct_hi 0.11 top=C4
+   bar 18 pos  6 F5 cqt_rel 0.59  oct_lo 0.93 oct_hi 0.21 top=F#4
+   bar 18 pos  9 F5 cqt_rel 0.36  oct_lo 1.00 oct_hi 0.17 top=F4
+   bar 20 pos  9 Eb5 cqt_rel 0.53  oct_lo 0.88 oct_hi 0.35 top=F5
+   bar 23 pos  7 F5 cqt_rel 0.31  oct_lo 0.41 oct_hi 0.14 top=D4
+   bar 24 pos  1 F5 cqt_rel 0.35  oct_lo 0.64 oct_hi 0.15 top=C4
+   bar 28 pos  3 Bb5 cqt_rel 0.39  oct_lo 0.70 oct_hi 0.13 top=C4
+   bar 29 pos  9 D5 cqt_rel 0.54  oct_lo 0.86 oct_hi 0.50 top=G4
+   bar 30 pos  3 F5 cqt_rel 0.53  oct_lo 1.00 oct_hi 0.25 top=F4
+   bar 31 pos  9 F5 cqt_rel 0.44  oct_lo 0.89 oct_hi 0.31 top=C5
+   bar 36 pos  5 G5 cqt_rel 0.30  oct_lo 1.00 oct_hi 0.06 top=G4
+   bar 36 pos  6 F5 cqt_rel 0.28  oct_lo 1.00 oct_hi 0.09 top=F4
+   bar 37 pos  9 D5 cqt_rel 0.54  oct_lo 0.69 oct_hi 0.28 top=F4
+
+lowest-support melody notes (by own CQT rel):
+   bar 46 pos  7 (t=120.70s) C5  dur8= 2 cqt_rel=0.17 rank=31 top=D5  sal_rel=0.05 sal_top=['D', 'D', 'C#']
+   bar 51 pos  1 (t=132.32s) C5  dur8= 1 cqt_rel=0.17 rank=26 top=G5  sal_rel=0.10 sal_top=['D', 'G', 'G']
+   bar 60 pos  5 (t=156.40s) C5  dur8= 2 cqt_rel=0.18 rank=36 top=D5  sal_rel=0.16 sal_top=['G', 'F#', 'E']
+   bar 14 pos  9 (t=38.55s) A5  dur8=12 cqt_rel=0.19 rank=26 top=C4  sal_rel=0.14 sal_top=['D', 'E', 'F']
+   bar 56 pos  6 (t=146.29s) F5  dur8= 3 cqt_rel=0.19 rank=34 top=D4  sal_rel=0.22 sal_top=['C', 'B', 'F#']
+   bar 56 pos  1 (t=145.22s) F5  dur8= 1 cqt_rel=0.23 rank=16 top=C4  sal_rel=0.10 sal_top=['G', 'F#', 'Ab']
+   bar 66 pos  0 (t=170.81s) G4  dur8= 7 cqt_rel=0.24 rank=29 top=D5  sal_rel=0.16 sal_top=['F', 'E', 'F#']
+   bar 54 pos  5 (t=140.92s) C5  dur8= 4 cqt_rel=0.28 rank=13 top=D4  sal_rel=0.05 sal_top=['G', 'F#', 'F']
+   bar 57 pos  0 (t=147.58s) F5  dur8= 3 cqt_rel=0.28 rank=17 top=D4  sal_rel=0.18 sal_top=['D', 'C#', 'C']
+   bar 44 pos  7 (t=115.54s) C5  dur8= 2 cqt_rel=0.28 rank=17 top=G4  sal_rel=0.08 sal_top=['D', 'Eb', 'G']
+   bar 36 pos  6 (t=94.68s) F5  dur8= 9 cqt_rel=0.28 rank= 8 top=F4  sal_rel=0.28 sal_top=['F#', 'G', 'Ab']
+   bar 38 pos  6 (t=99.84s) F5  dur8= 3 cqt_rel=0.29 rank=14 top=F4  sal_rel=0.66 sal_top=['Eb', 'D', 'D']
+   bar 56 pos  9 (t=146.94s) G5  dur8= 3 cqt_rel=0.30 rank=18 top=D4  sal_rel=0.28 sal_top=['D', 'C#', 'C']
+   bar 55 pos  9 (t=144.36s) G4  dur8= 4 cqt_rel=0.30 rank=24 top=C4  sal_rel=0.49 sal_top=['C', 'B', 'Bb']
+   bar 36 pos  5 (t=94.46s) G5  dur8= 1 cqt_rel=0.30 rank=10 top=G4  sal_rel=0.29 sal_top=['G', 'F#', 'G']
+   bar 23 pos  7 (t=61.35s) F5  dur8= 1 cqt_rel=0.31 rank=18 top=D4  sal_rel=0.04 sal_top=['C', 'C', 'E']
+   bar 51 pos  5 (t=133.18s) C5  dur8= 2 cqt_rel=0.32 rank=20 top=D6  sal_rel=0.08 sal_top=['D', 'C#', 'F']
+   bar 12 pos  8 (t=33.17s) C5  dur8= 1 cqt_rel=0.33 rank=13 top=Bb4 sal_rel=0.16 sal_top=['D', 'C#', 'E']
+   bar 24 pos  1 (t=62.64s) F5  dur8= 9 cqt_rel=0.35 rank=18 top=C4  sal_rel=0.12 sal_top=['C', 'C', 'C']
+   bar 67 pos  9 (t=175.33s) G4  dur8=24 cqt_rel=0.36 rank=23 top=C5  sal_rel=0.33 sal_top=['F', 'F#', 'E']
+   bar 18 pos  9 (t=48.87s) F5  dur8= 6 cqt_rel=0.36 rank=11 top=F4  sal_rel=0.47 sal_top=['E', 'F', 'G']
+   bar 62 pos  0 (t=160.49s) C5  dur8= 3 cqt_rel=0.37 rank=14 top=G5  sal_rel=0.35 sal_top=['E', 'F', 'F#']
+   bar 66 pos 11 (t=173.18s) F5  dur8= 9 cqt_rel=0.38 rank=19 top=F4  sal_rel=0.40 sal_top=['F', 'E', 'G']
+   bar 32 pos  3 (t=83.71s) D5  dur8= 6 cqt_rel=0.38 rank=19 top=F5  sal_rel=0.37 sal_top=['E', 'F', 'Bb']
+   bar 41 pos  5 (t=107.37s) F5  dur8= 1 cqt_rel=0.38 rank=12 top=G4  sal_rel=0.47 sal_top=['G', 'G', 'F#']
+
+per-section melody support:
+  Intro n= 2 cqt_rel mean 1.00 (<0.25: 0) sal_rel mean 1.00 (<0.35: 0)
+  A     n=10 cqt_rel mean 0.55 (<0.25: 1) sal_rel mean 0.44 (<0.35: 4)
+  B     n=28 cqt_rel mean 0.66 (<0.25: 0) sal_rel mean 0.58 (<0.35: 6)
+  C     n= 9 cqt_rel mean 0.50 (<0.25: 0) sal_rel mean 0.60 (<0.35: 3)
+  D     n=13 cqt_rel mean 0.64 (<0.25: 1) sal_rel mean 0.59 (<0.35: 4)
+  E     n=65 cqt_rel mean 0.64 (<0.25: 5) sal_rel mean 0.58 (<0.35: 19)
+
+melody vs model source trajectories (match within +-1 slot):
+  det_synthlead same= 56/127 octave= 18 other= 15 miss= 38  |delta|med=0.0
+  det_str       same= 37/127 octave= 30 other= 19 miss= 41  |delta|med=5.0
+  mus_str       same= 38/127 octave=  5 other= 14 miss= 70  |delta|med=0.0
+  condA_lead    same=  2/127 octave=  0 other=  3 miss=122  |delta|med=2.0
+  condA_str     same= 34/127 octave= 17 other= 35 miss= 41  |delta|med=4.0
+parts loaded for masking: ['01_Lead', '02_Strings', '03_Piano', '04_Guitar', '05_Banjo', '06_Bass', '07_Drums']
+
+lead-to-rest dB at melody onset slots (v4 stems):
+  mean -4.6 dB median -4.6 dB; <0 dB (lead quieter than rest): 121/127; <-3 dB: 88; >+3dB: 0
+   Intro mean lead-to-rest -0.9 dB (n=2)
+   A     mean lead-to-rest -6.0 dB (n=10)
+   B     mean lead-to-rest -1.9 dB (n=28)
+   C     mean lead-to-rest -4.4 dB (n=9)
+   D     mean lead-to-rest -3.9 dB (n=13)
+   E     mean lead-to-rest -5.8 dB (n=65)
+part stem RMS dB by section (parts_v4):
+         Intro       A       B       C       D       E   Outro
+  01_Lead          -25.3   -28.5   -19.8   -24.1   -19.3   -19.7   -21.9
+  02_Strings      -180.0   -48.1   -29.5   -38.6   -27.0   -19.9   -22.9
+  03_Piano        -180.0  -154.8   -38.4   -27.1   -24.7   -24.2   -34.6
+  04_Guitar        -29.8   -25.7   -27.5   -29.9   -24.5   -22.8   -37.2
+  05_Banjo        -180.0   -27.0   -46.4   -32.2   -39.9   -41.2  -180.0
+  06_Bass          -22.8   -22.3   -20.3   -19.7   -19.3   -19.8   -24.9
+  07_Drums         -30.0   -26.6   -24.7   -23.1   -21.4   -21.6   -31.3
+  whole: 01_Lead=-21.4  02_Strings=-25.0  03_Piano=-28.2  04_Guitar=-25.7  05_Banjo=-33.1  06_Bass=-20.6  07_Drums=-23.7
+
+================ 3. HARMONY ================
+chroma cosine score-vs-orig: mean 0.558 median 0.593 p10 0.285 | render-vs-orig: mean 0.778 median 0.832 | score-vs-render: mean 0.715
+  Intro score-vs-orig cos 0.306 | render-vs-orig 0.502 | score bpm-active
+  A     score-vs-orig cos 0.614 | render-vs-orig 0.779 | score bpm-active
+  B     score-vs-orig cos 0.588 | render-vs-orig 0.863 | score bpm-active
+  C     score-vs-orig cos 0.593 | render-vs-orig 0.826 | score bpm-active
+  D     score-vs-orig cos 0.635 | render-vs-orig 0.824 | score bpm-active
+  E     score-vs-orig cos 0.572 | render-vs-orig 0.798 | score bpm-active
+  Outro score-vs-orig cos 0.284 | render-vs-orig 0.516 | score bpm-active
+bass part pc == 07 root_pc: 0.892 (257/288)
+score bass pc == orig low_beat top pc: 0.587 ; == orig chroma top pc: 0.535 ; == render chroma top pc: 0.799
+score bass pc in G-minor scale: 0.996
+avg fraction of score pcs inside orig chroma top-5: 0.526
+
+worst 25 beats by chroma cosine (score vs orig):
+  beat 283 bar 70.4 t=183.07 cos=0.00 (render 0.49) bass=None score=[] orig_top=['F', 'E', 'Eb']
+  beat 286 bar 71.3 t=185.00 cos=0.00 (render 0.00) bass=None score=[] orig_top=['B', 'Bb', 'A']
+  beat 284 bar 71.1 t=183.71 cos=0.00 (render 0.11) bass=None score=[] orig_top=['F', 'E', 'F#']
+  beat 285 bar 71.2 t=184.36 cos=0.00 (render 0.08) bass=None score=[] orig_top=['F', 'E', 'Eb']
+  beat 281 bar 70.2 t=181.78 cos=0.00 (render 0.66) bass=None score=[] orig_top=['F', 'G', 'D']
+  beat 282 bar 70.3 t=182.42 cos=0.00 (render 0.80) bass=None score=[] orig_top=['D', 'G', 'Eb']
+  beat 280 bar 70.1 t=181.13 cos=0.00 (render 0.56) bass=None score=[] orig_top=['F', 'G', 'E']
+  beat 287 bar 71.4 t=185.65 cos=0.00 (render 0.00) bass=None score=[] orig_top=['B', 'Bb', 'A']
+  beat   2 bar  0.3 t=  1.77 cos=0.00 (render 0.62) bass=None score=[] orig_top=['Ab', 'F#', 'G']
+  beat   0 bar  0.1 t=  0.48 cos=0.00 (render 0.00) bass=None score=[] orig_top=['F#', 'F', 'C']
+  beat   1 bar  0.2 t=  1.13 cos=0.00 (render 0.76) bass=None score=[] orig_top=['Ab', 'A', 'G']
+  beat  24 bar  6.1 t= 15.97 cos=0.03 (render 0.33) bass=None score=[('C', 0.65)] orig_top=['F#', 'F', 'G']
+  beat  20 bar  5.1 t= 13.39 cos=0.08 (render 0.12) bass=G  score=[('G', 1.94), ('Bb', 0.65), ('D', 0.65)] orig_top=['F', 'E', 'F#']
+  beat  23 bar  5.4 t= 15.32 cos=0.08 (render 0.90) bass=None score=[('C', 0.65)] orig_top=['E', 'F', 'F#']
+  beat  22 bar  5.3 t= 14.68 cos=0.11 (render 0.17) bass=G  score=[('G', 1.94), ('Bb', 0.65), ('D', 0.65)] orig_top=['F', 'E', 'F#']
+  beat  21 bar  5.2 t= 14.03 cos=0.11 (render 0.16) bass=G  score=[('G', 1.94), ('Bb', 0.65), ('D', 0.65)] orig_top=['F', 'E', 'F#']
+  beat 261 bar 65.2 t=168.88 cos=0.14 (render 0.18) bass=Bb score=[('Bb', 4.52), ('F', 3.87), ('D', 0.86), ('A', 0.43)] orig_top=['C', 'C#', 'F']
+  beat   9 bar  2.2 t=  6.29 cos=0.14 (render 0.22) bass=G  score=[('G', 2.37), ('D', 0.65)] orig_top=['F', 'E', 'Eb']
+  beat  26 bar  6.3 t= 17.26 cos=0.14 (render 0.91) bass=None score=[('C', 0.65)] orig_top=['F#', 'E', 'F']
+  beat  19 bar  4.4 t= 12.74 cos=0.15 (render 0.38) bass=G  score=[('G', 1.94), ('Bb', 1.29), ('D', 0.65)] orig_top=['F', 'E', 'F#']
+  beat 213 bar 53.2 t=137.91 cos=0.16 (render 0.86) bass=G  score=[('F', 5.81), ('A', 1.94), ('C', 1.72), ('G', 0.43)] orig_top=['G', 'F#', 'Ab']
+  beat 116 bar 29.1 t= 75.32 cos=0.19 (render 0.86) bass=Eb score=[('G', 2.58), ('Bb', 1.29), ('Eb', 0.86)] orig_top=['F', 'E', 'F#']
+  beat 109 bar 27.2 t= 70.81 cos=0.19 (render 0.46) bass=G  score=[('D', 3.23), ('G', 2.58)] orig_top=['F', 'E', 'F#']
+  beat  12 bar  3.1 t=  8.23 cos=0.24 (render 0.48) bass=G  score=[('G', 2.58), ('D', 0.65)] orig_top=['F#', 'F', 'G']
+  beat  91 bar 22.4 t= 59.19 cos=0.25 (render 0.36) bass=C  score=[('C', 3.23), ('G', 1.29)] orig_top=['F', 'F#', 'E']
+
+worst 15 bars by mean chroma cos:
+  bar 71 (Outro) cos 0.000 | render cos 0.047 | score bass pcs ['B', 'B', 'B', 'B'] | orig top ['F', 'F', 'C', 'C']
+  bar 70 (Outro) cos 0.000 | render cos 0.627 | score bass pcs ['B', 'B', 'B', 'B'] | orig top ['F', 'F', 'D', 'F']
+  bar  0 (Intro) cos 0.093 | render cos 0.499 | score bass pcs ['B', 'B', 'B', 'G'] | orig top ['F#', 'Ab', 'Ab', 'F']
+  bar  5 (A) cos 0.098 | render cos 0.338 | score bass pcs ['G', 'G', 'G', 'B'] | orig top ['F', 'F', 'F', 'E']
+  bar  6 (A) cos 0.265 | render cos 0.734 | score bass pcs ['B', 'B', 'B', 'G'] | orig top ['F#', 'F#', 'F#', 'F#']
+  bar  2 (Intro) cos 0.297 | render cos 0.374 | score bass pcs ['B', 'G', 'G', 'G'] | orig top ['F', 'F', 'F', 'F#']
+  bar  4 (Intro) cos 0.325 | render cos 0.428 | score bass pcs ['G', 'G', 'G', 'G'] | orig top ['F', 'F', 'F', 'F']
+  bar 65 (E) cos 0.352 | render cos 0.518 | score bass pcs ['Bb', 'Bb', 'Bb', 'F'] | orig top ['C#', 'C', 'C#', 'F']
+  bar  3 (Intro) cos 0.363 | render cos 0.586 | score bass pcs ['G', 'G', 'G', 'G'] | orig top ['F#', 'F#', 'E', 'Ab']
+  bar 53 (E) cos 0.416 | render cos 0.790 | score bass pcs ['Eb', 'G', 'G', 'G'] | orig top ['F#', 'G', 'G', 'C']
+  bar 27 (B) cos 0.435 | render cos 0.658 | score bass pcs ['G', 'G', 'G', 'F'] | orig top ['F', 'F', 'F', 'F']
+  bar 29 (B) cos 0.438 | render cos 0.916 | score bass pcs ['Eb', 'Eb', 'Eb', 'D'] | orig top ['F', 'F', 'F', 'E']
+  bar  1 (Intro) cos 0.450 | render cos 0.621 | score bass pcs ['G', 'G', 'G', 'B'] | orig top ['F', 'F', 'F', 'F']
+  bar 39 (C) cos 0.467 | render cos 0.769 | score bass pcs ['F', 'C', 'B', 'G'] | orig top ['F', 'D', 'F', 'G']
+  bar 21 (B) cos 0.492 | render cos 0.830 | score bass pcs ['Eb', 'Eb', 'Eb', 'Eb'] | orig top ['F', 'F', 'Eb', 'Eb']
+
+07 分析数据 beat_chords (288): '*' 139 (48.3%), '?' 19 (6.6%), either 141 (49.0%); bass_src {'guess': 19, 'both': 222, 'mus': 24, 'mus(chroma)': 7, 'det': 1, 'det(chroma)': 15}
+   Intro flagged beats  15, bars [0, 1, 2, 3]
+   A     flagged beats  37, bars [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+   B     flagged beats  37, bars [19, 20, 22, 23, 24, 25, 26, 27, 30, 31, 32, 33, 34]
+   C     flagged beats  13, bars [35, 37, 38, 39, 41, 42, 43]
+   E     flagged beats  23, bars [51, 53, 54, 55, 56, 57, 59, 60, 63, 64, 65, 66, 67]
+   Outro flagged beats  16, bars [68, 69, 70, 71]
+score sounding pc-beats out of G-minor scale: 4/1105 = 0.4%
+   1 Lead Melody    out-of-scale notes 0/127
+   2 Strings        out-of-scale notes 0/379
+   3 Piano          out-of-scale notes 1/1180
+   4 Guitar         out-of-scale notes 0/1162
+   5 Banjo Pluck    out-of-scale notes 0/201
+   6 Bass           out-of-scale notes 2/393
+
+================ 6. REDUNDANCY / SUPPORT ================
+polyphony (pitched note instances sounding) per slot: mean 9.72 median 8 p90 18 max 26
+  Intro poly mean 4.7 max 6 | unison-dup instances/slot 0.47 | slots with any unison 47%
+  A     poly mean 5.9 max 11 | unison-dup instances/slot 1.03 | slots with any unison 74%
+  B     poly mean 7.7 max 11 | unison-dup instances/slot 0.98 | slots with any unison 80%
+  C     poly mean 6.6 max 14 | unison-dup instances/slot 1.31 | slots with any unison 62%
+  D     poly mean 14.4 max 18 | unison-dup instances/slot 5.39 | slots with any unison 100%
+  E     poly mean 17.0 max 26 | unison-dup instances/slot 7.16 | slots with any unison 100%
+  Outro poly mean 5.4 max 14 | unison-dup instances/slot 2.12 | slots with any unison 44%
+-> total unison-duplicate instances (slot-level): 2547 ; slots with >=3-part same pitch: 532
+top part pairs unison overlap (slots): [(('3 Piano', '4 Guitar'), 960), (('2 Strings', '3 Piano'), 723), (('2 Strings', '4 Guitar'), 552), (('1 Lead Melody', '2 Strings'), 366), (('4 Guitar', '5 Banjo Pluck'), 161), (('3 Piano', '6 Bass'), 118), (('1 Lead Melody', '4 Guitar'), 108), (('1 Lead Melody', '3 Piano'), 73), (('3 Piano', '5 Banjo Pluck'), 40), (('4 Guitar', '6 Bass'), 12)]
+top duplicated pitches (pitch, parts):  [('G3', ['3', '4'], 96), ('D5', ['1', '2'], 88), ('F5', ['1', '2'], 75), ('D4', ['2', '3', '4'], 72), ('Bb2', ['3', '4'], 70), ('F2', ['3', '4'], 69), ('Eb2', ['3', '6'], 68), ('G4', ['2', '3', '4'], 61), ('C3', ['3', '4'], 57), ('C5', ['1', '2'], 51), ('F3', ['2', '3', '4'], 49), ('F4', ['2', '3', '4'], 44)]
+melody note slots: also in another pitched part unison=89 octave=29 none=9 (of 127)
+
+per-part note support in original (own CQT rel, onset flux):
+  1 Lead Melody    n= 127 rel med 0.63 mean 0.64 | <0.25 5.5% <0.15 0.0% | onset in orig top30% flux 27.6% | midi range 67-82 (p5-p95 67-80)
+  2 Strings        n= 379 rel med 0.56 mean 0.56 | <0.25 16.9% <0.15 5.3% | onset in orig top30% flux 25.1% | midi range 41-91 (p5-p95 45-84)
+  3 Piano          n=1180 rel med 0.50 mean 0.54 | <0.25 17.5% <0.15 7.1% | onset in orig top30% flux 38.4% | midi range 36-79 (p5-p95 39-67)
+  4 Guitar         n=1162 rel med 0.39 mean 0.48 | <0.25 30.6% <0.15 11.9% | onset in orig top30% flux 30.5% | midi range 41-82 (p5-p95 41-67)
+  5 Banjo Pluck    n= 201 rel med 0.57 mean 0.57 | <0.25 26.9% <0.15 16.9% | onset in orig top30% flux 29.4% | midi range 46-79 (p5-p95 50-74)
+  6 Bass           n= 393 rel med 0.66 mean 0.66 | <0.25 7.6% <0.15 3.1% | onset in orig top30% flux 43.5% | midi range 29-43 (p5-p95 29-41)
+
+per-part median CQT support by section:
+        Intro      A      B      C      D      E  Outro
+  1 Lead Melody    1.00   0.47   0.63   0.44   0.61   0.65    nan
+  2 Strings         nan   0.42   0.48   0.49   0.70   0.56   0.35
+  3 Piano           nan    nan   0.52   0.62   0.50   0.47   0.30
+  4 Guitar         0.39   0.43   0.41   0.54   0.44   0.31   0.35
+  5 Banjo Pluck     nan   0.68   0.25   0.21   0.14   0.32    nan
+  6 Bass           0.59   0.87   0.82   0.58   0.59   0.80   0.48
+
+saved analysis_mel_harm_red.json

@@ -1,0 +1,182 @@
+================ 4. DRUMS ================
+07 MIDI drums n=1213 keys={36: 345, 38: 167, 39: 2, 40: 81, 42: 586, 46: 12, 49: 4, 51: 6, 54: 10}
+   class hist: {'kick': 345, 'snare': 248, 'hat_closed': 586, 'clap': 2, 'hat_open': 12, 'crash': 4, 'other54': 10, 'ride': 6}
+MuScriptor drums n=620 keys={35: 7, 36: 242, 38: 44, 39: 1, 40: 1, 41: 64, 42: 10, 43: 106, 44: 2, 45: 12, 46: 32, 49: 10, 51: 74, 54: 2, 57: 5, 59: 1, 60: 1, 61: 1, 62: 1, 64: 1, 69: 1, 73: 1, 75: 1}
+   class hist: {'kick': 249, 'tom': 182, 'crash': 15, 'hat_closed': 12, 'other54': 2, 'hat_open': 32, 'snare': 45, 'ride': 75, 'clap': 1, 'other60': 1, 'other61': 1, 'other62': 1, 'other64': 1, 'other69': 1, 'other73': 1, 'other75': 1}
+dettato drums n=1213 class hist={'kick': 345, 'snare': 248, 'hat_closed': 586, 'clap': 2, 'hat_open': 12, 'crash': 4, 'other54': 10, 'ride': 6}
+v5 XML drum noteheads=1442 unique onset slots=655 (expected union 1580 hits; hits collapsed at same slot/same display pitch)
+  drift: noteheads - unique slots = 787
+per-section drums: bars | XML noteheads/bar | unique slots/bar | slot-positions: downbeat(0) vs 8th-sub(1,2)
+  sec       nh/bar slots/bar   pos-in-beat 0/1/2 share
+  Intro       2.60      1.40   [100, 0, 0]
+  A          14.57      9.36   [35, 31, 34]
+  B          23.06     10.56   [38, 27, 36]
+  C          25.00     10.78   [34, 31, 35]
+  D          36.00     11.57   [35, 32, 33]
+  E          21.76      9.88   [37, 27, 35]
+  Outro       2.25      0.50   [100, 0, 0]
+slots per bar (bars 0..71): [2, 1, 1, 2, 1, 2, 3, 2, 4, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 11, 10, 11, 10, 11, 12, 10, 11, 10, 11, 8, 12, 12, 11, 9, 10, 4, 11, 12, 11, 11, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 9, 4, 12, 10, 8, 10, 11, 11, 8, 10, 11, 11, 11, 11, 9, 10, 11, 10, 1, 1, 0, 0]
+
+07 MIDI drums per-section class counts:
+  Intro  total= 22 {'kick': 7, 'snare': 8, 'hat_closed': 6, 'clap': 1}
+  A      total=191 {'hat_open': 5, 'kick': 40, 'snare': 25, 'hat_closed': 121}
+  B      total=323 {'hat_closed': 167, 'kick': 96, 'snare': 57, 'clap': 1, 'crash': 1, 'hat_open': 1}
+  C      total=201 {'kick': 52, 'snare': 50, 'hat_closed': 94, 'hat_open': 3, 'other54': 2}
+  D      total=182 {'kick': 55, 'hat_closed': 75, 'snare': 41, 'other54': 8, 'hat_open': 3}
+  E      total=289 {'snare': 66, 'hat_closed': 121, 'kick': 93, 'crash': 3, 'ride': 6}
+  Outro  total=  5 {'kick': 2, 'hat_closed': 2, 'snare': 1}
+unique 07 drum slots=607 ; unique XML slots=655 ; fill slots={'hat_fill_slots': [8, 9, 44, 80, 225, 428, 473, 475, 524, 580, 619, 628, 630, 632, 634, 640, 641, 642, 649, 676, 678, 680, 688, 712, 724, 726, 730, 736, 737, 738, 740, 748, 750, 752, 758, 762, 774, 780, 783, 786, 787, 788, 789, 796, 798, 806, 807, 808, 810, 812, 813]}
+
+ORIG demucs drums stem per section: rms dB | band dB [30-150,150-500,500-2k,2-6k,6-11k] | centroid | flat | flux peaks (orig-time, per bar) low/lowmid/mid/high/air
+  Intro  -20.0 | [38.0, 29.6, 23.9, 11.7, 3.8] | 94 | 0.0010 | {'low': 18.6, 'lowmid': 4.8, 'mid': 2.8, 'high': 2.0, 'air': 1.8}
+  A      -22.5 | [34.8, 28.2, 22.5, 12.3, 2.3] | 106 | 0.0017 | {'low': 19.4, 'lowmid': 7.4, 'mid': 4.7, 'high': 4.6, 'air': 3.8}
+  B      -21.2 | [36.8, 28.2, 23.8, 16.5, 10.4] | 157 | 0.0053 | {'low': 19.6, 'lowmid': 11.2, 'mid': 9.1, 'high': 9.6, 'air': 10.3}
+  C      -21.0 | [37.4, 25.3, 20.7, 18.3, 11.2] | 255 | 0.0108 | {'low': 21.3, 'lowmid': 8.7, 'mid': 7.2, 'high': 8.0, 'air': 7.9}
+  D      -19.3 | [39.3, 26.7, 18.8, 17.3, 11.6] | 122 | 0.0040 | {'low': 18.1, 'lowmid': 11.9, 'mid': 10.6, 'high': 11.6, 'air': 11.7}
+  E      -18.8 | [39.6, 29.2, 22.8, 20.1, 17.8] | 437 | 0.0281 | {'low': 19.1, 'lowmid': 9.6, 'mid': 8.5, 'high': 10.1, 'air': 13.5}
+  Outro  -26.0 | [32.3, 23.1, 14.4, 3.9, -2.1] | 59 | 0.0007 | {'low': 11.2, 'lowmid': 1.5, 'mid': 1.2, 'high': 0.8, 'air': 0.8}
+
+RENDERED drums stem (parts_v4/07_Drums.wav):
+  whole rms -23.8 dB, band dB [32.2, 24.8, 16.2, 30.7, 19.1], centroid_med 943, flat_med 0.0036
+
+parts_v4 summary (whole song):
+  01_Lead      rms  -21.5 dB | bands [6.6, 27.6, 35.7, 31.2, 14.5] | centroid_med  1250 | flat_med 0.0004
+  02_Strings   rms  -25.0 dB | bands [24.3, 28.3, 30.8, 25.1, 5.5] | centroid_med   818 | flat_med 0.0013
+  03_Piano     rms  -28.2 dB | bands [20.8, 27.8, 26.6, 7.5, -33.0] | centroid_med   415 | flat_med 0.0000
+  04_Guitar    rms  -25.7 dB | bands [17.9, 31.4, 27.7, 17.7, 11.2] | centroid_med   465 | flat_med 0.0005
+  05_Banjo     rms  -33.1 dB | bands [6.1, 19.7, 23.8, 16.1, 3.3] | centroid_med     0 | flat_med 1.0000
+  06_Bass      rms  -20.7 dB | bands [37.1, 31.9, 9.6, -15.4, -38.4] | centroid_med    97 | flat_med 0.0000
+  07_Drums     rms  -23.8 dB | bands [32.2, 24.8, 16.2, 30.7, 19.1] | centroid_med   943 | flat_med 0.0036
+
+ORIG demucs stems whole: rms dB | centroid_med | flat_med | bands
+  drums    -20.5 |   120 | 0.0033 | [37.7, 28.0, 22.4, 17.2, 13.0]
+  bass     -21.8 |    50 | 0.0000 | [36.6, 18.3, 3.9, -10.3, -22.5]
+  other    -19.3 |   743 | 0.0055 | [27.1, 35.7, 36.3, 28.5, 13.7]
+  vocals   -26.8 |   929 | 0.0030 | [-14.2, 16.8, 31.9, 16.2, 5.4]
+
+rendered drum stem onset spectra (n=655): centroid p10/50/90 = 669/1537/2518 ; low(<150Hz) ratio p10/50/90 = 0.19/0.42/0.60 ; >5k ratio p10/50/90 = 0.021/0.031/0.045
+  mean spectrum top bins (Hz): [86, 97, 3144, 3155, 75, 3079, 108, 194]
+  mean spectrum peaks (Hz, rel amp): [(86, 1.0), (194, 0.42), (2950, 0.26), (2982, 0.36), (3079, 0.47), (3144, 0.58)]
+  onsets with centroid within +-20% of median: 18.3% ; within +-40%: 61.1%
+corr(rendered drums bar RMS, orig drums stem bar RMS) = 0.71 ; corr(render drums bar RMS, orig MIX bar RMS) = 0.77
+
+orig drums stem vs render drums stem band-shape difference (relative to 30-150):
+  orig   rel dB: [0.0, -9.6, -15.3, -20.5, -24.7]
+  render rel dB: [0.0, -9.6, -15.3, -20.5, -24.7]
+
+original drum-stem flux peaks vs 8th grid (residual modulo E8):
+  low  n=1367 on-8th-grid(+-35ms)=44.6% half-slot(16th)=32.9% other=22.5% ; modal residual(ms) hist=[155, 115, 168, 180, 166, 103, 109, 371]
+  mid  n= 514 on-8th-grid(+-35ms)=89.5% half-slot(16th)=6.0% other=4.5% ; modal residual(ms) hist=[22, 6, 7, 20, 7, 3, 80, 369]
+  high n= 555 on-8th-grid(+-35ms)=85.9% half-slot(16th)=8.5% other=5.6% ; modal residual(ms) hist=[26, 8, 3, 32, 13, 5, 75, 393]
+  air  n= 613 on-8th-grid(+-35ms)=82.5% half-slot(16th)=11.3% other=6.2% ; modal residual(ms) hist=[23, 10, 4, 44, 21, 13, 54, 444]
+orig mix onset peaks n=542: on-8th-grid 33.2% ; half-slot 3.7% ; other 63.1%
+
+per-beat unique hit slots: score mean 2.27 (p50 3, p90 3, 0-hit beats 39/288) | orig drums stem flux peaks per beat: low 4.7 mid 1.8 high 1.9
+  Intro  score slots/beat 0.35 ; orig stems peaks/beat low 4.65 mid 0.70 high 0.50 air 0.45
+  A      score slots/beat 2.34 ; orig stems peaks/beat low 4.86 mid 1.18 high 1.14 air 0.95
+  B      score slots/beat 2.64 ; orig stems peaks/beat low 4.91 mid 2.28 high 2.39 air 2.58
+  C      score slots/beat 2.69 ; orig stems peaks/beat low 5.33 mid 1.81 high 2.00 air 1.97
+  D      score slots/beat 2.89 ; orig stems peaks/beat low 4.54 mid 2.64 high 2.89 air 2.93
+  E      score slots/beat 2.47 ; orig stems peaks/beat low 4.76 mid 2.12 high 2.53 air 3.38
+  Outro  score slots/beat 0.12 ; orig stems peaks/beat low 2.81 mid 0.31 high 0.19 air 0.19
+
+================ 5. TIMBRE / INSTRUMENT ================
+section | ORIG centroid/flat/rms | MOCK centroid/flat/rms | stem centroids (drums/bass/other/vocals)
+  Intro |    826 / 0.0497 / -16.6 |    321 / 0.0979 / -20.5 | [94, 292, 485, 763]
+  A     |    314 / 0.0027 / -16.8 |    647 / 0.0034 / -19.2 | [106, 66, 634, 533]
+  B     |    553 / 0.0103 / -14.6 |    709 / 0.0030 / -16.4 | [157, 41, 920, 879]
+  C     |    274 / 0.0048 / -16.6 |    516 / 0.0034 / -16.9 | [255, 76, 480, 903]
+  D     |    585 / 0.0065 / -13.6 |    612 / 0.0046 / -14.7 | [122, 91, 762, 999]
+  E     |    585 / 0.0140 / -11.5 |    786 / 0.0043 / -13.4 | [437, 84, 908, 1314]
+  Outro |    441 / 0.0014 / -18.5 |    567 / 0.1151 / -19.4 | [59, 441, 449, 732]
+
+XML midi-programs: [('1 Lead Melody', '74'), ('2 Strings', '49'), ('3 Piano', '1'), ('4 Guitar', '27'), ('5 Banjo Pluck', '106'), ('6 Bass', '34')]
+XML articulations tag count: 0 | slur: 0 | tied: 1331 | fermata: 0 | pedal: 0 | wedge: 0 | dynamics: 13 | notehead: 739 | staccato: 0
+dynamics markings total: 13 -> [('1', 0, 'mf'), ('1', 19, 'f'), ('2', 0, 'p'), ('2', 5, 'mp'), ('2', 51, 'mf'), ('3', 0, 'mf'), ('4', 0, 'p'), ('4', 51, 'mp'), ('5', 0, 'mp'), ('6', 0, 'f'), ('7', 0, 'f'), ('7', 1, 'mf'), ('7', 51, 'f')]
+
+notehead duration hist (ql):
+  1 Lead Melody    [(1.5, 50), (0.5, 37), (1.0, 18), (3.0, 11), (2.0, 6), (4.0, 3), (3.5, 2)]
+  2 Strings        [(1.5, 126), (0.5, 109), (1.0, 70), (3.0, 62), (4.0, 7), (2.0, 5)]
+  3 Piano          [(0.5, 825), (1.5, 159), (1.0, 114), (3.0, 60), (2.0, 18), (4.0, 3), (3.5, 1)]
+  4 Guitar         [(0.5, 697), (1.5, 255), (1.0, 107), (3.0, 46), (2.0, 44), (4.0, 7), (3.5, 5), (6.0, 1)]
+  5 Banjo Pluck    [(0.5, 188), (1.0, 8), (1.5, 5)]
+  6 Bass           [(0.5, 294), (1.5, 44), (1.0, 42), (2.0, 8), (3.0, 4), (3.5, 1)]
+  7 Drums all 0.5 ql (eighth) noteheads=1442
+
+================ 7. WORST 4-BAR WINDOWS ================
+rank: bars | sec | score | bandMAE | rmsDiff(dB) | cent(orig->mock) | chromaDist | fluxCorr | flatD | band diff (mock-orig) [30-150,150-500,500-2k,2-6k,6-11k] | notes per part
+   1.  0- 3 Intro score 6.89 | bandMAE 4.03 | rms -3.8 | cent  939-> 291 | chromaDist 0.48 | fluxCorr 0.93 | flatD 0.30 | [-2.4, -5.4, -5.2, -3.4, -3.6] | {'1': 2, '2': 0, '3': 0, '4': 23, '5': 0, '6': 5, '7': 10}
+   2.  8-11 A     score 4.76 | bandMAE 5.13 | rms -3.1 | cent  297-> 648 | chromaDist 0.21 | fluxCorr 0.57 | flatD 0.23 | [-4.4, -0.4, -4.2, 7.5, 9.2] | {'1': 1, '2': 1, '3': 0, '4': 57, '5': 37, '6': 4, '7': 60}
+   3. 12-15 A     score 4.68 | bandMAE 4.73 | rms -1.8 | cent  279-> 847 | chromaDist 0.20 | fluxCorr 0.45 | flatD 0.28 | [-3.4, 0.5, -0.5, 8.8, 10.5] | {'1': 5, '2': 2, '3': 0, '4': 106, '5': 61, '6': 7, '7': 70}
+   4.  4- 7 Intro score 2.66 | bandMAE 2.93 | rms -4.0 | cent  422-> 440 | chromaDist 0.45 | fluxCorr 0.82 | flatD 0.31 | [-2.3, -5.8, -5.4, 0.1, 1.1] | {'1': 1, '2': 0, '3': 0, '4': 20, '5': 0, '6': 3, '7': 23}
+   5. 68-71 Outro score 2.25 | bandMAE 2.72 | rms -0.5 | cent  441-> 567 | chromaDist 0.48 | fluxCorr 0.82 | flatD 1.89 | [0.7, -1.5, -2.0, 5.8, 3.7] | {'1': 0, '2': 5, '3': 12, '4': 1, '5': 0, '6': 3, '7': 9}
+   6. 60-63 E     score -0.11 | bandMAE 2.37 | rms -2.4 | cent  652-> 768 | chromaDist 0.21 | fluxCorr 0.53 | flatD 0.50 | [-5.6, 1.0, -2.3, 1.4, -1.6] | {'1': 15, '2': 47, '3': 133, '4': 103, '5': 4, '6': 28, '7': 85}
+   7. 20-23 B     score -0.26 | bandMAE 1.52 | rms -2.4 | cent  549-> 743 | chromaDist 0.17 | fluxCorr 0.40 | flatD 0.57 | [-4.9, -0.9, -1.0, -0.6, -0.2] | {'1': 8, '2': 3, '3': 7, '4': 44, '5': 2, '6': 29, '7': 88}
+   8. 36-39 C     score -0.58 | bandMAE 3.34 | rms -0.5 | cent  260-> 536 | chromaDist 0.17 | fluxCorr 0.67 | flatD 0.21 | [-1.7, 0.3, 2.6, 7.1, 5.0] | {'1': 4, '2': 2, '3': 67, '4': 16, '5': 12, '6': 43, '7': 86}
+   9. 52-55 E     score -0.65 | bandMAE 1.94 | rms -2.0 | cent  492-> 809 | chromaDist 0.16 | fluxCorr 0.59 | flatD 0.51 | [-5.7, -0.4, 0.4, 2.0, -1.2] | {'1': 18, '2': 51, '3': 186, '4': 96, '5': 1, '6': 20, '7': 84}
+  10. 56-59 E     score -1.04 | bandMAE 1.70 | rms -1.6 | cent  512-> 861 | chromaDist 0.20 | fluxCorr 0.63 | flatD 0.47 | [-4.9, 0.3, 0.4, 2.6, -0.3] | {'1': 13, '2': 43, '3': 159, '4': 79, '5': 2, '6': 20, '7': 90}
+component weights: [('band_mae', 1.3), ('rmsd', 1.0), ('cent_d', 1.0), ('chroma_d', 1.3), ('flux_inv', 0.8), ('flat_d', 0.5)]
+
+================ 8. EXTRAS ================
+-- Intro bar 0-1 events in score (slot, part, pitch/dur, t_orig_of_slot):
+   slot  6 (beat 3.0) 7 Drums          unpitched dur8=1
+   slot  6 (beat 3.0) 7 Drums          unpitched dur8=1
+   slot  6 (beat 3.0) 7 Drums          unpitched dur8=1
+   slot  9 (beat 4.0) 1 Lead Melody    midi 67 67 dur8=3
+   slot  9 (beat 4.0) 4 Guitar         midi 43 43 dur8=3
+   slot  9 (beat 4.0) 4 Guitar         midi 50 50 dur8=3
+   slot  9 (beat 4.0) 4 Guitar         midi 55 55 dur8=3
+   slot  9 (beat 4.0) 4 Guitar         midi 67 67 dur8=3
+   slot  9 (beat 4.0) 6 Bass           midi 31 31 dur8=3
+   slot  9 (beat 4.0) 7 Drums          unpitched dur8=1
+   slot 12 (beat 5.0) 1 Lead Melody    midi 67 67 dur8=8
+   slot 12 (beat 5.0) 4 Guitar         midi 43 43 dur8=12
+   slot 12 (beat 5.0) 4 Guitar         midi 50 50 dur8=12
+   slot 12 (beat 5.0) 4 Guitar         midi 55 55 dur8=12
+   slot 12 (beat 5.0) 4 Guitar         midi 67 67 dur8=12
+   slot 12 (beat 5.0) 6 Bass           midi 31 31 dur8=8
+   slot 20 (beat 7.2) 1 Lead Melody    midi 67 67 dur8=2
+   slot 20 (beat 7.2) 6 Bass           midi 31 31 dur8=1
+   slot 21 (beat 8.0) 4 Guitar         midi 60 60 dur8=2
+   slot 21 (beat 8.0) 7 Drums          unpitched dur8=1
+per-slot orig vs mock RMS dB, bars 0-1 (slot: orig / mock; orig time):
+   s 0 t= 0.48  orig -113.1  mock -180.0
+   s 1 t= 0.70  orig -113.2  mock -180.0
+   s 2 t= 0.91  orig -113.4  mock -180.0
+   s 3 t= 1.13  orig -113.2  mock -180.0
+   s 4 t= 1.34  orig -113.2  mock -180.0
+   s 5 t= 1.56  orig  -28.1  mock  -26.7
+   s 6 t= 1.77  orig  -16.5  mock  -17.3
+   s 7 t= 1.99  orig  -19.8  mock  -24.3
+   s 8 t= 2.20  orig  -16.5  mock  -25.9
+   s 9 t= 2.42  orig  -11.8  mock  -17.1
+   s10 t= 2.63  orig  -13.7  mock  -17.6
+   s11 t= 2.85  orig  -13.7  mock  -18.1
+   s12 t= 3.06  orig  -14.7  mock  -19.6
+   s13 t= 3.28  orig  -15.8  mock  -20.4
+   s14 t= 3.49  orig  -14.5  mock  -20.6
+   s15 t= 3.71  orig  -15.8  mock  -21.4
+   s16 t= 3.92  orig  -15.5  mock  -22.2
+   s17 t= 4.14  orig  -15.9  mock  -22.1
+   s18 t= 4.35  orig  -16.2  mock  -22.2
+   s19 t= 4.57  orig  -16.2  mock  -23.0
+   s20 t= 4.78  orig  -15.2  mock  -24.0
+   s21 t= 5.00  orig  -11.9  mock  -23.5
+   s22 t= 5.21  orig  -16.4  mock  -28.8
+   s23 t= 5.43  orig  -18.0  mock  -31.2
+first strong onset orig: t_score=1.305s (orig abs 1.788s), peak env 12.6
+first strong onset mock(v5): t_score=1.312s (orig abs 1.358s), peak env 29.7
+
+-- bars 64-71 per-bar RMS dB orig vs mock, and note counts:
+   bar 64: orig rms  -11.0  mock rms  -13.3 | notes {'1': 2, '2': 11, '3': 20, '4': 12, '5': 0, '6': 10, '7': 24}
+   bar 65: orig rms  -11.0  mock rms  -13.2 | notes {'1': 5, '2': 27, '3': 20, '4': 25, '5': 0, '6': 8, '7': 25}
+   bar 66: orig rms  -10.9  mock rms  -12.5 | notes {'1': 5, '2': 68, '3': 32, '4': 29, '5': 0, '6': 6, '7': 28}
+   bar 67: orig rms  -11.0  mock rms  -11.7 | notes {'1': 2, '2': 39, '3': 33, '4': 28, '5': 0, '6': 4, '7': 24}
+   bar 68: orig rms  -15.0  mock rms  -16.2 | notes {'1': 0, '2': 5, '3': 12, '4': 1, '5': 0, '6': 2, '7': 3}
+   bar 69: orig rms  -16.0  mock rms  -16.8 | notes {'1': 0, '2': 0, '3': 0, '4': 0, '5': 0, '6': 1, '7': 6}
+   bar 70: orig rms  -34.5  mock rms  -28.5 | notes {'1': 0, '2': 0, '3': 0, '4': 0, '5': 0, '6': 0, '7': 0}
+   bar 71: orig rms  -68.2  mock rms -100.0 | notes {'1': 0, '2': 0, '3': 0, '4': 0, '5': 0, '6': 0, '7': 0}
+Traceback (most recent call last):
+  File "C:\Users\lappland\Desktop\扒谱\QianqiuSui_Orchestral\12_挑刺审查\scripts_content\s05_analysis.py", line 281, in <module>
+    rms_db(np.sqrt((az["m_rms"][864:].mean() if len(az["m_rms"]) > 864 else 0))), rms_db(np.sqrt((az["o_rms"][(183 - BAR0) // E8:].mean())))))
+TypeError: slice indices must be integers or None or have an __index__ method

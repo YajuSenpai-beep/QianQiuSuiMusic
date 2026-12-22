@@ -1,0 +1,55 @@
+{
+ "name": "v6",
+ "base": {
+  "rms_dB": -16.0,
+  "band_diff_dB": [
+   -2.8,
+   -0.4,
+   -1.0,
+   -2.1,
+   -2.7
+  ],
+  "loud_env_corr": 0.959,
+  "onset_best_corr": 0.774,
+  "onset_best_lag_s": 0.0,
+  "chroma_cos": 0.882
+ },
+ "shuffle": {
+  "rms_dB": -16.3,
+  "band_diff_dB": [
+   -4.5,
+   -0.1,
+   -0.7,
+   -0.7,
+   -2.6
+  ],
+  "loud_env_corr": 0.95,
+  "onset_best_corr": 0.761,
+  "onset_best_lag_s": 0.0,
+  "chroma_cos": 0.8
+ },
+ "transpose": {
+  "rms_dB": -16.4,
+  "band_diff_dB": [
+   -4.2,
+   -0.0,
+   -1.0,
+   -1.2,
+   -2.7
+  ],
+  "loud_env_corr": 0.958,
+  "onset_best_corr": 0.772,
+  "onset_best_lag_s": 0.0,
+  "chroma_cos": 0.723
+ },
+ "shuffle_delta": {
+  "chroma_cos": -0.082,
+  "loud_env_corr": -0.009,
+  "onset_best_corr": -0.013
+ },
+ "transpose_delta": {
+  "chroma_cos": -0.159,
+  "loud_env_corr": -0.001,
+  "onset_best_corr": -0.002
+ }
+}

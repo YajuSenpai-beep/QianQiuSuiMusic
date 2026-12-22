@@ -1,0 +1,3255 @@
+{
+ "name": "adv_shuffle_v6",
+ "xml": "10_总谱工程\\audits\\adversarial\\adv_shuffle_v6.musicxml",
+ "notation": {
+  "parts": [
+   "1 Lead Melody",
+   "2 Strings",
+   "3 Piano",
+   "4 Guitar",
+   "5 Banjo Pluck",
+   "6 Bass",
+   "7 Drums"
+  ],
+  "pitched_parts": [
+   "1 Lead Melody",
+   "2 Strings",
+   "3 Piano",
+   "4 Guitar",
+   "5 Banjo Pluck",
+   "6 Bass"
+  ],
+  "drum_parts": [
+   "7 Drums"
+  ],
+  "measures": {
+   "1 Lead Melody": {
+    "n_measures": 72,
+    "ql_values": [
+     6.0
+    ],
+    "ok_6ql": true
+   },
+   "2 Strings": {
+    "n_measures": 72,
+    "ql_values": [
+     6.0
+    ],
+    "ok_6ql": true
+   },
+   "3 Piano": {
+    "n_measures": 72,
+    "ql_values": [
+     6.0
+    ],
+    "ok_6ql": true
+   },
+   "4 Guitar": {
+    "n_measures": 72,
+    "ql_values": [
+     6.0
+    ],
+    "ok_6ql": true
+   },
+   "5 Banjo Pluck": {
+    "n_measures": 72,
+    "ql_values": [
+     6.0
+    ],
+    "ok_6ql": true
+   },
+   "6 Bass": {
+    "n_measures": 72,
+    "ql_values": [
+     6.0
+    ],
+    "ok_6ql": true
+   },
+   "7 Drums": {
+    "n_measures": 72,
+    "ql_values": [
+     6.0
+    ],
+    "ok_6ql": true
+   }
+  },
+  "part_stats": {
+   "1 Lead Melody": {
+    "attacks": 127,
+    "total_noteheads": 183,
+    "range_midi": [
+     67,
+     82
+    ],
+    "median_dur_ql": 1.5,
+    "eighth_share": 0.291,
+    "active_slots": 127,
+    "max_attacks_per_slot": 1,
+    "notes_per_bar_mean": 1.76,
+    "off_grid_attacks": 0,
+    "section_counts": {
+     "Intro": 2,
+     "A": 10,
+     "B": 28,
+     "C": 9,
+     "D": 13,
+     "E": 65,
+     "Outro": 0
+    }
+   },
+   "2 Strings": {
+    "attacks": 379,
+    "total_noteheads": 521,
+    "range_midi": [
+     41,
+     91
+    ],
+    "median_dur_ql": 1.5,
+    "eighth_share": 0.288,
+    "active_slots": 123,
+    "max_attacks_per_slot": 11,
+    "notes_per_bar_mean": 5.26,
+    "off_grid_attacks": 0,
+    "section_counts": {
+     "Intro": 0,
+     "A": 6,
+     "B": 30,
+     "C": 4,
+     "D": 39,
+     "E": 295,
+     "Outro": 5
+    }
+   },
+   "3 Piano": {
+    "attacks": 1180,
+    "total_noteheads": 1296,
+    "range_midi": [
+     36,
+     79
+    ],
+    "median_dur_ql": 0.5,
+    "eighth_share": 0.699,
+    "active_slots": 370,
+    "max_attacks_per_slot": 9,
+    "notes_per_bar_mean": 16.39,
+    "off_grid_attacks": 0,
+    "section_counts": {
+     "Intro": 0,
+     "A": 0,
+     "B": 21,
+     "C": 212,
+     "D": 297,
+     "E": 638,
+     "Outro": 12
+    }
+   },
+   "4 Guitar": {
+    "attacks": 1162,
+    "total_noteheads": 1442,
+    "range_midi": [
+     41,
+     82
+    ],
+    "median_dur_ql": 0.5,
+    "eighth_share": 0.6,
+    "active_slots": 474,
+    "max_attacks_per_slot": 8,
+    "notes_per_bar_mean": 16.14,
+    "off_grid_attacks": 0,
+    "section_counts": {
+     "Intro": 31,
+     "A": 310,
+     "B": 168,
+     "C": 64,
+     "D": 196,
+     "E": 392,
+     "Outro": 1
+    }
+   },
+   "5 Banjo Pluck": {
+    "attacks": 201,
+    "total_noteheads": 207,
+    "range_midi": [
+     46,
+     79
+    ],
+    "median_dur_ql": 0.5,
+    "eighth_share": 0.935,
+    "active_slots": 154,
+    "max_attacks_per_slot": 3,
+    "notes_per_bar_mean": 2.79,
+    "off_grid_attacks": 0,
+    "section_counts": {
+     "Intro": 0,
+     "A": 158,
+     "B": 2,
+     "C": 30,
+     "D": 4,
+     "E": 7,
+     "Outro": 0
+    }
+   },
+   "6 Bass": {
+    "attacks": 393,
+    "total_noteheads": 431,
+    "range_midi": [
+     29,
+     43
+    ],
+    "median_dur_ql": 0.5,
+    "eighth_share": 0.748,
+    "active_slots": 393,
+    "max_attacks_per_slot": 1,
+    "notes_per_bar_mean": 5.46,
+    "off_grid_attacks": 0,
+    "section_counts": {
+     "Intro": 6,
+     "A": 19,
+     "B": 87,
+     "C": 94,
+     "D": 81,
+     "E": 103,
+     "Outro": 3
+    }
+   },
+   "7 Drums": {
+    "attacks": 1580,
+    "total_noteheads": 1580,
+    "range_midi": null,
+    "median_dur_ql": 0.5,
+    "eighth_share": 1.0,
+    "active_slots": 655,
+    "max_attacks_per_slot": 19,
+    "notes_per_bar_mean": 21.94,
+    "off_grid_attacks": 0,
+    "section_counts": {
+     "Intro": 17,
+     "A": 218,
+     "B": 399,
+     "C": 246,
+     "D": 263,
+     "E": 414,
+     "Outro": 23
+    }
+   }
+  },
+  "simultaneous_pitched_notes": {
+   "mean": 9.72,
+   "median": 8.0,
+   "p90": 17.7,
+   "max": 26,
+   "section_mean": {
+    "Intro": 4.73,
+    "A": 5.87,
+    "B": 7.68,
+    "C": 6.59,
+    "D": 14.43,
+    "E": 17.02,
+    "Outro": 5.42
+   }
+  },
+  "cross_part_unison": {
+   "unison_slot_instances": 1856,
+   "unison_slot_pair_instances": 1045,
+   "pairs_top": [
+    {
+     "parts": [
+      "3 Piano",
+      "4 Guitar"
+     ],
+     "slots": 272
+    },
+    {
+     "parts": [
+      "2 Strings",
+      "3 Piano"
+     ],
+     "slots": 267
+    },
+    {
+     "parts": [
+      "2 Strings",
+      "4 Guitar"
+     ],
+     "slots": 255
+    },
+    {
+     "parts": [
+      "1 Lead Melody",
+      "4 Guitar"
+     ],
+     "slots": 96
+    },
+    {
+     "parts": [
+      "4 Guitar",
+      "5 Banjo Pluck"
+     ],
+     "slots": 58
+    },
+    {
+     "parts": [
+      "1 Lead Melody",
+      "2 Strings"
+     ],
+     "slots": 41
+    },
+    {
+     "parts": [
+      "1 Lead Melody",
+      "3 Piano"
+     ],
+     "slots": 31
+    },
+    {
+     "parts": [
+      "4 Guitar",
+      "6 Bass"
+     ],
+     "slots": 12
+    },
+    {
+     "parts": [
+      "3 Piano",
+      "6 Bass"
+     ],
+     "slots": 6
+    },
+    {
+     "parts": [
+      "3 Piano",
+      "5 Banjo Pluck"
+     ],
+     "slots": 5
+    },
+    {
+     "parts": [
+      "2 Strings",
+      "5 Banjo Pluck"
+     ],
+     "slots": 1
+    },
+    {
+     "parts": [
+      "1 Lead Melody",
+      "5 Banjo Pluck"
+     ],
+     "slots": 1
+    }
+   ],
+   "same_pc_ge3part_instances": 623
+  },
+  "melody": {
+   "part": "1 Lead Melody",
+   "notes": 127,
+   "leaps_ge9": 17,
+   "max_leap": 14,
+   "gaps_ge1beat": 17,
+   "top_gaps": [
+    {
+     "from_bar": 6,
+     "to_bar": 11,
+     "gap_beats": 15.0
+    },
+    {
+     "from_bar": 14,
+     "to_bar": 18,
+     "gap_beats": 11.0
+    },
+    {
+     "from_bar": 38,
+     "to_bar": 41,
+     "gap_beats": 10.0
+    },
+    {
+     "from_bar": 0,
+     "to_bar": 3,
+     "gap_beats": 7.67
+    },
+    {
+     "from_bar": 3,
+     "to_bar": 6,
+     "gap_beats": 7.0
+    },
+    {
+     "from_bar": 33,
+     "to_bar": 36,
+     "gap_beats": 6.67
+    },
+    {
+     "from_bar": 12,
+     "to_bar": 13,
+     "gap_beats": 4.0
+    },
+    {
+     "from_bar": 28,
+     "to_bar": 29,
+     "gap_beats": 3.33
+    }
+   ],
+   "empty_bars": 21,
+   "empty_bar_list": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    15,
+    16,
+    17,
+    21,
+    34,
+    35,
+    39,
+    40,
+    42,
+    68,
+    69,
+    70,
+    71
+   ],
+   "doubled_same_midi": 37,
+   "doubled_same_midi_pct": 29.1,
+   "doubled_same_pc": 104,
+   "doubled_same_pc_pct": 81.9,
+   "section_counts": {
+    "Intro": 2,
+    "A": 10,
+    "B": 28,
+    "C": 9,
+    "D": 13,
+    "E": 65,
+    "Outro": 0
+   }
+  },
+  "drums": {
+   "part": "7 Drums",
+   "noteheads": 1580,
+   "slots": 655,
+   "distinct_keys": 23,
+   "keys_midi_unpitched": [
+    36,
+    37,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    50,
+    52,
+    55,
+    58,
+    60,
+    61,
+    62,
+    63,
+    65,
+    70,
+    74,
+    76
+   ],
+   "key_counts": {
+    "36": 7,
+    "37": 364,
+    "39": 168,
+    "40": 2,
+    "41": 79,
+    "42": 64,
+    "43": 627,
+    "44": 102,
+    "45": 1,
+    "46": 11,
+    "47": 44,
+    "50": 12,
+    "52": 77,
+    "55": 11,
+    "58": 3,
+    "60": 1,
+    "61": 1,
+    "62": 1,
+    "63": 1,
+    "65": 1,
+    "70": 1,
+    "74": 1,
+    "76": 1
+   },
+   "non_kit_keys": {
+    "60": 1,
+    "61": 1,
+    "62": 1,
+    "63": 1,
+    "65": 1,
+    "70": 1,
+    "74": 1,
+    "76": 1
+   },
+   "missing_mapping": 0,
+   "display_positions": {
+    "F4": 364,
+    "G4": 75,
+    "A4": 102,
+    "E4": 7,
+    "B4": 11,
+    "G5": 673,
+    "C5": 247,
+    "A5": 14,
+    "F5": 79,
+    "B5": 3,
+    "D4": 1,
+    "D5": 3,
+    "E5": 1
+   },
+   "noteheads_dist": {
+    "normal": 719,
+    "circle-x": 44,
+    "slash": 79,
+    "x": 722,
+    "cross": 2,
+    "diamond": 12,
+    "other": 1,
+    "la": 1
+   },
+   "hits_per_bar_mean_5_71": 23.33,
+   "max_keys_per_slot": 19,
+   "active_slots": 655,
+   "slots_ge5_keys": 59,
+   "section_slots": {
+    "Intro": 7,
+    "A": 131,
+    "B": 169,
+    "C": 97,
+    "D": 81,
+    "E": 168,
+    "Outro": 2
+   },
+   "section_notes": {
+    "Intro": 17,
+    "A": 218,
+    "B": 399,
+    "C": 246,
+    "D": 263,
+    "E": 414,
+    "Outro": 23
+   }
+  },
+  "expression_marks": {
+   "dynamics_direction": 13,
+   "wedge": 0,
+   "articulations": 0,
+   "staccato": 0,
+   "accent": 0,
+   "tenuto": 0,
+   "slur": 0,
+   "pedal": 0,
+   "fermata": 0,
+   "tie_start": 1386,
+   "tie_stop": 1276
+  },
+  "dynamics_count": 13,
+  "dynamics_per_part": {
+   "1 Lead Melody": 2,
+   "2 Strings": 3,
+   "3 Piano": 1,
+   "4 Guitar": 2,
+   "5 Banjo Pluck": 1,
+   "6 Bass": 1,
+   "7 Drums": 3
+  },
+  "part_attack_overlap_pct": {
+   "1 Lead Melody": 0.0,
+   "2 Strings": 77.7,
+   "3 Piano": 88.0,
+   "4 Guitar": 84.8,
+   "5 Banjo Pluck": 31.9,
+   "6 Bass": 0.0
+  },
+  "grid": {
+   "off_grid_attacks_total": 0
+  }
+ },
+ "support": {
+  "per_part": {
+   "1 Lead Melody": {
+    "notes": 127,
+    "mean_rel": 0.508,
+    "median_rel": 0.457,
+    "rel_lt_0.25_pct": 11.0,
+    "rel_lt_0.15_pct": 0.0,
+    "lower_octave_dominant_pct": 42.5,
+    "subharm_weak_pct": 81.1,
+    "mid_region_top1_pct": 7.1,
+    "mid_region_rank_gt10_pct": 58.3
+   },
+   "2 Strings": {
+    "notes": 379,
+    "mean_rel": 0.433,
+    "median_rel": 0.376,
+    "rel_lt_0.25_pct": 25.9,
+    "rel_lt_0.15_pct": 7.4,
+    "lower_octave_dominant_pct": 54.1,
+    "subharm_weak_pct": 84.7,
+    "mid_region_top1_pct": 6.0,
+    "mid_region_rank_gt10_pct": 60.1
+   },
+   "3 Piano": {
+    "notes": 1180,
+    "mean_rel": 0.382,
+    "median_rel": 0.303,
+    "rel_lt_0.25_pct": 38.3,
+    "rel_lt_0.15_pct": 13.9,
+    "lower_octave_dominant_pct": 59.2,
+    "subharm_weak_pct": 83.2,
+    "mid_region_top1_pct": 7.2,
+    "mid_region_rank_gt10_pct": 49.8
+   },
+   "4 Guitar": {
+    "notes": 1162,
+    "mean_rel": 0.405,
+    "median_rel": 0.341,
+    "rel_lt_0.25_pct": 35.9,
+    "rel_lt_0.15_pct": 18.1,
+    "lower_octave_dominant_pct": 51.5,
+    "subharm_weak_pct": 85.0,
+    "mid_region_top1_pct": 9.3,
+    "mid_region_rank_gt10_pct": 46.5
+   },
+   "5 Banjo Pluck": {
+    "notes": 201,
+    "mean_rel": 0.475,
+    "median_rel": 0.417,
+    "rel_lt_0.25_pct": 22.9,
+    "rel_lt_0.15_pct": 11.4,
+    "lower_octave_dominant_pct": 45.3,
+    "subharm_weak_pct": 76.1,
+    "mid_region_top1_pct": 10.2,
+    "mid_region_rank_gt10_pct": 44.3
+   },
+   "6 Bass": {
+    "notes": 393,
+    "mean_rel": 0.422,
+    "median_rel": 0.338,
+    "rel_lt_0.25_pct": 33.6,
+    "rel_lt_0.15_pct": 9.7,
+    "lower_octave_dominant_pct": 34.6,
+    "subharm_weak_pct": 31.6,
+    "mid_region_top1_pct": null,
+    "mid_region_rank_gt10_pct": null
+   }
+  },
+  "overall": {
+   "notes": 3442,
+   "mean_rel": 0.41,
+   "rel_lt_0.25_pct": 33.7,
+   "rel_lt_0.15_pct": 13.5,
+   "lower_octave_dominant_pct": 51.8,
+   "subharm_weak_pct": 77.6
+  },
+  "melody_detail": [
+   {
+    "part": "1 Lead Melody",
+    "bar": 0,
+    "pos_e8": 9,
+    "midi": 70,
+    "dur_ql": 1.5,
+    "slot": 9,
+    "rel": 0.372,
+    "rank_mid_region": 9,
+    "top1": false,
+    "lower_octave_ratio": 1.03,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 3,
+    "pos_e8": 9,
+    "midi": 67,
+    "dur_ql": 1.5,
+    "slot": 45,
+    "rel": 0.394,
+    "rank_mid_region": 12,
+    "top1": false,
+    "lower_octave_ratio": 1.09,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 6,
+    "pos_e8": 9,
+    "midi": 70,
+    "dur_ql": 1.5,
+    "slot": 81,
+    "rel": 0.326,
+    "rank_mid_region": 14,
+    "top1": false,
+    "lower_octave_ratio": 1.44,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 11,
+    "pos_e8": 7,
+    "midi": 79,
+    "dur_ql": 2.0,
+    "slot": 139,
+    "rel": 0.734,
+    "rank_mid_region": 4,
+    "top1": false,
+    "lower_octave_ratio": 1.36,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 12,
+    "pos_e8": 6,
+    "midi": 74,
+    "dur_ql": 0.5,
+    "slot": 150,
+    "rel": 0.331,
+    "rank_mid_region": 13,
+    "top1": false,
+    "lower_octave_ratio": 3.02,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 12,
+    "pos_e8": 8,
+    "midi": 79,
+    "dur_ql": 0.5,
+    "slot": 152,
+    "rel": 0.298,
+    "rank_mid_region": 18,
+    "top1": false,
+    "lower_octave_ratio": 1.37,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 13,
+    "pos_e8": 9,
+    "midi": 81,
+    "dur_ql": 1.0,
+    "slot": 165,
+    "rel": 0.419,
+    "rank_mid_region": 16,
+    "top1": false,
+    "lower_octave_ratio": 1.22,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 13,
+    "pos_e8": 11,
+    "midi": 70,
+    "dur_ql": 0.5,
+    "slot": 167,
+    "rel": 0.33,
+    "rank_mid_region": 24,
+    "top1": false,
+    "lower_octave_ratio": 1.06,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 14,
+    "pos_e8": 9,
+    "midi": 75,
+    "dur_ql": 1.5,
+    "slot": 177,
+    "rel": 0.598,
+    "rank_mid_region": 6,
+    "top1": false,
+    "lower_octave_ratio": 0.48,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 18,
+    "pos_e8": 6,
+    "midi": 74,
+    "dur_ql": 0.5,
+    "slot": 222,
+    "rel": 0.548,
+    "rank_mid_region": 12,
+    "top1": false,
+    "lower_octave_ratio": 1.12,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 18,
+    "pos_e8": 8,
+    "midi": 82,
+    "dur_ql": 0.5,
+    "slot": 224,
+    "rel": 0.782,
+    "rank_mid_region": 5,
+    "top1": false,
+    "lower_octave_ratio": 0.8,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 18,
+    "pos_e8": 9,
+    "midi": 74,
+    "dur_ql": 1.5,
+    "slot": 225,
+    "rel": 0.364,
+    "rank_mid_region": 16,
+    "top1": false,
+    "lower_octave_ratio": 1.31,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 19,
+    "pos_e8": 3,
+    "midi": 81,
+    "dur_ql": 4.0,
+    "slot": 231,
+    "rel": 0.303,
+    "rank_mid_region": 21,
+    "top1": false,
+    "lower_octave_ratio": 0.79,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 20,
+    "pos_e8": 0,
+    "midi": 67,
+    "dur_ql": 0.5,
+    "slot": 240,
+    "rel": 1.0,
+    "rank_mid_region": 1,
+    "top1": true,
+    "lower_octave_ratio": 1.25,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 20,
+    "pos_e8": 6,
+    "midi": 77,
+    "dur_ql": 1.5,
+    "slot": 246,
+    "rel": 0.548,
+    "rank_mid_region": 8,
+    "top1": false,
+    "lower_octave_ratio": 1.82,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 20,
+    "pos_e8": 9,
+    "midi": 69,
+    "dur_ql": 1.0,
+    "slot": 249,
+    "rel": 0.559,
+    "rank_mid_region": 17,
+    "top1": false,
+    "lower_octave_ratio": 1.82,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 20,
+    "pos_e8": 11,
+    "midi": 77,
+    "dur_ql": 0.5,
+    "slot": 251,
+    "rel": 0.361,
+    "rank_mid_region": 20,
+    "top1": false,
+    "lower_octave_ratio": 1.51,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 22,
+    "pos_e8": 9,
+    "midi": 79,
+    "dur_ql": 1.5,
+    "slot": 273,
+    "rel": 0.646,
+    "rank_mid_region": 5,
+    "top1": false,
+    "lower_octave_ratio": 1.2,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 23,
+    "pos_e8": 3,
+    "midi": 77,
+    "dur_ql": 2.0,
+    "slot": 279,
+    "rel": 0.25,
+    "rank_mid_region": 12,
+    "top1": false,
+    "lower_octave_ratio": 0.56,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 23,
+    "pos_e8": 7,
+    "midi": 74,
+    "dur_ql": 0.5,
+    "slot": 283,
+    "rel": 0.725,
+    "rank_mid_region": 2,
+    "top1": false,
+    "lower_octave_ratio": 1.38,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 23,
+    "pos_e8": 8,
+    "midi": 70,
+    "dur_ql": 0.5,
+    "slot": 284,
+    "rel": 0.166,
+    "rank_mid_region": 27,
+    "top1": false,
+    "lower_octave_ratio": 1.54,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 24,
+    "pos_e8": 1,
+    "midi": 74,
+    "dur_ql": 4.0,
+    "slot": 289,
+    "rel": 0.545,
+    "rank_mid_region": 7,
+    "top1": false,
+    "lower_octave_ratio": 1.46,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 24,
+    "pos_e8": 10,
+    "midi": 81,
+    "dur_ql": 0.5,
+    "slot": 298,
+    "rel": 0.289,
+    "rank_mid_region": 22,
+    "top1": false,
+    "lower_octave_ratio": 1.66,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 24,
+    "pos_e8": 11,
+    "midi": 77,
+    "dur_ql": 0.5,
+    "slot": 299,
+    "rel": 0.428,
+    "rank_mid_region": 17,
+    "top1": false,
+    "lower_octave_ratio": 1.5,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 25,
+    "pos_e8": 9,
+    "midi": 79,
+    "dur_ql": 1.5,
+    "slot": 309,
+    "rel": 0.875,
+    "rank_mid_region": 3,
+    "top1": false,
+    "lower_octave_ratio": 0.78,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 26,
+    "pos_e8": 9,
+    "midi": 74,
+    "dur_ql": 1.5,
+    "slot": 321,
+    "rel": 0.422,
+    "rank_mid_region": 19,
+    "top1": false,
+    "lower_octave_ratio": 1.67,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 27,
+    "pos_e8": 3,
+    "midi": 77,
+    "dur_ql": 3.0,
+    "slot": 327,
+    "rel": 0.409,
+    "rank_mid_region": 16,
+    "top1": false,
+    "lower_octave_ratio": 2.45,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 27,
+    "pos_e8": 9,
+    "midi": 79,
+    "dur_ql": 1.5,
+    "slot": 333,
+    "rel": 0.736,
+    "rank_mid_region": 8,
+    "top1": false,
+    "lower_octave_ratio": 1.36,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 28,
+    "pos_e8": 3,
+    "midi": 82,
+    "dur_ql": 3.0,
+    "slot": 339,
+    "rel": 0.598,
+    "rank_mid_region": 6,
+    "top1": false,
+    "lower_octave_ratio": 1.33,
+    "lower_octave_dominant": true,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 28,
+    "pos_e8": 9,
+    "midi": 79,
+    "dur_ql": 0.5,
+    "slot": 345,
+    "rel": 0.294,
+    "rank_mid_region": 22,
+    "top1": false,
+    "lower_octave_ratio": 1.07,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 28,
+    "pos_e8": 10,
+    "midi": 77,
+    "dur_ql": 0.5,
+    "slot": 346,
+    "rel": 0.295,
+    "rank_mid_region": 12,
+    "top1": false,
+    "lower_octave_ratio": 0.71,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 29,
+    "pos_e8": 9,
+    "midi": 77,
+    "dur_ql": 1.5,
+    "slot": 357,
+    "rel": 0.844,
+    "rank_mid_region": 5,
+    "top1": false,
+    "lower_octave_ratio": 0.65,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 30,
+    "pos_e8": 3,
+    "midi": 74,
+    "dur_ql": 3.0,
+    "slot": 363,
+    "rel": 0.558,
+    "rank_mid_region": 13,
+    "top1": false,
+    "lower_octave_ratio": 1.16,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 30,
+    "pos_e8": 9,
+    "midi": 82,
+    "dur_ql": 1.5,
+    "slot": 369,
+    "rel": 0.627,
+    "rank_mid_region": 6,
+    "top1": false,
+    "lower_octave_ratio": 1.6,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 31,
+    "pos_e8": 3,
+    "midi": 79,
+    "dur_ql": 3.0,
+    "slot": 375,
+    "rel": 0.504,
+    "rank_mid_region": 10,
+    "top1": false,
+    "lower_octave_ratio": 1.34,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 31,
+    "pos_e8": 9,
+    "midi": 74,
+    "dur_ql": 1.5,
+    "slot": 381,
+    "rel": 0.43,
+    "rank_mid_region": 20,
+    "top1": false,
+    "lower_octave_ratio": 1.2,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 32,
+    "pos_e8": 3,
+    "midi": 77,
+    "dur_ql": 3.0,
+    "slot": 387,
+    "rel": 1.0,
+    "rank_mid_region": 1,
+    "top1": true,
+    "lower_octave_ratio": 0.92,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 32,
+    "pos_e8": 9,
+    "midi": 67,
+    "dur_ql": 1.5,
+    "slot": 393,
+    "rel": 0.348,
+    "rank_mid_region": 23,
+    "top1": false,
+    "lower_octave_ratio": 1.17,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 33,
+    "pos_e8": 3,
+    "midi": 70,
+    "dur_ql": 3.0,
+    "slot": 399,
+    "rel": 0.419,
+    "rank_mid_region": 14,
+    "top1": false,
+    "lower_octave_ratio": 2.01,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 33,
+    "pos_e8": 9,
+    "midi": 79,
+    "dur_ql": 1.5,
+    "slot": 405,
+    "rel": 0.47,
+    "rank_mid_region": 15,
+    "top1": false,
+    "lower_octave_ratio": 0.92,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 36,
+    "pos_e8": 5,
+    "midi": 81,
+    "dur_ql": 0.5,
+    "slot": 437,
+    "rel": 0.174,
+    "rank_mid_region": 20,
+    "top1": false,
+    "lower_octave_ratio": 1.34,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 36,
+    "pos_e8": 6,
+    "midi": 74,
+    "dur_ql": 3.0,
+    "slot": 438,
+    "rel": 0.225,
+    "rank_mid_region": 13,
+    "top1": false,
+    "lower_octave_ratio": 2.18,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 37,
+    "pos_e8": 9,
+    "midi": 77,
+    "dur_ql": 0.5,
+    "slot": 453,
+    "rel": 0.418,
+    "rank_mid_region": 16,
+    "top1": false,
+    "lower_octave_ratio": 2.39,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 38,
+    "pos_e8": 6,
+    "midi": 74,
+    "dur_ql": 1.5,
+    "slot": 462,
+    "rel": 0.334,
+    "rank_mid_region": 9,
+    "top1": false,
+    "lower_octave_ratio": 1.91,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 41,
+    "pos_e8": 3,
+    "midi": 77,
+    "dur_ql": 1.0,
+    "slot": 495,
+    "rel": 0.325,
+    "rank_mid_region": 18,
+    "top1": false,
+    "lower_octave_ratio": 1.87,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 41,
+    "pos_e8": 5,
+    "midi": 74,
+    "dur_ql": 0.5,
+    "slot": 497,
+    "rel": 0.469,
+    "rank_mid_region": 7,
+    "top1": false,
+    "lower_octave_ratio": 2.05,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 41,
+    "pos_e8": 9,
+    "midi": 70,
+    "dur_ql": 1.5,
+    "slot": 501,
+    "rel": 0.47,
+    "rank_mid_region": 13,
+    "top1": false,
+    "lower_octave_ratio": 1.77,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 43,
+    "pos_e8": 3,
+    "midi": 77,
+    "dur_ql": 1.0,
+    "slot": 519,
+    "rel": 0.426,
+    "rank_mid_region": 15,
+    "top1": false,
+    "lower_octave_ratio": 1.61,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 43,
+    "pos_e8": 9,
+    "midi": 81,
+    "dur_ql": 1.5,
+    "slot": 525,
+    "rel": 0.546,
+    "rank_mid_region": 12,
+    "top1": false,
+    "lower_octave_ratio": 0.98,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 44,
+    "pos_e8": 7,
+    "midi": 79,
+    "dur_ql": 1.0,
+    "slot": 535,
+    "rel": 0.774,
+    "rank_mid_region": 2,
+    "top1": false,
+    "lower_octave_ratio": 1.29,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 44,
+    "pos_e8": 9,
+    "midi": 77,
+    "dur_ql": 1.5,
+    "slot": 537,
+    "rel": 0.66,
+    "rank_mid_region": 9,
+    "top1": false,
+    "lower_octave_ratio": 1.41,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 45,
+    "pos_e8": 3,
+    "midi": 67,
+    "dur_ql": 3.0,
+    "slot": 543,
+    "rel": 0.83,
+    "rank_mid_region": 2,
+    "top1": false,
+    "lower_octave_ratio": 0.98,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 45,
+    "pos_e8": 9,
+    "midi": 77,
+    "dur_ql": 1.5,
+    "slot": 549,
+    "rel": 0.629,
+    "rank_mid_region": 16,
+    "top1": false,
+    "lower_octave_ratio": 1.11,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 46,
+    "pos_e8": 7,
+    "midi": 79,
+    "dur_ql": 1.0,
+    "slot": 559,
+    "rel": 0.653,
+    "rank_mid_region": 4,
+    "top1": false,
+    "lower_octave_ratio": 1.29,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 46,
+    "pos_e8": 9,
+    "midi": 74,
+    "dur_ql": 1.5,
+    "slot": 561,
+    "rel": 1.0,
+    "rank_mid_region": 1,
+    "top1": true,
+    "lower_octave_ratio": 0.55,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 47,
+    "pos_e8": 3,
+    "midi": 77,
+    "dur_ql": 3.0,
+    "slot": 567,
+    "rel": 0.799,
+    "rank_mid_region": 5,
+    "top1": false,
+    "lower_octave_ratio": 0.85,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 47,
+    "pos_e8": 9,
+    "midi": 79,
+    "dur_ql": 1.5,
+    "slot": 573,
+    "rel": 0.317,
+    "rank_mid_region": 15,
+    "top1": false,
+    "lower_octave_ratio": 1.36,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 48,
+    "pos_e8": 11,
+    "midi": 77,
+    "dur_ql": 0.5,
+    "slot": 587,
+    "rel": 0.368,
+    "rank_mid_region": 17,
+    "top1": false,
+    "lower_octave_ratio": 0.85,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 49,
+    "pos_e8": 5,
+    "midi": 74,
+    "dur_ql": 2.0,
+    "slot": 593,
+    "rel": 0.486,
+    "rank_mid_region": 5,
+    "top1": false,
+    "lower_octave_ratio": 2.06,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 49,
+    "pos_e8": 9,
+    "midi": 77,
+    "dur_ql": 1.5,
+    "slot": 597,
+    "rel": 0.567,
+    "rank_mid_region": 15,
+    "top1": false,
+    "lower_octave_ratio": 1.31,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 50,
+    "pos_e8": 3,
+    "midi": 74,
+    "dur_ql": 4.0,
+    "slot": 603,
+    "rel": 1.0,
+    "rank_mid_region": 1,
+    "top1": true,
+    "lower_octave_ratio": 0.45,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 50,
+    "pos_e8": 11,
+    "midi": 77,
+    "dur_ql": 0.5,
+    "slot": 611,
+    "rel": 0.416,
+    "rank_mid_region": 12,
+    "top1": false,
+    "lower_octave_ratio": 0.95,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 51,
+    "pos_e8": 1,
+    "midi": 79,
+    "dur_ql": 0.5,
+    "slot": 613,
+    "rel": 1.0,
+    "rank_mid_region": 1,
+    "top1": true,
+    "lower_octave_ratio": 0.47,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 51,
+    "pos_e8": 2,
+    "midi": 77,
+    "dur_ql": 1.5,
+    "slot": 614,
+    "rel": 0.339,
+    "rank_mid_region": 23,
+    "top1": false,
+    "lower_octave_ratio": 1.09,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 51,
+    "pos_e8": 5,
+    "midi": 79,
+    "dur_ql": 1.0,
+    "slot": 617,
+    "rel": 0.504,
+    "rank_mid_region": 11,
+    "top1": false,
+    "lower_octave_ratio": 0.99,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 51,
+    "pos_e8": 7,
+    "midi": 67,
+    "dur_ql": 1.0,
+    "slot": 619,
+    "rel": 0.821,
+    "rank_mid_region": 9,
+    "top1": false,
+    "lower_octave_ratio": 0.47,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 51,
+    "pos_e8": 9,
+    "midi": 74,
+    "dur_ql": 1.5,
+    "slot": 621,
+    "rel": 0.365,
+    "rank_mid_region": 21,
+    "top1": false,
+    "lower_octave_ratio": 1.75,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 52,
+    "pos_e8": 3,
+    "midi": 81,
+    "dur_ql": 1.5,
+    "slot": 627,
+    "rel": 0.416,
+    "rank_mid_region": 21,
+    "top1": false,
+    "lower_octave_ratio": 1.28,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 52,
+    "pos_e8": 6,
+    "midi": 82,
+    "dur_ql": 1.5,
+    "slot": 630,
+    "rel": 0.57,
+    "rank_mid_region": 6,
+    "top1": false,
+    "lower_octave_ratio": 0.95,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 52,
+    "pos_e8": 9,
+    "midi": 75,
+    "dur_ql": 1.0,
+    "slot": 633,
+    "rel": 0.164,
+    "rank_mid_region": 33,
+    "top1": false,
+    "lower_octave_ratio": 4.38,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 52,
+    "pos_e8": 11,
+    "midi": 70,
+    "dur_ql": 0.5,
+    "slot": 635,
+    "rel": 0.421,
+    "rank_mid_region": 7,
+    "top1": false,
+    "lower_octave_ratio": 0.75,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 53,
+    "pos_e8": 0,
+    "midi": 81,
+    "dur_ql": 0.5,
+    "slot": 636,
+    "rel": 0.522,
+    "rank_mid_region": 5,
+    "top1": false,
+    "lower_octave_ratio": 0.86,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 53,
+    "pos_e8": 1,
+    "midi": 70,
+    "dur_ql": 1.0,
+    "slot": 637,
+    "rel": 0.483,
+    "rank_mid_region": 7,
+    "top1": false,
+    "lower_octave_ratio": 1.91,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 53,
+    "pos_e8": 3,
+    "midi": 74,
+    "dur_ql": 1.5,
+    "slot": 639,
+    "rel": 0.166,
+    "rank_mid_region": 23,
+    "top1": false,
+    "lower_octave_ratio": 1.88,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 53,
+    "pos_e8": 6,
+    "midi": 77,
+    "dur_ql": 1.5,
+    "slot": 642,
+    "rel": 0.413,
+    "rank_mid_region": 21,
+    "top1": false,
+    "lower_octave_ratio": 2.3,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 53,
+    "pos_e8": 9,
+    "midi": 74,
+    "dur_ql": 0.5,
+    "slot": 645,
+    "rel": 0.529,
+    "rank_mid_region": 6,
+    "top1": false,
+    "lower_octave_ratio": 1.27,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 53,
+    "pos_e8": 10,
+    "midi": 81,
+    "dur_ql": 0.5,
+    "slot": 646,
+    "rel": 0.344,
+    "rank_mid_region": 15,
+    "top1": false,
+    "lower_octave_ratio": 0.97,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 53,
+    "pos_e8": 11,
+    "midi": 77,
+    "dur_ql": 0.5,
+    "slot": 647,
+    "rel": 0.251,
+    "rank_mid_region": 17,
+    "top1": false,
+    "lower_octave_ratio": 1.06,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 54,
+    "pos_e8": 5,
+    "midi": 79,
+    "dur_ql": 2.0,
+    "slot": 653,
+    "rel": 0.16,
+    "rank_mid_region": 33,
+    "top1": false,
+    "lower_octave_ratio": 2.47,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 54,
+    "pos_e8": 9,
+    "midi": 77,
+    "dur_ql": 1.5,
+    "slot": 657,
+    "rel": 0.207,
+    "rank_mid_region": 24,
+    "top1": false,
+    "lower_octave_ratio": 1.49,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 55,
+    "pos_e8": 0,
+    "midi": 74,
+    "dur_ql": 1.5,
+    "slot": 660,
+    "rel": 1.0,
+    "rank_mid_region": 1,
+    "top1": true,
+    "lower_octave_ratio": 0.81,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 55,
+    "pos_e8": 3,
+    "midi": 77,
+    "dur_ql": 1.5,
+    "slot": 663,
+    "rel": 0.41,
+    "rank_mid_region": 8,
+    "top1": false,
+    "lower_octave_ratio": 2.44,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 55,
+    "pos_e8": 6,
+    "midi": 74,
+    "dur_ql": 1.0,
+    "slot": 666,
+    "rel": 1.0,
+    "rank_mid_region": 1,
+    "top1": true,
+    "lower_octave_ratio": 0.53,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 55,
+    "pos_e8": 8,
+    "midi": 77,
+    "dur_ql": 0.5,
+    "slot": 668,
+    "rel": 0.513,
+    "rank_mid_region": 10,
+    "top1": false,
+    "lower_octave_ratio": 1.95,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 55,
+    "pos_e8": 9,
+    "midi": 70,
+    "dur_ql": 1.5,
+    "slot": 669,
+    "rel": 0.241,
+    "rank_mid_region": 28,
+    "top1": false,
+    "lower_octave_ratio": 1.88,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 56,
+    "pos_e8": 1,
+    "midi": 74,
+    "dur_ql": 0.5,
+    "slot": 673,
+    "rel": 0.172,
+    "rank_mid_region": 25,
+    "top1": false,
+    "lower_octave_ratio": 0.76,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 56,
+    "pos_e8": 3,
+    "midi": 81,
+    "dur_ql": 1.5,
+    "slot": 675,
+    "rel": 0.386,
+    "rank_mid_region": 22,
+    "top1": false,
+    "lower_octave_ratio": 0.81,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 56,
+    "pos_e8": 6,
+    "midi": 74,
+    "dur_ql": 1.5,
+    "slot": 678,
+    "rel": 0.702,
+    "rank_mid_region": 4,
+    "top1": false,
+    "lower_octave_ratio": 1.42,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 56,
+    "pos_e8": 9,
+    "midi": 81,
+    "dur_ql": 1.5,
+    "slot": 681,
+    "rel": 0.255,
+    "rank_mid_region": 23,
+    "top1": false,
+    "lower_octave_ratio": 0.95,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 57,
+    "pos_e8": 0,
+    "midi": 74,
+    "dur_ql": 1.5,
+    "slot": 684,
+    "rel": 0.694,
+    "rank_mid_region": 4,
+    "top1": false,
+    "lower_octave_ratio": 1.44,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 57,
+    "pos_e8": 3,
+    "midi": 67,
+    "dur_ql": 1.5,
+    "slot": 687,
+    "rel": 0.802,
+    "rank_mid_region": 2,
+    "top1": false,
+    "lower_octave_ratio": 1.59,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 57,
+    "pos_e8": 6,
+    "midi": 74,
+    "dur_ql": 1.5,
+    "slot": 690,
+    "rel": 0.201,
+    "rank_mid_region": 34,
+    "top1": false,
+    "lower_octave_ratio": 2.88,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 57,
+    "pos_e8": 9,
+    "midi": 81,
+    "dur_ql": 1.5,
+    "slot": 693,
+    "rel": 0.617,
+    "rank_mid_region": 4,
+    "top1": false,
+    "lower_octave_ratio": 0.82,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 58,
+    "pos_e8": 5,
+    "midi": 75,
+    "dur_ql": 3.5,
+    "slot": 701,
+    "rel": 0.697,
+    "rank_mid_region": 2,
+    "top1": false,
+    "lower_octave_ratio": 0.49,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 59,
+    "pos_e8": 2,
+    "midi": 79,
+    "dur_ql": 0.5,
+    "slot": 710,
+    "rel": 0.514,
+    "rank_mid_region": 14,
+    "top1": false,
+    "lower_octave_ratio": 1.16,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 59,
+    "pos_e8": 3,
+    "midi": 67,
+    "dur_ql": 2.0,
+    "slot": 711,
+    "rel": 0.317,
+    "rank_mid_region": 26,
+    "top1": false,
+    "lower_octave_ratio": 2.94,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 59,
+    "pos_e8": 7,
+    "midi": 79,
+    "dur_ql": 1.0,
+    "slot": 715,
+    "rel": 0.249,
+    "rank_mid_region": 26,
+    "top1": false,
+    "lower_octave_ratio": 0.66,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 59,
+    "pos_e8": 9,
+    "midi": 77,
+    "dur_ql": 1.5,
+    "slot": 717,
+    "rel": 0.561,
+    "rank_mid_region": 16,
+    "top1": false,
+    "lower_octave_ratio": 1.78,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 60,
+    "pos_e8": 5,
+    "midi": 79,
+    "dur_ql": 1.0,
+    "slot": 725,
+    "rel": 0.848,
+    "rank_mid_region": 4,
+    "top1": false,
+    "lower_octave_ratio": 0.96,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 60,
+    "pos_e8": 7,
+    "midi": 74,
+    "dur_ql": 0.5,
+    "slot": 727,
+    "rel": 0.969,
+    "rank_mid_region": 2,
+    "top1": false,
+    "lower_octave_ratio": 0.59,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 60,
+    "pos_e8": 8,
+    "midi": 69,
+    "dur_ql": 0.5,
+    "slot": 728,
+    "rel": 0.306,
+    "rank_mid_region": 21,
+    "top1": false,
+    "lower_octave_ratio": 1.05,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 60,
+    "pos_e8": 9,
+    "midi": 79,
+    "dur_ql": 1.5,
+    "slot": 729,
+    "rel": 0.547,
+    "rank_mid_region": 7,
+    "top1": false,
+    "lower_octave_ratio": 0.85,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 61,
+    "pos_e8": 3,
+    "midi": 67,
+    "dur_ql": 2.0,
+    "slot": 735,
+    "rel": 0.233,
+    "rank_mid_region": 26,
+    "top1": false,
+    "lower_octave_ratio": 1.91,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 61,
+    "pos_e8": 7,
+    "midi": 77,
+    "dur_ql": 0.5,
+    "slot": 739,
+    "rel": 0.35,
+    "rank_mid_region": 16,
+    "top1": false,
+    "lower_octave_ratio": 1.31,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 61,
+    "pos_e8": 9,
+    "midi": 81,
+    "dur_ql": 0.5,
+    "slot": 741,
+    "rel": 0.283,
+    "rank_mid_region": 32,
+    "top1": false,
+    "lower_octave_ratio": 1.49,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 61,
+    "pos_e8": 10,
+    "midi": 77,
+    "dur_ql": 0.5,
+    "slot": 742,
+    "rel": 0.325,
+    "rank_mid_region": 25,
+    "top1": false,
+    "lower_octave_ratio": 1.47,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 61,
+    "pos_e8": 11,
+    "midi": 81,
+    "dur_ql": 0.5,
+    "slot": 743,
+    "rel": 0.24,
+    "rank_mid_region": 25,
+    "top1": false,
+    "lower_octave_ratio": 1.01,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 62,
+    "pos_e8": 0,
+    "midi": 79,
+    "dur_ql": 1.5,
+    "slot": 744,
+    "rel": 1.0,
+    "rank_mid_region": 1,
+    "top1": true,
+    "lower_octave_ratio": 0.73,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 62,
+    "pos_e8": 3,
+    "midi": 77,
+    "dur_ql": 1.5,
+    "slot": 747,
+    "rel": 0.387,
+    "rank_mid_region": 18,
+    "top1": false,
+    "lower_octave_ratio": 1.6,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 62,
+    "pos_e8": 6,
+    "midi": 74,
+    "dur_ql": 1.5,
+    "slot": 750,
+    "rel": 0.38,
+    "rank_mid_region": 13,
+    "top1": false,
+    "lower_octave_ratio": 1.13,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 62,
+    "pos_e8": 9,
+    "midi": 77,
+    "dur_ql": 1.5,
+    "slot": 753,
+    "rel": 0.627,
+    "rank_mid_region": 14,
+    "top1": false,
+    "lower_octave_ratio": 1.15,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 63,
+    "pos_e8": 3,
+    "midi": 74,
+    "dur_ql": 3.0,
+    "slot": 759,
+    "rel": 0.698,
+    "rank_mid_region": 8,
+    "top1": false,
+    "lower_octave_ratio": 0.84,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 63,
+    "pos_e8": 9,
+    "midi": 67,
+    "dur_ql": 1.5,
+    "slot": 765,
+    "rel": 0.46,
+    "rank_mid_region": 19,
+    "top1": false,
+    "lower_octave_ratio": 1.54,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 64,
+    "pos_e8": 3,
+    "midi": 79,
+    "dur_ql": 3.0,
+    "slot": 771,
+    "rel": 0.751,
+    "rank_mid_region": 2,
+    "top1": false,
+    "lower_octave_ratio": 0.63,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 64,
+    "pos_e8": 9,
+    "midi": 77,
+    "dur_ql": 1.5,
+    "slot": 777,
+    "rel": 0.445,
+    "rank_mid_region": 6,
+    "top1": false,
+    "lower_octave_ratio": 0.88,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 65,
+    "pos_e8": 1,
+    "midi": 74,
+    "dur_ql": 1.0,
+    "slot": 781,
+    "rel": 0.997,
+    "rank_mid_region": 2,
+    "top1": false,
+    "lower_octave_ratio": 0.37,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 65,
+    "pos_e8": 3,
+    "midi": 67,
+    "dur_ql": 1.0,
+    "slot": 783,
+    "rel": 0.602,
+    "rank_mid_region": 12,
+    "top1": false,
+    "lower_octave_ratio": 1.88,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 65,
+    "pos_e8": 5,
+    "midi": 72,
+    "dur_ql": 1.0,
+    "slot": 785,
+    "rel": 0.465,
+    "rank_mid_region": 19,
+    "top1": false,
+    "lower_octave_ratio": 1.03,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 65,
+    "pos_e8": 7,
+    "midi": 74,
+    "dur_ql": 1.0,
+    "slot": 787,
+    "rel": 0.284,
+    "rank_mid_region": 13,
+    "top1": false,
+    "lower_octave_ratio": 3.52,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 65,
+    "pos_e8": 9,
+    "midi": 67,
+    "dur_ql": 1.5,
+    "slot": 789,
+    "rel": 0.787,
+    "rank_mid_region": 4,
+    "top1": false,
+    "lower_octave_ratio": 0.57,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 66,
+    "pos_e8": 0,
+    "midi": 70,
+    "dur_ql": 3.5,
+    "slot": 792,
+    "rel": 0.766,
+    "rank_mid_region": 2,
+    "top1": false,
+    "lower_octave_ratio": 0.93,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 66,
+    "pos_e8": 7,
+    "midi": 72,
+    "dur_ql": 0.5,
+    "slot": 799,
+    "rel": 0.345,
+    "rank_mid_region": 18,
+    "top1": false,
+    "lower_octave_ratio": 1.48,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 66,
+    "pos_e8": 8,
+    "midi": 77,
+    "dur_ql": 0.5,
+    "slot": 800,
+    "rel": 0.221,
+    "rank_mid_region": 34,
+    "top1": false,
+    "lower_octave_ratio": 4.53,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 66,
+    "pos_e8": 9,
+    "midi": 79,
+    "dur_ql": 1.0,
+    "slot": 801,
+    "rel": 0.276,
+    "rank_mid_region": 24,
+    "top1": false,
+    "lower_octave_ratio": 1.4,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 66,
+    "pos_e8": 11,
+    "midi": 74,
+    "dur_ql": 0.5,
+    "slot": 803,
+    "rel": 0.422,
+    "rank_mid_region": 15,
+    "top1": false,
+    "lower_octave_ratio": 1.26,
+    "lower_octave_dominant": true,
+    "subharm_weak": true
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 67,
+    "pos_e8": 8,
+    "midi": 72,
+    "dur_ql": 0.5,
+    "slot": 812,
+    "rel": 1.0,
+    "rank_mid_region": 1,
+    "top1": true,
+    "lower_octave_ratio": 0.92,
+    "lower_octave_dominant": false,
+    "subharm_weak": false
+   },
+   {
+    "part": "1 Lead Melody",
+    "bar": 67,
+    "pos_e8": 9,
+    "midi": 70,
+    "dur_ql": 1.5,
+    "slot": 813,
+    "rel": 0.457,
+    "rank_mid_region": 14,
+    "top1": false,
+    "lower_octave_ratio": 0.89,
+    "lower_octave_dominant": false,
+    "subharm_weak": true
+   }
+  ]
+ },
+ "harmony": {
+  "mean_cos_all_beats": 0.554,
+  "mean_cos_nonempty_beats": 0.576,
+  "median_cos_nonempty": 0.628,
+  "empty_beats": 11,
+  "empty_beats_orig_energetic": [
+   2,
+   280
+  ],
+  "section_mean_cos": {
+   "Intro": 0.371,
+   "A": 0.512,
+   "B": 0.522,
+   "C": 0.607,
+   "D": 0.702,
+   "E": 0.689,
+   "Outro": 0.337
+  },
+  "worst_beats": [
+   {
+    "beat": 273,
+    "bar": 68,
+    "beat_in_bar": 2,
+    "cos": 0.059,
+    "score_pcs": [
+     "Bb",
+     "A",
+     "Eb",
+     "C"
+    ],
+    "orig_top3": [
+     "G",
+     "Ab",
+     "F#"
+    ]
+   },
+   {
+    "beat": 279,
+    "bar": 69,
+    "beat_in_bar": 4,
+    "cos": 0.061,
+    "score_pcs": [
+     "Bb",
+     "F"
+    ],
+    "orig_top3": [
+     "G",
+     "D",
+     "F#"
+    ]
+   },
+   {
+    "beat": 29,
+    "bar": 7,
+    "beat_in_bar": 2,
+    "cos": 0.072,
+    "score_pcs": [
+     "Bb",
+     "A",
+     "D",
+     "F"
+    ],
+    "orig_top3": [
+     "G",
+     "F#",
+     "Ab"
+    ]
+   },
+   {
+    "beat": 28,
+    "bar": 7,
+    "beat_in_bar": 1,
+    "cos": 0.078,
+    "score_pcs": [
+     "Bb",
+     "F",
+     "D"
+    ],
+    "orig_top3": [
+     "G",
+     "Ab",
+     "F#"
+    ]
+   },
+   {
+    "beat": 25,
+    "bar": 6,
+    "beat_in_bar": 2,
+    "cos": 0.098,
+    "score_pcs": [
+     "A"
+    ],
+    "orig_top3": [
+     "C",
+     "C#",
+     "B"
+    ]
+   },
+   {
+    "beat": 7,
+    "bar": 1,
+    "beat_in_bar": 4,
+    "cos": 0.101,
+    "score_pcs": [
+     "Bb",
+     "D",
+     "A"
+    ],
+    "orig_top3": [
+     "G",
+     "F#",
+     "C"
+    ]
+   },
+   {
+    "beat": 272,
+    "bar": 68,
+    "beat_in_bar": 1,
+    "cos": 0.111,
+    "score_pcs": [
+     "Bb",
+     "A",
+     "Eb",
+     "C"
+    ],
+    "orig_top3": [
+     "G",
+     "Ab",
+     "F#"
+    ]
+   },
+   {
+    "beat": 31,
+    "bar": 7,
+    "beat_in_bar": 4,
+    "cos": 0.114,
+    "score_pcs": [
+     "Bb",
+     "F",
+     "D"
+    ],
+    "orig_top3": [
+     "G",
+     "F#",
+     "Ab"
+    ]
+   },
+   {
+    "beat": 5,
+    "bar": 1,
+    "beat_in_bar": 2,
+    "cos": 0.117,
+    "score_pcs": [
+     "Bb",
+     "F",
+     "D"
+    ],
+    "orig_top3": [
+     "G",
+     "D",
+     "Ab"
+    ]
+   },
+   {
+    "beat": 274,
+    "bar": 68,
+    "beat_in_bar": 3,
+    "cos": 0.122,
+    "score_pcs": [
+     "Bb",
+     "A",
+     "Eb",
+     "C"
+    ],
+    "orig_top3": [
+     "G",
+     "Ab",
+     "F#"
+    ]
+   },
+   {
+    "beat": 6,
+    "bar": 1,
+    "beat_in_bar": 3,
+    "cos": 0.126,
+    "score_pcs": [
+     "Bb",
+     "F",
+     "D"
+    ],
+    "orig_top3": [
+     "G",
+     "D",
+     "F#"
+    ]
+   },
+   {
+    "beat": 30,
+    "bar": 7,
+    "beat_in_bar": 3,
+    "cos": 0.131,
+    "score_pcs": [
+     "Bb",
+     "C",
+     "D",
+     "F"
+    ],
+    "orig_top3": [
+     "G",
+     "D",
+     "F#"
+    ]
+   },
+   {
+    "beat": 4,
+    "bar": 1,
+    "beat_in_bar": 1,
+    "cos": 0.133,
+    "score_pcs": [
+     "Bb",
+     "F",
+     "D"
+    ],
+    "orig_top3": [
+     "G",
+     "D",
+     "Ab"
+    ]
+   },
+   {
+    "beat": 27,
+    "bar": 6,
+    "beat_in_bar": 4,
+    "cos": 0.148,
+    "score_pcs": [
+     "Bb",
+     "F",
+     "D"
+    ],
+    "orig_top3": [
+     "G",
+     "Ab",
+     "C"
+    ]
+   },
+   {
+    "beat": 3,
+    "bar": 0,
+    "beat_in_bar": 4,
+    "cos": 0.154,
+    "score_pcs": [
+     "Bb",
+     "F",
+     "D"
+    ],
+    "orig_top3": [
+     "G",
+     "Ab",
+     "D"
+    ]
+   }
+  ],
+  "worst_bars": [
+   {
+    "bar": 70,
+    "section": "Outro",
+    "cos": 0.0
+   },
+   {
+    "bar": 71,
+    "section": "Outro",
+    "cos": 0.0
+   },
+   {
+    "bar": 0,
+    "section": "Intro",
+    "cos": 0.038
+   },
+   {
+    "bar": 7,
+    "section": "A",
+    "cos": 0.098
+   },
+   {
+    "bar": 1,
+    "section": "Intro",
+    "cos": 0.119
+   },
+   {
+    "bar": 6,
+    "section": "A",
+    "cos": 0.207
+   },
+   {
+    "bar": 68,
+    "section": "Outro",
+    "cos": 0.222
+   },
+   {
+    "bar": 2,
+    "section": "Intro",
+    "cos": 0.308
+   },
+   {
+    "bar": 34,
+    "section": "B",
+    "cos": 0.327
+   },
+   {
+    "bar": 19,
+    "section": "B",
+    "cos": 0.339
+   },
+   {
+    "bar": 26,
+    "section": "B",
+    "cos": 0.353
+   },
+   {
+    "bar": 22,
+    "section": "B",
+    "cos": 0.356
+   }
+  ]
+ },
+ "worst_windows": [
+  {
+   "w0": 0,
+   "band_mae_dB": 5.62,
+   "rms_diff_dB": -4.9,
+   "centroid_orig": 373.0,
+   "centroid_mock": 407.0,
+   "centroid_log2_ratio": 0.12,
+   "band_diffs_dB": [
+    -6.1,
+    -3.3,
+    -6.0,
+    -0.9,
+    -11.8
+   ],
+   "score": 4.85
+  },
+  {
+   "w0": 4,
+   "band_mae_dB": 4.26,
+   "rms_diff_dB": -5.0,
+   "centroid_orig": 376.0,
+   "centroid_mock": 568.0,
+   "centroid_log2_ratio": 0.59,
+   "band_diffs_dB": [
+    -6.0,
+    -3.9,
+    -5.8,
+    -2.2,
+    -3.4
+   ],
+   "score": 4.37
+  },
+  {
+   "w0": 8,
+   "band_mae_dB": 3.57,
+   "rms_diff_dB": -4.3,
+   "centroid_orig": 292.0,
+   "centroid_mock": 541.0,
+   "centroid_log2_ratio": 0.89,
+   "band_diffs_dB": [
+    -4.8,
+    -2.5,
+    -3.2,
+    2.7,
+    4.6
+   ],
+   "score": 3.7
+  },
+  {
+   "w0": 68,
+   "band_mae_dB": 4.07,
+   "rms_diff_dB": -0.7,
+   "centroid_orig": 364.0,
+   "centroid_mock": 1023.0,
+   "centroid_log2_ratio": 1.49,
+   "band_diffs_dB": [
+    -3.6,
+    -0.3,
+    -0.7,
+    7.4,
+    8.3
+   ],
+   "score": 3.07
+  },
+  {
+   "w0": 16,
+   "band_mae_dB": 1.99,
+   "rms_diff_dB": -2.5,
+   "centroid_orig": 270.0,
+   "centroid_mock": 543.0,
+   "centroid_log2_ratio": 1.01,
+   "band_diffs_dB": [
+    -6.6,
+    1.5,
+    0.0,
+    -1.2,
+    0.6
+   ],
+   "score": 0.54
+  },
+  {
+   "w0": 12,
+   "band_mae_dB": 2.54,
+   "rms_diff_dB": -2.0,
+   "centroid_orig": 270.0,
+   "centroid_mock": 486.0,
+   "centroid_log2_ratio": 0.85,
+   "band_diffs_dB": [
+    -2.1,
+    -0.5,
+    -0.2,
+    4.0,
+    5.9
+   ],
+   "score": 0.45
+  },
+  {
+   "w0": 28,
+   "band_mae_dB": 3.44,
+   "rms_diff_dB": -2.6,
+   "centroid_orig": 583.0,
+   "centroid_mock": 642.0,
+   "centroid_log2_ratio": 0.14,
+   "band_diffs_dB": [
+    -3.0,
+    -2.5,
+    -1.4,
+    -5.1,
+    -5.2
+   ],
+   "score": 0.25
+  },
+  {
+   "w0": 52,
+   "band_mae_dB": 2.4,
+   "rms_diff_dB": -2.2,
+   "centroid_orig": 461.0,
+   "centroid_mock": 669.0,
+   "centroid_log2_ratio": 0.54,
+   "band_diffs_dB": [
+    -5.6,
+    -0.8,
+    0.7,
+    -1.1,
+    -3.8
+   ],
+   "score": -0.38
+  },
+  {
+   "w0": 36,
+   "band_mae_dB": 2.67,
+   "rms_diff_dB": -1.2,
+   "centroid_orig": 248.0,
+   "centroid_mock": 361.0,
+   "centroid_log2_ratio": 0.54,
+   "band_diffs_dB": [
+    -4.9,
+    2.8,
+    3.1,
+    -1.9,
+    0.6
+   ],
+   "score": -0.82
+  },
+  {
+   "w0": 60,
+   "band_mae_dB": 2.58,
+   "rms_diff_dB": -2.7,
+   "centroid_orig": 667.0,
+   "centroid_mock": 701.0,
+   "centroid_log2_ratio": 0.07,
+   "band_diffs_dB": [
+    -4.7,
+    -0.5,
+    -2.1,
+    -0.5,
+    -5.1
+   ],
+   "score": -0.97
+  }
+ ],
+ "production": {
+  "dur_s": 184.48,
+  "rms_dB": {
+   "orig": -14.2,
+   "mock": -16.3
+  },
+  "bands": {
+   "low_30_150": {
+    "orig": 1247.8717,
+    "mock": 445.3391,
+    "diff_dB": -4.5
+   },
+   "lowmid_150_500": {
+    "orig": 174.5019,
+    "mock": 171.5845,
+    "diff_dB": -0.1
+   },
+   "mid_500_2k": {
+    "orig": 58.274,
+    "mock": 49.9721,
+    "diff_dB": -0.7
+   },
+   "high_2_6k": {
+    "orig": 2.8916,
+    "mock": 2.447,
+    "diff_dB": -0.7
+   },
+   "air_6_11k": {
+    "orig": 0.1594,
+    "mock": 0.0871,
+    "diff_dB": -2.6
+   }
+  },
+  "loudness": {
+   "orig_dyn_range_p95_p5_dB": 10.3,
+   "mock_dyn_range_p95_p5_dB": 12.5,
+   "loud_env_corr": 0.95
+  },
+  "sections": {
+   "Intro": {
+    "orig_rms_dB": -16.6,
+    "mock_rms_dB": -21.7,
+    "band_diffs_dB": {
+     "low_30_150": -6.7,
+     "lowmid_150_500": -3.8,
+     "mid_500_2k": -4.7,
+     "high_2_6k": -0.6,
+     "air_6_11k": -12.0
+    },
+    "centroid_orig_Hz": 382.0,
+    "centroid_mock_Hz": 454.0
+   },
+   "A": {
+    "orig_rms_dB": -16.8,
+    "mock_rms_dB": -20.0,
+    "band_diffs_dB": {
+     "low_30_150": -4.3,
+     "lowmid_150_500": -0.7,
+     "mid_500_2k": -2.1,
+     "high_2_6k": 1.3,
+     "air_6_11k": 3.0
+    },
+    "centroid_orig_Hz": 286.0,
+    "centroid_mock_Hz": 496.0
+   },
+   "B": {
+    "orig_rms_dB": -14.6,
+    "mock_rms_dB": -16.8,
+    "band_diffs_dB": {
+     "low_30_150": -3.7,
+     "lowmid_150_500": -1.2,
+     "mid_500_2k": -0.5,
+     "high_2_6k": -3.8,
+     "air_6_11k": -3.9
+    },
+    "centroid_orig_Hz": 541.0,
+    "centroid_mock_Hz": 626.0
+   },
+   "C": {
+    "orig_rms_dB": -16.6,
+    "mock_rms_dB": -17.5,
+    "band_diffs_dB": {
+     "low_30_150": -4.3,
+     "lowmid_150_500": 3.0,
+     "mid_500_2k": 1.8,
+     "high_2_6k": 0.2,
+     "air_6_11k": 0.5
+    },
+    "centroid_orig_Hz": 252.0,
+    "centroid_mock_Hz": 371.0
+   },
+   "D": {
+    "orig_rms_dB": -13.6,
+    "mock_rms_dB": -15.0,
+    "band_diffs_dB": {
+     "low_30_150": -4.2,
+     "lowmid_150_500": 1.9,
+     "mid_500_2k": -1.0,
+     "high_2_6k": 0.3,
+     "air_6_11k": -2.6
+    },
+    "centroid_orig_Hz": 584.0,
+    "centroid_mock_Hz": 595.0
+   },
+   "E": {
+    "orig_rms_dB": -11.5,
+    "mock_rms_dB": -13.6,
+    "band_diffs_dB": {
+     "low_30_150": -4.9,
+     "lowmid_150_500": -0.2,
+     "mid_500_2k": -0.6,
+     "high_2_6k": -0.3,
+     "air_6_11k": -3.5
+    },
+    "centroid_orig_Hz": 542.0,
+    "centroid_mock_Hz": 708.0
+   },
+   "Outro": {
+    "orig_rms_dB": -17.9,
+    "mock_rms_dB": -18.5,
+    "band_diffs_dB": {
+     "low_30_150": -3.6,
+     "lowmid_150_500": -0.3,
+     "mid_500_2k": -0.7,
+     "high_2_6k": 7.4,
+     "air_6_11k": 8.3
+    },
+    "centroid_orig_Hz": 389.0,
+    "centroid_mock_Hz": 1106.0
+   }
+  },
+  "centroid": {
+   "orig_median": 439.0,
+   "mock_median": 595.0,
+   "flatness_orig_median": 0.0055,
+   "flatness_mock_median": 0.0027
+  },
+  "onset": {
+   "full_best_corr": 0.761,
+   "full_best_lag_s": 0.0,
+   "full_corr_lag0": 0.761
+  },
+  "chroma_cos_diagnostic": 0.8,
+  "stereo": {
+   "orig": {
+    "corr_LR": 0.44,
+    "side_over_mid": 0.389
+   },
+   "mock": {
+    "corr_LR": 0.74,
+    "side_over_mid": 0.149
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "小节结构：每声部 72 小节 × 6 ql",
+   "value": true,
+   "detail": "{'1 Lead Melody': (72, [6.0]), '2 Strings': (72, [6.0]), '3 Piano': (72, [6.0]), '4 Guitar': (72, [6.0]), '5 Banjo Pluck': (72, [6.0]), '6 Bass': (72, [6.0]), '7 Drums': (72, [6.0])}",
+   "status": "PASS"
+  },
+  {
+   "name": "鼓 MusicXML 键位映射",
+   "value": true,
+   "detail": "keys=23 missing_mapping=0 display_positions=13",
+   "status": "PASS"
+  },
+  {
+   "name": "鼓槽物理合理性（单槽叠键 ≤6 且 ≥5 键槽数=0）",
+   "value": "max_keys_per_slot=19, slots_ge5=59",
+   "detail": "keys/slot 均值=2.41",
+   "status": "FAIL"
+  },
+  {
+   "name": "鼓键位均在常规鼓组 GM35–59（无拉丁/装饰类临键）",
+   "value": "non_kit={'60': 1, '61': 1, '62': 1, '63': 1, '65': 1, '70': 1, '74': 1, '76': 1}",
+   "detail": "key_counts={'36': 7, '37': 364, '39': 168, '40': 2, '41': 79, '42': 64, '43': 627, '44': 102, '45': 1, '46': 11, '47': 44, '50': 12, '52': 77, '55': 11, '58': 3, '60': 1, '61': 1, '62': 1, '63': 1, '65': 1, '70': 1, '74': 1, '76': 1}",
+   "status": "WARN"
+  },
+  {
+   "name": "有音高音符弱音频证据比例 (rel<0.25)",
+   "value": "33.7%",
+   "detail": "rel<0.15=13.5% lower_octave_dominant=51.8% subharm_weak=77.6%",
+   "status": "FAIL"
+  },
+  {
+   "name": "主旋律音为原曲中音区最强峰比例 (top1)",
+   "value": "7.1%",
+   "detail": "mean_rel=0.508 rel<0.15=0.0%",
+   "status": "FAIL"
+  },
+  {
+   "name": "旋律被伴奏同音叠奏比例",
+   "value": "29.1%",
+   "detail": "37/127；跨声部同度槽-实例=1856",
+   "status": "FAIL"
+  },
+  {
+   "name": "旋律空小节数",
+   "value": 21,
+   "detail": "≥1拍休止 17 处；≥9半音大跳 17 次",
+   "status": "FAIL"
+  },
+  {
+   "name": "和声逐拍余弦（非空拍均值 ≥0.75）",
+   "value": 0.576,
+   "detail": "median=0.628 empty_beats=11 means_by_section={'Intro': 0.371, 'A': 0.512, 'B': 0.522, 'C': 0.607, 'D': 0.702, 'E': 0.689, 'Outro': 0.337}",
+   "status": "FAIL"
+  },
+  {
+   "name": "谱面空白拍对应原曲有声（能量>10%中位）",
+   "value": 2,
+   "detail": "empty=11 energetic_empty=[2, 280]",
+   "status": "FAIL"
+  },
+  {
+   "name": "声部冗余（同时发声 p90 ≤12 且 Piano×Guitar 同度槽 ≤200）",
+   "value": "p90=17.7, P×G=272",
+   "detail": "mean=9.72 max=26 section_mean={'Intro': 4.73, 'A': 5.87, 'B': 7.68, 'C': 6.59, 'D': 14.43, 'E': 17.02, 'Outro': 5.42}",
+   "status": "FAIL"
+  },
+  {
+   "name": "表情/奏法记号（wedge/slur/pedal/articulations）",
+   "value": false,
+   "detail": "dynamics=13 marks={'dynamics_direction': 13, 'wedge': 0, 'articulations': 0, 'staccato': 0, 'accent': 0, 'tenuto': 0, 'slur': 0, 'pedal': 0, 'fermata': 0, 'tie_start': 1386, 'tie_stop': 1276}",
+   "status": "FAIL"
+  },
+  {
+   "name": "全局频带平衡（各带 |diff|≤3 dB，仅全局不是结论）",
+   "value": false,
+   "detail": {
+    "low_30_150": -4.5,
+    "lowmid_150_500": -0.1,
+    "mid_500_2k": -0.7,
+    "high_2_6k": -0.7,
+    "air_6_11k": -2.6
+   },
+   "status": "WARN"
+  },
+  {
+   "name": "分段频带平衡（每段每带 |diff|≤3 dB）",
+   "value": "7 段不合格",
+   "detail": [
+    {
+     "Intro": {
+      "low_30_150": -6.7,
+      "lowmid_150_500": -3.8,
+      "mid_500_2k": -4.7,
+      "air_6_11k": -12.0
+     }
+    },
+    {
+     "A": {
+      "low_30_150": -4.3
+     }
+    },
+    {
+     "B": {
+      "low_30_150": -3.7,
+      "high_2_6k": -3.8,
+      "air_6_11k": -3.9
+     }
+    },
+    {
+     "C": {
+      "low_30_150": -4.3
+     }
+    },
+    {
+     "D": {
+      "low_30_150": -4.2
+     }
+    },
+    {
+     "E": {
+      "low_30_150": -4.9,
+      "air_6_11k": -3.5
+     }
+    },
+    {
+     "Outro": {
+      "low_30_150": -3.6,
+      "high_2_6k": 7.4,
+      "air_6_11k": 8.3
+     }
+    }
+   ],
+   "status": "FAIL"
+  },
+  {
+   "name": "分段 RMS（每段 |diff|≤2 dB）",
+   "value": "4 段不合格",
+   "detail": [
+    {
+     "Intro": -5.1
+    },
+    {
+     "A": -3.2
+    },
+    {
+     "B": -2.2
+    },
+    {
+     "E": -2.1
+    }
+   ],
+   "status": "FAIL"
+  },
+  {
+   "name": "最差 4 小节窗口频带 MAE ≤4 dB",
+   "value": "5.62 dB (bars 0–3)",
+   "detail": "RMS diff -4.9 dB; band diffs [-6.1, -3.3, -6.0, -0.9, -11.8]",
+   "status": "FAIL"
+  },
+  {
+   "name": "响度包络相关 ≥0.90",
+   "value": 0.95,
+   "detail": "dyn range orig/mock 10.3/12.5 dB",
+   "status": "PASS"
+  },
+  {
+   "name": "onset 包络相关 ≥0.75",
+   "value": 0.761,
+   "detail": "best lag 0.0s; lag0 0.761",
+   "status": "PASS"
+  },
+  {
+   "name": "立体声宽度（corr_LR 接近原曲 ±0.15）",
+   "value": 0.74,
+   "detail": "orig corr=0.44 side/mid=0.389; mock side/mid=0.149",
+   "status": "WARN"
+  }
+ ]
+}

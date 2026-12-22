@@ -1,0 +1,97 @@
+{
+ "n_tests": 18,
+ "n_pass": 18,
+ "n_fail": 0,
+ "tests": [
+  {
+   "test": "pitched_part_identical_v5_vs_v6:1 Lead Melody",
+   "pass": true,
+   "detail": "n5=183 n6=183"
+  },
+  {
+   "test": "pitched_part_identical_v5_vs_v6:2 Strings",
+   "pass": true,
+   "detail": "n5=521 n6=521"
+  },
+  {
+   "test": "pitched_part_identical_v5_vs_v6:3 Piano",
+   "pass": true,
+   "detail": "n5=1296 n6=1296"
+  },
+  {
+   "test": "pitched_part_identical_v5_vs_v6:4 Guitar",
+   "pass": true,
+   "detail": "n5=1442 n6=1442"
+  },
+  {
+   "test": "pitched_part_identical_v5_vs_v6:5 Banjo Pluck",
+   "pass": true,
+   "detail": "n5=207 n6=207"
+  },
+  {
+   "test": "pitched_part_identical_v5_vs_v6:6 Bass",
+   "pass": true,
+   "detail": "n5=431 n6=431"
+  },
+  {
+   "test": "v5_drums_broken_baseline",
+   "pass": true,
+   "detail": "{'part': '7 Drums', 'noteheads': 1442, 'slots': 655, 'distinct_keys': 0, 'keys_midi_unpitched': [], 'key_counts': {}, 'non_kit_keys': {}, 'missing_mapping': 1442, 'display_positions': {'B4': 1442}, 'noteheads_dist': {'normal': 703, 'x': 739}, 'hits_per_bar_mean_5_71': 21.33, 'max_keys_per_slot': 1, 'active_slots': 655, 'slots_ge5_keys': 0, 'section_slots': {'Intro': 7, 'A': 131, 'B': 169, 'C': 97, 'D': 81, 'E': 168, 'Outro': 2}, 'section_notes': {'Intro': 13, 'A': 204, 'B': 369, 'C': 225, 'D': 252, 'E': 370, 'Outro': 9}}"
+  },
+  {
+   "test": "v6_drum_hits_1580",
+   "pass": true,
+   "detail": "1580"
+  },
+  {
+   "test": "v6_drum_keys_23",
+   "pass": true,
+   "detail": "23"
+  },
+  {
+   "test": "v6_drum_no_missing_mapping",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "test": "v6_drum_display_positions_ge_3",
+   "pass": true,
+   "detail": "13"
+  },
+  {
+   "test": "v6_drum_instrument_refs_on_every_note",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "v6_first_score_instrument_is_Drum_Kit",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "v6_midi_unpitched_present",
+   "pass": true,
+   "detail": "24"
+  },
+  {
+   "test": "v6_part_count_7",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "test": "v6_measures_72_each",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "map_covers_all_used_keys",
+   "pass": true,
+   "detail": "23 keys"
+  },
+  {
+   "test": "map_midi_unpitched_is_gm_plus_1",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

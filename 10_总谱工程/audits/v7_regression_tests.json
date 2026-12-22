@@ -1,0 +1,102 @@
+{
+ "n_tests": 19,
+ "n_pass": 19,
+ "n_fail": 0,
+ "tests": [
+  {
+   "test": "pitched_part_identical_v6_vs_v7:1 Lead Melody",
+   "pass": true,
+   "detail": "n6=183 n7=183"
+  },
+  {
+   "test": "pitched_part_identical_v6_vs_v7:2 Strings",
+   "pass": true,
+   "detail": "n6=521 n7=521"
+  },
+  {
+   "test": "pitched_part_identical_v6_vs_v7:3 Piano",
+   "pass": true,
+   "detail": "n6=1296 n7=1296"
+  },
+  {
+   "test": "pitched_part_identical_v6_vs_v7:4 Guitar",
+   "pass": true,
+   "detail": "n6=1442 n7=1442"
+  },
+  {
+   "test": "pitched_part_identical_v6_vs_v7:5 Banjo Pluck",
+   "pass": true,
+   "detail": "n6=207 n7=207"
+  },
+  {
+   "test": "pitched_part_identical_v6_vs_v7:6 Bass",
+   "pass": true,
+   "detail": "n6=431 n7=431"
+  },
+  {
+   "test": "v6_drums_had_unphysical_stack",
+   "pass": true,
+   "detail": "max=19 ge5=59"
+  },
+  {
+   "test": "v7_drum_hits_1186",
+   "pass": true,
+   "detail": "1186"
+  },
+  {
+   "test": "v7_drum_keys_10",
+   "pass": true,
+   "detail": "10"
+  },
+  {
+   "test": "v7_drum_no_missing_mapping",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "test": "v7_drum_max_keys_per_slot_le_4",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "test": "v7_drum_slots_ge5_zero",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "test": "v7_drum_no_non_kit_keys",
+   "pass": true,
+   "detail": "{}"
+  },
+  {
+   "test": "v7_drum_keys_core_only",
+   "pass": true,
+   "detail": "[37, 39, 42, 43, 44, 46, 47, 50, 52, 55]"
+  },
+  {
+   "test": "v7_first_score_instrument_is_Drum_Kit",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "v7_part_count_7",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "test": "v7_measures_72_each",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "v7_no_duplicate_family_per_slot(allow<=2 toms)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "test": "v7_intro_low_only",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

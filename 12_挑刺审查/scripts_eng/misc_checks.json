@@ -1,0 +1,724 @@
+{
+ "chroma_floor": {
+  "orig_vs_white_noise": [
+   0.883,
+   0.069
+  ],
+  "orig_vs_orig_shifted_2bars": [
+   0.867,
+   0.104
+  ],
+  "orig_vs_time_reversed": [
+   0.837,
+   0.097
+  ],
+  "v5": [
+   0.865,
+   0.106
+  ],
+  "adv_shuffle": [
+   0.786,
+   0.121
+  ],
+  "adv_transpose": [
+   0.689,
+   0.167
+  ]
+ },
+ "v5_part_order": [
+  [
+   "1 Lead Melody",
+   "Flute"
+  ],
+  [
+   "2 Strings",
+   "StringInstrument"
+  ],
+  [
+   "3 Piano",
+   "Piano"
+  ],
+  [
+   "4 Guitar",
+   "Electric Guitar"
+  ],
+  [
+   "5 Banjo Pluck",
+   "Banjo"
+  ],
+  [
+   "6 Bass",
+   "Electric Bass"
+  ],
+  [
+   "7 Drums",
+   "Percussion"
+  ]
+ ],
+ "v5_activity_A_5_18": {
+  "1 Lead Melody": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   2,
+   1,
+   0,
+   0,
+   0,
+   3
+  ],
+  "2 Strings": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3
+  ],
+  "3 Piano": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "4 Guitar": [
+   1,
+   2,
+   3,
+   7,
+   13,
+   15,
+   13,
+   16,
+   16,
+   17,
+   16,
+   12,
+   13,
+   11
+  ],
+  "5 Banjo Pluck": [
+   0,
+   0,
+   0,
+   0,
+   12,
+   11,
+   12,
+   10,
+   11,
+   12,
+   13,
+   12,
+   13,
+   10
+  ],
+  "6 Bass": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   1,
+   1,
+   1,
+   2,
+   3
+  ],
+  "7 Drums": [
+   2,
+   3,
+   2,
+   4,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12
+  ]
+ },
+ "v5_activity_outro_68_71": {
+  "1 Lead Melody": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "2 Strings": [
+   2,
+   0,
+   0,
+   0
+  ],
+  "3 Piano": [
+   2,
+   0,
+   0,
+   0
+  ],
+  "4 Guitar": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "5 Banjo Pluck": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "6 Bass": [
+   2,
+   1,
+   0,
+   0
+  ],
+  "7 Drums": [
+   1,
+   1,
+   0,
+   0
+  ]
+ },
+ "v5_empty_bars_per_part": {
+  "1 Lead Melody": [
+   1,
+   2,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   15,
+   16,
+   17,
+   21,
+   34,
+   35,
+   39,
+   40,
+   42,
+   68,
+   69,
+   70,
+   71
+  ],
+  "2 Strings": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   13,
+   14,
+   15,
+   16,
+   17,
+   21,
+   29,
+   34,
+   35,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   69,
+   70,
+   71
+  ],
+  "3 Piano": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   20,
+   21,
+   22,
+   26,
+   33,
+   34,
+   69,
+   70,
+   71
+  ],
+  "4 Guitar": [
+   36,
+   69,
+   70,
+   71
+  ],
+  "5 Banjo Pluck": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   55,
+   56,
+   57,
+   59,
+   60,
+   61,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71
+  ],
+  "6 Bass": [
+   1,
+   5,
+   70,
+   71
+  ],
+  "7 Drums": [
+   70,
+   71
+  ]
+ },
+ "v5_melody_bars": [
+  0,
+  3,
+  6,
+  11,
+  12,
+  13,
+  14,
+  18,
+  19,
+  20,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  36,
+  37,
+  38,
+  41,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67
+ ],
+ "v5_melody_empty_bars": [
+  1,
+  2,
+  4,
+  5,
+  7,
+  8,
+  9,
+  10,
+  15,
+  16,
+  17,
+  21,
+  34,
+  35,
+  39,
+  40,
+  42,
+  68,
+  69,
+  70,
+  71
+ ],
+ "content_sig": {
+  "v3": {
+   "0": "7576dda176:183",
+   "1": "4300160b13:521",
+   "2": "bb8cbc8677:1296",
+   "3": "8b95a5a1d2:1442",
+   "4": "4cdd779a74:207",
+   "5": "b853004efe:431"
+  },
+  "v4": {
+   "0": "7576dda176:183",
+   "1": "4300160b13:521",
+   "2": "bb8cbc8677:1296",
+   "3": "8b95a5a1d2:1442",
+   "4": "4cdd779a74:207",
+   "5": "b853004efe:431"
+  },
+  "v5": {
+   "0": "7576dda176:183",
+   "1": "4300160b13:521",
+   "2": "bb8cbc8677:1296",
+   "3": "8b95a5a1d2:1442",
+   "4": "4cdd779a74:207",
+   "5": "b853004efe:431"
+  }
+ },
+ "drum_density_v3": {
+  "hits": 1459,
+  "slots": 720,
+  "hits_per_slot_hist": {
+   "1": 280,
+   "2": 227,
+   "3": 136,
+   "4": 68,
+   "5": 9
+  },
+  "slots_ge5_keys": 9,
+  "slots_ge8_keys": 0,
+  "max_keys_slot": 5,
+  "bars_mean": 21.33
+ },
+ "drum_density_v5": {
+  "hits": 1442,
+  "slots": 715,
+  "hits_per_slot_hist": {
+   "1": 279,
+   "2": 228,
+   "3": 133,
+   "4": 67,
+   "5": 8
+  },
+  "slots_ge5_keys": 8,
+  "slots_ge8_keys": 0,
+  "max_keys_slot": 5,
+  "bars_mean": 21.33
+ },
+ "melody_v2_vs_v5": {
+  "v2": 163,
+  "v5": 127,
+  "same_slot_pitch": 90,
+  "same_slot": 125,
+  "v2_only_slots": 38,
+  "v5_only_slots": 2,
+  "same_slot_diff_pitch": 35
+ },
+ "files": {
+  "10_总谱工程/renders/parts": [
+   "01_Lead.musicxml",
+   "01_Lead.wav",
+   "02_Strings.musicxml",
+   "02_Strings.wav",
+   "03_Piano.musicxml",
+   "03_Piano.wav",
+   "04_Guitar.musicxml",
+   "04_Guitar.wav",
+   "05_Banjo.musicxml",
+   "05_Banjo.wav",
+   "06_Bass.musicxml",
+   "06_Bass.wav",
+   "07_Drums.musicxml",
+   "07_Drums.wav"
+  ],
+  "10_总谱工程/renders/parts_v3": [
+   "01_Lead.musicxml",
+   "01_Lead.wav",
+   "02_Strings.musicxml",
+   "02_Strings.wav",
+   "03_Piano.musicxml",
+   "03_Piano.wav",
+   "04_Guitar.musicxml",
+   "04_Guitar.wav",
+   "05_Banjo.musicxml",
+   "05_Banjo.wav",
+   "06_Bass.musicxml",
+   "06_Bass.wav",
+   "07_Drums.musicxml",
+   "07_Drums.wav"
+  ],
+  "10_总谱工程/renders/parts_v4": [
+   "01_Lead.musicxml",
+   "01_Lead.wav",
+   "02_Strings.musicxml",
+   "02_Strings.wav",
+   "03_Piano.musicxml",
+   "03_Piano.wav",
+   "04_Guitar.musicxml",
+   "04_Guitar.wav",
+   "05_Banjo.musicxml",
+   "05_Banjo.wav",
+   "06_Bass.musicxml",
+   "06_Bass.wav",
+   "07_Drums.musicxml",
+   "07_Drums.wav"
+  ],
+  "_versions/20261219_基线快照/10_总谱工程": [
+   "renders",
+   "scripts",
+   "内容校核报告.md",
+   "千秋岁_总谱_v1.musicxml",
+   "千秋岁_总谱_v2.musicxml",
+   "总谱v1_质检.md",
+   "总谱v2_质检.md",
+   "总谱路线图.md"
+  ]
+ },
+ "snapshot_files": 74,
+ "snapshot_has_v4_v5": [],
+ "manifest_lines": 205,
+ "manifest_has_v4_v5": [],
+ "hardcoded_paths": {
+  "08_工具调试\\dev_dettato_diag.py": [
+   [
+    "D:\\\\transcribe_work",
+    2
+   ],
+   [
+    "C:\\\\Users\\\\lappland",
+    1
+   ]
+  ],
+  "08_工具调试\\dev_muscriptor_exp2.py": [
+   [
+    "D:\\\\transcribe_work",
+    4
+   ],
+   [
+    "C:\\\\Users\\\\lappland",
+    3
+   ]
+  ],
+  "08_工具调试\\dev_patch_dettato.py": [
+   [
+    "D:\\\\transcribe_work",
+    2
+   ],
+   [
+    "C:\\\\Users\\\\lappland",
+    1
+   ]
+  ],
+  "09_鲁棒性测试\\run_robustness.py": [
+   [
+    "D:\\\\transcribe_work",
+    3
+   ],
+   [
+    "C:\\\\Users\\\\lappland",
+    3
+   ]
+  ],
+  "07_成品\\scripts\\audio_evidence.py": [
+   [
+    "D:\\\\transcribe_work",
+    1
+   ],
+   [
+    "C:\\\\Users\\\\lappland",
+    1
+   ],
+   [
+    "D:\\\\\\\\Python",
+    1
+   ]
+  ],
+  "07_成品\\scripts\\build_final.py": [
+   [
+    "D:\\\\transcribe_work",
+    2
+   ]
+  ],
+  "10_总谱工程\\scripts\\build_full_score.py": [
+   [
+    "D:\\\\transcribe_work",
+    1
+   ]
+  ],
+  "10_总谱工程\\scripts\\build_full_score_v2.py": [
+   [
+    "D:\\\\transcribe_work",
+    1
+   ],
+   [
+    "千秋岁_总谱_v2",
+    3
+   ]
+  ],
+  "10_总谱工程\\scripts\\build_full_score_v3.py": [
+   [
+    "D:\\\\transcribe_work",
+    2
+   ],
+   [
+    "千秋岁_总谱_v3",
+    3
+   ]
+  ],
+  "10_总谱工程\\scripts\\build_full_score_v4.py": [
+   [
+    "D:\\\\transcribe_work",
+    2
+   ]
+  ],
+  "10_总谱工程\\scripts\\build_full_score_v5.py": [
+   [
+    "D:\\\\transcribe_work",
+    2
+   ]
+  ],
+  "10_总谱工程\\scripts\\content_gate.py": [
+   [
+    "D:\\\\transcribe_work",
+    1
+   ],
+   [
+    "千秋岁_总谱_v2",
+    2
+   ]
+  ],
+  "10_总谱工程\\scripts\\quant_eval.py": [
+   [
+    "D:\\\\transcribe_work",
+    1
+   ],
+   [
+    "\"v2\",\"v3\"",
+    3
+   ],
+   [
+    "千秋岁_总谱_v2",
+    1
+   ],
+   [
+    "千秋岁_总谱_v3",
+    1
+   ],
+   [
+    "D:\\\\\\\\Python",
+    1
+   ]
+  ],
+  "11_流程结构实验\\scripts\\exp3_stems_muscriptor.py": [
+   [
+    "D:\\\\transcribe_work",
+    2
+   ],
+   [
+    "C:\\\\Users\\\\lappland",
+    1
+   ]
+  ],
+  "11_流程结构实验\\scripts\\exp4_single_instrument_probe.py": [
+   [
+    "D:\\\\transcribe_work",
+    3
+   ],
+   [
+    "C:\\\\Users\\\\lappland",
+    1
+   ]
+  ]
+ },
+ "git_ignored_check": "# 大音频 / 渲染中间件：可重生成，不入 git；哈希见 _versions/MANIFEST_*.sha256\n*.wav\n*.mp3\n*.flac\n10_总谱工程/renders/parts/\n10_总谱工程/renders/v2_page-*.png\n\n# Python\n__pycache__/\n*.pyc\n\n# OS\nThumbs.db\ndesktop.ini\n"
+}

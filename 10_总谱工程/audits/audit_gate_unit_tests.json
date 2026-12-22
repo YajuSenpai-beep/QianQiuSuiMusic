@@ -1,0 +1,188 @@
+{
+ "n_cases": 26,
+ "n_pass": 26,
+ "cases": [
+  {
+   "case": "baseline_fake_audit",
+   "target_check": "all",
+   "expected": "PASS",
+   "got": "PASS",
+   "pass": true
+  },
+  {
+   "case": "measure_ql_wrong",
+   "target_check": "小节结构",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "drum_mapping_missing",
+   "target_check": "鼓 MusicXML 键位映射",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "drum_only_one_display",
+   "target_check": "鼓 MusicXML 键位映射",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "drum_stack_19_keys",
+   "target_check": "鼓槽物理合理性",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "drum_non_kit_key",
+   "target_check": "鼓键位均在常规鼓组",
+   "expected": "WARN",
+   "got": "WARN",
+   "pass": true
+  },
+  {
+   "case": "weak_support_20pct",
+   "target_check": "弱音频证据",
+   "expected": "WARN",
+   "got": "WARN",
+   "pass": true
+  },
+  {
+   "case": "weak_support_30pct",
+   "target_check": "弱音频证据",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "melody_top1_20pct",
+   "target_check": "主旋律音为原曲中音区最强峰",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "melody_top1_50pct",
+   "target_check": "主旋律音为原曲中音区最强峰",
+   "expected": "WARN",
+   "got": "WARN",
+   "pass": true
+  },
+  {
+   "case": "melody_doubling_70pct",
+   "target_check": "旋律被伴奏同音叠奏",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "melody_empty_bars_21",
+   "target_check": "旋律空小节数",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "harmony_cos_0.70",
+   "target_check": "和声逐拍余弦",
+   "expected": "WARN",
+   "got": "WARN",
+   "pass": true
+  },
+  {
+   "case": "harmony_cos_0.60",
+   "target_check": "和声逐拍余弦",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "harmony_empty_energetic",
+   "target_check": "谱面空白拍对应原曲有声",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "redundancy_p90_15",
+   "target_check": "声部冗余",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "redundancy_piano_guitar_960",
+   "target_check": "声部冗余",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "expression_removed",
+   "target_check": "表情/奏法记号",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "global_band_5dB",
+   "target_check": "全局频带平衡",
+   "expected": "WARN",
+   "got": "WARN",
+   "pass": true
+  },
+  {
+   "case": "section_band_5dB",
+   "target_check": "分段频带平衡",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "section_rms_3dB",
+   "target_check": "分段 RMS",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "worst_window_7dB",
+   "target_check": "最差 4 小节窗口",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "loud_corr_0.80",
+   "target_check": "响度包络相关",
+   "expected": "WARN",
+   "got": "WARN",
+   "pass": true
+  },
+  {
+   "case": "onset_0.70",
+   "target_check": "onset 包络相关",
+   "expected": "WARN",
+   "got": "WARN",
+   "pass": true
+  },
+  {
+   "case": "onset_0.60",
+   "target_check": "onset 包络相关",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true
+  },
+  {
+   "case": "stereo_narrow",
+   "target_check": "立体声宽度",
+   "expected": "WARN",
+   "got": "WARN",
+   "pass": true
+  }
+ ]
+}

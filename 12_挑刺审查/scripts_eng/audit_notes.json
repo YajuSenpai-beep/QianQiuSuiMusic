@@ -1,0 +1,2824 @@
+{
+ "07_tracks": {
+  "Lead Melody": {
+   "n": 163,
+   "slots_with_note": 163,
+   "coverage": 0.189,
+   "poly_mean_on_active": 1.0,
+   "poly_max": 1,
+   "poly_hist": {
+    "1": 163
+   },
+   "overlap_at_onset": 0,
+   "overlap_frac": 0.0,
+   "dup_same_slot_pitch": 0,
+   "notes_per_bar_mean": 2.26,
+   "pitch_min": 62,
+   "pitch_max": 89,
+   "in_scale_frac": 1.0,
+   "dur_hist": {
+    "1": 56,
+    "2": 37,
+    "6": 28,
+    "3": 18,
+    "4": 8,
+    "10": 4,
+    "13": 3,
+    "12": 3,
+    "9": 2,
+    "15": 1,
+    "20": 1,
+    "11": 1
+   },
+   "dur_mean": 3.48,
+   "frac_dur1": 0.344,
+   "by_section": {
+    "Intro": 2,
+    "A": 10,
+    "B": 31,
+    "C": 12,
+    "D": 18,
+    "E": 88,
+    "Outro": 2
+   }
+  },
+  "Strings": {
+   "n": 379,
+   "slots_with_note": 123,
+   "coverage": 0.142,
+   "poly_mean_on_active": 3.08,
+   "poly_max": 11,
+   "poly_hist": {
+    "1": 42,
+    "2": 18,
+    "3": 20,
+    "4": 11,
+    "5": 9,
+    "6": 16,
+    "9": 1,
+    "7": 4,
+    "11": 1,
+    "8": 1
+   },
+   "overlap_at_onset": 311,
+   "overlap_frac": 0.821,
+   "dup_same_slot_pitch": 0,
+   "notes_per_bar_mean": 5.26,
+   "pitch_min": 41,
+   "pitch_max": 91,
+   "in_scale_frac": 1.0,
+   "dur_hist": {
+    "6": 126,
+    "1": 101,
+    "2": 72,
+    "3": 33,
+    "12": 20,
+    "11": 5,
+    "10": 4,
+    "4": 4,
+    "13": 3,
+    "9": 3,
+    "5": 3,
+    "16": 2
+   },
+   "dur_mean": 4.25,
+   "frac_dur1": 0.266,
+   "by_section": {
+    "A": 6,
+    "B": 30,
+    "C": 4,
+    "D": 39,
+    "E": 295,
+    "Outro": 5
+   }
+  },
+  "Piano": {
+   "n": 1180,
+   "slots_with_note": 370,
+   "coverage": 0.428,
+   "poly_mean_on_active": 3.19,
+   "poly_max": 9,
+   "poly_hist": {
+    "1": 86,
+    "2": 87,
+    "3": 71,
+    "4": 37,
+    "5": 30,
+    "7": 24,
+    "6": 22,
+    "9": 5,
+    "8": 8
+   },
+   "overlap_at_onset": 1060,
+   "overlap_frac": 0.898,
+   "dup_same_slot_pitch": 0,
+   "notes_per_bar_mean": 16.39,
+   "pitch_min": 36,
+   "pitch_max": 79,
+   "in_scale_frac": 0.999,
+   "dur_hist": {
+    "1": 819,
+    "2": 116,
+    "6": 113,
+    "3": 75,
+    "5": 16,
+    "4": 14,
+    "12": 10,
+    "10": 6,
+    "9": 5,
+    "7": 3,
+    "8": 2,
+    "11": 1
+   },
+   "dur_mean": 2.0,
+   "frac_dur1": 0.694,
+   "by_section": {
+    "B": 21,
+    "C": 212,
+    "D": 297,
+    "E": 638,
+    "Outro": 12
+   }
+  },
+  "Guitar": {
+   "n": 1181,
+   "slots_with_note": 474,
+   "coverage": 0.549,
+   "poly_mean_on_active": 2.49,
+   "poly_max": 8,
+   "poly_hist": {
+    "4": 77,
+    "1": 160,
+    "5": 32,
+    "3": 71,
+    "2": 117,
+    "6": 14,
+    "7": 2,
+    "8": 1
+   },
+   "overlap_at_onset": 1035,
+   "overlap_frac": 0.876,
+   "dup_same_slot_pitch": 0,
+   "notes_per_bar_mean": 16.4,
+   "pitch_min": 34,
+   "pitch_max": 82,
+   "in_scale_frac": 1.0,
+   "dur_hist": {
+    "1": 687,
+    "2": 110,
+    "3": 97,
+    "6": 94,
+    "12": 48,
+    "5": 32,
+    "4": 30,
+    "11": 25,
+    "7": 24,
+    "8": 8,
+    "10": 6,
+    "19": 4
+   },
+   "dur_mean": 2.97,
+   "frac_dur1": 0.582,
+   "by_section": {
+    "Intro": 31,
+    "A": 314,
+    "B": 176,
+    "C": 64,
+    "D": 198,
+    "E": 397,
+    "Outro": 1
+   }
+  },
+  "Banjo/Pluck": {
+   "n": 201,
+   "slots_with_note": 154,
+   "coverage": 0.178,
+   "poly_mean_on_active": 1.31,
+   "poly_max": 3,
+   "poly_hist": {
+    "1": 108,
+    "2": 45,
+    "3": 1
+   },
+   "overlap_at_onset": 64,
+   "overlap_frac": 0.318,
+   "dup_same_slot_pitch": 0,
+   "notes_per_bar_mean": 2.79,
+   "pitch_min": 46,
+   "pitch_max": 79,
+   "in_scale_frac": 1.0,
+   "dur_hist": {
+    "1": 188,
+    "2": 8,
+    "12": 2,
+    "11": 1,
+    "3": 1,
+    "6": 1
+   },
+   "dur_mean": 1.23,
+   "frac_dur1": 0.935,
+   "by_section": {
+    "A": 158,
+    "B": 2,
+    "C": 30,
+    "D": 4,
+    "E": 7
+   }
+  },
+  "Bass": {
+   "n": 393,
+   "slots_with_note": 393,
+   "coverage": 0.455,
+   "poly_mean_on_active": 1.0,
+   "poly_max": 1,
+   "poly_hist": {
+    "1": 393
+   },
+   "overlap_at_onset": 0,
+   "overlap_frac": 0.0,
+   "dup_same_slot_pitch": 0,
+   "notes_per_bar_mean": 5.46,
+   "pitch_min": 22,
+   "pitch_max": 43,
+   "in_scale_frac": 0.995,
+   "dur_hist": {
+    "1": 292,
+    "2": 43,
+    "3": 20,
+    "6": 9,
+    "12": 8,
+    "11": 6,
+    "5": 6,
+    "4": 4,
+    "7": 3,
+    "9": 1,
+    "10": 1
+   },
+   "dur_mean": 1.88,
+   "frac_dur1": 0.743,
+   "by_section": {
+    "Intro": 6,
+    "A": 19,
+    "B": 87,
+    "C": 94,
+    "D": 81,
+    "E": 103,
+    "Outro": 3
+   }
+  },
+  "Drums": {
+   "n": 1213,
+   "slots_with_note": 607,
+   "coverage": 0.703,
+   "poly_mean_on_active": 2.0,
+   "poly_max": 5,
+   "poly_hist": {
+    "4": 65,
+    "2": 223,
+    "5": 12,
+    "3": 70,
+    "1": 237
+   },
+   "overlap_at_onset": 606,
+   "overlap_frac": 0.5,
+   "dup_same_slot_pitch": 2,
+   "notes_per_bar_mean": 16.85,
+   "pitch_min": 36,
+   "pitch_max": 54,
+   "by_section": {
+    "Intro": 22,
+    "A": 189,
+    "B": 325,
+    "C": 198,
+    "D": 185,
+    "E": 289,
+    "Outro": 5
+   }
+  }
+ },
+ "07_salience": {
+  "Lead Melody": {
+   "agg": {
+    "n": 163,
+    "weak_rel<0.15": 0.061,
+    "weak_rank<0.25": 0.025,
+    "subharmonic": 0.288,
+    "oct_below": 0.245,
+    "mean_rel": 0.599,
+    "median_rel": 0.592,
+    "frac_rel<0.35": 0.002
+   },
+   "per_section": {
+    "Intro": {
+     "n": 2,
+     "subharmonic": 0.0,
+     "weak_rel": 0.0
+    },
+    "A": {
+     "n": 10,
+     "subharmonic": 0.3,
+     "weak_rel": 0.1
+    },
+    "B": {
+     "n": 31,
+     "subharmonic": 0.613,
+     "weak_rel": 0.097
+    },
+    "C": {
+     "n": 12,
+     "subharmonic": 0.417,
+     "weak_rel": 0.0
+    },
+    "D": {
+     "n": 18,
+     "subharmonic": 0.222,
+     "weak_rel": 0.056
+    },
+    "E": {
+     "n": 88,
+     "subharmonic": 0.17,
+     "weak_rel": 0.057
+    },
+    "Outro": {
+     "n": 2,
+     "subharmonic": 0.5,
+     "weak_rel": 0.0
+    }
+   }
+  },
+  "Strings": {
+   "agg": {
+    "n": 379,
+    "weak_rel<0.15": 0.327,
+    "weak_rank<0.25": 0.021,
+    "subharmonic": 0.53,
+    "oct_below": 0.346,
+    "mean_rel": 0.41,
+    "median_rel": 0.314,
+    "frac_rel<0.35": 0.001
+   },
+   "per_section": {
+    "A": {
+     "n": 6,
+     "subharmonic": 0.5,
+     "weak_rel": 0.0
+    },
+    "B": {
+     "n": 30,
+     "subharmonic": 0.633,
+     "weak_rel": 0.0
+    },
+    "C": {
+     "n": 4,
+     "subharmonic": 0.25,
+     "weak_rel": 0.0
+    },
+    "D": {
+     "n": 39,
+     "subharmonic": 0.333,
+     "weak_rel": 0.051
+    },
+    "E": {
+     "n": 295,
+     "subharmonic": 0.549,
+     "weak_rel": 0.407
+    },
+    "Outro": {
+     "n": 5,
+     "subharmonic": 0.6,
+     "weak_rel": 0.4
+    }
+   }
+  },
+  "Piano": {
+   "agg": {
+    "n": 1180,
+    "weak_rel<0.15": 0.48,
+    "weak_rank<0.25": 0.057,
+    "subharmonic": 0.719,
+    "oct_below": 0.49,
+    "mean_rel": 0.284,
+    "median_rel": 0.171,
+    "frac_rel<0.35": 0.001
+   },
+   "per_section": {
+    "B": {
+     "n": 21,
+     "subharmonic": 0.81,
+     "weak_rel": 0.762
+    },
+    "C": {
+     "n": 212,
+     "subharmonic": 0.797,
+     "weak_rel": 0.462
+    },
+    "D": {
+     "n": 297,
+     "subharmonic": 0.71,
+     "weak_rel": 0.246
+    },
+    "E": {
+     "n": 638,
+     "subharmonic": 0.691,
+     "weak_rel": 0.58
+    },
+    "Outro": {
+     "n": 12,
+     "subharmonic": 0.833,
+     "weak_rel": 0.75
+    }
+   }
+  },
+  "Guitar": {
+   "agg": {
+    "n": 1181,
+    "weak_rel<0.15": 0.578,
+    "weak_rank<0.25": 0.032,
+    "subharmonic": 0.78,
+    "oct_below": 0.506,
+    "mean_rel": 0.234,
+    "median_rel": 0.11,
+    "frac_rel<0.35": 0.001
+   },
+   "per_section": {
+    "Intro": {
+     "n": 31,
+     "subharmonic": 0.677,
+     "weak_rel": 0.548
+    },
+    "A": {
+     "n": 314,
+     "subharmonic": 0.694,
+     "weak_rel": 0.58
+    },
+    "B": {
+     "n": 176,
+     "subharmonic": 0.75,
+     "weak_rel": 0.534
+    },
+    "C": {
+     "n": 64,
+     "subharmonic": 0.859,
+     "weak_rel": 0.578
+    },
+    "D": {
+     "n": 198,
+     "subharmonic": 0.778,
+     "weak_rel": 0.278
+    },
+    "E": {
+     "n": 397,
+     "subharmonic": 0.859,
+     "weak_rel": 0.751
+    },
+    "Outro": {
+     "n": 1,
+     "subharmonic": 0.0,
+     "weak_rel": 0.0
+    }
+   }
+  },
+  "Banjo/Pluck": {
+   "agg": {
+    "n": 201,
+    "weak_rel<0.15": 0.607,
+    "weak_rank<0.25": 0.114,
+    "subharmonic": 0.682,
+    "oct_below": 0.468,
+    "mean_rel": 0.252,
+    "median_rel": 0.073,
+    "frac_rel<0.35": 0.004
+   },
+   "per_section": {
+    "A": {
+     "n": 158,
+     "subharmonic": 0.595,
+     "weak_rel": 0.513
+    },
+    "B": {
+     "n": 2,
+     "subharmonic": 1.0,
+     "weak_rel": 1.0
+    },
+    "C": {
+     "n": 30,
+     "subharmonic": 1.0,
+     "weak_rel": 1.0
+    },
+    "D": {
+     "n": 4,
+     "subharmonic": 1.0,
+     "weak_rel": 0.75
+    },
+    "E": {
+     "n": 7,
+     "subharmonic": 1.0,
+     "weak_rel": 0.857
+    }
+   }
+  },
+  "Bass": {
+   "agg": {
+    "n": 393,
+    "weak_rel<0.15": 0.081,
+    "weak_rank<0.25": 0.003,
+    "subharmonic": 0.153,
+    "oct_below": 0.17,
+    "mean_rel": 0.654,
+    "median_rel": 0.723,
+    "frac_rel<0.35": 0.001
+   },
+   "per_section": {
+    "Intro": {
+     "n": 6,
+     "subharmonic": 0.0,
+     "weak_rel": 0.0
+    },
+    "A": {
+     "n": 19,
+     "subharmonic": 0.0,
+     "weak_rel": 0.053
+    },
+    "B": {
+     "n": 87,
+     "subharmonic": 0.218,
+     "weak_rel": 0.023
+    },
+    "C": {
+     "n": 94,
+     "subharmonic": 0.16,
+     "weak_rel": 0.011
+    },
+    "D": {
+     "n": 81,
+     "subharmonic": 0.062,
+     "weak_rel": 0.025
+    },
+    "E": {
+     "n": 103,
+     "subharmonic": 0.204,
+     "weak_rel": 0.243
+    },
+    "Outro": {
+     "n": 3,
+     "subharmonic": 0.0,
+     "weak_rel": 0.333
+    }
+   }
+  },
+  "Drums": null
+ },
+ "07_cross_part": {
+  "unison_pairs": {
+   "Lead Melody & Strings": 117,
+   "Lead Melody & Piano": 14,
+   "Lead Melody & Guitar": 15,
+   "Strings & Piano": 152,
+   "Strings & Guitar": 127,
+   "Strings & Banjo/Pluck": 1,
+   "Piano & Guitar": 361,
+   "Piano & Banjo/Pluck": 25,
+   "Piano & Bass": 47,
+   "Guitar & Banjo/Pluck": 146,
+   "Guitar & Bass": 10
+  },
+  "same_pc_pairs": {
+   "Lead Melody & Strings": 119,
+   "Lead Melody & Piano": 84,
+   "Lead Melody & Guitar": 96,
+   "Lead Melody & Banjo/Pluck": 7,
+   "Lead Melody & Bass": 27,
+   "Strings & Piano": 157,
+   "Strings & Guitar": 145,
+   "Strings & Banjo/Pluck": 4,
+   "Strings & Bass": 42,
+   "Piano & Guitar": 365,
+   "Piano & Banjo/Pluck": 27,
+   "Piano & Bass": 194,
+   "Guitar & Banjo/Pluck": 130,
+   "Guitar & Bass": 224,
+   "Banjo/Pluck & Bass": 14
+  },
+  "total_unison_events": 1015,
+  "total_same_pc_events": 1635
+ },
+ "v5_parts": {
+  "1 Lead Melody": {
+   "n": 127,
+   "slots_with_note": 127,
+   "coverage": 0.147,
+   "poly_mean_on_active": 1.0,
+   "poly_max": 1,
+   "poly_hist": {
+    "1": 127
+   },
+   "overlap_at_onset": 0,
+   "overlap_frac": 0.0,
+   "dup_same_slot_pitch": 0,
+   "notes_per_bar_mean": 1.76,
+   "pitch_min": 67,
+   "pitch_max": 82,
+   "in_scale_frac": 1.0,
+   "dur_hist": {
+    "1": 31,
+    "6": 27,
+    "3": 20,
+    "2": 19,
+    "4": 7,
+    "9": 5,
+    "8": 4,
+    "13": 3,
+    "10": 3,
+    "12": 2,
+    "15": 1,
+    "20": 1
+   },
+   "dur_mean": 4.57,
+   "frac_dur1": 0.244,
+   "by_section": {
+    "Intro": 2,
+    "A": 10,
+    "B": 28,
+    "C": 9,
+    "D": 13,
+    "E": 65
+   },
+   "raw_note_elements": 183,
+   "attack_events": 127,
+   "pitched_attack_pitches": 127
+  },
+  "2 Strings": {
+   "n": 379,
+   "slots_with_note": 123,
+   "coverage": 0.142,
+   "poly_mean_on_active": 3.08,
+   "poly_max": 11,
+   "poly_hist": {
+    "1": 42,
+    "2": 18,
+    "3": 20,
+    "4": 11,
+    "5": 9,
+    "6": 16,
+    "9": 1,
+    "7": 4,
+    "11": 1,
+    "8": 1
+   },
+   "overlap_at_onset": 311,
+   "overlap_frac": 0.821,
+   "dup_same_slot_pitch": 0,
+   "notes_per_bar_mean": 5.26,
+   "pitch_min": 41,
+   "pitch_max": 91,
+   "in_scale_frac": 1.0,
+   "dur_hist": {
+    "6": 126,
+    "1": 101,
+    "2": 72,
+    "3": 34,
+    "12": 20,
+    "10": 4,
+    "11": 4,
+    "4": 4,
+    "13": 3,
+    "9": 3,
+    "5": 3,
+    "16": 2
+   },
+   "dur_mean": 4.23,
+   "frac_dur1": 0.266,
+   "by_section": {
+    "A": 6,
+    "B": 30,
+    "C": 4,
+    "D": 39,
+    "E": 295,
+    "Outro": 5
+   },
+   "raw_note_elements": 521,
+   "attack_events": 379,
+   "pitched_attack_pitches": 379
+  },
+  "3 Piano": {
+   "n": 1180,
+   "slots_with_note": 370,
+   "coverage": 0.428,
+   "poly_mean_on_active": 3.19,
+   "poly_max": 9,
+   "poly_hist": {
+    "1": 86,
+    "2": 87,
+    "3": 71,
+    "4": 37,
+    "5": 30,
+    "7": 24,
+    "6": 22,
+    "9": 5,
+    "8": 8
+   },
+   "overlap_at_onset": 1060,
+   "overlap_frac": 0.898,
+   "dup_same_slot_pitch": 0,
+   "notes_per_bar_mean": 16.39,
+   "pitch_min": 36,
+   "pitch_max": 79,
+   "in_scale_frac": 0.999,
+   "dur_hist": {
+    "1": 819,
+    "2": 116,
+    "6": 113,
+    "3": 76,
+    "5": 15,
+    "4": 14,
+    "12": 10,
+    "10": 6,
+    "9": 5,
+    "7": 3,
+    "8": 2,
+    "11": 1
+   },
+   "dur_mean": 2.0,
+   "frac_dur1": 0.694,
+   "by_section": {
+    "B": 21,
+    "C": 212,
+    "D": 297,
+    "E": 638,
+    "Outro": 12
+   },
+   "raw_note_elements": 1296,
+   "attack_events": 1180,
+   "pitched_attack_pitches": 1180
+  },
+  "4 Guitar": {
+   "n": 1171,
+   "slots_with_note": 479,
+   "coverage": 0.554,
+   "poly_mean_on_active": 2.44,
+   "poly_max": 8,
+   "poly_hist": {
+    "4": 77,
+    "1": 169,
+    "5": 30,
+    "3": 75,
+    "2": 113,
+    "6": 13,
+    "8": 1,
+    "7": 1
+   },
+   "overlap_at_onset": 1024,
+   "overlap_frac": 0.874,
+   "dup_same_slot_pitch": 14,
+   "notes_per_bar_mean": 16.26,
+   "pitch_min": 41,
+   "pitch_max": 82,
+   "in_scale_frac": 1.0,
+   "dur_hist": {
+    "1": 686,
+    "2": 111,
+    "3": 105,
+    "6": 90,
+    "12": 43,
+    "5": 31,
+    "4": 29,
+    "7": 24,
+    "11": 22,
+    "8": 8,
+    "15": 7,
+    "19": 4
+   },
+   "dur_mean": 2.86,
+   "frac_dur1": 0.586,
+   "by_section": {
+    "Intro": 32,
+    "A": 314,
+    "B": 171,
+    "C": 64,
+    "D": 196,
+    "E": 393,
+    "Outro": 1
+   },
+   "raw_note_elements": 1442,
+   "attack_events": 1171,
+   "pitched_attack_pitches": 1171
+  },
+  "5 Banjo Pluck": {
+   "n": 201,
+   "slots_with_note": 154,
+   "coverage": 0.178,
+   "poly_mean_on_active": 1.31,
+   "poly_max": 3,
+   "poly_hist": {
+    "1": 108,
+    "2": 45,
+    "3": 1
+   },
+   "overlap_at_onset": 64,
+   "overlap_frac": 0.318,
+   "dup_same_slot_pitch": 0,
+   "notes_per_bar_mean": 2.79,
+   "pitch_min": 46,
+   "pitch_max": 79,
+   "in_scale_frac": 1.0,
+   "dur_hist": {
+    "1": 188,
+    "2": 8,
+    "12": 2,
+    "11": 1,
+    "3": 1,
+    "6": 1
+   },
+   "dur_mean": 1.23,
+   "frac_dur1": 0.935,
+   "by_section": {
+    "A": 158,
+    "B": 2,
+    "C": 30,
+    "D": 4,
+    "E": 7
+   },
+   "raw_note_elements": 207,
+   "attack_events": 201,
+   "pitched_attack_pitches": 201
+  },
+  "6 Bass": {
+   "n": 393,
+   "slots_with_note": 393,
+   "coverage": 0.455,
+   "poly_mean_on_active": 1.0,
+   "poly_max": 1,
+   "poly_hist": {
+    "1": 393
+   },
+   "overlap_at_onset": 0,
+   "overlap_frac": 0.0,
+   "dup_same_slot_pitch": 0,
+   "notes_per_bar_mean": 5.46,
+   "pitch_min": 29,
+   "pitch_max": 43,
+   "in_scale_frac": 0.995,
+   "dur_hist": {
+    "1": 292,
+    "2": 43,
+    "3": 20,
+    "6": 9,
+    "12": 8,
+    "11": 6,
+    "5": 6,
+    "4": 4,
+    "7": 3,
+    "9": 1,
+    "10": 1
+   },
+   "dur_mean": 1.88,
+   "frac_dur1": 0.743,
+   "by_section": {
+    "Intro": 6,
+    "A": 19,
+    "B": 87,
+    "C": 94,
+    "D": 81,
+    "E": 103,
+    "Outro": 3
+   },
+   "raw_note_elements": 431,
+   "attack_events": 393,
+   "pitched_attack_pitches": 393
+  },
+  "7 Drums": {
+   "n": 1442,
+   "slots_with_note": 655,
+   "coverage": 0.758,
+   "poly_mean_on_active": 2.2,
+   "poly_max": 6,
+   "poly_hist": {
+    "3": 135,
+    "1": 209,
+    "2": 213,
+    "4": 89,
+    "5": 8,
+    "6": 1
+   },
+   "overlap_at_onset": 787,
+   "overlap_frac": 0.546,
+   "dup_same_slot_pitch": 787,
+   "notes_per_bar_mean": 20.03,
+   "pitch_min": 71,
+   "pitch_max": 71,
+   "by_section": {
+    "Intro": 13,
+    "A": 204,
+    "B": 369,
+    "C": 225,
+    "D": 252,
+    "E": 370,
+    "Outro": 9
+   },
+   "raw_note_elements": 1442,
+   "attack_events": 1442
+  }
+ },
+ "v5_cross_part": {
+  "unison_pairs": {
+   "1 Lead Melody & 2 Strings": 70,
+   "1 Lead Melody & 3 Piano": 13,
+   "1 Lead Melody & 4 Guitar": 15,
+   "2 Strings & 3 Piano": 152,
+   "2 Strings & 4 Guitar": 127,
+   "2 Strings & 5 Banjo Pluck": 1,
+   "3 Piano & 4 Guitar": 320,
+   "3 Piano & 5 Banjo Pluck": 25,
+   "3 Piano & 6 Bass": 88,
+   "4 Guitar & 5 Banjo Pluck": 147,
+   "4 Guitar & 6 Bass": 1
+  },
+  "same_pc_pairs": {
+   "1 Lead Melody & 2 Strings": 90,
+   "1 Lead Melody & 3 Piano": 63,
+   "1 Lead Melody & 4 Guitar": 76,
+   "1 Lead Melody & 5 Banjo Pluck": 4,
+   "1 Lead Melody & 6 Bass": 17,
+   "2 Strings & 3 Piano": 157,
+   "2 Strings & 4 Guitar": 145,
+   "2 Strings & 5 Banjo Pluck": 4,
+   "2 Strings & 6 Bass": 42,
+   "3 Piano & 4 Guitar": 366,
+   "3 Piano & 5 Banjo Pluck": 27,
+   "3 Piano & 6 Bass": 194,
+   "4 Guitar & 5 Banjo Pluck": 130,
+   "4 Guitar & 6 Bass": 226,
+   "5 Banjo Pluck & 6 Bass": 14
+  },
+  "total_unison_events": 959,
+  "total_same_pc_events": 1555
+ },
+ "v5_salience": {
+  "1 Lead Melody": {
+   "agg": {
+    "n": 127,
+    "weak_rel<0.15": 0.126,
+    "weak_rank<0.25": 0.016,
+    "subharmonic": 0.291,
+    "oct_below": 0.26,
+    "mean_rel": 0.58,
+    "median_rel": 0.522,
+    "frac_rel<0.35": 0.002
+   },
+   "per_section": {
+    "Intro": {
+     "n": 2,
+     "subharmonic": 0.0,
+     "weak_rel": 0.0
+    },
+    "A": {
+     "n": 10,
+     "subharmonic": 0.4,
+     "weak_rel": 0.1
+    },
+    "B": {
+     "n": 28,
+     "subharmonic": 0.357,
+     "weak_rel": 0.143
+    },
+    "C": {
+     "n": 9,
+     "subharmonic": 0.222,
+     "weak_rel": 0.0
+    },
+    "D": {
+     "n": 13,
+     "subharmonic": 0.231,
+     "weak_rel": 0.308
+    },
+    "E": {
+     "n": 65,
+     "subharmonic": 0.277,
+     "weak_rel": 0.108
+    }
+   }
+  },
+  "2 Strings": {
+   "agg": {
+    "n": 379,
+    "weak_rel<0.15": 0.327,
+    "weak_rank<0.25": 0.021,
+    "subharmonic": 0.53,
+    "oct_below": 0.346,
+    "mean_rel": 0.41,
+    "median_rel": 0.314,
+    "frac_rel<0.35": 0.001
+   },
+   "per_section": {
+    "A": {
+     "n": 6,
+     "subharmonic": 0.5,
+     "weak_rel": 0.0
+    },
+    "B": {
+     "n": 30,
+     "subharmonic": 0.633,
+     "weak_rel": 0.0
+    },
+    "C": {
+     "n": 4,
+     "subharmonic": 0.25,
+     "weak_rel": 0.0
+    },
+    "D": {
+     "n": 39,
+     "subharmonic": 0.333,
+     "weak_rel": 0.051
+    },
+    "E": {
+     "n": 295,
+     "subharmonic": 0.549,
+     "weak_rel": 0.407
+    },
+    "Outro": {
+     "n": 5,
+     "subharmonic": 0.6,
+     "weak_rel": 0.4
+    }
+   }
+  },
+  "3 Piano": {
+   "agg": {
+    "n": 1180,
+    "weak_rel<0.15": 0.48,
+    "weak_rank<0.25": 0.057,
+    "subharmonic": 0.719,
+    "oct_below": 0.49,
+    "mean_rel": 0.284,
+    "median_rel": 0.171,
+    "frac_rel<0.35": 0.001
+   },
+   "per_section": {
+    "B": {
+     "n": 21,
+     "subharmonic": 0.81,
+     "weak_rel": 0.762
+    },
+    "C": {
+     "n": 212,
+     "subharmonic": 0.797,
+     "weak_rel": 0.462
+    },
+    "D": {
+     "n": 297,
+     "subharmonic": 0.71,
+     "weak_rel": 0.246
+    },
+    "E": {
+     "n": 638,
+     "subharmonic": 0.691,
+     "weak_rel": 0.58
+    },
+    "Outro": {
+     "n": 12,
+     "subharmonic": 0.833,
+     "weak_rel": 0.75
+    }
+   }
+  },
+  "4 Guitar": {
+   "agg": {
+    "n": 1171,
+    "weak_rel<0.15": 0.595,
+    "weak_rank<0.25": 0.032,
+    "subharmonic": 0.794,
+    "oct_below": 0.507,
+    "mean_rel": 0.227,
+    "median_rel": 0.103,
+    "frac_rel<0.35": 0.001
+   },
+   "per_section": {
+    "Intro": {
+     "n": 32,
+     "subharmonic": 0.656,
+     "weak_rel": 0.531
+    },
+    "A": {
+     "n": 314,
+     "subharmonic": 0.694,
+     "weak_rel": 0.58
+    },
+    "B": {
+     "n": 171,
+     "subharmonic": 0.766,
+     "weak_rel": 0.561
+    },
+    "C": {
+     "n": 64,
+     "subharmonic": 0.875,
+     "weak_rel": 0.625
+    },
+    "D": {
+     "n": 196,
+     "subharmonic": 0.847,
+     "weak_rel": 0.362
+    },
+    "E": {
+     "n": 393,
+     "subharmonic": 0.86,
+     "weak_rel": 0.74
+    },
+    "Outro": {
+     "n": 1,
+     "subharmonic": 0.0,
+     "weak_rel": 0.0
+    }
+   }
+  },
+  "5 Banjo Pluck": {
+   "agg": {
+    "n": 201,
+    "weak_rel<0.15": 0.607,
+    "weak_rank<0.25": 0.114,
+    "subharmonic": 0.682,
+    "oct_below": 0.468,
+    "mean_rel": 0.252,
+    "median_rel": 0.073,
+    "frac_rel<0.35": 0.004
+   },
+   "per_section": {
+    "A": {
+     "n": 158,
+     "subharmonic": 0.595,
+     "weak_rel": 0.513
+    },
+    "B": {
+     "n": 2,
+     "subharmonic": 1.0,
+     "weak_rel": 1.0
+    },
+    "C": {
+     "n": 30,
+     "subharmonic": 1.0,
+     "weak_rel": 1.0
+    },
+    "D": {
+     "n": 4,
+     "subharmonic": 1.0,
+     "weak_rel": 0.75
+    },
+    "E": {
+     "n": 7,
+     "subharmonic": 1.0,
+     "weak_rel": 0.857
+    }
+   }
+  },
+  "6 Bass": {
+   "agg": {
+    "n": 393,
+    "weak_rel<0.15": 0.14,
+    "weak_rank<0.25": 0.0,
+    "subharmonic": 0.275,
+    "oct_below": 0.293,
+    "mean_rel": 0.606,
+    "median_rel": 0.631,
+    "frac_rel<0.35": 0.001
+   },
+   "per_section": {
+    "Intro": {
+     "n": 6,
+     "subharmonic": 0.0,
+     "weak_rel": 0.0
+    },
+    "A": {
+     "n": 19,
+     "subharmonic": 0.263,
+     "weak_rel": 0.316
+    },
+    "B": {
+     "n": 87,
+     "subharmonic": 0.368,
+     "weak_rel": 0.161
+    },
+    "C": {
+     "n": 94,
+     "subharmonic": 0.245,
+     "weak_rel": 0.021
+    },
+    "D": {
+     "n": 81,
+     "subharmonic": 0.259,
+     "weak_rel": 0.074
+    },
+    "E": {
+     "n": 103,
+     "subharmonic": 0.262,
+     "weak_rel": 0.252
+    },
+    "Outro": {
+     "n": 3,
+     "subharmonic": 0.0,
+     "weak_rel": 0.333
+    }
+   }
+  }
+ },
+ "v5_drums": {
+  "n_hits_display": 1442,
+  "slots": 655,
+  "per_key_display_pitch": {
+   "71": 1442
+  },
+  "per_section": {
+   "Intro": 13,
+   "A": 204,
+   "B": 369,
+   "C": 225,
+   "D": 252,
+   "E": 370,
+   "Outro": 9
+  },
+  "hits_per_bar_mean_bars5_71": 21.33
+ },
+ "raw_models": {
+  "det": {
+   "electric guitar": {
+    "n": 839,
+    "pmin": 34,
+    "pmax": 79,
+    "dur_median": 0.212,
+    "dur_mean": 0.817,
+    "frac_dur_lt_1eighth": 0.52,
+    "pitch_hist": {
+     "55": 130,
+     "41": 103,
+     "53": 97,
+     "48": 89,
+     "39": 54,
+     "50": 46,
+     "46": 45,
+     "62": 44,
+     "43": 40,
+     "65": 31
+    }
+   },
+   "synth bass": {
+    "n": 420,
+    "pmin": 22,
+    "pmax": 43,
+    "dur_median": 0.204,
+    "dur_mean": 0.406,
+    "frac_dur_lt_1eighth": 0.752,
+    "pitch_hist": {
+     "29": 105,
+     "31": 92,
+     "27": 80,
+     "36": 36,
+     "39": 31,
+     "43": 19,
+     "34": 17,
+     "38": 13,
+     "26": 12,
+     "41": 8
+    }
+   },
+   "piano": {
+    "n": 339,
+    "pmin": 46,
+    "pmax": 74,
+    "dur_median": 0.215,
+    "dur_mean": 0.464,
+    "frac_dur_lt_1eighth": 0.499,
+    "pitch_hist": {
+     "62": 80,
+     "58": 65,
+     "65": 41,
+     "60": 41,
+     "67": 31,
+     "55": 31,
+     "53": 21,
+     "70": 7,
+     "57": 7,
+     "74": 4
+    }
+   },
+   "banjo": {
+    "n": 201,
+    "pmin": 46,
+    "pmax": 79,
+    "dur_median": 0.199,
+    "dur_mean": 0.245,
+    "frac_dur_lt_1eighth": 0.93,
+    "pitch_hist": {
+     "55": 40,
+     "53": 39,
+     "60": 19,
+     "58": 18,
+     "62": 18,
+     "67": 12,
+     "74": 12,
+     "50": 10,
+     "72": 8,
+     "65": 7
+    }
+   },
+   "synth lead": {
+    "n": 130,
+    "pmin": 62,
+    "pmax": 82,
+    "dur_median": 0.653,
+    "dur_mean": 0.942,
+    "frac_dur_lt_1eighth": 0.208,
+    "pitch_hist": {
+     "74": 23,
+     "65": 22,
+     "67": 21,
+     "72": 16,
+     "70": 15,
+     "77": 11,
+     "62": 7,
+     "69": 7,
+     "79": 2,
+     "63": 2
+    }
+   },
+   "string ensemble": {
+    "n": 136,
+    "pmin": 62,
+    "pmax": 91,
+    "dur_median": 0.721,
+    "dur_mean": 1.023,
+    "frac_dur_lt_1eighth": 0.279,
+    "pitch_hist": {
+     "77": 29,
+     "79": 26,
+     "84": 17,
+     "82": 15,
+     "86": 12,
+     "74": 12,
+     "72": 9,
+     "89": 4,
+     "81": 4,
+     "67": 2
+    }
+   },
+   "Drums": {
+    "n": 1213,
+    "pmin": 36,
+    "pmax": 54,
+    "dur_median": 0.1,
+    "dur_mean": 0.1,
+    "frac_dur_lt_1eighth": 1.0,
+    "pitch_hist": {
+     "42": 586,
+     "36": 345,
+     "38": 167,
+     "40": 81,
+     "46": 12,
+     "54": 10,
+     "51": 6,
+     "49": 4,
+     "39": 2
+    }
+   }
+  },
+  "mus": {
+   "drums": {
+    "n": 620,
+    "pmin": 35,
+    "pmax": 75,
+    "dur_median": 0.016,
+    "dur_mean": 0.016,
+    "frac_dur_lt_1eighth": 1.0,
+    "pitch_hist": {
+     "36": 242,
+     "43": 106,
+     "51": 74,
+     "41": 64,
+     "38": 44,
+     "46": 32,
+     "45": 12,
+     "49": 10,
+     "42": 10,
+     "35": 7
+    }
+   },
+   "distorted electric guitar": {
+    "n": 454,
+    "pmin": 36,
+    "pmax": 82,
+    "dur_median": 0.22,
+    "dur_mean": 0.744,
+    "frac_dur_lt_1eighth": 0.273,
+    "pitch_hist": {
+     "55": 53,
+     "48": 53,
+     "41": 47,
+     "67": 35,
+     "53": 33,
+     "50": 32,
+     "62": 29,
+     "60": 26,
+     "43": 22,
+     "58": 16
+    }
+   },
+   "electric bass": {
+    "n": 518,
+    "pmin": 24,
+    "pmax": 36,
+    "dur_median": 0.22,
+    "dur_mean": 0.332,
+    "frac_dur_lt_1eighth": 0.365,
+    "pitch_hist": {
+     "29": 165,
+     "27": 129,
+     "31": 96,
+     "26": 45,
+     "24": 29,
+     "34": 27,
+     "36": 24,
+     "33": 2,
+     "32": 1
+    }
+   },
+   "acoustic piano": {
+    "n": 925,
+    "pmin": 36,
+    "pmax": 79,
+    "dur_median": 0.22,
+    "dur_mean": 0.446,
+    "frac_dur_lt_1eighth": 0.303,
+    "pitch_hist": {
+     "55": 135,
+     "39": 79,
+     "48": 76,
+     "41": 74,
+     "46": 73,
+     "67": 55,
+     "62": 49,
+     "57": 49,
+     "43": 48,
+     "65": 47
+    }
+   },
+   "string ensemble": {
+    "n": 290,
+    "pmin": 41,
+    "pmax": 82,
+    "dur_median": 0.43,
+    "dur_mean": 0.794,
+    "frac_dur_lt_1eighth": 0.155,
+    "pitch_hist": {
+     "67": 32,
+     "62": 31,
+     "53": 26,
+     "65": 23,
+     "50": 20,
+     "41": 18,
+     "60": 17,
+     "58": 17,
+     "74": 14,
+     "55": 13
+    }
+   }
+  },
+  "conda": {
+   "drums": {
+    "n": 812,
+    "pmin": 33,
+    "pmax": 75,
+    "dur_median": 0.016,
+    "dur_mean": 0.016,
+    "frac_dur_lt_1eighth": 1.0,
+    "pitch_hist": {
+     "36": 230,
+     "43": 143,
+     "46": 129,
+     "51": 122,
+     "38": 54,
+     "35": 28,
+     "41": 28,
+     "45": 16,
+     "44": 16,
+     "49": 8
+    }
+   },
+   "distorted electric guitar": {
+    "n": 1212,
+    "pmin": 36,
+    "pmax": 79,
+    "dur_median": 0.22,
+    "dur_mean": 0.455,
+    "frac_dur_lt_1eighth": 0.328,
+    "pitch_hist": {
+     "48": 155,
+     "41": 125,
+     "55": 114,
+     "53": 112,
+     "60": 88,
+     "62": 80,
+     "46": 69,
+     "67": 66,
+     "50": 62,
+     "39": 60
+    }
+   },
+   "electric bass": {
+    "n": 534,
+    "pmin": 24,
+    "pmax": 36,
+    "dur_median": 0.22,
+    "dur_mean": 0.312,
+    "frac_dur_lt_1eighth": 0.363,
+    "pitch_hist": {
+     "29": 191,
+     "27": 136,
+     "31": 95,
+     "26": 36,
+     "34": 26,
+     "36": 26,
+     "24": 22,
+     "33": 2
+    }
+   },
+   "synth lead": {
+    "n": 54,
+    "pmin": 43,
+    "pmax": 70,
+    "dur_median": 0.22,
+    "dur_mean": 0.498,
+    "frac_dur_lt_1eighth": 0.278,
+    "pitch_hist": {
+     "62": 11,
+     "55": 10,
+     "60": 8,
+     "70": 4,
+     "67": 4,
+     "50": 4,
+     "58": 4,
+     "53": 4,
+     "65": 3,
+     "43": 1
+    }
+   },
+   "string ensemble": {
+    "n": 337,
+    "pmin": 22,
+    "pmax": 91,
+    "dur_median": 0.659,
+    "dur_mean": 1.0,
+    "frac_dur_lt_1eighth": 0.056,
+    "pitch_hist": {
+     "67": 53,
+     "62": 49,
+     "65": 38,
+     "55": 25,
+     "74": 21,
+     "60": 18,
+     "69": 15,
+     "72": 15,
+     "70": 14,
+     "79": 13
+    }
+   },
+   "acoustic piano": {
+    "n": 782,
+    "pmin": 21,
+    "pmax": 99,
+    "dur_median": 0.22,
+    "dur_mean": 0.442,
+    "frac_dur_lt_1eighth": 0.343,
+    "pitch_hist": {
+     "55": 118,
+     "39": 73,
+     "41": 72,
+     "48": 62,
+     "62": 60,
+     "46": 59,
+     "53": 40,
+     "43": 36,
+     "58": 33,
+     "57": 32
+    }
+   }
+  }
+ },
+ "melody_v5": {
+  "n": 127,
+  "slots_with_note": 127,
+  "coverage": 0.147,
+  "poly_mean_on_active": 1.0,
+  "poly_max": 1,
+  "poly_hist": {
+   "1": 127
+  },
+  "overlap_at_onset": 0,
+  "overlap_frac": 0.0,
+  "dup_same_slot_pitch": 0,
+  "notes_per_bar_mean": 1.76,
+  "pitch_min": 67,
+  "pitch_max": 82,
+  "in_scale_frac": 1.0,
+  "dur_hist": {
+   "1": 31,
+   "6": 27,
+   "3": 20,
+   "2": 19,
+   "4": 7,
+   "9": 5,
+   "8": 4,
+   "13": 3,
+   "10": 3,
+   "12": 2,
+   "15": 1,
+   "20": 1
+  },
+  "dur_mean": 4.57,
+  "frac_dur1": 0.244,
+  "by_section": {
+   "Intro": 2,
+   "A": 10,
+   "B": 28,
+   "C": 9,
+   "D": 13,
+   "E": 65
+  }
+ },
+ "melody_07_v2": {
+  "n": 163,
+  "slots_with_note": 163,
+  "coverage": 0.189,
+  "poly_mean_on_active": 1.0,
+  "poly_max": 1,
+  "poly_hist": {
+   "1": 163
+  },
+  "overlap_at_onset": 0,
+  "overlap_frac": 0.0,
+  "dup_same_slot_pitch": 0,
+  "notes_per_bar_mean": 2.26,
+  "pitch_min": 62,
+  "pitch_max": 89,
+  "in_scale_frac": 1.0,
+  "dur_hist": {
+   "1": 56,
+   "2": 37,
+   "6": 28,
+   "3": 18,
+   "4": 8,
+   "10": 4,
+   "13": 3,
+   "12": 3,
+   "9": 2,
+   "15": 1,
+   "20": 1,
+   "11": 1
+  },
+  "dur_mean": 3.48,
+  "frac_dur1": 0.344,
+  "by_section": {
+   "Intro": 2,
+   "A": 10,
+   "B": 31,
+   "C": 12,
+   "D": 18,
+   "E": 88,
+   "Outro": 2
+  }
+ },
+ "melody_profiles": [
+  {
+   "label": "v5_viterbi",
+   "n": 127,
+   "pitch_min": 67,
+   "pitch_max": 82,
+   "mean_pitch": 74.23,
+   "leap_ge9": 15,
+   "max_leap": 14,
+   "step_le1": 0.341,
+   "same_repeat_adjacent": 1,
+   "bars_with_any": 51,
+   "bars_empty": 21,
+   "dur8_hist": {
+    "1": 31,
+    "6": 27,
+    "3": 20,
+    "2": 19,
+    "4": 7,
+    "9": 5,
+    "8": 4,
+    "13": 3,
+    "10": 3,
+    "12": 2
+   },
+   "frac_dur1": 0.244,
+   "on_beat_head_frac": 0.646,
+   "rest_gap_hist": {
+    "0": 103,
+    "1": 5,
+    "3": 2,
+    "5": 2,
+    "4": 2,
+    "23": 1,
+    "21": 1,
+    "45": 1
+   },
+   "pc_hist": {
+    "0": 21,
+    "2": 30,
+    "3": 2,
+    "5": 29,
+    "7": 24,
+    "9": 6,
+    "10": 15
+   },
+   "bars_list": [
+    0,
+    3,
+    6,
+    11,
+    12,
+    13,
+    14,
+    18,
+    19,
+    20,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    36,
+    37,
+    38,
+    41,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67
+   ]
+  },
+  {
+   "label": "07_v2",
+   "n": 163,
+   "pitch_min": 62,
+   "pitch_max": 89,
+   "mean_pitch": 74.44,
+   "leap_ge9": 37,
+   "max_leap": 24,
+   "step_le1": 0.42,
+   "same_repeat_adjacent": 25,
+   "bars_with_any": 52,
+   "bars_empty": 20,
+   "dur8_hist": {
+    "1": 56,
+    "2": 37,
+    "6": 28,
+    "3": 18,
+    "4": 8,
+    "10": 4,
+    "13": 3,
+    "12": 3,
+    "9": 2,
+    "15": 1
+   },
+   "frac_dur1": 0.344,
+   "on_beat_head_frac": 0.62,
+   "rest_gap_hist": {
+    "0": 133,
+    "1": 10,
+    "3": 2,
+    "9": 2,
+    "5": 2,
+    "2": 2,
+    "4": 2,
+    "23": 1
+   },
+   "pc_hist": {
+    "0": 26,
+    "2": 35,
+    "3": 2,
+    "5": 43,
+    "7": 32,
+    "9": 7,
+    "10": 18
+   },
+   "bars_list": [
+    0,
+    3,
+    6,
+    11,
+    12,
+    13,
+    14,
+    18,
+    19,
+    20,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    36,
+    37,
+    38,
+    41,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68
+   ]
+  }
+ ],
+ "melody_sources": {
+  "lead_det_all": {
+   "n": 130,
+   "pmin": 62,
+   "pmax": 82,
+   "dur_median": 0.653,
+   "dur_mean": 0.942,
+   "frac_dur_lt_1eighth": 0.208,
+   "pitch_hist": {
+    "74": 23,
+    "65": 22,
+    "67": 21,
+    "72": 16,
+    "70": 15,
+    "77": 11,
+    "62": 7,
+    "69": 7,
+    "79": 2,
+    "63": 2
+   }
+  },
+  "str_det_all": {
+   "n": 136,
+   "pmin": 62,
+   "pmax": 91,
+   "dur_median": 0.721,
+   "dur_mean": 1.023,
+   "frac_dur_lt_1eighth": 0.279,
+   "pitch_hist": {
+    "77": 29,
+    "79": 26,
+    "84": 17,
+    "82": 15,
+    "86": 12,
+    "74": 12,
+    "72": 9,
+    "89": 4,
+    "81": 4,
+    "67": 2
+   }
+  },
+  "mstr_mus_all": {
+   "n": 290,
+   "pmin": 41,
+   "pmax": 82,
+   "dur_median": 0.43,
+   "dur_mean": 0.794,
+   "frac_dur_lt_1eighth": 0.155,
+   "pitch_hist": {
+    "67": 32,
+    "62": 31,
+    "53": 26,
+    "65": 23,
+    "50": 20,
+    "41": 18,
+    "60": 17,
+    "58": 17,
+    "74": 14,
+    "55": 13
+   }
+  },
+  "lead_mus_all": {
+   "n": 0,
+   "pmin": null,
+   "pmax": null,
+   "dur_median": null,
+   "dur_mean": null,
+   "frac_dur_lt_1eighth": null,
+   "pitch_hist": {}
+  },
+  "conda_lead": {
+   "n": 54,
+   "pmin": 43,
+   "pmax": 70,
+   "dur_median": 0.22,
+   "dur_mean": 0.498,
+   "frac_dur_lt_1eighth": 0.278,
+   "pitch_hist": {
+    "62": 11,
+    "55": 10,
+    "60": 8,
+    "70": 4,
+    "67": 4,
+    "50": 4,
+    "58": 4,
+    "53": 4,
+    "65": 3,
+    "43": 1
+   }
+  },
+  "lead_det_pool": {
+   "slots": 107,
+   "pmin": 62,
+   "pmax": 81,
+   "n_below67": 21,
+   "n_above82": 0,
+   "n_in_67_82": 86,
+   "pitch_hist": {
+    "74": 23,
+    "67": 16,
+    "65": 16,
+    "70": 14,
+    "72": 13,
+    "77": 11,
+    "69": 5,
+    "62": 4,
+    "79": 2,
+    "81": 1,
+    "63": 1,
+    "75": 1
+   }
+  },
+  "str_det_pool": {
+   "slots": 89,
+   "pmin": 72,
+   "pmax": 91,
+   "n_below67": 0,
+   "n_above82": 31,
+   "n_in_67_82": 58,
+   "pitch_hist": {
+    "77": 17,
+    "79": 17,
+    "84": 15,
+    "82": 11,
+    "86": 10,
+    "74": 6,
+    "89": 4,
+    "81": 4,
+    "72": 3,
+    "91": 2
+   }
+  },
+  "mstr_mus_pool": {
+   "slots": 76,
+   "pmin": 65,
+   "pmax": 82,
+   "n_below67": 7,
+   "n_above82": 0,
+   "n_in_67_82": 69,
+   "pitch_hist": {
+    "67": 17,
+    "74": 14,
+    "77": 10,
+    "79": 7,
+    "72": 7,
+    "70": 7,
+    "65": 7,
+    "82": 3,
+    "81": 2,
+    "69": 2
+   }
+  }
+ },
+ "melody_fold": {
+  "stats": {
+   "slots": 168,
+   "slots_with_any_fold": 57,
+   "slots_with_p<67": 28,
+   "slots_with_p>82": 31,
+   "slots_fold_collision": 49
+  },
+  "examples": [
+   {
+    "slot": 152,
+    "bar": 12,
+    "pos": 8,
+    "info": {
+     "str_det": [
+      84,
+      72
+     ]
+    }
+   },
+   {
+    "slot": 321,
+    "bar": 26,
+    "pos": 9,
+    "info": {
+     "str_det": [
+      89,
+      77
+     ]
+    }
+   },
+   {
+    "slot": 327,
+    "bar": 27,
+    "pos": 3,
+    "info": {
+     "lead_det": [
+      62,
+      74
+     ],
+     "str_det": [
+      86,
+      74
+     ]
+    }
+   },
+   {
+    "slot": 333,
+    "bar": 27,
+    "pos": 9,
+    "info": {
+     "str_det": [
+      84,
+      72
+     ]
+    }
+   },
+   {
+    "slot": 345,
+    "bar": 28,
+    "pos": 9,
+    "info": {
+     "str_det": [
+      84,
+      72
+     ]
+    }
+   },
+   {
+    "slot": 346,
+    "bar": 28,
+    "pos": 10,
+    "info": {
+     "str_det": [
+      86,
+      74
+     ]
+    }
+   },
+   {
+    "slot": 375,
+    "bar": 31,
+    "pos": 3,
+    "info": {
+     "lead_det": [
+      67,
+      67
+     ],
+     "str_det": [
+      84,
+      72
+     ]
+    }
+   },
+   {
+    "slot": 405,
+    "bar": 33,
+    "pos": 9,
+    "info": {
+     "lead_det": [
+      65,
+      77
+     ],
+     "str_det": [
+      84,
+      72
+     ]
+    }
+   },
+   {
+    "slot": 535,
+    "bar": 44,
+    "pos": 7,
+    "info": {
+     "lead_det": [
+      72,
+      72
+     ],
+     "str_det": [
+      84,
+      72
+     ]
+    }
+   },
+   {
+    "slot": 537,
+    "bar": 44,
+    "pos": 9,
+    "info": {
+     "lead_det": [
+      74,
+      74
+     ],
+     "str_det": [
+      86,
+      74
+     ],
+     "mstr_mus": [
+      77,
+      77
+     ]
+    }
+   },
+   {
+    "slot": 559,
+    "bar": 46,
+    "pos": 7,
+    "info": {
+     "str_det": [
+      84,
+      72
+     ]
+    }
+   },
+   {
+    "slot": 561,
+    "bar": 46,
+    "pos": 9,
+    "info": {
+     "lead_det": [
+      77,
+      77
+     ],
+     "str_det": [
+      86,
+      74
+     ],
+     "mstr_mus": [
+      77,
+      77
+     ]
+    }
+   },
+   {
+    "slot": 567,
+    "bar": 47,
+    "pos": 3,
+    "info": {
+     "lead_det": [
+      74,
+      74
+     ],
+     "str_det": [
+      86,
+      74
+     ],
+     "mstr_mus": [
+      74,
+      74
+     ]
+    }
+   },
+   {
+    "slot": 583,
+    "bar": 48,
+    "pos": 7,
+    "info": {
+     "lead_det": [
+      72,
+      72
+     ],
+     "str_det": [
+      84,
+      72
+     ]
+    }
+   },
+   {
+    "slot": 585,
+    "bar": 48,
+    "pos": 9,
+    "info": {
+     "lead_det": [
+      72,
+      72
+     ],
+     "str_det": [
+      86,
+      74
+     ],
+     "mstr_mus": [
+      74,
+      74
+     ]
+    }
+   },
+   {
+    "slot": 591,
+    "bar": 49,
+    "pos": 3,
+    "info": {
+     "lead_det": [
+      70,
+      70
+     ],
+     "str_det": [
+      89,
+      77
+     ],
+     "mstr_mus": [
+      74,
+      74
+     ]
+    }
+   },
+   {
+    "slot": 597,
+    "bar": 49,
+    "pos": 9,
+    "info": {
+     "lead_det": [
+      74,
+      74
+     ],
+     "str_det": [
+      91,
+      79
+     ],
+     "mstr_mus": [
+      74,
+      74
+     ]
+    }
+   },
+   {
+    "slot": 603,
+    "bar": 50,
+    "pos": 3,
+    "info": {
+     "str_det": [
+      91,
+      79
+     ],
+     "mstr_mus": [
+      77,
+      77
+     ]
+    }
+   },
+   {
+    "slot": 609,
+    "bar": 50,
+    "pos": 9,
+    "info": {
+     "lead_det": [
+      67,
+      67
+     ],
+     "str_det": [
+      89,
+      77
+     ],
+     "mstr_mus": [
+      77,
+      77
+     ]
+    }
+   },
+   {
+    "slot": 611,
+    "bar": 50,
+    "pos": 11,
+    "info": {
+     "lead_det": [
+      74,
+      74
+     ],
+     "str_det": [
+      86,
+      74
+     ]
+    }
+   },
+   {
+    "slot": 613,
+    "bar": 51,
+    "pos": 1,
+    "info": {
+     "lead_det": [
+      72,
+      72
+     ],
+     "str_det": [
+      84,
+      72
+     ]
+    }
+   },
+   {
+    "slot": 615,
+    "bar": 51,
+    "pos": 3,
+    "info": {
+     "lead_det": [
+      74,
+      74
+     ],
+     "str_det": [
+      86,
+      74
+     ],
+     "mstr_mus": [
+      74,
+      74
+     ]
+    }
+   },
+   {
+    "slot": 617,
+    "bar": 51,
+    "pos": 5,
+    "info": {
+     "lead_det": [
+      72,
+      72
+     ],
+     "str_det": [
+      84,
+      72
+     ]
+    }
+   },
+   {
+    "slot": 717,
+    "bar": 59,
+    "pos": 9,
+    "info": {
+     "lead_det": [
+      74,
+      74
+     ],
+     "str_det": [
+      89,
+      77
+     ],
+     "mstr_mus": [
+      77,
+      77
+     ]
+    }
+   },
+   {
+    "slot": 723,
+    "bar": 60,
+    "pos": 3,
+    "info": {
+     "str_det": [
+      86,
+      74
+     ],
+     "mstr_mus": [
+      74,
+      74
+     ]
+    }
+   }
+  ]
+ },
+ "melody_repeat_penalty": {
+  "pool_slots": 168,
+  "adjacent_or_gap1_pairs": 43,
+  "pairs_with_shared_pitch_candidate": 17,
+  "pairs_with_shared_lead_candidate": 8,
+  "output_adjacent_same_pitch": 1,
+  "output_notes": 127
+ },
+ "melody_v5_origin_combos": {
+  "det_lead/det_str/mus_str": {
+   "(True, False, False)": 42,
+   "(False, True, False)": 30,
+   "(True, True, False)": 13,
+   "(False, True, True)": 14,
+   "(True, False, True)": 15,
+   "(True, True, True)": 4,
+   "(False, False, True)": 9
+  }
+ },
+ "melody_vs_accomp": {
+  "n": 127,
+  "same_pitch_same_slot": 86,
+  "same_pc_same_slot": 110,
+  "frac_same_pc": 0.866
+ },
+ "melody_v5_salience": {
+  "mean_rel": 0.58,
+  "median_rel": 0.522,
+  "frac_rel_ge_0.35": 0.717,
+  "frac_rel_lt_0.15": 0.126,
+  "frac_rank_gt_24": 0.268,
+  "notes_rel_lt_0.15": [
+   [
+    177,
+    81,
+    0.14
+   ],
+   [
+    240,
+    70,
+    0.07
+   ],
+   [
+    249,
+    75,
+    0.07
+   ],
+   [
+    283,
+    77,
+    0.04
+   ],
+   [
+    289,
+    77,
+    0.12
+   ],
+   [
+    535,
+    72,
+    0.08
+   ],
+   [
+    559,
+    72,
+    0.05
+   ],
+   [
+    593,
+    77,
+    0.13
+   ],
+   [
+    611,
+    74,
+    0.12
+   ],
+   [
+    613,
+    72,
+    0.1
+   ],
+   [
+    617,
+    72,
+    0.08
+   ],
+   [
+    653,
+    72,
+    0.05
+   ],
+   [
+    673,
+    77,
+    0.1
+   ],
+   [
+    727,
+    77,
+    0.13
+   ],
+   [
+    728,
+    75,
+    0.05
+   ],
+   [
+    812,
+    69,
+    0.11
+   ]
+  ]
+ },
+ "drums": {
+  "det_n": 1213,
+  "mus_n": 620,
+  "det_keys": {
+   "42": 586,
+   "36": 345,
+   "38": 167,
+   "40": 81,
+   "46": 12,
+   "54": 10,
+   "51": 6,
+   "49": 4,
+   "39": 2
+  },
+  "mus_keys": {
+   "36": 242,
+   "43": 106,
+   "51": 74,
+   "41": 64,
+   "38": 44,
+   "46": 32,
+   "45": 12,
+   "49": 10,
+   "42": 10,
+   "35": 7,
+   "57": 5,
+   "44": 2,
+   "54": 2,
+   "39": 1,
+   "40": 1,
+   "59": 1,
+   "60": 1,
+   "61": 1,
+   "62": 1,
+   "64": 1,
+   "69": 1,
+   "73": 1,
+   "75": 1
+  },
+  "det_slots": 607,
+  "mus_slots": 408,
+  "slot_overlap": 388,
+  "slot_jaccard": 0.619,
+  "set_overlap": 270,
+  "union_pre": 1553,
+  "union_plus_fill": 1601,
+  "removed_intro": 21,
+  "removed_intro_by_key": {
+   "39": 1,
+   "42": 6,
+   "57": 2,
+   "54": 1,
+   "49": 2,
+   "38": 5,
+   "44": 1,
+   "40": 3
+  },
+  "intro_hits_after": 17,
+  "intro_hits_after_by_key": {
+   "41": 2,
+   "36": 7,
+   "43": 4,
+   "45": 2,
+   "35": 2
+  },
+  "after_intro_total": 1580,
+  "v5_musicxml_pitch_set_check": "display pitches remapped by DRUM_MAP",
+  "hat_fill_n": 51,
+  "hat_fill_bars_max": 67,
+  "hat_fill_by_section": {
+   "Intro": 3,
+   "A": 2,
+   "C": 4,
+   "D": 1,
+   "E": 41
+  },
+  "hat_fill_slot_already_had_any_drum_hit": 21,
+  "hat_fill_slot_already_had_hh42": 0,
+  "det_only_keys": [],
+  "mus_only_keys": [
+   35,
+   41,
+   43,
+   44,
+   45,
+   57,
+   59,
+   60,
+   61,
+   62,
+   64,
+   69,
+   73,
+   75
+  ],
+  "union_by_key": {
+   "42": 627,
+   "36": 364,
+   "38": 168,
+   "43": 102,
+   "40": 79,
+   "51": 77,
+   "41": 64,
+   "46": 44,
+   "49": 12,
+   "45": 11,
+   "54": 11,
+   "35": 7,
+   "57": 3,
+   "39": 2,
+   "64": 1,
+   "44": 1,
+   "69": 1,
+   "59": 1,
+   "61": 1,
+   "60": 1,
+   "73": 1,
+   "62": 1,
+   "75": 1
+  },
+  "union_hits_per_bar_bars5_71": 23.33,
+  "det_hits_per_bar_bars5_71": 17.75,
+  "mus_hits_per_bar_bars5_71": 8.84,
+  "slots_multi_key_union": 450,
+  "max_hits_same_slot": 19
+ },
+ "range_fix": {
+  "Strings": {
+   "n_moved_up12": 0,
+   "n_above_hi_dropped": 0
+  },
+  "Piano": {
+   "n_moved_up12": 0,
+   "n_above_hi_dropped": 0
+  },
+  "Guitar": {
+   "n_moved_up12": 78,
+   "n_above_hi_dropped": 0,
+   "frac_sal_new_gt_old": 0.295,
+   "mean_sal_old": 0.2582,
+   "mean_sal_new": 0.139,
+   "moved_examples": [
+    [
+     117,
+     38
+    ],
+    [
+     129,
+     39
+    ],
+    [
+     141,
+     36
+    ],
+    [
+     147,
+     38
+    ],
+    [
+     165,
+     38
+    ],
+    [
+     168,
+     38
+    ],
+    [
+     173,
+     38
+    ],
+    [
+     174,
+     38
+    ],
+    [
+     175,
+     38
+    ],
+    [
+     176,
+     38
+    ],
+    [
+     177,
+     34
+    ],
+    [
+     249,
+     39
+    ]
+   ]
+  },
+  "Banjo/Pluck": {
+   "n_moved_up12": 0,
+   "n_above_hi_dropped": 0
+  },
+  "Bass": {
+   "n_moved_up12": 80,
+   "n_above_hi_dropped": 0,
+   "frac_sal_new_gt_old": 0.375,
+   "mean_sal_old": 0.5853,
+   "mean_sal_new": 0.3507,
+   "moved_examples": [
+    [
+     117,
+     26
+    ],
+    [
+     129,
+     27
+    ],
+    [
+     141,
+     24
+    ],
+    [
+     147,
+     26
+    ],
+    [
+     165,
+     26
+    ],
+    [
+     177,
+     22
+    ],
+    [
+     249,
+     27
+    ],
+    [
+     252,
+     27
+    ],
+    [
+     255,
+     27
+    ],
+    [
+     256,
+     27
+    ],
+    [
+     257,
+     27
+    ],
+    [
+     258,
+     27
+    ]
+   ]
+  }
+ },
+ "version_sanity": {
+  "v2": {
+   "size": 1308006,
+   "mtime": 1797670836.6503012
+  },
+  "v3": {
+   "size": 1704032,
+   "mtime": 1797672404.3998377
+  },
+  "v4": {
+   "size": 1699577,
+   "mtime": 1797675642.964564
+  },
+  "v5": {
+   "size": 1699730,
+   "mtime": 1797676925.858059
+  }
+ }
+}

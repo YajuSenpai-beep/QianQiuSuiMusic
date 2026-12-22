@@ -1,0 +1,447 @@
+{
+ "keys": [
+  35,
+  36,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  49,
+  51,
+  54,
+  57,
+  59,
+  60,
+  61,
+  62,
+  64,
+  69,
+  73,
+  75
+ ],
+ "features": [
+  {
+   "gm": 35,
+   "name": "Acoustic Bass Drum",
+   "onset_s": 0.027,
+   "rms_dB": -27.2,
+   "centroid_Hz": 98.0,
+   "flatness": 0.0024,
+   "band_dB": [
+    30.4,
+    17.8,
+    11.0,
+    6.4,
+    -0.2
+   ]
+  },
+  {
+   "gm": 36,
+   "name": "Bass Drum 1",
+   "onset_s": 1.016,
+   "rms_dB": -25.7,
+   "centroid_Hz": 80.0,
+   "flatness": 0.0006,
+   "band_dB": [
+    32.5,
+    16.1,
+    4.5,
+    4.8,
+    -10.7
+   ]
+  },
+  {
+   "gm": 38,
+   "name": "Acoustic Snare",
+   "onset_s": 2.014,
+   "rms_dB": -34.3,
+   "centroid_Hz": 647.0,
+   "flatness": 0.0399,
+   "band_dB": [
+    7.1,
+    22.5,
+    14.1,
+    11.4,
+    5.8
+   ]
+  },
+  {
+   "gm": 39,
+   "name": "Hand Clap",
+   "onset_s": 3.013,
+   "rms_dB": -33.5,
+   "centroid_Hz": 2195.0,
+   "flatness": 0.1427,
+   "band_dB": [
+    0.2,
+    10.0,
+    22.5,
+    20.0,
+    11.5
+   ]
+  },
+  {
+   "gm": 40,
+   "name": "Electric Snare",
+   "onset_s": 4.017,
+   "rms_dB": -37.0,
+   "centroid_Hz": 819.0,
+   "flatness": 0.0425,
+   "band_dB": [
+    4.0,
+    19.5,
+    13.6,
+    9.6,
+    4.7
+   ]
+  },
+  {
+   "gm": 41,
+   "name": "Low Floor Tom",
+   "onset_s": 5.016,
+   "rms_dB": -31.7,
+   "centroid_Hz": 173.0,
+   "flatness": 0.0033,
+   "band_dB": [
+    25.5,
+    19.7,
+    12.4,
+    8.1,
+    -6.7
+   ]
+  },
+  {
+   "gm": 42,
+   "name": "Closed Hi-Hat",
+   "onset_s": 6.014,
+   "rms_dB": -45.3,
+   "centroid_Hz": 6266.0,
+   "flatness": 0.2619,
+   "band_dB": [
+    -9.8,
+    -1.9,
+    -0.7,
+    9.4,
+    10.2
+   ]
+  },
+  {
+   "gm": 43,
+   "name": "High Floor Tom",
+   "onset_s": 7.012,
+   "rms_dB": -30.3,
+   "centroid_Hz": 197.0,
+   "flatness": 0.0044,
+   "band_dB": [
+    27.0,
+    21.0,
+    15.0,
+    8.7,
+    -2.2
+   ]
+  },
+  {
+   "gm": 44,
+   "name": "Pedal Hi-Hat",
+   "onset_s": 8.017,
+   "rms_dB": -44.0,
+   "centroid_Hz": 4594.0,
+   "flatness": 0.2923,
+   "band_dB": [
+    -7.6,
+    8.1,
+    4.2,
+    8.2,
+    10.1
+   ]
+  },
+  {
+   "gm": 45,
+   "name": "Low Tom",
+   "onset_s": 9.009,
+   "rms_dB": -32.8,
+   "centroid_Hz": 134.0,
+   "flatness": 0.0017,
+   "band_dB": [
+    25.0,
+    15.7,
+    7.3,
+    2.0,
+    -7.4
+   ]
+  },
+  {
+   "gm": 46,
+   "name": "Open Hi-Hat",
+   "onset_s": 10.014,
+   "rms_dB": -41.5,
+   "centroid_Hz": 5248.0,
+   "flatness": 0.1454,
+   "band_dB": [
+    -8.4,
+    4.1,
+    10.4,
+    11.8,
+    13.4
+   ]
+  },
+  {
+   "gm": 49,
+   "name": "Crash Cymbal 1",
+   "onset_s": 11.024,
+   "rms_dB": -35.8,
+   "centroid_Hz": 4221.0,
+   "flatness": 0.1243,
+   "band_dB": [
+    -20.1,
+    4.0,
+    14.7,
+    20.7,
+    15.7
+   ]
+  },
+  {
+   "gm": 51,
+   "name": "Ride Cymbal 1",
+   "onset_s": 12.039,
+   "rms_dB": -42.8,
+   "centroid_Hz": 5041.0,
+   "flatness": 0.1714,
+   "band_dB": [
+    -22.4,
+    -0.9,
+    3.2,
+    13.4,
+    11.0
+   ]
+  },
+  {
+   "gm": 54,
+   "name": "Tambourine",
+   "onset_s": 13.021,
+   "rms_dB": -39.5,
+   "centroid_Hz": 5954.0,
+   "flatness": 0.0474,
+   "band_dB": [
+    -21.3,
+    -16.2,
+    -6.4,
+    15.9,
+    15.4
+   ]
+  },
+  {
+   "gm": 57,
+   "name": "Crash Cymbal 2",
+   "onset_s": 14.019,
+   "rms_dB": -37.1,
+   "centroid_Hz": 4822.0,
+   "flatness": 0.1961,
+   "band_dB": [
+    -24.8,
+    3.5,
+    13.2,
+    18.4,
+    16.5
+   ]
+  },
+  {
+   "gm": 59,
+   "name": "Ride Cymbal 2",
+   "onset_s": 15.052,
+   "rms_dB": -44.4,
+   "centroid_Hz": 6554.0,
+   "flatness": 0.1748,
+   "band_dB": [
+    -24.4,
+    -9.1,
+    2.7,
+    9.3,
+    11.9
+   ]
+  },
+  {
+   "gm": 60,
+   "name": "Hi Bongo",
+   "onset_s": 16.016,
+   "rms_dB": -44.2,
+   "centroid_Hz": 1165.0,
+   "flatness": 0.0157,
+   "band_dB": [
+    -11.7,
+    -1.2,
+    12.9,
+    4.1,
+    -11.1
+   ]
+  },
+  {
+   "gm": 61,
+   "name": "Low Bongo",
+   "onset_s": 17.014,
+   "rms_dB": -36.8,
+   "centroid_Hz": 682.0,
+   "flatness": 0.002,
+   "band_dB": [
+    -7.3,
+    5.4,
+    20.8,
+    -0.2,
+    -15.5
+   ]
+  },
+  {
+   "gm": 62,
+   "name": "Mute Hi Conga",
+   "onset_s": 18.019,
+   "rms_dB": -45.8,
+   "centroid_Hz": 999.0,
+   "flatness": 0.0116,
+   "band_dB": [
+    -9.4,
+    -5.2,
+    11.9,
+    -2.3,
+    -14.3
+   ]
+  },
+  {
+   "gm": 64,
+   "name": "Low Conga",
+   "onset_s": 19.017,
+   "rms_dB": -31.4,
+   "centroid_Hz": 260.0,
+   "flatness": 0.0004,
+   "band_dB": [
+    1.7,
+    26.9,
+    6.3,
+    -6.4,
+    -12.3
+   ]
+  },
+  {
+   "gm": 69,
+   "name": "Cabasa",
+   "onset_s": 20.027,
+   "rms_dB": -42.4,
+   "centroid_Hz": 7490.0,
+   "flatness": 0.1738,
+   "band_dB": [
+    -19.7,
+    -15.9,
+    -11.5,
+    10.3,
+    13.9
+   ]
+  },
+  {
+   "gm": 73,
+   "name": "Short Güiro",
+   "onset_s": 21.014,
+   "rms_dB": -38.4,
+   "centroid_Hz": 4171.0,
+   "flatness": 0.0863,
+   "band_dB": [
+    -21.9,
+    -13.6,
+    9.9,
+    19.1,
+    6.9
+   ]
+  },
+  {
+   "gm": 75,
+   "name": "Claves",
+   "onset_s": 22.018,
+   "rms_dB": -45.3,
+   "centroid_Hz": 2171.0,
+   "flatness": 0.0036,
+   "band_dB": [
+    -25.9,
+    -21.2,
+    -2.4,
+    12.6,
+    -15.6
+   ]
+  }
+ ],
+ "pairwise_cosine": {
+  "min": 0.023,
+  "median": 0.242,
+  "max": 0.98
+ },
+ "clusters_cos_ge_0.90": [
+  [
+   "Acoustic Bass Drum(35)",
+   "Bass Drum 1(36)"
+  ],
+  [
+   "Acoustic Snare(38)"
+  ],
+  [
+   "Hand Clap(39)"
+  ],
+  [
+   "Electric Snare(40)"
+  ],
+  [
+   "Low Floor Tom(41)"
+  ],
+  [
+   "Closed Hi-Hat(42)"
+  ],
+  [
+   "High Floor Tom(43)",
+   "Low Tom(45)"
+  ],
+  [
+   "Pedal Hi-Hat(44)"
+  ],
+  [
+   "Open Hi-Hat(46)"
+  ],
+  [
+   "Crash Cymbal 1(49)"
+  ],
+  [
+   "Ride Cymbal 1(51)"
+  ],
+  [
+   "Tambourine(54)"
+  ],
+  [
+   "Crash Cymbal 2(57)"
+  ],
+  [
+   "Ride Cymbal 2(59)"
+  ],
+  [
+   "Hi Bongo(60)"
+  ],
+  [
+   "Low Bongo(61)"
+  ],
+  [
+   "Mute Hi Conga(62)"
+  ],
+  [
+   "Low Conga(64)"
+  ],
+  [
+   "Cabasa(69)"
+  ],
+  [
+   "Short Güiro(73)"
+  ],
+  [
+   "Claves(75)"
+  ]
+ ],
+ "n_clusters": 21
+}

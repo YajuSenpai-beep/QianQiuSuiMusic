@@ -1,0 +1,13 @@
+{
+ "spatial_mix": {
+  "corr_LR": 0.447,
+  "side_over_mid": 0.388,
+  "rms_dB_stereo": -13.0,
+  "peak": 0.99,
+  "mid_from_full_musescore_wav": true
+ },
+ "orig_stereo_rms_segment": -12.79,
+ "target_side_mid": 0.389,
+ "mp3_side_over_mid": 0.135,
+ "side_energy_scale": 1.66
+}

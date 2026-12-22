@@ -1,0 +1,57 @@
+{
+ "n_tests": 10,
+ "n_pass": 10,
+ "n_fail": 0,
+ "tests": [
+  {
+   "test": "lead_identical_v10_v11",
+   "pass": true,
+   "detail": "276"
+  },
+  {
+   "test": "drums_identical_v10_v11",
+   "pass": true,
+   "detail": "1186"
+  },
+  {
+   "test": "strings_piano_banjo_bass_identical_v10_v11",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "guitar_reduced_vs_v10",
+   "pass": true,
+   "detail": "950->514"
+  },
+  {
+   "test": "no_piano_guitar_unison_pair",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "test": "expression_marks_present",
+   "pass": true,
+   "detail": "{'dynamics_direction': 23, 'wedge': 4, 'articulations': 133, 'staccato': 0, 'accent': 76, 'tenuto': 97, 'slur': 108, 'pedal': 88, 'fermata': 0, 'tie_start': 956, 'tie_stop': 892}"
+  },
+  {
+   "test": "v11_measures_ok",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "v11_part_count_7",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "test": "v11_melody_232",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "v11_drums_stats_same_v10",
+   "pass": true,
+   "detail": "1186"
+  }
+ ]
+}

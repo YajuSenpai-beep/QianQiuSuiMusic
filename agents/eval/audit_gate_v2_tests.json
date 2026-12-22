@@ -1,0 +1,210 @@
+{
+ "n_cases": 24,
+ "n_pass": 24,
+ "n_fail": 0,
+ "baseline_scan": {
+  "top1": 79.3,
+  "weak": 13.6,
+  "harmony": 0.701,
+  "doubled": 0.0,
+  "empty_bars": 2,
+  "p90": 12.0,
+  "drums_E_slots": 136,
+  "dynamics": 23
+ },
+ "cases": [
+  {
+   "case": "baseline_statuses_match_v11_audit",
+   "target_check": "original 19 gates",
+   "expected": "identical statuses",
+   "got": "identical",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "case": "baseline_new_drum_density_gate_PASS",
+   "target_check": "鼓分段落活跃槽密度（A–E 各段 ≥50% 八分槽，诊断门禁）",
+   "expected": "PASS",
+   "got": "PASS",
+   "pass": true,
+   "note": "0 段低于 50%"
+  },
+  {
+   "case": "production_checks_reproduce_v11",
+   "target_check": "7 production gates",
+   "expected": "identical",
+   "got": "identical",
+   "pass": true,
+   "note": "7 checks"
+  },
+  {
+   "case": "melody_shuffle",
+   "target_check": "主旋律 top1",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true,
+   "note": "top1 79.3 -> 6.9"
+  },
+  {
+   "case": "melody_octave_up_12",
+   "target_check": "主旋律 top1",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true,
+   "note": "top1 79.3 -> 2.6"
+  },
+  {
+   "case": "melody_delete_high_support",
+   "target_check": "主旋律 top1 + 旋律空小节数",
+   "expected": "FAIL / FAIL",
+   "got": "FAIL / FAIL",
+   "pass": true,
+   "note": "removed 203 high-support notes; top1 -> 0.0"
+  },
+  {
+   "case": "single_note_octave_targeted_no_false_alarm",
+   "target_check": "逐音 CQT 支撑（单音）+ 无门禁状态翻转",
+   "expected": "rel drops; no status change",
+   "got": "rel 1.0->0.242; diff={'主旋律音为原曲中音区最强峰比例 (top1)': ('PASS', 'PASS', '79.3%', '78.9%')}",
+   "pass": true,
+   "note": "slot 9 midi 67->79"
+  },
+  {
+   "case": "chord_root_transpose6",
+   "target_check": "和声逐拍余弦",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true,
+   "note": "harmony 0.701 -> 0.411"
+  },
+  {
+   "case": "chord_quality_flip",
+   "target_check": "和声逐拍余弦 + 弱音频证据",
+   "expected": "harmony ↓≥0.01 & weak=WARN",
+   "got": "harmony -0.016; weak=WARN",
+   "pass": true,
+   "note": "0.701 -> 0.685"
+  },
+  {
+   "case": "delete_drum_segment_bars52_59",
+   "target_check": "鼓分段落活跃槽密度（新门禁）",
+   "expected": "FAIL; E slots drops ≥40%",
+   "got": "FAIL; E slots 136->70",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "case": "delete_one_drum_bar_no_false_alarm",
+   "target_check": "鼓分段落活跃槽密度",
+   "expected": "PASS; no status change",
+   "got": "PASS; diff={}",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "case": "delete_one_drum_hit_no_false_alarm",
+   "target_check": "鼓分段落活跃槽密度",
+   "expected": "PASS; no status change",
+   "got": "PASS; diff={}",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "case": "noise_inject_150_weak_WARN",
+   "target_check": "有音高音符弱音频证据",
+   "expected": "WARN",
+   "got": "WARN",
+   "pass": true,
+   "note": "weak 13.6 -> 18.3 (+150 notes)"
+  },
+  {
+   "case": "noise_inject_500_weak_FAIL",
+   "target_check": "有音高音符弱音频证据",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true,
+   "note": "weak 13.6 -> 27.5 (+500 notes)"
+  },
+  {
+   "case": "melody_doubling_piano",
+   "target_check": "旋律被伴奏同音叠奏 + 声部冗余",
+   "expected": "FAIL / FAIL",
+   "got": "FAIL / FAIL",
+   "pass": true,
+   "note": "doubled 100.0% p90=13.0"
+  },
+  {
+   "case": "dynamics_only_notation_invariant",
+   "target_check": "all notation gates",
+   "expected": "no status/value change; dynamics +1",
+   "got": "diff={}; dynamics 23->24",
+   "pass": true,
+   "note": "production block passed to build_checks is unchanged; actual loudness effect requires render"
+  },
+  {
+   "case": "expression_removed",
+   "target_check": "表情/奏法记号",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "case": "tiny_change_no_false_alarm",
+   "target_check": "all gates",
+   "expected": "no status/value change",
+   "got": "diff={}",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "case": "empty_energetic_beat",
+   "target_check": "谱面空白拍对应原曲有声",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true,
+   "note": "energetic_empty=[208]"
+  },
+  {
+   "case": "measure_ql_broken",
+   "target_check": "小节结构",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "case": "drum_mapping_missing",
+   "target_check": "鼓 MusicXML 键位映射",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "case": "drum_overstack_7_keys",
+   "target_check": "鼓槽物理合理性",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "pass": true,
+   "note": "max_keys_per_slot=7, slots_ge5=1"
+  },
+  {
+   "case": "drum_nonkit_key",
+   "target_check": "鼓键位均在常规鼓组",
+   "expected": "WARN",
+   "got": "WARN",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "case": "production_independent_of_pitch_mutation",
+   "target_check": "7 production gates",
+   "expected": "identical",
+   "got": "identical",
+   "pass": true,
+   "note": ""
+  }
+ ],
+ "note": "EC slot-cache CQT is a frozen approximation of audit_score's audio CQT; baseline support values differ slightly from v11_audit.json (top1 79.3 vs 69.4) but statuses match. Production checks use the real v11_audit.json production block."
+}

@@ -962,6 +962,29 @@ def build_checks(audit):
         checks.append({"name": "立体声宽度（corr_LR 接近原曲 ±0.15）", "value": st["mock"]["corr_LR"],
                        "detail": f"orig corr={st['orig']['corr_LR']} side/mid={st['orig']['side_over_mid']}; mock side/mid={st['mock']['side_over_mid']}",
                        "status": "PASS" if abs(st["mock"]["corr_LR"] - st["orig"]["corr_LR"]) <= 0.15 else "WARN"})
+    # v12 diagnostic gate (Agent E, 2026-12-22): catch deleted/empty drum sections. Appended after the
+    # original 19 gates so their names/order/values are unchanged. Missing section_slots (synthetic
+    # legacy audit dicts) is treated as PASS (n/a) to keep historical unit-test fixtures valid.
+    sec_slots = d.get("section_slots") if d else None
+    if sec_slots:
+        n_bars = {nm: z - a + 1 for nm, a, z in SECTIONS}
+        ratios = {}
+        bad = []
+        for nm in ("A", "B", "C", "D", "E"):
+            total = n_bars[nm] * 12
+            got = sec_slots.get(nm, 0)
+            ratios[nm] = round(got / total, 3) if total else 0.0
+            if total and got < 0.5 * total:
+                bad.append(nm)
+        checks.append({"name": "鼓分段落活跃槽密度（A–E 各段 ≥50% 八分槽，诊断门禁）",
+                       "value": f"{len(bad)} 段低于 50%",
+                       "detail": {"ratios": ratios, "failed_sections": bad, "threshold": 0.5},
+                       "status": "PASS" if not bad else "FAIL"})
+    else:
+        checks.append({"name": "鼓分段落活跃槽密度（A–E 各段 ≥50% 八分槽，诊断门禁）",
+                       "value": "n/a",
+                       "detail": "section_slots missing (synthetic/legacy audit); skipped",
+                       "status": "PASS"})
     return checks
 
 

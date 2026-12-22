@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "qianqiugolden/v1",
+  "title": "千秋岁金/银标标注文件格式",
+  "description": "逐拍/逐音标注格式。label=human 的文件在 golden/human/ 下按小节覆盖 silver；label=silver 为多证据共识（不是真值），必须带 confidence/evidence/provenance 与 review 标记。网格：72 小节 × 12 个八分槽 = 864 槽；slot 为全局八分槽，bar 为 0 起小节号，beat 为小节内拍号 0..3（beat_in_bar 1..4），slot_in_bar 0..11；原曲时间 t_orig_s = 0.48332 + slot * 0.21506。",
+  "type": "object",
+  "required": ["schema", "label", "section", "bars", "targets"],
+  "properties": {
+    "schema": {"const": "qianqiugolden/v1"},
+    "label": {"enum": ["silver", "human"]},
+    "label_note": {"type": "string"},
+    "section": {"type": "string"},
+    "bars": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "integer", "minimum": 0, "maximum": 71}},
+    "slots": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "integer"}},
+    "annotator": {"type": "string"},
+    "date": {"type": "string"},
+    "notes": {"type": "string"},
+    "generator": {"type": "string"},
+    "inputs": {"type": "array", "items": {"type": "string"}},
+    "counts": {"type": "object"},
+    "targets": {
+      "type": "object",
+      "properties": {
+        "melody": {
+          "type": "object",
+          "properties": {
+            "part": {"type": "string", "default": "1 Lead Melody"},
+            "notes": {"type": "array", "items": {"$ref": "#/$defs/note"}}
+          },
+          "required": ["notes"]
+        },
+        "bass": {
+          "type": "object",
+          "properties": {
+            "part": {"type": "string", "default": "6 Bass"},
+            "notes": {"type": "array", "items": {"$ref": "#/$defs/note"}}
+          },
+          "required": ["notes"]
+        },
+        "chords": {
+          "type": "object",
+          "properties": {
+            "chords": {"type": "array", "items": {"$ref": "#/$defs/chord"}}
+          },
+          "required": ["chords"]
+        },
+        "drums": {
+          "type": "object",
+          "properties": {
+            "slots": {"type": "array", "items": {"$ref": "#/$defs/drum_slot"}},
+            "hits": {"type": "array", "items": {"$ref": "#/$defs/drum_hit"}}
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "provenance": {"type": "array", "items": {"type": "string"}},
+    "note": {
+      "type": "object",
+      "required": ["bar", "slot", "midi", "source", "confidence", "evidence", "provenance", "label"],
+      "properties": {
+        "bar": {"type": "integer", "minimum": 0, "maximum": 71},
+        "beat": {"type": "integer", "minimum": 0, "maximum": 3},
+        "beat_in_bar": {"type": "integer", "minimum": 1, "maximum": 4},
+        "slot": {"type": "integer", "minimum": 0, "maximum": 863, "description": "全局起音八分槽"},
+        "slot_in_bar": {"type": "integer", "minimum": 0, "maximum": 11},
+        "start_slot": {"type": "integer"},
+        "end_slot": {"type": "integer", "description": "结束八分槽（不含）"},
+        "end_slots": {"type": "integer", "description": "时值（八分槽数）"},
+        "midi": {"type": "integer", "minimum": 0, "maximum": 127},
+        "pitch": {"type": "string"},
+        "t_orig_s": {"type": "number"},
+        "source": {"type": "string"},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "evidence": {"type": "array", "items": {"type": "string"}},
+        "provenance": {"$ref": "#/$defs/provenance"},
+        "label": {"enum": ["silver", "human"]},
+        "flags": {"type": "array", "items": {"type": "string"}},
+        "review": {"type": "boolean"},
+        "review_reasons": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "chord": {
+      "type": "object",
+      "required": ["bar", "beat", "beat_in_bar", "slot", "root_pc", "quality", "source", "confidence", "evidence", "provenance", "label"],
+      "properties": {
+        "bar": {"type": "integer", "minimum": 0, "maximum": 71},
+        "beat": {"type": "integer", "minimum": 0, "maximum": 287, "description": "全局拍（=bar*4+beat_in_bar-1）"},
+        "beat_in_bar": {"type": "integer", "minimum": 1, "maximum": 4},
+        "slot": {"type": "integer", "description": "该拍起始八分槽 = beat*3"},
+        "t_orig_s": {"type": "number"},
+        "root_pc": {"type": "integer", "minimum": 0, "maximum": 11},
+        "root_name": {"type": "string"},
+        "quality": {"enum": ["maj", "min", "5", "dim"]},
+        "chord": {"type": "string"},
+        "bass_pc": {"type": ["integer", "null"], "minimum": 0, "maximum": 11},
+        "bass_name": {"type": ["string", "null"]},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "evidence": {"type": "array", "items": {"type": "string"}},
+        "provenance": {"$ref": "#/$defs/provenance"},
+        "source": {"type": "string"},
+        "label": {"enum": ["silver", "human"]},
+        "flags": {"type": "array", "items": {"type": "string"}},
+        "review": {"type": "boolean"},
+        "review_reasons": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "drum_hit": {
+      "type": "object",
+      "required": ["bar", "beat", "beat_in_bar", "slot", "drum_key", "source", "confidence", "evidence", "provenance", "label"],
+      "properties": {
+        "bar": {"type": "integer", "minimum": 0, "maximum": 71},
+        "beat": {"type": "integer", "minimum": 0, "maximum": 3},
+        "beat_in_bar": {"type": "integer", "minimum": 1, "maximum": 4},
+        "slot": {"type": "integer", "minimum": 0, "maximum": 863},
+        "slot_in_bar": {"type": "integer", "minimum": 0, "maximum": 11},
+        "t_orig_s": {"type": "number"},
+        "drum_key": {"type": "integer", "minimum": 0, "maximum": 127, "description": "GM 鼓键（canonical）"},
+        "family": {"type": "string"},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "evidence": {"type": "array", "items": {"type": "string"}},
+        "provenance": {"$ref": "#/$defs/provenance"},
+        "source": {"type": "string"},
+        "label": {"enum": ["silver", "human"]},
+        "flags": {"type": "array", "items": {"type": "string"}},
+        "review": {"type": "boolean"},
+        "review_reasons": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "drum_slot": {
+      "type": "object",
+      "required": ["bar", "beat", "beat_in_bar", "slot", "keys", "source", "confidence", "evidence", "provenance", "label"],
+      "properties": {
+        "bar": {"type": "integer"},
+        "beat": {"type": "integer"},
+        "beat_in_bar": {"type": "integer"},
+        "slot": {"type": "integer"},
+        "slot_in_bar": {"type": "integer"},
+        "t_orig_s": {"type": "number"},
+        "keys": {"type": "array", "items": {"type": "integer"}, "description": "该槽键位集合（canonical GM）"},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "evidence": {"type": "array", "items": {"type": "string"}},
+        "provenance": {"$ref": "#/$defs/provenance"},
+        "source": {"type": "string"},
+        "label": {"enum": ["silver", "human"]},
+        "flags": {"type": "array", "items": {"type": "string"}},
+        "review": {"type": "boolean"},
+        "review_reasons": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}

@@ -1,0 +1,6101 @@
+{
+ "schema": "qianqiugolden_review/v1",
+ "label": "silver",
+ "note": "Silver review queue: low-confidence / conflicting / single-source labels for human listening checks.",
+ "n_items": 235,
+ "items": [
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 9,
+   "beat_in_bar": 2,
+   "slot": 112,
+   "slot_in_bar": 4,
+   "t_orig_s": 24.57,
+   "midi": 48,
+   "pitch": "C3",
+   "confidence": 0.325,
+   "issue": "low_cqt,low_support",
+   "evidence": [
+    "vote_weight=0.7/0.7",
+    "support_frac=1.0",
+    "lead_sources=1",
+    "bridge_tracks=0",
+    "cqt_rel=0.175 (rank 19, own register)",
+    "cqt_mid_top1=60"
+   ],
+   "provenance": [
+    "condA_synth_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 9,
+   "beat_in_bar": 2,
+   "slot": 113,
+   "slot_in_bar": 5,
+   "t_orig_s": 24.785,
+   "midi": 55,
+   "pitch": "G3",
+   "confidence": 0.448,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=0.88/1.58",
+    "support_frac=0.56",
+    "lead_sources=0",
+    "bridge_tracks=4",
+    "cqt_rel=0.389 (rank 6, own register)",
+    "cqt_mid_top1=69",
+    "runner_up=midi 50 (weight 0.7)"
+   ],
+   "provenance": [
+    "bridge:dettato:electric guitar",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 9,
+   "beat_in_bar": 3,
+   "slot": 114,
+   "slot_in_bar": 6,
+   "t_orig_s": 25.0,
+   "midi": 55,
+   "pitch": "G3",
+   "confidence": 0.528,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.7",
+    "support_frac=0.59",
+    "lead_sources=0",
+    "bridge_tracks=6",
+    "cqt_rel=0.657 (rank 14, own register)",
+    "cqt_mid_top1=67",
+    "runner_up=midi 50 (weight 0.7)",
+    "vote_weight=0.88/1.58",
+    "support_frac=0.56",
+    "bridge_tracks=4",
+    "cqt_rel=0.851 (rank 4, own register)",
+    "cqt_mid_top1=62"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:dettato:electric guitar",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 10,
+   "beat_in_bar": 1,
+   "slot": 121,
+   "slot_in_bar": 1,
+   "t_orig_s": 26.506,
+   "midi": 53,
+   "pitch": "F3",
+   "confidence": 0.332,
+   "issue": "low_cqt,low_support",
+   "evidence": [
+    "vote_weight=0.7/0.7",
+    "support_frac=1.0",
+    "lead_sources=1",
+    "bridge_tracks=0",
+    "cqt_rel=0.214 (rank 18, own register)",
+    "cqt_mid_top1=65"
+   ],
+   "provenance": [
+    "condA_synth_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 11,
+   "beat_in_bar": 1,
+   "slot": 133,
+   "slot_in_bar": 1,
+   "t_orig_s": 29.086,
+   "midi": 53,
+   "pitch": "F3",
+   "confidence": 0.327,
+   "issue": "low_cqt,low_support",
+   "evidence": [
+    "vote_weight=0.7/0.7",
+    "support_frac=1.0",
+    "lead_sources=1",
+    "bridge_tracks=0",
+    "cqt_rel=0.187 (rank 21, own register)",
+    "cqt_mid_top1=65"
+   ],
+   "provenance": [
+    "condA_synth_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 11,
+   "beat_in_bar": 2,
+   "slot": 135,
+   "slot_in_bar": 3,
+   "t_orig_s": 29.516,
+   "midi": 60,
+   "pitch": "C4",
+   "confidence": 0.457,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=0.66/1.36",
+    "support_frac=0.49",
+    "lead_sources=0",
+    "bridge_tracks=3",
+    "cqt_rel=0.627 (rank 4, own register)",
+    "cqt_mid_top1=64",
+    "runner_up=midi 50 (weight 0.7)"
+   ],
+   "provenance": [
+    "bridge:dettato:electric guitar",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 11,
+   "beat_in_bar": 2,
+   "slot": 137,
+   "slot_in_bar": 5,
+   "t_orig_s": 29.947,
+   "midi": 62,
+   "pitch": "D4",
+   "confidence": 0.448,
+   "issue": "low_support",
+   "evidence": [
+    "vote_weight=0.7/0.7",
+    "support_frac=1.0",
+    "lead_sources=1",
+    "bridge_tracks=0",
+    "cqt_rel=0.79 (rank 3, own register)",
+    "cqt_mid_top1=60"
+   ],
+   "provenance": [
+    "condA_synth_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 11,
+   "beat_in_bar": 3,
+   "slot": 139,
+   "slot_in_bar": 7,
+   "t_orig_s": 30.377,
+   "midi": 53,
+   "pitch": "F3",
+   "confidence": 0.428,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/3.0",
+    "support_frac=0.33",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=0.418 (rank 13, own register)",
+    "cqt_mid_top1=67",
+    "runner_up=midi 55 (weight 0.7)"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 11,
+   "beat_in_bar": 3,
+   "slot": 140,
+   "slot_in_bar": 8,
+   "t_orig_s": 30.592,
+   "midi": 55,
+   "pitch": "G3",
+   "confidence": 0.567,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=1.7/3.0",
+    "support_frac=0.57",
+    "lead_sources=1",
+    "bridge_tracks=6",
+    "cqt_rel=0.452 (rank 5, own register)",
+    "cqt_mid_top1=67",
+    "runner_up=midi 72 (weight 1.3)"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:dettato:electric guitar",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar",
+    "condA_synth_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 11,
+   "beat_in_bar": 4,
+   "slot": 141,
+   "slot_in_bar": 9,
+   "t_orig_s": 30.807,
+   "midi": 72,
+   "pitch": "C5",
+   "confidence": 0.756,
+   "issue": "conflict,octave_ambiguity",
+   "evidence": [
+    "vote_weight=2.6/4.18",
+    "support_frac=0.62",
+    "lead_sources=3",
+    "bridge_tracks=0",
+    "cqt_rel=0.736 (rank 3, own register)",
+    "cqt_mid_top1=60",
+    "runner_up=midi 60 (weight 1.58)",
+    "vote_weight=2.6/4.3",
+    "support_frac=0.6",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=72",
+    "runner_up=midi 62 (weight 1.0)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "dettato_synth_lead",
+    "midi07_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 12,
+   "beat_in_bar": 2,
+   "slot": 147,
+   "slot_in_bar": 3,
+   "t_orig_s": 32.097,
+   "midi": 65,
+   "pitch": "F4",
+   "confidence": 0.439,
+   "issue": "low_support",
+   "evidence": [
+    "vote_weight=0.7/0.7",
+    "support_frac=1.0",
+    "lead_sources=1",
+    "bridge_tracks=0",
+    "cqt_rel=0.897 (rank 2, own register)",
+    "cqt_mid_top1=62",
+    "vote_weight=0.7/1.3",
+    "support_frac=0.54",
+    "cqt_rel=0.594 (rank 5, own register)",
+    "runner_up=midi 86 (weight 0.6)"
+   ],
+   "provenance": [
+    "condA_synth_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 12,
+   "beat_in_bar": 2,
+   "slot": 149,
+   "slot_in_bar": 5,
+   "t_orig_s": 32.527,
+   "midi": 67,
+   "pitch": "G4",
+   "confidence": 0.553,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/2.3",
+    "support_frac=0.43",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=0.96 (rank 3, own register)",
+    "cqt_mid_top1=62",
+    "runner_up=midi 65 (weight 0.7)"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 12,
+   "beat_in_bar": 3,
+   "slot": 152,
+   "slot_in_bar": 8,
+   "t_orig_s": 33.172,
+   "midi": 72,
+   "pitch": "C5",
+   "confidence": 0.471,
+   "issue": "low_confidence",
+   "evidence": [
+    "vote_weight=1.7/4.0",
+    "support_frac=0.42",
+    "lead_sources=2",
+    "bridge_tracks=0",
+    "cqt_rel=0.334 (rank 13, own register)",
+    "cqt_mid_top1=70",
+    "runner_up=midi 70 (weight 0.7)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "midi07_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 12,
+   "beat_in_bar": 4,
+   "slot": 153,
+   "slot_in_bar": 9,
+   "t_orig_s": 33.387,
+   "midi": 60,
+   "pitch": "C4",
+   "confidence": 0.632,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=0.66/1.26",
+    "support_frac=0.52",
+    "lead_sources=0",
+    "bridge_tracks=3",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=60",
+    "runner_up=midi 86 (weight 0.6)"
+   ],
+   "provenance": [
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 12,
+   "beat_in_bar": 4,
+   "slot": 154,
+   "slot_in_bar": 10,
+   "t_orig_s": 33.603,
+   "midi": 62,
+   "pitch": "D4",
+   "confidence": 0.632,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=0.66/0.66",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=3",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=62"
+   ],
+   "provenance": [
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 12,
+   "beat_in_bar": 4,
+   "slot": 155,
+   "slot_in_bar": 11,
+   "t_orig_s": 33.818,
+   "midi": 55,
+   "pitch": "G3",
+   "confidence": 0.675,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=0.88/0.88",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=4",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=67"
+   ],
+   "provenance": [
+    "bridge:dettato:electric guitar",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 13,
+   "beat_in_bar": 1,
+   "slot": 156,
+   "slot_in_bar": 0,
+   "t_orig_s": 34.033,
+   "midi": 79,
+   "pitch": "G5",
+   "confidence": 0.568,
+   "issue": "octave_ambiguity",
+   "evidence": [
+    "vote_weight=1.26/1.26",
+    "support_frac=1.0",
+    "lead_sources=1",
+    "bridge_tracks=3",
+    "cqt_rel=0.431 (rank 12, own register)",
+    "cqt_mid_top1=67"
+   ],
+   "provenance": [
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar",
+    "dettato_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 13,
+   "beat_in_bar": 1,
+   "slot": 158,
+   "slot_in_bar": 2,
+   "t_orig_s": 34.463,
+   "midi": 55,
+   "pitch": "G3",
+   "confidence": 0.512,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=0.88/0.88",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=4",
+    "cqt_rel=0.687 (rank 5, own register)",
+    "cqt_mid_top1=67"
+   ],
+   "provenance": [
+    "bridge:dettato:electric guitar",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 13,
+   "beat_in_bar": 2,
+   "slot": 160,
+   "slot_in_bar": 4,
+   "t_orig_s": 34.893,
+   "midi": 74,
+   "pitch": "D5",
+   "confidence": 0.46,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=0.312 (rank 11, own register)",
+    "cqt_mid_top1=67"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 13,
+   "beat_in_bar": 2,
+   "slot": 161,
+   "slot_in_bar": 5,
+   "t_orig_s": 35.108,
+   "midi": 69,
+   "pitch": "A4",
+   "confidence": 0.632,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=0.66/0.66",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=3",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=69"
+   ],
+   "provenance": [
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 13,
+   "beat_in_bar": 3,
+   "slot": 162,
+   "slot_in_bar": 6,
+   "t_orig_s": 35.323,
+   "midi": 74,
+   "pitch": "D5",
+   "confidence": 0.481,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=0.417 (rank 12, own register)",
+    "cqt_mid_top1=67"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 13,
+   "beat_in_bar": 3,
+   "slot": 163,
+   "slot_in_bar": 7,
+   "t_orig_s": 35.538,
+   "midi": 67,
+   "pitch": "G4",
+   "confidence": 0.621,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=67",
+    "vote_weight=0.88/0.88",
+    "bridge_tracks=4",
+    "cqt_rel=0.854 (rank 3, own register)",
+    "cqt_mid_top1=62"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 14,
+   "beat_in_bar": 1,
+   "slot": 168,
+   "slot_in_bar": 0,
+   "t_orig_s": 36.613,
+   "midi": 77,
+   "pitch": "F5",
+   "confidence": 0.63,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=1.26/2.16",
+    "support_frac=0.58",
+    "lead_sources=1",
+    "bridge_tracks=3",
+    "cqt_rel=0.948 (rank 2, own register)",
+    "cqt_mid_top1=70",
+    "runner_up=midi 79 (weight 0.9)"
+   ],
+   "provenance": [
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar",
+    "dettato_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 14,
+   "beat_in_bar": 1,
+   "slot": 169,
+   "slot_in_bar": 1,
+   "t_orig_s": 36.828,
+   "midi": 74,
+   "pitch": "D5",
+   "confidence": 0.526,
+   "issue": "conflict,ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.9",
+    "support_frac=0.53",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=0.751 (rank 9, own register)",
+    "cqt_mid_top1=65",
+    "runner_up=midi 79 (weight 0.9)"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 14,
+   "beat_in_bar": 1,
+   "slot": 170,
+   "slot_in_bar": 2,
+   "t_orig_s": 37.044,
+   "midi": 79,
+   "pitch": "G5",
+   "confidence": 0.625,
+   "issue": "low_support",
+   "evidence": [
+    "vote_weight=0.9/1.56",
+    "support_frac=0.58",
+    "lead_sources=1",
+    "bridge_tracks=0",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=79",
+    "runner_up=midi 67 (weight 0.66)"
+   ],
+   "provenance": [
+    "dettato_synth_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 14,
+   "beat_in_bar": 2,
+   "slot": 171,
+   "slot_in_bar": 3,
+   "t_orig_s": 37.259,
+   "midi": 74,
+   "pitch": "D5",
+   "confidence": 0.516,
+   "issue": "conflict,ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.9",
+    "support_frac=0.53",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=0.703 (rank 4, own register)",
+    "cqt_mid_top1=65",
+    "runner_up=midi 79 (weight 0.9)"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 14,
+   "beat_in_bar": 2,
+   "slot": 172,
+   "slot_in_bar": 4,
+   "t_orig_s": 37.474,
+   "midi": 72,
+   "pitch": "C5",
+   "confidence": 0.519,
+   "issue": "conflict,ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.9",
+    "support_frac=0.53",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=0.715 (rank 3, own register)",
+    "cqt_mid_top1=65",
+    "runner_up=midi 79 (weight 0.9)"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 14,
+   "beat_in_bar": 2,
+   "slot": 173,
+   "slot_in_bar": 5,
+   "t_orig_s": 37.689,
+   "midi": 60,
+   "pitch": "C4",
+   "confidence": 0.676,
+   "issue": "conflict,ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.9",
+    "support_frac=0.53",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=60",
+    "runner_up=midi 79 (weight 0.9)"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 14,
+   "beat_in_bar": 3,
+   "slot": 174,
+   "slot_in_bar": 6,
+   "t_orig_s": 37.904,
+   "midi": 72,
+   "pitch": "C5",
+   "confidence": 0.676,
+   "issue": "conflict,ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.9",
+    "support_frac=0.53",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=72",
+    "runner_up=midi 79 (weight 0.9)"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 14,
+   "beat_in_bar": 3,
+   "slot": 175,
+   "slot_in_bar": 7,
+   "t_orig_s": 38.119,
+   "midi": 74,
+   "pitch": "D5",
+   "confidence": 0.534,
+   "issue": "conflict,ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.9",
+    "support_frac=0.53",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=0.79 (rank 2, own register)",
+    "cqt_mid_top1=60",
+    "runner_up=midi 79 (weight 0.9)"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 14,
+   "beat_in_bar": 3,
+   "slot": 176,
+   "slot_in_bar": 8,
+   "t_orig_s": 38.334,
+   "midi": 67,
+   "pitch": "G4",
+   "confidence": 0.676,
+   "issue": "conflict,ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.9",
+    "support_frac=0.53",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=67",
+    "runner_up=midi 79 (weight 0.9)"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 14,
+   "beat_in_bar": 4,
+   "slot": 177,
+   "slot_in_bar": 9,
+   "t_orig_s": 38.549,
+   "midi": 81,
+   "pitch": "A5",
+   "confidence": 0.631,
+   "issue": "low_cqt,octave_ambiguity",
+   "evidence": [
+    "vote_weight=2.6/3.6",
+    "support_frac=0.72",
+    "lead_sources=3",
+    "bridge_tracks=0",
+    "cqt_rel=0.187 (rank 26, own register)",
+    "cqt_mid_top1=60",
+    "runner_up=midi 60 (weight 1.0)",
+    "cqt_rel=0.433 (rank 16, own register)",
+    "cqt_mid_top1=74",
+    "runner_up=midi 62 (weight 1.0)",
+    "vote_weight=2.6/3.26",
+    "support_frac=0.8"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "dettato_synth_lead",
+    "midi07_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 15,
+   "beat_in_bar": 4,
+   "slot": 189,
+   "slot_in_bar": 9,
+   "t_orig_s": 41.13,
+   "midi": 60,
+   "pitch": "C4",
+   "confidence": 0.698,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=60"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 15,
+   "beat_in_bar": 4,
+   "slot": 190,
+   "slot_in_bar": 10,
+   "t_orig_s": 41.345,
+   "midi": 62,
+   "pitch": "D4",
+   "confidence": 0.698,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=62"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 15,
+   "beat_in_bar": 4,
+   "slot": 191,
+   "slot_in_bar": 11,
+   "t_orig_s": 41.56,
+   "midi": 55,
+   "pitch": "G3",
+   "confidence": 0.512,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=6",
+    "cqt_rel=0.568 (rank 8, own register)",
+    "cqt_mid_top1=67"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:dettato:electric guitar",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 16,
+   "beat_in_bar": 1,
+   "slot": 192,
+   "slot_in_bar": 0,
+   "t_orig_s": 41.775,
+   "midi": 74,
+   "pitch": "D5",
+   "confidence": 0.485,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=0.433 (rank 4, own register)",
+    "cqt_mid_top1=70"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 16,
+   "beat_in_bar": 1,
+   "slot": 193,
+   "slot_in_bar": 1,
+   "t_orig_s": 41.99,
+   "midi": 72,
+   "pitch": "C5",
+   "confidence": 0.573,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=0.873 (rank 2, own register)",
+    "cqt_mid_top1=65"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 16,
+   "beat_in_bar": 1,
+   "slot": 194,
+   "slot_in_bar": 2,
+   "t_orig_s": 42.205,
+   "midi": 67,
+   "pitch": "G4",
+   "confidence": 0.632,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=0.66/1.32",
+    "support_frac=0.5",
+    "lead_sources=0",
+    "bridge_tracks=3",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=67",
+    "runner_up=midi 55 (weight 0.66)"
+   ],
+   "provenance": [
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 16,
+   "beat_in_bar": 2,
+   "slot": 195,
+   "slot_in_bar": 3,
+   "t_orig_s": 42.42,
+   "midi": 77,
+   "pitch": "F5",
+   "confidence": 0.571,
+   "issue": "ensemble_only,low_support,octave_ambiguity",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=0.866 (rank 3, own register)",
+    "cqt_mid_top1=65"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 16,
+   "beat_in_bar": 2,
+   "slot": 196,
+   "slot_in_bar": 4,
+   "t_orig_s": 42.635,
+   "midi": 74,
+   "pitch": "D5",
+   "confidence": 0.556,
+   "issue": "ensemble_only,low_support,octave_ambiguity",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=0.791 (rank 2, own register)",
+    "cqt_mid_top1=62"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 16,
+   "beat_in_bar": 2,
+   "slot": 197,
+   "slot_in_bar": 5,
+   "t_orig_s": 42.85,
+   "midi": 67,
+   "pitch": "G4",
+   "confidence": 0.698,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=67"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 16,
+   "beat_in_bar": 3,
+   "slot": 198,
+   "slot_in_bar": 6,
+   "t_orig_s": 43.065,
+   "midi": 72,
+   "pitch": "C5",
+   "confidence": 0.698,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=72"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 16,
+   "beat_in_bar": 3,
+   "slot": 199,
+   "slot_in_bar": 7,
+   "t_orig_s": 43.28,
+   "midi": 74,
+   "pitch": "D5",
+   "confidence": 0.465,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=0.336 (rank 14, own register)",
+    "cqt_mid_top1=60"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 16,
+   "beat_in_bar": 3,
+   "slot": 200,
+   "slot_in_bar": 8,
+   "t_orig_s": 43.495,
+   "midi": 67,
+   "pitch": "G4",
+   "confidence": 0.495,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=0.484 (rank 8, own register)",
+    "cqt_mid_top1=60"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 16,
+   "beat_in_bar": 4,
+   "slot": 201,
+   "slot_in_bar": 9,
+   "t_orig_s": 43.71,
+   "midi": 60,
+   "pitch": "C4",
+   "confidence": 0.698,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=60"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 16,
+   "beat_in_bar": 4,
+   "slot": 202,
+   "slot_in_bar": 10,
+   "t_orig_s": 43.925,
+   "midi": 62,
+   "pitch": "D4",
+   "confidence": 0.698,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=5",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=62"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "melody",
+   "bar": 16,
+   "beat_in_bar": 4,
+   "slot": 203,
+   "slot_in_bar": 11,
+   "t_orig_s": 44.14,
+   "midi": 55,
+   "pitch": "G3",
+   "confidence": 0.475,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/1.0",
+    "support_frac=1.0",
+    "lead_sources=0",
+    "bridge_tracks=6",
+    "cqt_rel=0.384 (rank 12, own register)",
+    "cqt_mid_top1=67"
+   ],
+   "provenance": [
+    "bridge:dettato:banjo",
+    "bridge:dettato:electric guitar",
+    "bridge:midi07:Banjo/Pluck",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:distorted electric guitar",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "bass",
+   "bar": 13,
+   "beat_in_bar": 3,
+   "slot": 162,
+   "slot_in_bar": 6,
+   "t_orig_s": 35.323,
+   "midi": 31,
+   "pitch": "G1",
+   "confidence": 0.839,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=3.6/3.6",
+    "sources=4",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.0747 (x1.2 median)",
+    "vote_weight=2.6/4.6",
+    "sources=3",
+    "bass_stem_rms=0.0498 (x0.8 median)",
+    "runner_up=midi 29 F (weight 2.0)",
+    "vote_weight=1.6/1.6",
+    "sources=2",
+    "cqt_low_rel=0.6 (rank 5)",
+    "bass_stem_rms=0.0426 (x0.69 median)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "dettato_synth_bass",
+    "midi07_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "bass",
+   "bar": 14,
+   "beat_in_bar": 2,
+   "slot": 173,
+   "slot_in_bar": 5,
+   "t_orig_s": 37.689,
+   "midi": 26,
+   "pitch": "D1",
+   "confidence": 0.908,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=3.6/3.6",
+    "sources=4",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.0643 (x1.03 median)",
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "bass_stem_rms=0.0723 (x1.16 median)",
+    "runner_up=midi 33 A (weight 1.6)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "dettato_synth_bass",
+    "midi07_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "bass",
+   "bar": 14,
+   "beat_in_bar": 3,
+   "slot": 175,
+   "slot_in_bar": 7,
+   "t_orig_s": 38.119,
+   "midi": 26,
+   "pitch": "D1",
+   "confidence": 0.827,
+   "issue": "conflict,low_support",
+   "evidence": [
+    "vote_weight=3.6/3.6",
+    "sources=4",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.069 (x1.11 median)",
+    "vote_weight=0.8/1.6",
+    "sources=1",
+    "bass_stem_rms=0.0665 (x1.07 median)",
+    "runner_up=midi 31 G (weight 0.8)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "dettato_synth_bass",
+    "midi07_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "bass",
+   "bar": 14,
+   "beat_in_bar": 4,
+   "slot": 177,
+   "slot_in_bar": 9,
+   "t_orig_s": 38.549,
+   "midi": 22,
+   "pitch": "Bb0",
+   "confidence": 0.508,
+   "issue": "conflict,low_cqt",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "bass_stem_rms=0.0521 (x0.84 median)",
+    "runner_up=midi 34 Bb (weight 1.6)",
+    "bass_stem_rms=0.0388 (x0.62 median)",
+    "bass_stem_rms=0.0474 (x0.76 median)",
+    "bass_stem_rms=0.0482 (x0.78 median)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "bass",
+   "bar": 15,
+   "beat_in_bar": 1,
+   "slot": 181,
+   "slot_in_bar": 1,
+   "t_orig_s": 39.409,
+   "midi": 34,
+   "pitch": "Bb1",
+   "confidence": 0.7,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=1.6/3.6",
+    "sources=2",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.05 (x0.8 median)",
+    "runner_up=midi 22 Bb (weight 2.0)",
+    "bass_stem_rms=0.0446 (x0.72 median)",
+    "cqt_low_rel=0.961 (rank 2)",
+    "bass_stem_rms=0.0393 (x0.63 median)",
+    "bass_stem_rms=0.0344 (x0.55 median)",
+    "cqt_low_rel=0.847 (rank 3)",
+    "bass_stem_rms=0.0459 (x0.74 median)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "bass",
+   "bar": 15,
+   "beat_in_bar": 3,
+   "slot": 186,
+   "slot_in_bar": 6,
+   "t_orig_s": 40.484,
+   "midi": 22,
+   "pitch": "Bb0",
+   "confidence": 0.521,
+   "issue": "conflict,low_cqt",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "bass_stem_rms=0.0463 (x0.74 median)",
+    "runner_up=midi 34 Bb (weight 1.6)",
+    "bass_stem_rms=0.0558 (x0.9 median)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "chords",
+   "bar": 9,
+   "beat_in_bar": 3,
+   "slot": 114,
+   "slot_in_bar": 0,
+   "t_orig_s": 25.0,
+   "chord": "G5",
+   "root_pc": 7,
+   "quality": "5",
+   "confidence": 0.765,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['D', 'G', 'F', 'F#']",
+    "root_scores_top3=[('G', 1.01), ('D', 0.63), ('B', 0.61)]",
+    "quality_cos={'5': 0.73, 'maj': 0.69, 'min': 0.65, 'dim': 0.45}",
+    "bass_pc=G",
+    "legacy_07=Gm* (root G, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "chords",
+   "bar": 10,
+   "beat_in_bar": 3,
+   "slot": 126,
+   "slot_in_bar": 0,
+   "t_orig_s": 27.581,
+   "chord": "Ddim",
+   "root_pc": 2,
+   "quality": "dim",
+   "confidence": 0.63,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['D', 'C', 'C#', 'G']",
+    "root_scores_top3=[('D', 0.85), ('G', 0.69), ('Ab', 0.58)]",
+    "quality_cos={'dim': 0.57, '5': 0.56, 'maj': 0.55, 'min': 0.52}",
+    "bass_pc=D",
+    "legacy_07=Dm* (root D, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "chords",
+   "bar": 11,
+   "beat_in_bar": 4,
+   "slot": 141,
+   "slot_in_bar": 0,
+   "t_orig_s": 30.807,
+   "chord": "C5",
+   "root_pc": 0,
+   "quality": "5",
+   "confidence": 0.743,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['C', 'C#', 'G', 'D']",
+    "root_scores_top3=[('C', 1.02), ('Ab', 0.62), ('F', 0.58)]",
+    "quality_cos={'5': 0.74, 'min': 0.73, 'maj': 0.72, 'dim': 0.62}",
+    "bass_pc=C",
+    "legacy_07=Cm* (root C, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "chords",
+   "bar": 12,
+   "beat_in_bar": 1,
+   "slot": 144,
+   "slot_in_bar": 0,
+   "t_orig_s": 31.452,
+   "chord": "C",
+   "root_pc": 0,
+   "quality": "maj",
+   "confidence": 0.778,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['C', 'F', 'Bb', 'G']",
+    "root_scores_top3=[('C', 1.0), ('F', 0.68), ('A', 0.62)]",
+    "quality_cos={'maj': 0.72, '5': 0.67, 'min': 0.61, 'dim': 0.52}",
+    "bass_pc=C",
+    "legacy_07=Cm* (root C, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "chords",
+   "bar": 12,
+   "beat_in_bar": 4,
+   "slot": 153,
+   "slot_in_bar": 0,
+   "t_orig_s": 33.387,
+   "chord": "G5",
+   "root_pc": 7,
+   "quality": "5",
+   "confidence": 0.641,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['C', 'D', 'C#', 'Eb']",
+    "root_scores_top3=[('G', 0.8), ('C', 0.65), ('Ab', 0.59)]",
+    "quality_cos={'5': 0.52, 'maj': 0.5, 'min': 0.49, 'dim': 0.4}",
+    "bass_pc=G",
+    "legacy_07=Gm* (root G, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "chords",
+   "bar": 13,
+   "beat_in_bar": 2,
+   "slot": 159,
+   "slot_in_bar": 0,
+   "t_orig_s": 34.678,
+   "chord": "Gm",
+   "root_pc": 7,
+   "quality": "min",
+   "confidence": 0.738,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['D', 'A', 'G', 'C']",
+    "root_scores_top3=[('G', 0.94), ('D', 0.65), ('A', 0.53)]",
+    "quality_cos={'min': 0.66, '5': 0.64, 'maj': 0.56, 'dim': 0.53}",
+    "bass_pc=G",
+    "legacy_07=Gm* (root G, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "chords",
+   "bar": 13,
+   "beat_in_bar": 3,
+   "slot": 162,
+   "slot_in_bar": 0,
+   "t_orig_s": 35.323,
+   "chord": "G5",
+   "root_pc": 7,
+   "quality": "5",
+   "confidence": 0.75,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['G', 'D', 'F', 'F#']",
+    "root_scores_top3=[('G', 0.99), ('C', 0.58), ('D', 0.58)]",
+    "quality_cos={'5': 0.71, 'maj': 0.68, 'min': 0.65, 'dim': 0.5}",
+    "bass_pc=G",
+    "legacy_07=Gm* (root G, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "chords",
+   "bar": 13,
+   "beat_in_bar": 4,
+   "slot": 165,
+   "slot_in_bar": 0,
+   "t_orig_s": 35.968,
+   "chord": "D",
+   "root_pc": 2,
+   "quality": "maj",
+   "confidence": 0.652,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['D', 'C#', 'G', 'C']",
+    "root_scores_top3=[('D', 0.86), ('G', 0.63), ('C', 0.56)]",
+    "quality_cos={'maj': 0.58, 'min': 0.56, '5': 0.54, 'dim': 0.54}",
+    "bass_pc=D",
+    "legacy_07=Dm* (root D, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "chords",
+   "bar": 14,
+   "beat_in_bar": 3,
+   "slot": 174,
+   "slot_in_bar": 0,
+   "t_orig_s": 37.904,
+   "chord": "D",
+   "root_pc": 2,
+   "quality": "maj",
+   "confidence": 0.575,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['C', 'D', 'C#', 'G']",
+    "root_scores_top3=[('D', 0.74), ('C', 0.64), ('G', 0.59)]",
+    "quality_cos={'maj': 0.46, 'dim': 0.45, '5': 0.43, 'min': 0.41}",
+    "bass_pc=D",
+    "legacy_07=Dm* (root D, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "chords",
+   "bar": 15,
+   "beat_in_bar": 3,
+   "slot": 186,
+   "slot_in_bar": 0,
+   "t_orig_s": 40.484,
+   "chord": "Bb",
+   "root_pc": 10,
+   "quality": "maj",
+   "confidence": 0.633,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['F', 'G', 'C', 'Ab']",
+    "root_scores_top3=[('Bb', 0.83), ('F', 0.68), ('D', 0.59)]",
+    "quality_cos={'maj': 0.55, 'min': 0.54, '5': 0.53, 'dim': 0.38}",
+    "bass_pc=Bb",
+    "legacy_07=B♭* (root Bb, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "chords",
+   "bar": 15,
+   "beat_in_bar": 4,
+   "slot": 189,
+   "slot_in_bar": 0,
+   "t_orig_s": 41.13,
+   "chord": "F5",
+   "root_pc": 5,
+   "quality": "5",
+   "confidence": 0.632,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['C', 'D', 'C#', 'G']",
+    "root_scores_top3=[('F', 0.85), ('C', 0.64), ('C#', 0.54)]",
+    "quality_cos={'5': 0.57, 'min': 0.56, 'maj': 0.52, 'dim': 0.32}",
+    "bass_pc=F",
+    "legacy_07=F* (root F, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "chords",
+   "bar": 16,
+   "beat_in_bar": 1,
+   "slot": 192,
+   "slot_in_bar": 0,
+   "t_orig_s": 41.775,
+   "chord": "F",
+   "root_pc": 5,
+   "quality": "maj",
+   "confidence": 0.616,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['C', 'Bb', 'G', 'F']",
+    "root_scores_top3=[('F', 0.84), ('C', 0.64), ('G', 0.63)]",
+    "quality_cos={'maj': 0.56, 'min': 0.56, '5': 0.55, 'dim': 0.41}",
+    "bass_pc=F",
+    "legacy_07=F* (root F, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "chords",
+   "bar": 16,
+   "beat_in_bar": 2,
+   "slot": 195,
+   "slot_in_bar": 0,
+   "t_orig_s": 42.42,
+   "chord": "F5",
+   "root_pc": 5,
+   "quality": "5",
+   "confidence": 0.682,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['F', 'D', 'C', 'G']",
+    "root_scores_top3=[('F', 0.9), ('D', 0.62), ('B', 0.58)]",
+    "quality_cos={'5': 0.62, 'min': 0.58, 'maj': 0.54, 'dim': 0.37}",
+    "bass_pc=F",
+    "legacy_07=F* (root F, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "chords",
+   "bar": 16,
+   "beat_in_bar": 4,
+   "slot": 201,
+   "slot_in_bar": 0,
+   "t_orig_s": 43.71,
+   "chord": "Fm",
+   "root_pc": 5,
+   "quality": "min",
+   "confidence": 0.64,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['C', 'C#', 'G', 'D']",
+    "root_scores_top3=[('F', 0.89), ('C', 0.7), ('Ab', 0.59)]",
+    "quality_cos={'min': 0.61, '5': 0.6, 'maj': 0.56, 'dim': 0.34}",
+    "bass_pc=F",
+    "legacy_07=F* (root F, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 9,
+   "beat_in_bar": 4,
+   "slot": 117,
+   "slot_in_bar": 9,
+   "t_orig_s": 25.645,
+   "drum_key": 41,
+   "confidence": 0.561,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=301.4 (p50, vs p90=590.2)",
+    "drum_stem_rms=0.1264 (x1.78 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 9,
+   "beat_in_bar": 4,
+   "slot": 117,
+   "slot_in_bar": 9,
+   "t_orig_s": 25.645,
+   "drum_key": 43,
+   "confidence": 0.561,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=301.4 (p50, vs p90=590.2)",
+    "drum_stem_rms=0.1264 (x1.78 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 10,
+   "beat_in_bar": 3,
+   "slot": 126,
+   "slot_in_bar": 6,
+   "t_orig_s": 27.581,
+   "drum_key": 41,
+   "confidence": 0.538,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=189.1 (p31, vs p90=590.2)",
+    "drum_stem_rms=0.09 (x1.27 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 10,
+   "beat_in_bar": 3,
+   "slot": 126,
+   "slot_in_bar": 6,
+   "t_orig_s": 27.581,
+   "drum_key": 43,
+   "confidence": 0.538,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=189.1 (p31, vs p90=590.2)",
+    "drum_stem_rms=0.09 (x1.27 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 10,
+   "beat_in_bar": 3,
+   "slot": 127,
+   "slot_in_bar": 7,
+   "t_orig_s": 27.796,
+   "drum_key": 41,
+   "confidence": 0.481,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=201.2 (p33, vs p90=590.2)",
+    "drum_stem_rms=0.0643 (x0.9 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 10,
+   "beat_in_bar": 3,
+   "slot": 127,
+   "slot_in_bar": 7,
+   "t_orig_s": 27.796,
+   "drum_key": 43,
+   "confidence": 0.481,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=201.2 (p33, vs p90=590.2)",
+    "drum_stem_rms=0.0643 (x0.9 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 10,
+   "beat_in_bar": 3,
+   "slot": 128,
+   "slot_in_bar": 8,
+   "t_orig_s": 28.011,
+   "drum_key": 41,
+   "confidence": 0.497,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=280.6 (p47, vs p90=590.2)",
+    "drum_stem_rms=0.056 (x0.79 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 10,
+   "beat_in_bar": 3,
+   "slot": 128,
+   "slot_in_bar": 8,
+   "t_orig_s": 28.011,
+   "drum_key": 43,
+   "confidence": 0.497,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=280.6 (p47, vs p90=590.2)",
+    "drum_stem_rms=0.056 (x0.79 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 10,
+   "beat_in_bar": 4,
+   "slot": 129,
+   "slot_in_bar": 9,
+   "t_orig_s": 28.226,
+   "drum_key": 41,
+   "confidence": 0.543,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=213.0 (p35, vs p90=590.2)",
+    "drum_stem_rms=0.1058 (x1.49 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 10,
+   "beat_in_bar": 4,
+   "slot": 129,
+   "slot_in_bar": 9,
+   "t_orig_s": 28.226,
+   "drum_key": 43,
+   "confidence": 0.543,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=213.0 (p35, vs p90=590.2)",
+    "drum_stem_rms=0.1058 (x1.49 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 11,
+   "beat_in_bar": 1,
+   "slot": 132,
+   "slot_in_bar": 0,
+   "t_orig_s": 28.871,
+   "drum_key": 42,
+   "confidence": 0.617,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=84.9 (p19, vs p90=590.2)",
+    "drum_stem_rms=0.0478 (x0.67 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 11,
+   "beat_in_bar": 3,
+   "slot": 139,
+   "slot_in_bar": 7,
+   "t_orig_s": 30.377,
+   "drum_key": 42,
+   "confidence": 0.618,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=89.7 (p19, vs p90=590.2)",
+    "drum_stem_rms=0.053 (x0.75 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 11,
+   "beat_in_bar": 4,
+   "slot": 142,
+   "slot_in_bar": 10,
+   "t_orig_s": 31.022,
+   "drum_key": 42,
+   "confidence": 0.618,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=88.3 (p19, vs p90=590.2)",
+    "drum_stem_rms=0.0649 (x0.91 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 13,
+   "beat_in_bar": 2,
+   "slot": 160,
+   "slot_in_bar": 4,
+   "t_orig_s": 34.893,
+   "drum_key": 42,
+   "confidence": 0.618,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=88.0 (p19, vs p90=590.2)",
+    "drum_stem_rms=0.0161 (x0.23 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 13,
+   "beat_in_bar": 4,
+   "slot": 167,
+   "slot_in_bar": 11,
+   "t_orig_s": 36.398,
+   "drum_key": 42,
+   "confidence": 0.611,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=52.4 (p14, vs p90=590.2)",
+    "drum_stem_rms=0.0693 (x0.97 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 14,
+   "beat_in_bar": 1,
+   "slot": 168,
+   "slot_in_bar": 0,
+   "t_orig_s": 36.613,
+   "drum_key": 42,
+   "confidence": 0.608,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=40.9 (p11, vs p90=590.2)",
+    "drum_stem_rms=0.0524 (x0.74 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 14,
+   "beat_in_bar": 1,
+   "slot": 169,
+   "slot_in_bar": 1,
+   "t_orig_s": 36.828,
+   "drum_key": 42,
+   "confidence": 0.608,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=37.7 (p10, vs p90=590.2)",
+    "drum_stem_rms=0.0452 (x0.64 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 14,
+   "beat_in_bar": 1,
+   "slot": 170,
+   "slot_in_bar": 2,
+   "t_orig_s": 37.044,
+   "drum_key": 42,
+   "confidence": 0.609,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=43.6 (p12, vs p90=590.2)",
+    "drum_stem_rms=0.041 (x0.58 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 14,
+   "beat_in_bar": 2,
+   "slot": 171,
+   "slot_in_bar": 3,
+   "t_orig_s": 37.259,
+   "drum_key": 42,
+   "confidence": 0.609,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=44.2 (p12, vs p90=590.2)",
+    "drum_stem_rms=0.0316 (x0.44 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 15,
+   "beat_in_bar": 2,
+   "slot": 183,
+   "slot_in_bar": 3,
+   "t_orig_s": 39.839,
+   "drum_key": 42,
+   "confidence": 0.609,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=46.3 (p12, vs p90=590.2)",
+    "drum_stem_rms=0.0699 (x0.98 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 15,
+   "beat_in_bar": 2,
+   "slot": 184,
+   "slot_in_bar": 4,
+   "t_orig_s": 40.054,
+   "drum_key": 42,
+   "confidence": 0.609,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=45.2 (p12, vs p90=590.2)",
+    "drum_stem_rms=0.0698 (x0.98 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 15,
+   "beat_in_bar": 3,
+   "slot": 187,
+   "slot_in_bar": 7,
+   "t_orig_s": 40.7,
+   "drum_key": 42,
+   "confidence": 0.611,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=53.9 (p14, vs p90=590.2)",
+    "drum_stem_rms=0.068 (x0.96 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 15,
+   "beat_in_bar": 4,
+   "slot": 191,
+   "slot_in_bar": 11,
+   "t_orig_s": 41.56,
+   "drum_key": 42,
+   "confidence": 0.617,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=85.1 (p19, vs p90=590.2)",
+    "drum_stem_rms=0.0522 (x0.73 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 16,
+   "beat_in_bar": 1,
+   "slot": 192,
+   "slot_in_bar": 0,
+   "t_orig_s": 41.775,
+   "drum_key": 42,
+   "confidence": 0.615,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=74.3 (p17, vs p90=590.2)",
+    "drum_stem_rms=0.034 (x0.48 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 16,
+   "beat_in_bar": 2,
+   "slot": 195,
+   "slot_in_bar": 3,
+   "t_orig_s": 42.42,
+   "drum_key": 42,
+   "confidence": 0.61,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=51.1 (p14, vs p90=590.2)",
+    "drum_stem_rms=0.0048 (x0.07 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "A",
+   "component": "drums",
+   "bar": 16,
+   "beat_in_bar": 4,
+   "slot": 202,
+   "slot_in_bar": 10,
+   "t_orig_s": 43.925,
+   "drum_key": 42,
+   "confidence": 0.615,
+   "issue": "quiet_stem_slot",
+   "evidence": [
+    "models=['dettato', 'midi07']",
+    "drum_stem_flux=72.4 (p17, vs p90=590.2)",
+    "drum_stem_rms=0.0356 (x0.5 median)"
+   ],
+   "provenance": [
+    "dettato",
+    "midi07",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 52,
+   "beat_in_bar": 1,
+   "slot": 624,
+   "slot_in_bar": 0,
+   "t_orig_s": 134.681,
+   "midi": 77,
+   "pitch": "F5",
+   "confidence": 0.782,
+   "issue": "octave_ambiguity",
+   "evidence": [
+    "vote_weight=3.2/6.0",
+    "support_frac=0.53",
+    "lead_sources=5",
+    "bridge_tracks=0",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=77",
+    "runner_up=midi 65 (weight 1.0)",
+    "vote_weight=2.8/6.0",
+    "support_frac=0.47",
+    "lead_sources=4",
+    "cqt_rel=0.905 (rank 2, own register)",
+    "cqt_mid_top1=65"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "condA_string_ens",
+    "dettato_string_ens",
+    "midi07_lead",
+    "muscriptor_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 52,
+   "beat_in_bar": 2,
+   "slot": 627,
+   "slot_in_bar": 3,
+   "t_orig_s": 135.326,
+   "midi": 79,
+   "pitch": "G5",
+   "confidence": 0.701,
+   "issue": "conflict,octave_ambiguity",
+   "evidence": [
+    "vote_weight=2.8/5.88",
+    "support_frac=0.48",
+    "lead_sources=4",
+    "bridge_tracks=0",
+    "cqt_rel=0.857 (rank 3, own register)",
+    "cqt_mid_top1=67",
+    "runner_up=midi 67 (weight 1.78)",
+    "cqt_rel=0.418 (rank 6, own register)",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=79"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "dettato_string_ens",
+    "midi07_lead",
+    "muscriptor_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 52,
+   "beat_in_bar": 3,
+   "slot": 630,
+   "slot_in_bar": 6,
+   "t_orig_s": 135.971,
+   "midi": 82,
+   "pitch": "Bb5",
+   "confidence": 0.603,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=3.2/6.78",
+    "support_frac=0.47",
+    "lead_sources=5",
+    "bridge_tracks=0",
+    "cqt_rel=0.438 (rank 13, own register)",
+    "cqt_mid_top1=67",
+    "runner_up=midi 67 (weight 1.78)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "condA_string_ens",
+    "dettato_string_ens",
+    "midi07_lead",
+    "muscriptor_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 52,
+   "beat_in_bar": 3,
+   "slot": 631,
+   "slot_in_bar": 7,
+   "t_orig_s": 136.186,
+   "midi": 82,
+   "pitch": "Bb5",
+   "confidence": 0.651,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=3.2/6.78",
+    "support_frac=0.47",
+    "lead_sources=5",
+    "bridge_tracks=0",
+    "cqt_rel=0.573 (rank 4, own register)",
+    "cqt_mid_top1=67",
+    "runner_up=midi 67 (weight 1.78)",
+    "cqt_rel=0.786 (rank 2, own register)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "condA_string_ens",
+    "dettato_string_ens",
+    "midi07_lead",
+    "muscriptor_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 52,
+   "beat_in_bar": 4,
+   "slot": 633,
+   "slot_in_bar": 9,
+   "t_orig_s": 136.616,
+   "midi": 81,
+   "pitch": "A5",
+   "confidence": 0.653,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=3.2/7.44",
+    "support_frac=0.43",
+    "lead_sources=5",
+    "bridge_tracks=0",
+    "cqt_rel=0.56 (rank 5, own register)",
+    "cqt_mid_top1=67",
+    "runner_up=midi 67 (weight 1.78)",
+    "vote_weight=3.2/6.78",
+    "support_frac=0.47",
+    "cqt_rel=0.852 (rank 3, own register)",
+    "cqt_mid_top1=63"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "condA_string_ens",
+    "dettato_string_ens",
+    "midi07_lead",
+    "muscriptor_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 53,
+   "beat_in_bar": 1,
+   "slot": 637,
+   "slot_in_bar": 1,
+   "t_orig_s": 137.477,
+   "midi": 67,
+   "pitch": "G4",
+   "confidence": 0.597,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.36/3.86",
+    "support_frac=0.61",
+    "lead_sources=2",
+    "bridge_tracks=3",
+    "cqt_rel=0.522 (rank 5, own register)",
+    "cqt_mid_top1=63",
+    "runner_up=midi 79 (weight 1.5)",
+    "vote_weight=1.7/3.2",
+    "support_frac=0.53",
+    "bridge_tracks=0",
+    "cqt_rel=0.465 (rank 7, own register)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "bridge:dettato:electric guitar",
+    "bridge:midi07:Guitar",
+    "bridge:muscriptor:acoustic piano",
+    "midi07_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 53,
+   "beat_in_bar": 2,
+   "slot": 639,
+   "slot_in_bar": 3,
+   "t_orig_s": 137.907,
+   "midi": 77,
+   "pitch": "F5",
+   "confidence": 0.679,
+   "issue": "conflict,octave_ambiguity",
+   "evidence": [
+    "vote_weight=2.8/5.88",
+    "support_frac=0.48",
+    "lead_sources=4",
+    "bridge_tracks=0",
+    "cqt_rel=0.399 (rank 9, own register)",
+    "cqt_mid_top1=65",
+    "runner_up=midi 65 (weight 1.3)",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=77",
+    "cqt_rel=0.54 (rank 3, own register)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "dettato_string_ens",
+    "midi07_lead",
+    "muscriptor_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 53,
+   "beat_in_bar": 3,
+   "slot": 642,
+   "slot_in_bar": 6,
+   "t_orig_s": 138.552,
+   "midi": 74,
+   "pitch": "D5",
+   "confidence": 0.672,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.6/6.0",
+    "support_frac=0.43",
+    "lead_sources=4",
+    "bridge_tracks=0",
+    "cqt_rel=0.811 (rank 4, own register)",
+    "cqt_mid_top1=72",
+    "runner_up=midi 62 (weight 1.9)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "condA_string_ens",
+    "midi07_lead",
+    "muscriptor_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 53,
+   "beat_in_bar": 3,
+   "slot": 643,
+   "slot_in_bar": 7,
+   "t_orig_s": 138.767,
+   "midi": 74,
+   "pitch": "D5",
+   "confidence": 0.653,
+   "issue": "conflict,octave_ambiguity",
+   "evidence": [
+    "vote_weight=2.6/5.88",
+    "support_frac=0.44",
+    "lead_sources=4",
+    "bridge_tracks=0",
+    "cqt_rel=0.632 (rank 2, own register)",
+    "cqt_mid_top1=62",
+    "runner_up=midi 62 (weight 1.78)",
+    "vote_weight=2.6/4.98",
+    "support_frac=0.52",
+    "cqt_rel=0.73 (rank 3, own register)",
+    "runner_up=midi 62 (weight 0.88)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "condA_string_ens",
+    "midi07_lead",
+    "muscriptor_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 54,
+   "beat_in_bar": 2,
+   "slot": 653,
+   "slot_in_bar": 5,
+   "t_orig_s": 140.917,
+   "midi": 72,
+   "pitch": "C5",
+   "confidence": 0.577,
+   "issue": "conflict,low_cqt",
+   "evidence": [
+    "vote_weight=2.6/5.1",
+    "support_frac=0.51",
+    "lead_sources=3",
+    "bridge_tracks=0",
+    "cqt_rel=0.275 (rank 13, own register)",
+    "cqt_mid_top1=62",
+    "runner_up=midi 74 (weight 1.5)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "dettato_synth_lead",
+    "midi07_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 54,
+   "beat_in_bar": 3,
+   "slot": 654,
+   "slot_in_bar": 6,
+   "t_orig_s": 141.133,
+   "midi": 72,
+   "pitch": "C5",
+   "confidence": 0.785,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.6/4.98",
+    "support_frac=0.52",
+    "lead_sources=3",
+    "bridge_tracks=0",
+    "cqt_rel=0.81 (rank 3, own register)",
+    "cqt_mid_top1=62",
+    "runner_up=midi 74 (weight 1.5)",
+    "vote_weight=2.6/4.38",
+    "support_frac=0.59",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=72",
+    "runner_up=midi 74 (weight 0.9)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "dettato_synth_lead",
+    "midi07_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 54,
+   "beat_in_bar": 4,
+   "slot": 657,
+   "slot_in_bar": 9,
+   "t_orig_s": 141.778,
+   "midi": 74,
+   "pitch": "D5",
+   "confidence": 0.73,
+   "issue": "octave_ambiguity",
+   "evidence": [
+    "vote_weight=3.5/4.38",
+    "support_frac=0.8",
+    "lead_sources=5",
+    "bridge_tracks=0",
+    "cqt_rel=0.467 (rank 5, own register)",
+    "cqt_mid_top1=72",
+    "runner_up=midi 62 (weight 0.88)",
+    "vote_weight=3.5/4.5",
+    "support_frac=0.78",
+    "cqt_rel=0.504 (rank 5, own register)",
+    "cqt_mid_top1=62",
+    "runner_up=midi 62 (weight 1.0)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "condA_string_ens",
+    "dettato_synth_lead",
+    "midi07_lead",
+    "muscriptor_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 55,
+   "beat_in_bar": 1,
+   "slot": 661,
+   "slot_in_bar": 1,
+   "t_orig_s": 142.638,
+   "midi": 65,
+   "pitch": "F4",
+   "confidence": 0.718,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=1.9/4.76",
+    "support_frac=0.4",
+    "lead_sources=2",
+    "bridge_tracks=0",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=65",
+    "runner_up=midi 77 (weight 1.7)"
+   ],
+   "provenance": [
+    "dettato_synth_lead",
+    "midi07_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 55,
+   "beat_in_bar": 1,
+   "slot": 662,
+   "slot_in_bar": 2,
+   "t_orig_s": 142.853,
+   "midi": 77,
+   "pitch": "F5",
+   "confidence": 0.57,
+   "issue": "conflict,octave_ambiguity",
+   "evidence": [
+    "vote_weight=1.7/3.76",
+    "support_frac=0.45",
+    "lead_sources=3",
+    "bridge_tracks=0",
+    "cqt_rel=0.642 (rank 4, own register)",
+    "cqt_mid_top1=65",
+    "runner_up=midi 65 (weight 0.9)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "condA_string_ens",
+    "dettato_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 55,
+   "beat_in_bar": 2,
+   "slot": 663,
+   "slot_in_bar": 3,
+   "t_orig_s": 143.068,
+   "midi": 74,
+   "pitch": "D5",
+   "confidence": 0.73,
+   "issue": "octave_ambiguity",
+   "evidence": [
+    "vote_weight=3.1/5.28",
+    "support_frac=0.59",
+    "lead_sources=4",
+    "bridge_tracks=0",
+    "cqt_rel=0.396 (rank 8, own register)",
+    "cqt_mid_top1=65",
+    "runner_up=midi 65 (weight 0.9)",
+    "vote_weight=3.1/4.38",
+    "support_frac=0.71",
+    "cqt_rel=0.853 (rank 2, own register)",
+    "cqt_mid_top1=62",
+    "runner_up=midi 62 (weight 0.88)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "dettato_synth_lead",
+    "midi07_lead",
+    "muscriptor_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 55,
+   "beat_in_bar": 3,
+   "slot": 666,
+   "slot_in_bar": 6,
+   "t_orig_s": 143.713,
+   "midi": 77,
+   "pitch": "F5",
+   "confidence": 0.671,
+   "issue": "octave_ambiguity",
+   "evidence": [
+    "vote_weight=2.7/4.76",
+    "support_frac=0.57",
+    "lead_sources=4",
+    "bridge_tracks=0",
+    "cqt_rel=0.637 (rank 8, own register)",
+    "cqt_mid_top1=74",
+    "runner_up=midi 65 (weight 0.9)",
+    "vote_weight=2.7/4.1",
+    "support_frac=0.66",
+    "cqt_rel=0.697 (rank 2, own register)",
+    "cqt_mid_top1=65"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "condA_string_ens",
+    "dettato_string_ens",
+    "midi07_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 55,
+   "beat_in_bar": 4,
+   "slot": 669,
+   "slot_in_bar": 9,
+   "t_orig_s": 144.358,
+   "midi": 67,
+   "pitch": "G4",
+   "confidence": 0.468,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=1.6/5.88",
+    "support_frac=0.27",
+    "lead_sources=2",
+    "bridge_tracks=0",
+    "cqt_rel=0.3 (rank 24, own register)",
+    "cqt_mid_top1=60",
+    "runner_up=midi 72 (weight 1.5)",
+    "vote_weight=1.6/4.98",
+    "support_frac=0.32",
+    "cqt_rel=0.627 (rank 5, own register)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "dettato_synth_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 55,
+   "beat_in_bar": 4,
+   "slot": 671,
+   "slot_in_bar": 11,
+   "t_orig_s": 144.789,
+   "midi": 67,
+   "pitch": "G4",
+   "confidence": 0.681,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.6/4.98",
+    "support_frac=0.52",
+    "lead_sources=3",
+    "bridge_tracks=0",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=67",
+    "runner_up=midi 60 (weight 0.88)",
+    "vote_weight=1.6/3.98",
+    "support_frac=0.4",
+    "lead_sources=2",
+    "cqt_rel=0.738 (rank 4, own register)",
+    "cqt_mid_top1=60"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "dettato_synth_lead",
+    "midi07_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 56,
+   "beat_in_bar": 1,
+   "slot": 673,
+   "slot_in_bar": 1,
+   "t_orig_s": 145.219,
+   "midi": 65,
+   "pitch": "F4",
+   "confidence": 0.491,
+   "issue": "low_confidence",
+   "evidence": [
+    "vote_weight=1.9/5.66",
+    "support_frac=0.34",
+    "lead_sources=2",
+    "bridge_tracks=0",
+    "cqt_rel=0.419 (rank 5, own register)",
+    "cqt_mid_top1=60",
+    "runner_up=midi 79 (weight 1.0)"
+   ],
+   "provenance": [
+    "dettato_synth_lead",
+    "midi07_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 56,
+   "beat_in_bar": 1,
+   "slot": 674,
+   "slot_in_bar": 2,
+   "t_orig_s": 145.434,
+   "midi": 67,
+   "pitch": "G4",
+   "confidence": 0.576,
+   "issue": "conflict,low_support",
+   "evidence": [
+    "vote_weight=0.9/3.28",
+    "support_frac=0.27",
+    "lead_sources=1",
+    "bridge_tracks=0",
+    "cqt_rel=1.0 (rank 1, own register)",
+    "cqt_mid_top1=67",
+    "runner_up=midi 79 (weight 1.0)"
+   ],
+   "provenance": [
+    "dettato_synth_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 56,
+   "beat_in_bar": 3,
+   "slot": 678,
+   "slot_in_bar": 6,
+   "t_orig_s": 146.294,
+   "midi": 77,
+   "pitch": "F5",
+   "confidence": 0.574,
+   "issue": "conflict,low_cqt,octave_ambiguity",
+   "evidence": [
+    "vote_weight=2.3/4.2",
+    "support_frac=0.55",
+    "lead_sources=3",
+    "bridge_tracks=0",
+    "cqt_rel=0.194 (rank 34, own register)",
+    "cqt_mid_top1=62",
+    "runner_up=midi 67 (weight 1.5)",
+    "cqt_rel=0.433 (rank 14, own register)",
+    "cqt_rel=0.334 (rank 19, own register)",
+    "cqt_mid_top1=65"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "dettato_string_ens",
+    "midi07_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 56,
+   "beat_in_bar": 4,
+   "slot": 681,
+   "slot_in_bar": 9,
+   "t_orig_s": 146.939,
+   "midi": 79,
+   "pitch": "G5",
+   "confidence": 0.598,
+   "issue": "conflict,low_cqt",
+   "evidence": [
+    "vote_weight=2.7/5.1",
+    "support_frac=0.53",
+    "lead_sources=4",
+    "bridge_tracks=0",
+    "cqt_rel=0.297 (rank 18, own register)",
+    "cqt_mid_top1=62",
+    "runner_up=midi 67 (weight 2.4)",
+    "cqt_rel=0.25 (rank 16, own register)",
+    "cqt_mid_top1=60",
+    "cqt_rel=0.554 (rank 4, own register)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "condA_string_ens",
+    "dettato_string_ens",
+    "midi07_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 57,
+   "beat_in_bar": 1,
+   "slot": 684,
+   "slot_in_bar": 0,
+   "t_orig_s": 147.584,
+   "midi": 67,
+   "pitch": "G4",
+   "confidence": 0.634,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.4/5.1",
+    "support_frac=0.47",
+    "lead_sources=2",
+    "bridge_tracks=6",
+    "cqt_rel=0.36 (rank 10, own register)",
+    "cqt_mid_top1=62",
+    "runner_up=midi 77 (weight 2.3)",
+    "cqt_rel=0.376 (rank 16, own register)",
+    "cqt_mid_top1=65",
+    "vote_weight=2.28/4.98",
+    "support_frac=0.46",
+    "bridge_tracks=4"
+   ],
+   "provenance": [
+    "bridge:dettato:electric guitar",
+    "bridge:midi07:Guitar",
+    "bridge:midi07:Piano",
+    "bridge:muscriptor:acoustic piano",
+    "bridge:muscriptor_condA:acoustic piano",
+    "bridge:muscriptor_condA:distorted electric guitar",
+    "dettato_synth_lead",
+    "muscriptor_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 58,
+   "beat_in_bar": 3,
+   "slot": 703,
+   "slot_in_bar": 7,
+   "t_orig_s": 151.671,
+   "midi": 79,
+   "pitch": "G5",
+   "confidence": 0.517,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=1.1/3.2",
+    "support_frac=0.34",
+    "lead_sources=2",
+    "bridge_tracks=0",
+    "cqt_rel=0.894 (rank 3, own register)",
+    "cqt_mid_top1=81",
+    "runner_up=midi 67 (weight 1.0)"
+   ],
+   "provenance": [
+    "dettato_string_ens",
+    "muscriptor_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 58,
+   "beat_in_bar": 3,
+   "slot": 704,
+   "slot_in_bar": 8,
+   "t_orig_s": 151.886,
+   "midi": 67,
+   "pitch": "G4",
+   "confidence": 0.49,
+   "issue": "ensemble_only,low_support",
+   "evidence": [
+    "vote_weight=1.0/3.2",
+    "support_frac=0.31",
+    "lead_sources=0",
+    "bridge_tracks=6",
+    "cqt_rel=0.743 (rank 3, own register)",
+    "cqt_mid_top1=74",
+    "runner_up=midi 62 (weight 0.6)"
+   ],
+   "provenance": [
+    "bridge:dettato:electric guitar",
+    "bridge:midi07:Piano",
+    "bridge:midi07:Strings",
+    "bridge:muscriptor:acoustic piano",
+    "bridge:muscriptor_condA:acoustic piano",
+    "bridge:muscriptor_condA:distorted electric guitar"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 59,
+   "beat_in_bar": 1,
+   "slot": 710,
+   "slot_in_bar": 2,
+   "t_orig_s": 153.176,
+   "midi": 72,
+   "pitch": "C5",
+   "confidence": 0.697,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.6/6.0",
+    "support_frac=0.43",
+    "lead_sources=3",
+    "bridge_tracks=0",
+    "cqt_rel=0.936 (rank 2, own register)",
+    "cqt_mid_top1=81",
+    "runner_up=midi 81 (weight 1.5)"
+   ],
+   "provenance": [
+    "07_analysis_melody",
+    "dettato_synth_lead",
+    "midi07_lead"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "melody",
+   "bar": 59,
+   "beat_in_bar": 4,
+   "slot": 717,
+   "slot_in_bar": 9,
+   "t_orig_s": 154.681,
+   "midi": 77,
+   "pitch": "F5",
+   "confidence": 0.574,
+   "issue": "conflict,octave_ambiguity",
+   "evidence": [
+    "vote_weight=1.9/5.88",
+    "support_frac=0.32",
+    "lead_sources=3",
+    "bridge_tracks=0",
+    "cqt_rel=0.609 (rank 12, own register)",
+    "cqt_mid_top1=72",
+    "runner_up=midi 74 (weight 1.6)",
+    "cqt_rel=0.914 (rank 2, own register)",
+    "cqt_mid_top1=65",
+    "cqt_rel=0.506 (rank 5, own register)"
+   ],
+   "provenance": [
+    "condA_string_ens",
+    "midi07_lead",
+    "muscriptor_string_ens"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 52,
+   "beat_in_bar": 1,
+   "slot": 624,
+   "slot_in_bar": 0,
+   "t_orig_s": 134.681,
+   "midi": 27,
+   "pitch": "Eb1",
+   "confidence": 0.577,
+   "issue": "low_cqt",
+   "evidence": [
+    "vote_weight=1.6/1.6",
+    "sources=2",
+    "cqt_low_rel=0.251 (rank 20)",
+    "bass_stem_rms=0.0459 (x0.74 median)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 52,
+   "beat_in_bar": 1,
+   "slot": 625,
+   "slot_in_bar": 1,
+   "t_orig_s": 134.896,
+   "midi": 27,
+   "pitch": "Eb1",
+   "confidence": 0.623,
+   "issue": "low_cqt",
+   "evidence": [
+    "vote_weight=1.6/1.6",
+    "sources=2",
+    "cqt_low_rel=0.23 (rank 14)",
+    "bass_stem_rms=0.0847 (x1.36 median)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 52,
+   "beat_in_bar": 1,
+   "slot": 626,
+   "slot_in_bar": 2,
+   "t_orig_s": 135.111,
+   "midi": 31,
+   "pitch": "G1",
+   "confidence": 0.796,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.0322 (x0.52 median)",
+    "runner_up=midi 27 Eb (weight 1.6)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 52,
+   "beat_in_bar": 2,
+   "slot": 627,
+   "slot_in_bar": 3,
+   "t_orig_s": 135.326,
+   "midi": 31,
+   "pitch": "G1",
+   "confidence": 0.846,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.0919 (x1.48 median)",
+    "runner_up=midi 27 Eb (weight 1.6)",
+    "bass_stem_rms=0.1676 (x2.7 median)",
+    "bass_stem_rms=0.1684 (x2.71 median)",
+    "bass_stem_rms=0.1775 (x2.86 median)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 52,
+   "beat_in_bar": 3,
+   "slot": 631,
+   "slot_in_bar": 7,
+   "t_orig_s": 136.186,
+   "midi": 27,
+   "pitch": "Eb1",
+   "confidence": 0.649,
+   "issue": "conflict,low_cqt",
+   "evidence": [
+    "vote_weight=2.6/3.6",
+    "sources=3",
+    "cqt_low_rel=0.1 (rank 23)",
+    "bass_stem_rms=0.1718 (x2.76 median)",
+    "runner_up=midi 31 G (weight 1.0)",
+    "cqt_low_rel=0.125 (rank 19)",
+    "bass_stem_rms=0.174 (x2.8 median)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "midi07_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 52,
+   "beat_in_bar": 4,
+   "slot": 633,
+   "slot_in_bar": 9,
+   "t_orig_s": 136.616,
+   "midi": 39,
+   "pitch": "Eb2",
+   "confidence": 0.618,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "cqt_low_rel=0.361 (rank 13)",
+    "bass_stem_rms=0.0516 (x0.83 median)",
+    "runner_up=midi 27 Eb (weight 1.6)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 52,
+   "beat_in_bar": 4,
+   "slot": 635,
+   "slot_in_bar": 11,
+   "t_orig_s": 137.046,
+   "midi": 27,
+   "pitch": "Eb1",
+   "confidence": 0.6,
+   "issue": "low_cqt",
+   "evidence": [
+    "vote_weight=1.6/1.6",
+    "sources=2",
+    "cqt_low_rel=0.118 (rank 31)",
+    "bass_stem_rms=0.0916 (x1.47 median)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 53,
+   "beat_in_bar": 1,
+   "slot": 636,
+   "slot_in_bar": 0,
+   "t_orig_s": 137.261,
+   "midi": 39,
+   "pitch": "Eb2",
+   "confidence": 0.617,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "cqt_low_rel=0.356 (rank 12)",
+    "bass_stem_rms=0.0884 (x1.42 median)",
+    "runner_up=midi 27 Eb (weight 1.6)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 53,
+   "beat_in_bar": 1,
+   "slot": 637,
+   "slot_in_bar": 1,
+   "t_orig_s": 137.477,
+   "midi": 27,
+   "pitch": "Eb1",
+   "confidence": 0.588,
+   "issue": "bass_stem_quiet,low_cqt",
+   "evidence": [
+    "vote_weight=1.6/1.6",
+    "sources=2",
+    "cqt_low_rel=0.201 (rank 22)",
+    "bass_stem_rms=0.0923 (x1.48 median)",
+    "cqt_low_rel=0.164 (rank 27)",
+    "bass_stem_rms=0.0131 (x0.21 median)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 53,
+   "beat_in_bar": 2,
+   "slot": 639,
+   "slot_in_bar": 3,
+   "t_orig_s": 137.907,
+   "midi": 31,
+   "pitch": "G1",
+   "confidence": 0.846,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.1221 (x1.96 median)",
+    "runner_up=midi 29 F (weight 1.6)",
+    "bass_stem_rms=0.2056 (x3.31 median)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 53,
+   "beat_in_bar": 2,
+   "slot": 641,
+   "slot_in_bar": 5,
+   "t_orig_s": 138.337,
+   "midi": 29,
+   "pitch": "F1",
+   "confidence": 0.623,
+   "issue": "low_cqt",
+   "evidence": [
+    "vote_weight=1.6/1.6",
+    "sources=2",
+    "cqt_low_rel=0.187 (rank 14)",
+    "bass_stem_rms=0.1385 (x2.23 median)",
+    "cqt_low_rel=0.274 (rank 11)",
+    "bass_stem_rms=0.1093 (x1.76 median)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 53,
+   "beat_in_bar": 4,
+   "slot": 645,
+   "slot_in_bar": 9,
+   "t_orig_s": 139.197,
+   "midi": 31,
+   "pitch": "G1",
+   "confidence": 0.75,
+   "issue": "low_cqt",
+   "evidence": [
+    "vote_weight=3.6/3.6",
+    "sources=4",
+    "cqt_low_rel=0.863 (rank 3)",
+    "bass_stem_rms=0.1095 (x1.76 median)",
+    "vote_weight=2.6/2.6",
+    "sources=3",
+    "cqt_low_rel=0.276 (rank 6)",
+    "bass_stem_rms=0.2044 (x3.29 median)",
+    "vote_weight=2.6/3.6",
+    "cqt_low_rel=0.277 (rank 6)",
+    "bass_stem_rms=0.196 (x3.15 median)",
+    "runner_up=midi 34 Bb (weight 1.0)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "dettato_synth_bass",
+    "midi07_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 54,
+   "beat_in_bar": 1,
+   "slot": 648,
+   "slot_in_bar": 0,
+   "t_orig_s": 139.842,
+   "midi": 34,
+   "pitch": "Bb1",
+   "confidence": 0.685,
+   "issue": "conflict,low_support",
+   "evidence": [
+    "vote_weight=1.0/2.6",
+    "sources=1",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.1855 (x2.98 median)",
+    "runner_up=midi 31 G (weight 1.6)"
+   ],
+   "provenance": [
+    "dettato_synth_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 54,
+   "beat_in_bar": 1,
+   "slot": 649,
+   "slot_in_bar": 1,
+   "t_orig_s": 140.057,
+   "midi": 32,
+   "pitch": "Ab1",
+   "confidence": 0.846,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.172 (x2.77 median)",
+    "runner_up=midi 31 G (weight 1.6)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 54,
+   "beat_in_bar": 4,
+   "slot": 658,
+   "slot_in_bar": 10,
+   "t_orig_s": 141.993,
+   "midi": 32,
+   "pitch": "Ab1",
+   "confidence": 0.846,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.1617 (x2.6 median)",
+    "runner_up=midi 31 G (weight 1.6)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 55,
+   "beat_in_bar": 2,
+   "slot": 663,
+   "slot_in_bar": 3,
+   "t_orig_s": 143.068,
+   "midi": 31,
+   "pitch": "G1",
+   "confidence": 0.846,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.1005 (x1.62 median)",
+    "runner_up=midi 29 F (weight 1.6)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 55,
+   "beat_in_bar": 2,
+   "slot": 664,
+   "slot_in_bar": 4,
+   "t_orig_s": 143.283,
+   "midi": 31,
+   "pitch": "G1",
+   "confidence": 0.744,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "cqt_low_rel=0.992 (rank 2)",
+    "bass_stem_rms=0.1229 (x1.98 median)",
+    "runner_up=midi 29 F (weight 1.6)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 55,
+   "beat_in_bar": 3,
+   "slot": 666,
+   "slot_in_bar": 6,
+   "t_orig_s": 143.713,
+   "midi": 31,
+   "pitch": "G1",
+   "confidence": 0.725,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "cqt_low_rel=0.899 (rank 3)",
+    "bass_stem_rms=0.0989 (x1.59 median)",
+    "runner_up=midi 29 F (weight 1.6)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 55,
+   "beat_in_bar": 3,
+   "slot": 667,
+   "slot_in_bar": 7,
+   "t_orig_s": 143.928,
+   "midi": 34,
+   "pitch": "Bb1",
+   "confidence": 0.846,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.1036 (x1.67 median)",
+    "runner_up=midi 29 F (weight 1.6)",
+    "bass_stem_rms=0.155 (x2.49 median)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 55,
+   "beat_in_bar": 4,
+   "slot": 669,
+   "slot_in_bar": 9,
+   "t_orig_s": 144.358,
+   "midi": 36,
+   "pitch": "C2",
+   "confidence": 0.792,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.1312 (x2.11 median)",
+    "runner_up=midi 24 C (weight 1.6)",
+    "bass_stem_rms=0.1662 (x2.67 median)",
+    "bass_stem_rms=0.1696 (x2.73 median)",
+    "cqt_low_rel=0.883 (rank 2)",
+    "bass_stem_rms=0.1638 (x2.63 median)",
+    "vote_weight=2.8/3.6",
+    "sources=3",
+    "cqt_low_rel=0.324 (rank 10)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 56,
+   "beat_in_bar": 4,
+   "slot": 682,
+   "slot_in_bar": 10,
+   "t_orig_s": 147.154,
+   "midi": 36,
+   "pitch": "C2",
+   "confidence": 0.698,
+   "issue": "low_cqt",
+   "evidence": [
+    "vote_weight=2.6/2.6",
+    "sources=3",
+    "cqt_low_rel=0.141 (rank 16)",
+    "bass_stem_rms=0.1548 (x2.49 median)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "midi07_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 56,
+   "beat_in_bar": 4,
+   "slot": 683,
+   "slot_in_bar": 11,
+   "t_orig_s": 147.369,
+   "midi": 36,
+   "pitch": "C2",
+   "confidence": 0.724,
+   "issue": "low_cqt",
+   "evidence": [
+    "vote_weight=2.6/2.6",
+    "sources=3",
+    "cqt_low_rel=0.269 (rank 11)",
+    "bass_stem_rms=0.159 (x2.56 median)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "midi07_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 57,
+   "beat_in_bar": 1,
+   "slot": 684,
+   "slot_in_bar": 0,
+   "t_orig_s": 147.584,
+   "midi": 36,
+   "pitch": "C2",
+   "confidence": 0.687,
+   "issue": "low_cqt",
+   "evidence": [
+    "vote_weight=2.6/2.6",
+    "sources=3",
+    "cqt_low_rel=0.085 (rank 29)",
+    "bass_stem_rms=0.1488 (x2.39 median)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "midi07_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 57,
+   "beat_in_bar": 4,
+   "slot": 693,
+   "slot_in_bar": 9,
+   "t_orig_s": 149.52,
+   "midi": 31,
+   "pitch": "G1",
+   "confidence": 0.846,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.1322 (x2.13 median)",
+    "runner_up=midi 27 Eb (weight 1.6)",
+    "bass_stem_rms=0.2001 (x3.22 median)",
+    "bass_stem_rms=0.2025 (x3.26 median)",
+    "bass_stem_rms=0.1921 (x3.09 median)",
+    "bass_stem_rms=0.1635 (x2.63 median)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 58,
+   "beat_in_bar": 1,
+   "slot": 698,
+   "slot_in_bar": 2,
+   "t_orig_s": 150.595,
+   "midi": 31,
+   "pitch": "G1",
+   "confidence": 0.796,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.0459 (x0.74 median)",
+    "runner_up=midi 27 Eb (weight 1.6)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 58,
+   "beat_in_bar": 2,
+   "slot": 699,
+   "slot_in_bar": 3,
+   "t_orig_s": 150.81,
+   "midi": 31,
+   "pitch": "G1",
+   "confidence": 0.846,
+   "issue": "conflict",
+   "evidence": [
+    "vote_weight=2.0/3.6",
+    "sources=2",
+    "cqt_low_rel=1.0 (rank 1)",
+    "bass_stem_rms=0.0609 (x0.98 median)",
+    "runner_up=midi 27 Eb (weight 1.6)",
+    "bass_stem_rms=0.1246 (x2.0 median)",
+    "bass_stem_rms=0.1304 (x2.1 median)",
+    "bass_stem_rms=0.1253 (x2.02 median)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 58,
+   "beat_in_bar": 3,
+   "slot": 703,
+   "slot_in_bar": 7,
+   "t_orig_s": 151.671,
+   "midi": 27,
+   "pitch": "Eb1",
+   "confidence": 0.699,
+   "issue": "conflict,low_cqt",
+   "evidence": [
+    "vote_weight=2.6/3.6",
+    "sources=3",
+    "cqt_low_rel=0.24 (rank 10)",
+    "bass_stem_rms=0.1312 (x2.11 median)",
+    "runner_up=midi 31 G (weight 1.0)",
+    "vote_weight=2.6/2.6",
+    "cqt_low_rel=0.269 (rank 6)",
+    "bass_stem_rms=0.1184 (x1.9 median)"
+   ],
+   "provenance": [
+    "condA_bass",
+    "midi07_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "bass",
+   "bar": 59,
+   "beat_in_bar": 4,
+   "slot": 717,
+   "slot_in_bar": 9,
+   "t_orig_s": 154.681,
+   "midi": 31,
+   "pitch": "G1",
+   "confidence": 0.672,
+   "issue": "conflict,low_support",
+   "evidence": [
+    "vote_weight=2.8/3.6",
+    "sources=3",
+    "cqt_low_rel=0.949 (rank 2)",
+    "bass_stem_rms=0.0659 (x1.06 median)",
+    "runner_up=midi 29 F (weight 0.8)",
+    "cqt_low_rel=0.459 (rank 7)",
+    "bass_stem_rms=0.0649 (x1.04 median)",
+    "vote_weight=0.8/1.6",
+    "sources=1",
+    "cqt_low_rel=0.414 (rank 6)",
+    "bass_stem_rms=0.0982 (x1.58 median)"
+   ],
+   "provenance": [
+    "dettato_synth_bass",
+    "midi07_bass",
+    "muscriptor_bass"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 52,
+   "beat_in_bar": 1,
+   "slot": 624,
+   "slot_in_bar": 0,
+   "t_orig_s": 134.681,
+   "chord": "Bb5",
+   "root_pc": 10,
+   "quality": "5",
+   "confidence": 0.529,
+   "issue": "root_disagreement,bass_root_differs,legacy_root_differs,quality_ambiguous,low_confidence",
+   "evidence": [
+    "chroma_top=['F', 'Bb', 'F#', 'E']",
+    "root_scores_top3=[('Bb', 0.75), ('F', 0.68), ('B', 0.62)]",
+    "quality_cos={'5': 0.75, 'maj': 0.7, 'min': 0.68, 'dim': 0.37}",
+    "bass_pc=Eb",
+    "legacy_07=Gm7 (root G, det(chroma))"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 53,
+   "beat_in_bar": 2,
+   "slot": 639,
+   "slot_in_bar": 0,
+   "t_orig_s": 137.907,
+   "chord": "F5",
+   "root_pc": 5,
+   "quality": "5",
+   "confidence": 0.52,
+   "issue": "root_disagreement,bass_root_differs,legacy_root_differs,quality_ambiguous,legacy_uncertain,low_confidence",
+   "evidence": [
+    "chroma_top=['F', 'E', 'C', 'G']",
+    "root_scores_top3=[('F', 0.71), ('D', 0.62), ('C#', 0.61)]",
+    "quality_cos={'5': 0.71, 'maj': 0.67, 'min': 0.67, 'dim': 0.56}",
+    "bass_pc=G",
+    "legacy_07=Gm* (root G, det(chroma))"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 53,
+   "beat_in_bar": 4,
+   "slot": 645,
+   "slot_in_bar": 0,
+   "t_orig_s": 139.197,
+   "chord": "G5",
+   "root_pc": 7,
+   "quality": "5",
+   "confidence": 0.798,
+   "issue": "quality_legacy_conflict",
+   "evidence": [
+    "chroma_top=['D', 'F', 'G', 'Eb']",
+    "root_scores_top3=[('G', 0.99), ('D', 0.69), ('Bb', 0.66)]",
+    "quality_cos={'5': 0.71, 'min': 0.65, 'maj': 0.64, 'dim': 0.38}",
+    "bass_pc=G",
+    "legacy_07=Gm (root G, mus(chroma))"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 54,
+   "beat_in_bar": 1,
+   "slot": 648,
+   "slot_in_bar": 0,
+   "t_orig_s": 139.842,
+   "chord": "Bb",
+   "root_pc": 10,
+   "quality": "maj",
+   "confidence": 0.584,
+   "issue": "root_disagreement,legacy_root_differs,chroma_root_differs,legacy_uncertain",
+   "evidence": [
+    "chroma_top=['D', 'Eb', 'C#', 'A']",
+    "root_scores_top3=[('Bb', 0.81), ('D', 0.74), ('Ab', 0.68)]",
+    "quality_cos={'maj': 0.63, 'min': 0.28, 'dim': 0.25, '5': 0.15}",
+    "bass_pc=Bb",
+    "legacy_07=A♭* (root Ab, det(chroma))"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 54,
+   "beat_in_bar": 2,
+   "slot": 651,
+   "slot_in_bar": 0,
+   "t_orig_s": 140.487,
+   "chord": "G5",
+   "root_pc": 7,
+   "quality": "5",
+   "confidence": 0.733,
+   "issue": "quality_legacy_conflict",
+   "evidence": [
+    "chroma_top=['D', 'C#', 'Eb', 'A']",
+    "root_scores_top3=[('G', 0.98), ('D', 0.72), ('Bb', 0.62)]",
+    "quality_cos={'5': 0.7, 'min': 0.62, 'maj': 0.6, 'dim': 0.3}",
+    "bass_pc=G",
+    "legacy_07=Gm (root G, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 54,
+   "beat_in_bar": 3,
+   "slot": 654,
+   "slot_in_bar": 0,
+   "t_orig_s": 141.133,
+   "chord": "G",
+   "root_pc": 7,
+   "quality": "maj",
+   "confidence": 0.707,
+   "issue": "quality_legacy_conflict",
+   "evidence": [
+    "chroma_top=['C', 'C#', 'D', 'B']",
+    "root_scores_top3=[('G', 0.8), ('C', 0.55), ('F', 0.52)]",
+    "quality_cos={'maj': 0.52, '5': 0.44, 'dim': 0.42, 'min': 0.42}",
+    "bass_pc=G",
+    "legacy_07=Gm (root G, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 54,
+   "beat_in_bar": 4,
+   "slot": 657,
+   "slot_in_bar": 0,
+   "t_orig_s": 141.778,
+   "chord": "G5",
+   "root_pc": 7,
+   "quality": "5",
+   "confidence": 0.792,
+   "issue": "quality_legacy_conflict",
+   "evidence": [
+    "chroma_top=['D', 'C#', 'C', 'Eb']",
+    "root_scores_top3=[('G', 0.97), ('D', 0.64), ('Bb', 0.57)]",
+    "quality_cos={'5': 0.69, 'min': 0.62, 'maj': 0.61, 'dim': 0.39}",
+    "bass_pc=G",
+    "legacy_07=Gm (root G, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 55,
+   "beat_in_bar": 2,
+   "slot": 663,
+   "slot_in_bar": 0,
+   "t_orig_s": 143.068,
+   "chord": "G5",
+   "root_pc": 7,
+   "quality": "5",
+   "confidence": 0.681,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['D', 'F', 'Eb', 'C#']",
+    "root_scores_top3=[('G', 0.88), ('D', 0.72), ('Bb', 0.66)]",
+    "quality_cos={'5': 0.6, 'min': 0.56, 'maj': 0.54, 'dim': 0.35}",
+    "bass_pc=G",
+    "legacy_07=Gm* (root G, det(chroma))"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 56,
+   "beat_in_bar": 2,
+   "slot": 675,
+   "slot_in_bar": 0,
+   "t_orig_s": 145.649,
+   "chord": "Cm",
+   "root_pc": 0,
+   "quality": "min",
+   "confidence": 0.72,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['C', 'D', 'C#', 'G']",
+    "root_scores_top3=[('C', 0.88), ('G', 0.58), ('Ab', 0.52)]",
+    "quality_cos={'min': 0.6, '5': 0.58, 'dim': 0.53, 'maj': 0.52}",
+    "bass_pc=C",
+    "legacy_07=Cm* (root C, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 56,
+   "beat_in_bar": 3,
+   "slot": 678,
+   "slot_in_bar": 0,
+   "t_orig_s": 146.294,
+   "chord": "Cm",
+   "root_pc": 0,
+   "quality": "min",
+   "confidence": 0.562,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['D', 'F', 'G', 'F#']",
+    "root_scores_top3=[('C', 0.74), ('G', 0.68), ('D', 0.68)]",
+    "quality_cos={'min': 0.46, 'maj': 0.43, '5': 0.43, 'dim': 0.41}",
+    "bass_pc=C",
+    "legacy_07=Cm* (root C, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 56,
+   "beat_in_bar": 4,
+   "slot": 681,
+   "slot_in_bar": 0,
+   "t_orig_s": 146.939,
+   "chord": "Cm",
+   "root_pc": 0,
+   "quality": "min",
+   "confidence": 0.633,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['D', 'C', 'C#', 'G']",
+    "root_scores_top3=[('C', 0.87), ('G', 0.61), ('Ab', 0.5)]",
+    "quality_cos={'min': 0.59, '5': 0.58, 'dim': 0.52, 'maj': 0.51}",
+    "bass_pc=C",
+    "legacy_07=Cm* (root C, mus)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 57,
+   "beat_in_bar": 1,
+   "slot": 684,
+   "slot_in_bar": 0,
+   "t_orig_s": 147.584,
+   "chord": "Cm",
+   "root_pc": 0,
+   "quality": "min",
+   "confidence": 0.492,
+   "issue": "quality_ambiguous,low_confidence",
+   "evidence": [
+    "chroma_top=['D', 'F', 'C#', 'C']",
+    "root_scores_top3=[('C', 0.7), ('D', 0.7), ('Bb', 0.66)]",
+    "quality_cos={'min': 0.42, 'dim': 0.41, 'maj': 0.39, '5': 0.39}",
+    "bass_pc=C",
+    "legacy_07=Cm* (root C, mus)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 57,
+   "beat_in_bar": 2,
+   "slot": 687,
+   "slot_in_bar": 0,
+   "t_orig_s": 148.23,
+   "chord": "Bb5",
+   "root_pc": 10,
+   "quality": "5",
+   "confidence": 0.486,
+   "issue": "root_disagreement,bass_root_differs,legacy_root_differs,quality_ambiguous,low_confidence",
+   "evidence": [
+    "chroma_top=['Bb', 'A', 'B', 'F']",
+    "root_scores_top3=[('Bb', 0.73), ('D', 0.69), ('G', 0.65)]",
+    "quality_cos={'5': 0.73, 'maj': 0.69, 'min': 0.67, 'dim': 0.6}",
+    "bass_pc=D",
+    "legacy_07=Dm (root D, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 58,
+   "beat_in_bar": 1,
+   "slot": 696,
+   "slot_in_bar": 0,
+   "t_orig_s": 150.165,
+   "chord": "G5",
+   "root_pc": 7,
+   "quality": "5",
+   "confidence": 0.805,
+   "issue": "quality_legacy_conflict",
+   "evidence": [
+    "chroma_top=['D', 'G', 'Eb', 'Ab']",
+    "root_scores_top3=[('G', 1.08), ('D', 0.64), ('Bb', 0.57)]",
+    "quality_cos={'5': 0.8, 'min': 0.73, 'maj': 0.7, 'dim': 0.46}",
+    "bass_pc=G",
+    "legacy_07=Gm7 (root G, det(chroma))"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 58,
+   "beat_in_bar": 2,
+   "slot": 699,
+   "slot_in_bar": 0,
+   "t_orig_s": 150.81,
+   "chord": "G5",
+   "root_pc": 7,
+   "quality": "5",
+   "confidence": 0.806,
+   "issue": "quality_legacy_conflict",
+   "evidence": [
+    "chroma_top=['D', 'G', 'Eb', 'C#']",
+    "root_scores_top3=[('G', 1.01), ('D', 0.6), ('Ab', 0.58)]",
+    "quality_cos={'5': 0.73, 'min': 0.66, 'maj': 0.64, 'dim': 0.44}",
+    "bass_pc=G",
+    "legacy_07=Gm (root G, det(chroma))"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "chords",
+   "bar": 59,
+   "beat_in_bar": 4,
+   "slot": 717,
+   "slot_in_bar": 0,
+   "t_orig_s": 154.681,
+   "chord": "G5",
+   "root_pc": 7,
+   "quality": "5",
+   "confidence": 0.567,
+   "issue": "quality_ambiguous",
+   "evidence": [
+    "chroma_top=['F', 'D', 'C', 'F#']",
+    "root_scores_top3=[('G', 0.75), ('D', 0.68), ('F', 0.66)]",
+    "quality_cos={'5': 0.47, 'maj': 0.46, 'min': 0.45, 'dim': 0.34}",
+    "bass_pc=G",
+    "legacy_07=Gm* (root G, both)"
+   ],
+   "provenance": [
+    "cqt_beat_chroma@36:84",
+    "chord_template(maj/min/5/dim)",
+    "07_beat_chords_legacy",
+    "silver_bass_consensus"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 52,
+   "beat_in_bar": 1,
+   "slot": 624,
+   "slot_in_bar": 0,
+   "t_orig_s": 134.681,
+   "drum_key": 51,
+   "confidence": 0.571,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=348.3 (p58, vs p90=590.2)",
+    "drum_stem_rms=0.0758 (x1.07 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 52,
+   "beat_in_bar": 1,
+   "slot": 625,
+   "slot_in_bar": 1,
+   "t_orig_s": 134.896,
+   "drum_key": 51,
+   "confidence": 0.56,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=604.3 (p91, vs p90=590.2)",
+    "drum_stem_rms=0.0635 (x0.89 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 52,
+   "beat_in_bar": 2,
+   "slot": 627,
+   "slot_in_bar": 3,
+   "t_orig_s": 135.326,
+   "drum_key": 46,
+   "confidence": 0.539,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=191.6 (p31, vs p90=590.2)",
+    "drum_stem_rms=0.0915 (x1.29 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 52,
+   "beat_in_bar": 2,
+   "slot": 627,
+   "slot_in_bar": 3,
+   "t_orig_s": 135.326,
+   "drum_key": 51,
+   "confidence": 0.539,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=191.6 (p31, vs p90=590.2)",
+    "drum_stem_rms=0.0915 (x1.29 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 52,
+   "beat_in_bar": 2,
+   "slot": 629,
+   "slot_in_bar": 5,
+   "t_orig_s": 135.756,
+   "drum_key": 46,
+   "confidence": 0.542,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=208.6 (p34, vs p90=590.2)",
+    "drum_stem_rms=0.1305 (x1.84 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 52,
+   "beat_in_bar": 2,
+   "slot": 629,
+   "slot_in_bar": 5,
+   "t_orig_s": 135.756,
+   "drum_key": 51,
+   "confidence": 0.542,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=208.6 (p34, vs p90=590.2)",
+    "drum_stem_rms=0.1305 (x1.84 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 52,
+   "beat_in_bar": 3,
+   "slot": 631,
+   "slot_in_bar": 7,
+   "t_orig_s": 136.186,
+   "drum_key": 46,
+   "confidence": 0.547,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=229.4 (p39, vs p90=590.2)",
+    "drum_stem_rms=0.1269 (x1.79 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 52,
+   "beat_in_bar": 3,
+   "slot": 631,
+   "slot_in_bar": 7,
+   "t_orig_s": 136.186,
+   "drum_key": 51,
+   "confidence": 0.547,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=229.4 (p39, vs p90=590.2)",
+    "drum_stem_rms=0.1269 (x1.79 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 52,
+   "beat_in_bar": 4,
+   "slot": 633,
+   "slot_in_bar": 9,
+   "t_orig_s": 136.616,
+   "drum_key": 46,
+   "confidence": 0.552,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=257.0 (p44, vs p90=590.2)",
+    "drum_stem_rms=0.1812 (x2.55 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 52,
+   "beat_in_bar": 4,
+   "slot": 633,
+   "slot_in_bar": 9,
+   "t_orig_s": 136.616,
+   "drum_key": 51,
+   "confidence": 0.552,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=257.0 (p44, vs p90=590.2)",
+    "drum_stem_rms=0.1812 (x2.55 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 52,
+   "beat_in_bar": 4,
+   "slot": 635,
+   "slot_in_bar": 11,
+   "t_orig_s": 137.046,
+   "drum_key": 46,
+   "confidence": 0.53,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=443.8 (p75, vs p90=590.2)",
+    "drum_stem_rms=0.0378 (x0.53 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 52,
+   "beat_in_bar": 4,
+   "slot": 635,
+   "slot_in_bar": 11,
+   "t_orig_s": 137.046,
+   "drum_key": 51,
+   "confidence": 0.53,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=443.8 (p75, vs p90=590.2)",
+    "drum_stem_rms=0.0378 (x0.53 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 53,
+   "beat_in_bar": 1,
+   "slot": 637,
+   "slot_in_bar": 1,
+   "t_orig_s": 137.477,
+   "drum_key": 46,
+   "confidence": 0.556,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=568.1 (p88, vs p90=590.2)",
+    "drum_stem_rms=0.0635 (x0.89 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 53,
+   "beat_in_bar": 1,
+   "slot": 637,
+   "slot_in_bar": 1,
+   "t_orig_s": 137.477,
+   "drum_key": 51,
+   "confidence": 0.556,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=568.1 (p88, vs p90=590.2)",
+    "drum_stem_rms=0.0635 (x0.89 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 53,
+   "beat_in_bar": 2,
+   "slot": 641,
+   "slot_in_bar": 5,
+   "t_orig_s": 138.337,
+   "drum_key": 46,
+   "confidence": 0.578,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=381.5 (p64, vs p90=590.2)",
+    "drum_stem_rms=0.1121 (x1.58 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 53,
+   "beat_in_bar": 2,
+   "slot": 641,
+   "slot_in_bar": 5,
+   "t_orig_s": 138.337,
+   "drum_key": 51,
+   "confidence": 0.578,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=381.5 (p64, vs p90=590.2)",
+    "drum_stem_rms=0.1121 (x1.58 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 53,
+   "beat_in_bar": 3,
+   "slot": 643,
+   "slot_in_bar": 7,
+   "t_orig_s": 138.767,
+   "drum_key": 46,
+   "confidence": 0.543,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=213.2 (p35, vs p90=590.2)",
+    "drum_stem_rms=0.1824 (x2.57 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 53,
+   "beat_in_bar": 3,
+   "slot": 643,
+   "slot_in_bar": 7,
+   "t_orig_s": 138.767,
+   "drum_key": 51,
+   "confidence": 0.543,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=213.2 (p35, vs p90=590.2)",
+    "drum_stem_rms=0.1824 (x2.57 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 53,
+   "beat_in_bar": 4,
+   "slot": 645,
+   "slot_in_bar": 9,
+   "t_orig_s": 139.197,
+   "drum_key": 46,
+   "confidence": 0.551,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=250.7 (p42, vs p90=590.2)",
+    "drum_stem_rms=0.1854 (x2.61 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 53,
+   "beat_in_bar": 4,
+   "slot": 645,
+   "slot_in_bar": 9,
+   "t_orig_s": 139.197,
+   "drum_key": 51,
+   "confidence": 0.551,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=250.7 (p42, vs p90=590.2)",
+    "drum_stem_rms=0.1854 (x2.61 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 53,
+   "beat_in_bar": 4,
+   "slot": 647,
+   "slot_in_bar": 11,
+   "t_orig_s": 139.627,
+   "drum_key": 46,
+   "confidence": 0.498,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=284.2 (p48, vs p90=590.2)",
+    "drum_stem_rms=0.0621 (x0.87 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 53,
+   "beat_in_bar": 4,
+   "slot": 647,
+   "slot_in_bar": 11,
+   "t_orig_s": 139.627,
+   "drum_key": 51,
+   "confidence": 0.498,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=284.2 (p48, vs p90=590.2)",
+    "drum_stem_rms=0.0621 (x0.87 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 56,
+   "beat_in_bar": 4,
+   "slot": 683,
+   "slot_in_bar": 11,
+   "t_orig_s": 147.369,
+   "drum_key": 46,
+   "confidence": 0.558,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=581.1 (p89, vs p90=590.2)",
+    "drum_stem_rms=0.0474 (x0.67 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 56,
+   "beat_in_bar": 4,
+   "slot": 683,
+   "slot_in_bar": 11,
+   "t_orig_s": 147.369,
+   "drum_key": 43,
+   "confidence": 0.558,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=581.1 (p89, vs p90=590.2)",
+    "drum_stem_rms=0.0474 (x0.67 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 56,
+   "beat_in_bar": 4,
+   "slot": 683,
+   "slot_in_bar": 11,
+   "t_orig_s": 147.369,
+   "drum_key": 45,
+   "confidence": 0.558,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=581.1 (p89, vs p90=590.2)",
+    "drum_stem_rms=0.0474 (x0.67 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 57,
+   "beat_in_bar": 1,
+   "slot": 684,
+   "slot_in_bar": 0,
+   "t_orig_s": 147.584,
+   "drum_key": 43,
+   "confidence": 0.525,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=416.5 (p70, vs p90=590.2)",
+    "drum_stem_rms=0.0678 (x0.95 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 57,
+   "beat_in_bar": 1,
+   "slot": 684,
+   "slot_in_bar": 0,
+   "t_orig_s": 147.584,
+   "drum_key": 45,
+   "confidence": 0.525,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=416.5 (p70, vs p90=590.2)",
+    "drum_stem_rms=0.0678 (x0.95 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 57,
+   "beat_in_bar": 1,
+   "slot": 685,
+   "slot_in_bar": 1,
+   "t_orig_s": 147.799,
+   "drum_key": 46,
+   "confidence": 0.56,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=651.2 (p94, vs p90=590.2)",
+    "drum_stem_rms=0.0601 (x0.85 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 57,
+   "beat_in_bar": 1,
+   "slot": 685,
+   "slot_in_bar": 1,
+   "t_orig_s": 147.799,
+   "drum_key": 43,
+   "confidence": 0.56,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=651.2 (p94, vs p90=590.2)",
+    "drum_stem_rms=0.0601 (x0.85 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 57,
+   "beat_in_bar": 1,
+   "slot": 685,
+   "slot_in_bar": 1,
+   "t_orig_s": 147.799,
+   "drum_key": 45,
+   "confidence": 0.56,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=651.2 (p94, vs p90=590.2)",
+    "drum_stem_rms=0.0601 (x0.85 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 57,
+   "beat_in_bar": 1,
+   "slot": 686,
+   "slot_in_bar": 2,
+   "t_orig_s": 148.014,
+   "drum_key": 43,
+   "confidence": 0.62,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=985.7 (p99, vs p90=590.2)",
+    "drum_stem_rms=0.1901 (x2.68 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 57,
+   "beat_in_bar": 1,
+   "slot": 686,
+   "slot_in_bar": 2,
+   "t_orig_s": 148.014,
+   "drum_key": 45,
+   "confidence": 0.62,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=985.7 (p99, vs p90=590.2)",
+    "drum_stem_rms=0.1901 (x2.68 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 58,
+   "beat_in_bar": 1,
+   "slot": 697,
+   "slot_in_bar": 1,
+   "t_orig_s": 150.38,
+   "drum_key": 46,
+   "confidence": 0.56,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=735.4 (p97, vs p90=590.2)",
+    "drum_stem_rms=0.0555 (x0.78 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 58,
+   "beat_in_bar": 1,
+   "slot": 697,
+   "slot_in_bar": 1,
+   "t_orig_s": 150.38,
+   "drum_key": 51,
+   "confidence": 0.56,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=735.4 (p97, vs p90=590.2)",
+    "drum_stem_rms=0.0555 (x0.78 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 58,
+   "beat_in_bar": 2,
+   "slot": 699,
+   "slot_in_bar": 3,
+   "t_orig_s": 150.81,
+   "drum_key": 46,
+   "confidence": 0.534,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=168.8 (p29, vs p90=590.2)",
+    "drum_stem_rms=0.0908 (x1.28 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 58,
+   "beat_in_bar": 2,
+   "slot": 699,
+   "slot_in_bar": 3,
+   "t_orig_s": 150.81,
+   "drum_key": 51,
+   "confidence": 0.534,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=168.8 (p29, vs p90=590.2)",
+    "drum_stem_rms=0.0908 (x1.28 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 58,
+   "beat_in_bar": 2,
+   "slot": 701,
+   "slot_in_bar": 5,
+   "t_orig_s": 151.24,
+   "drum_key": 46,
+   "confidence": 0.53,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=148.1 (p26, vs p90=590.2)",
+    "drum_stem_rms=0.0864 (x1.22 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 58,
+   "beat_in_bar": 2,
+   "slot": 701,
+   "slot_in_bar": 5,
+   "t_orig_s": 151.24,
+   "drum_key": 51,
+   "confidence": 0.53,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=148.1 (p26, vs p90=590.2)",
+    "drum_stem_rms=0.0864 (x1.22 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 58,
+   "beat_in_bar": 3,
+   "slot": 703,
+   "slot_in_bar": 7,
+   "t_orig_s": 151.671,
+   "drum_key": 46,
+   "confidence": 0.532,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=157.4 (p27, vs p90=590.2)",
+    "drum_stem_rms=0.1085 (x1.53 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 58,
+   "beat_in_bar": 3,
+   "slot": 703,
+   "slot_in_bar": 7,
+   "t_orig_s": 151.671,
+   "drum_key": 51,
+   "confidence": 0.532,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=157.4 (p27, vs p90=590.2)",
+    "drum_stem_rms=0.1085 (x1.53 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 58,
+   "beat_in_bar": 4,
+   "slot": 705,
+   "slot_in_bar": 9,
+   "t_orig_s": 152.101,
+   "drum_key": 46,
+   "confidence": 0.532,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=158.8 (p28, vs p90=590.2)",
+    "drum_stem_rms=0.2013 (x2.83 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 58,
+   "beat_in_bar": 4,
+   "slot": 705,
+   "slot_in_bar": 9,
+   "t_orig_s": 152.101,
+   "drum_key": 51,
+   "confidence": 0.532,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=158.8 (p28, vs p90=590.2)",
+    "drum_stem_rms=0.2013 (x2.83 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 58,
+   "beat_in_bar": 4,
+   "slot": 707,
+   "slot_in_bar": 11,
+   "t_orig_s": 152.531,
+   "drum_key": 46,
+   "confidence": 0.56,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=679.0 (p95, vs p90=590.2)",
+    "drum_stem_rms=0.0552 (x0.78 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 58,
+   "beat_in_bar": 4,
+   "slot": 707,
+   "slot_in_bar": 11,
+   "t_orig_s": 152.531,
+   "drum_key": 51,
+   "confidence": 0.56,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=679.0 (p95, vs p90=590.2)",
+    "drum_stem_rms=0.0552 (x0.78 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 1,
+   "slot": 708,
+   "slot_in_bar": 0,
+   "t_orig_s": 152.746,
+   "drum_key": 46,
+   "confidence": 0.554,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=263.4 (p44, vs p90=590.2)",
+    "drum_stem_rms=0.1984 (x2.79 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 1,
+   "slot": 709,
+   "slot_in_bar": 1,
+   "t_orig_s": 152.961,
+   "drum_key": 46,
+   "confidence": 0.47,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=148.5 (p27, vs p90=590.2)",
+    "drum_stem_rms=0.027 (x0.38 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 1,
+   "slot": 709,
+   "slot_in_bar": 1,
+   "t_orig_s": 152.961,
+   "drum_key": 51,
+   "confidence": 0.47,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=148.5 (p27, vs p90=590.2)",
+    "drum_stem_rms=0.027 (x0.38 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 1,
+   "slot": 710,
+   "slot_in_bar": 2,
+   "t_orig_s": 153.176,
+   "drum_key": 46,
+   "confidence": 0.56,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=999.9 (p100, vs p90=590.2)",
+    "drum_stem_rms=0.0599 (x0.84 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 2,
+   "slot": 711,
+   "slot_in_bar": 3,
+   "t_orig_s": 153.391,
+   "drum_key": 46,
+   "confidence": 0.546,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=223.9 (p38, vs p90=590.2)",
+    "drum_stem_rms=0.0797 (x1.12 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 2,
+   "slot": 711,
+   "slot_in_bar": 3,
+   "t_orig_s": 153.391,
+   "drum_key": 51,
+   "confidence": 0.546,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=223.9 (p38, vs p90=590.2)",
+    "drum_stem_rms=0.0797 (x1.12 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 2,
+   "slot": 712,
+   "slot_in_bar": 4,
+   "t_orig_s": 153.606,
+   "drum_key": 46,
+   "confidence": 0.613,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=558.0 (p86, vs p90=590.2)",
+    "drum_stem_rms=0.0815 (x1.15 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 2,
+   "slot": 713,
+   "slot_in_bar": 5,
+   "t_orig_s": 153.821,
+   "drum_key": 46,
+   "confidence": 0.541,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=199.6 (p33, vs p90=590.2)",
+    "drum_stem_rms=0.1952 (x2.75 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 2,
+   "slot": 713,
+   "slot_in_bar": 5,
+   "t_orig_s": 153.821,
+   "drum_key": 51,
+   "confidence": 0.541,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=199.6 (p33, vs p90=590.2)",
+    "drum_stem_rms=0.1952 (x2.75 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 3,
+   "slot": 714,
+   "slot_in_bar": 6,
+   "t_orig_s": 154.036,
+   "drum_key": 46,
+   "confidence": 0.56,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=714.5 (p96, vs p90=590.2)",
+    "drum_stem_rms=0.053 (x0.75 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 3,
+   "slot": 715,
+   "slot_in_bar": 7,
+   "t_orig_s": 154.251,
+   "drum_key": 46,
+   "confidence": 0.539,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=193.9 (p32, vs p90=590.2)",
+    "drum_stem_rms=0.1922 (x2.71 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 3,
+   "slot": 715,
+   "slot_in_bar": 7,
+   "t_orig_s": 154.251,
+   "drum_key": 51,
+   "confidence": 0.539,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=193.9 (p32, vs p90=590.2)",
+    "drum_stem_rms=0.1922 (x2.71 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 3,
+   "slot": 716,
+   "slot_in_bar": 8,
+   "t_orig_s": 154.466,
+   "drum_key": 46,
+   "confidence": 0.56,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=736.9 (p97, vs p90=590.2)",
+    "drum_stem_rms=0.043 (x0.6 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 4,
+   "slot": 717,
+   "slot_in_bar": 9,
+   "t_orig_s": 154.681,
+   "drum_key": 46,
+   "confidence": 0.546,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=228.3 (p38, vs p90=590.2)",
+    "drum_stem_rms=0.2028 (x2.85 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 4,
+   "slot": 717,
+   "slot_in_bar": 9,
+   "t_orig_s": 154.681,
+   "drum_key": 51,
+   "confidence": 0.546,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor']",
+    "drum_stem_flux=228.3 (p38, vs p90=590.2)",
+    "drum_stem_rms=0.2028 (x2.85 median)"
+   ],
+   "provenance": [
+    "muscriptor",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 59,
+   "beat_in_bar": 4,
+   "slot": 718,
+   "slot_in_bar": 10,
+   "t_orig_s": 154.896,
+   "drum_key": 46,
+   "confidence": 0.527,
+   "issue": "single_source",
+   "evidence": [
+    "models=['muscriptor_condA']",
+    "drum_stem_flux=131.2 (p24, vs p90=590.2)",
+    "drum_stem_rms=0.0962 (x1.35 median)"
+   ],
+   "provenance": [
+    "muscriptor_condA",
+    "drum_stem_features"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 52,
+   "beat_in_bar": 3,
+   "slot": 630,
+   "slot_in_bar": 6,
+   "t_orig_s": 135.971,
+   "drum_key": null,
+   "confidence": 0.2,
+   "issue": "stem_transient_no_model_keys",
+   "evidence": [
+    "drum_stem_flux=608.7 >= p75=445.3",
+    "no drum-model key at this slot"
+   ],
+   "provenance": [
+    "stem_drums"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 52,
+   "beat_in_bar": 3,
+   "slot": 632,
+   "slot_in_bar": 8,
+   "t_orig_s": 136.401,
+   "drum_key": null,
+   "confidence": 0.2,
+   "issue": "stem_transient_no_model_keys",
+   "evidence": [
+    "drum_stem_flux=514.8 >= p75=445.3",
+    "no drum-model key at this slot"
+   ],
+   "provenance": [
+    "stem_drums"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 53,
+   "beat_in_bar": 3,
+   "slot": 644,
+   "slot_in_bar": 8,
+   "t_orig_s": 138.982,
+   "drum_key": null,
+   "confidence": 0.2,
+   "issue": "stem_transient_no_model_keys",
+   "evidence": [
+    "drum_stem_flux=536.7 >= p75=445.3",
+    "no drum-model key at this slot"
+   ],
+   "provenance": [
+    "stem_drums"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 54,
+   "beat_in_bar": 1,
+   "slot": 649,
+   "slot_in_bar": 1,
+   "t_orig_s": 140.057,
+   "drum_key": null,
+   "confidence": 0.2,
+   "issue": "stem_transient_no_model_keys",
+   "evidence": [
+    "drum_stem_flux=447.2 >= p75=445.3",
+    "no drum-model key at this slot"
+   ],
+   "provenance": [
+    "stem_drums"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 54,
+   "beat_in_bar": 2,
+   "slot": 652,
+   "slot_in_bar": 4,
+   "t_orig_s": 140.702,
+   "drum_key": null,
+   "confidence": 0.2,
+   "issue": "stem_transient_no_model_keys",
+   "evidence": [
+    "drum_stem_flux=463.9 >= p75=445.3",
+    "no drum-model key at this slot"
+   ],
+   "provenance": [
+    "stem_drums"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 54,
+   "beat_in_bar": 3,
+   "slot": 654,
+   "slot_in_bar": 6,
+   "t_orig_s": 141.133,
+   "drum_key": null,
+   "confidence": 0.2,
+   "issue": "stem_transient_no_model_keys",
+   "evidence": [
+    "drum_stem_flux=666.6 >= p75=445.3",
+    "no drum-model key at this slot"
+   ],
+   "provenance": [
+    "stem_drums"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 54,
+   "beat_in_bar": 3,
+   "slot": 656,
+   "slot_in_bar": 8,
+   "t_orig_s": 141.563,
+   "drum_key": null,
+   "confidence": 0.2,
+   "issue": "stem_transient_no_model_keys",
+   "evidence": [
+    "drum_stem_flux=845.4 >= p75=445.3",
+    "no drum-model key at this slot"
+   ],
+   "provenance": [
+    "stem_drums"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 56,
+   "beat_in_bar": 3,
+   "slot": 678,
+   "slot_in_bar": 6,
+   "t_orig_s": 146.294,
+   "drum_key": null,
+   "confidence": 0.2,
+   "issue": "stem_transient_no_model_keys",
+   "evidence": [
+    "drum_stem_flux=728.2 >= p75=445.3",
+    "no drum-model key at this slot"
+   ],
+   "provenance": [
+    "stem_drums"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 56,
+   "beat_in_bar": 3,
+   "slot": 680,
+   "slot_in_bar": 8,
+   "t_orig_s": 146.724,
+   "drum_key": null,
+   "confidence": 0.2,
+   "issue": "stem_transient_no_model_keys",
+   "evidence": [
+    "drum_stem_flux=779.7 >= p75=445.3",
+    "no drum-model key at this slot"
+   ],
+   "provenance": [
+    "stem_drums"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 58,
+   "beat_in_bar": 3,
+   "slot": 702,
+   "slot_in_bar": 6,
+   "t_orig_s": 151.455,
+   "drum_key": null,
+   "confidence": 0.2,
+   "issue": "stem_transient_no_model_keys",
+   "evidence": [
+    "drum_stem_flux=628.0 >= p75=445.3",
+    "no drum-model key at this slot"
+   ],
+   "provenance": [
+    "stem_drums"
+   ],
+   "label": "silver"
+  },
+  {
+   "section": "E",
+   "component": "drums",
+   "bar": 58,
+   "beat_in_bar": 3,
+   "slot": 704,
+   "slot_in_bar": 8,
+   "t_orig_s": 151.886,
+   "drum_key": null,
+   "confidence": 0.2,
+   "issue": "stem_transient_no_model_keys",
+   "evidence": [
+    "drum_stem_flux=826.5 >= p75=445.3",
+    "no drum-model key at this slot"
+   ],
+   "provenance": [
+    "stem_drums"
+   ],
+   "label": "silver"
+  }
+ ]
+}

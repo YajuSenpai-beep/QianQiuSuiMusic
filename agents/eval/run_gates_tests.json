@@ -15,7 +15,7 @@
   {
    "case": "audit_output_written_in_temp_only",
    "pass": true,
-   "detail": "C:\\Users\\lappland\\AppData\\Local\\Temp\\qianqiu_run_gates_7spx575v\\a\\audit_runs\\replay_audit.json"
+   "detail": "C:\\Users\\lappland\\AppData\\Local\\Temp\\qianqiu_run_gates_raksem94\\a\\audit_runs\\replay_audit.json"
   },
   {
    "case": "regression_vs_baseline_exit2",
@@ -103,7 +103,7 @@
    "detail": {
     "rc": 0,
     "warnings": [
-     "baseline not found: C:\\Users\\lappland\\AppData\\Local\\Temp\\qianqiu_run_gates_7spx575v\\does_not_exist.json"
+     "baseline not found: C:\\Users\\lappland\\AppData\\Local\\Temp\\qianqiu_run_gates_raksem94\\does_not_exist.json"
     ]
    }
   },

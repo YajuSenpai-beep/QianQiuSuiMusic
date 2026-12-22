@@ -133,8 +133,9 @@ def compare_checks(base, cand):
             improvements.append(rec)
         elif bs != cs or bc.get("value") != cc.get("value"):
             changed.append(rec)
+    extra = [name for name in cmap if name not in bmap]
     return {"regressions": regressions, "improvements": improvements, "changed": changed,
-            "missing_in_candidate": missing}
+            "missing_in_candidate": missing, "extra_in_candidate": extra}
 
 
 def run_cmd(cmd, cwd=None):
@@ -218,6 +219,8 @@ def main():
         report["compare"] = cmp
         if cmp["regressions"]:
             report["blocking"].append(f"{len(cmp['regressions'])} gate regression(s) vs baseline")
+        if cmp.get("missing_in_candidate") and not args.skip_audio:
+            report["blocking"].append(f"{len(cmp['missing_in_candidate'])} baseline gate(s) missing in candidate audit")
         base_fails = {c["name"] for c in base.get("checks", []) if c["status"] == "FAIL"}
         cand_fails = [c for c in cand.get("checks", []) if c["status"] == "FAIL"]
         new_fails = [c["name"] for c in cand_fails if c["name"] not in base_fails]
@@ -260,7 +263,10 @@ def main():
     if "compare" in report:
         cmp = report["compare"]
         L += ["## 与基线比", "",
-              f"- 回归：{len(cmp['regressions'])}，改善：{len(cmp['improvements'])}，缺失检查：{len(cmp['missing_in_candidate'])}", ""]
+              f"- 回归：{len(cmp['regressions'])}，改善：{len(cmp['improvements'])}，缺失检查：{len(cmp['missing_in_candidate'])}，候选新增检查：{len(cmp.get('extra_in_candidate', []))}", ""]
+        if cmp.get("extra_in_candidate"):
+            L.append("- 候选新增门禁（基线无）：" + ", ".join(cmp["extra_in_candidate"]))
+            L.append("")
         if cmp["regressions"]:
             L += ["| 回归检查 | 基线 | 候选 |", "|---|---|---|"]
             for r in cmp["regressions"]:

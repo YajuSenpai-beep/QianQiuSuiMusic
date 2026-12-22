@@ -1,0 +1,7662 @@
+{
+ "layer": "harmony_bass",
+ "version": "v12",
+ "notes": [
+  {
+   "part": "6 Bass",
+   "start_e8": 6,
+   "end_e8": 9,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "v11_fill_bar0_slot6_G1_preserved"
+   ],
+   "flags": [
+    "v11_fill_preserved"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 9,
+   "end_e8": 21,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=G5(tones=D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 21,
+   "end_e8": 24,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_fill",
+   "confidence": 0.78,
+   "evidence": [
+    "v11_bass_gap_beat",
+    "chord=Gsus(tones=C,D,G)",
+    "mid_chroma_top=G:0.65",
+    "cos_gain=+0.000",
+    "cqt_rel=0.563",
+    "beat_energy_ratio=1.591"
+   ],
+   "flags": [
+    "added_fill",
+    "review"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 24,
+   "end_e8": 27,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_fill",
+   "confidence": 0.65,
+   "evidence": [
+    "v11_bass_gap_beat",
+    "chord=Gsus(tones=C,D,G)",
+    "mid_chroma_top=G:0.40",
+    "cos_gain=+0.000",
+    "cqt_rel=0.817",
+    "beat_energy_ratio=0.522"
+   ],
+   "flags": [
+    "added_fill",
+    "review"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 28,
+   "end_e8": 33,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=28-35 midi31",
+    "chord=Gmin(tones=D,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.75",
+    "cos_gain=+0.088",
+    "cqt_rel=0.247",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "inversion",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 33,
+   "end_e8": 35,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=28-35 midi31",
+    "chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "mid_chroma_top=D:0.35",
+    "cos_gain=+0.000",
+    "cqt_rel=0.672",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 35,
+   "end_e8": 39,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=35-42 midi31",
+    "chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "mid_chroma_top=D:0.35",
+    "cos_gain=+0.000",
+    "cqt_rel=0.920",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 39,
+   "end_e8": 42,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=35-42 midi31",
+    "chord=Gsus(tones=C,D,G) bass_pc=C",
+    "mid_chroma_top=C:0.76",
+    "cos_gain=+0.153",
+    "cqt_rel=0.081",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "inversion",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 42,
+   "end_e8": 45,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.61,
+   "evidence": [
+    "from_v11=42-45 midi31",
+    "chord=Gsus(tones=C,D,G) bass_pc=D",
+    "mid_chroma_top=D:0.35",
+    "cos_gain=+0.076",
+    "cqt_rel=0.291",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 45,
+   "end_e8": 57,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.74,
+   "evidence": [
+    "from_v11=45-57 midi31",
+    "chord=Gmin(tones=D,G,Bb) bass_pc=Bb",
+    "mid_chroma_top=Bb:0.64",
+    "cos_gain=+0.143",
+    "cqt_rel=0.669",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 57,
+   "end_e8": 63,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=57-69 midi31",
+    "chord=Gmin(tones=D,G,Bb) bass_pc=Bb",
+    "mid_chroma_top=Bb:0.82",
+    "cos_gain=+0.192",
+    "cqt_rel=0.202",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "inversion",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 63,
+   "end_e8": 69,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=57-69 midi31",
+    "chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "mid_chroma_top=Bb:0.54",
+    "cos_gain=+0.000",
+    "cqt_rel=0.410",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 81,
+   "end_e8": 93,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 93,
+   "end_e8": 99,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=93-104 midi31",
+    "chord=G5(tones=D,G) bass_pc=G",
+    "mid_chroma_top=G:0.68",
+    "cos_gain=+0.000",
+    "cqt_rel=0.794",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 99,
+   "end_e8": 104,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.63,
+   "evidence": [
+    "from_v11=93-104 midi31",
+    "chord=Gsus(tones=C,D,G) bass_pc=D",
+    "mid_chroma_top=D:0.41",
+    "cos_gain=+0.139",
+    "cqt_rel=0.265",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 105,
+   "end_e8": 108,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.61,
+   "evidence": [
+    "from_v11=105-116 midi31",
+    "chord=Gsus(tones=C,D,G) bass_pc=D",
+    "mid_chroma_top=D:0.35",
+    "cos_gain=+0.157",
+    "cqt_rel=0.305",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 108,
+   "end_e8": 116,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=105-116 midi31",
+    "chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.25",
+    "cos_gain=+0.000",
+    "cqt_rel=1.000",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 117,
+   "end_e8": 129,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dsus(tones=D,G,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 129,
+   "end_e8": 138,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=129-141 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "mid_chroma_top=G:0.24",
+    "cos_gain=+0.000",
+    "cqt_rel=0.356",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 138,
+   "end_e8": 141,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.69,
+   "evidence": [
+    "from_v11=129-141 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.53",
+    "cos_gain=+0.083",
+    "cqt_rel=0.284",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 141,
+   "end_e8": 147,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 147,
+   "end_e8": 152,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 153,
+   "end_e8": 162,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 162,
+   "end_e8": 163,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.5,
+   "evidence": [
+    "from_v11=162-163 midi31",
+    "chord=Gsus(tones=C,D,G) bass_pc=F",
+    "mid_chroma_top=G:0.27",
+    "cos_gain=+0.000",
+    "cqt_rel=0.356",
+    "bass_model_match"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 163,
+   "end_e8": 164,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 165,
+   "end_e8": 176,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dsus(tones=D,G,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 177,
+   "end_e8": 188,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Bbmaj(tones=D,F,Bb) bass_pc=Bb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 189,
+   "end_e8": 201,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 201,
+   "end_e8": 207,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=F5(tones=C,F) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 207,
+   "end_e8": 210,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=207-213 midi29",
+    "chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "mid_chroma_top=C:0.42",
+    "cos_gain=+0.000",
+    "cqt_rel=0.926",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 210,
+   "end_e8": 213,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.63,
+   "evidence": [
+    "from_v11=207-213 midi29",
+    "chord=Csus(tones=C,F,G) bass_pc=G",
+    "mid_chroma_top=G:0.40",
+    "cos_gain=+0.066",
+    "cqt_rel=0.347",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 213,
+   "end_e8": 219,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Csus(tones=C,F,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 219,
+   "end_e8": 222,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 222,
+   "end_e8": 225,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 225,
+   "end_e8": 228,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 228,
+   "end_e8": 229,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 231,
+   "end_e8": 234,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=G5(tones=D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 234,
+   "end_e8": 237,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=G5(tones=D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 237,
+   "end_e8": 240,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=G5(tones=D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 240,
+   "end_e8": 241,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=G5(tones=D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 241,
+   "end_e8": 242,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=G5(tones=D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 243,
+   "end_e8": 246,
+   "midi": 33,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=A5(tones=E,A) bass_pc=A",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 246,
+   "end_e8": 248,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Bbmaj(tones=D,F,Bb) bass_pc=Bb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 249,
+   "end_e8": 251,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 252,
+   "end_e8": 255,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 255,
+   "end_e8": 256,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 256,
+   "end_e8": 257,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 257,
+   "end_e8": 258,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 258,
+   "end_e8": 259,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 261,
+   "end_e8": 262,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 264,
+   "end_e8": 265,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 265,
+   "end_e8": 266,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 266,
+   "end_e8": 267,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 267,
+   "end_e8": 268,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmaj7(tones=C#,D,F#,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 268,
+   "end_e8": 269,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmaj7(tones=C#,D,F#,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 269,
+   "end_e8": 270,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmaj7(tones=C#,D,F#,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 270,
+   "end_e8": 271,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmaj7(tones=C#,D,F#,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 271,
+   "end_e8": 272,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmaj7(tones=C#,D,F#,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 272,
+   "end_e8": 273,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmaj7(tones=C#,D,F#,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 273,
+   "end_e8": 276,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 276,
+   "end_e8": 277,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 278,
+   "end_e8": 279,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 279,
+   "end_e8": 280,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 281,
+   "end_e8": 282,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 282,
+   "end_e8": 283,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 283,
+   "end_e8": 284,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 285,
+   "end_e8": 286,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 286,
+   "end_e8": 287,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 288,
+   "end_e8": 289,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 289,
+   "end_e8": 290,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 290,
+   "end_e8": 291,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.54,
+   "evidence": [
+    "from_v11=290-291 midi38",
+    "chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "mid_chroma_top=D:0.38",
+    "cos_gain=-0.010",
+    "cqt_rel=0.923",
+    "bass_model_match"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 291,
+   "end_e8": 294,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 294,
+   "end_e8": 295,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=Bb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 295,
+   "end_e8": 296,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=Bb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 296,
+   "end_e8": 297,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.46,
+   "evidence": [
+    "from_v11=296-297 midi31",
+    "chord=Dmin(tones=D,F,A) bass_pc=Bb",
+    "mid_chroma_top=F:0.62",
+    "cos_gain=+0.000",
+    "cqt_rel=1.000",
+    "bass_model_match"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 297,
+   "end_e8": 299,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 299,
+   "end_e8": 301,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 301,
+   "end_e8": 302,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 302,
+   "end_e8": 303,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 303,
+   "end_e8": 305,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 305,
+   "end_e8": 306,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 306,
+   "end_e8": 307,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 307,
+   "end_e8": 309,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 309,
+   "end_e8": 312,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.75,
+   "evidence": [
+    "from_v11=309-312 midi29",
+    "chord=F5(tones=C,F) bass_pc=C",
+    "mid_chroma_top=C:0.66",
+    "cos_gain=+0.108",
+    "cqt_rel=0.422",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 312,
+   "end_e8": 313,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.78,
+   "evidence": [
+    "from_v11=312-313 midi29",
+    "chord=F5(tones=C,F) bass_pc=C",
+    "mid_chroma_top=C:0.74",
+    "cos_gain=+0.080",
+    "cqt_rel=0.423",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 313,
+   "end_e8": 314,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.78,
+   "evidence": [
+    "from_v11=313-314 midi29",
+    "chord=F5(tones=C,F) bass_pc=C",
+    "mid_chroma_top=C:0.74",
+    "cos_gain=+0.080",
+    "cqt_rel=0.498",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 315,
+   "end_e8": 316,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=315-316 midi29",
+    "chord=F5(tones=C,F) bass_pc=C",
+    "mid_chroma_top=C:0.82",
+    "cos_gain=+0.094",
+    "cqt_rel=0.132",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "inversion",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 316,
+   "end_e8": 317,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=316-317 midi29",
+    "chord=F5(tones=C,F) bass_pc=C",
+    "mid_chroma_top=C:0.82",
+    "cos_gain=+0.094",
+    "cqt_rel=0.094",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "inversion",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 319,
+   "end_e8": 320,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=F5(tones=C,F) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 321,
+   "end_e8": 323,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.64,
+   "evidence": [
+    "from_v11=321-323 midi31",
+    "chord=G7(tones=D,F,G,B) bass_pc=F",
+    "mid_chroma_top=F:0.41",
+    "cos_gain=+0.089",
+    "cqt_rel=0.446",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 324,
+   "end_e8": 325,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=G7(tones=D,F,G,B) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 326,
+   "end_e8": 327,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=G7(tones=D,F,G,B) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 327,
+   "end_e8": 330,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=G7(tones=D,F,G,B) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 330,
+   "end_e8": 331,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=G5(tones=D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 332,
+   "end_e8": 333,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=G5(tones=D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 333,
+   "end_e8": 335,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 335,
+   "end_e8": 336,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 336,
+   "end_e8": 338,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 338,
+   "end_e8": 339,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 339,
+   "end_e8": 341,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fsus(tones=C,F,Bb) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 341,
+   "end_e8": 342,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fsus(tones=C,F,Bb) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 342,
+   "end_e8": 343,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fsus(tones=C,F,Bb) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 344,
+   "end_e8": 345,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fsus(tones=C,F,Bb) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 345,
+   "end_e8": 346,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 348,
+   "end_e8": 349,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 351,
+   "end_e8": 352,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 354,
+   "end_e8": 355,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 355,
+   "end_e8": 356,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 356,
+   "end_e8": 357,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 357,
+   "end_e8": 363,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=357-368 midi38",
+    "chord=Dmin(tones=D,F,A) bass_pc=D",
+    "mid_chroma_top=D:0.23",
+    "cos_gain=+0.000",
+    "cqt_rel=0.668",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 363,
+   "end_e8": 366,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.71,
+   "evidence": [
+    "from_v11=357-368 midi38",
+    "chord=Dmin(tones=D,F,A) bass_pc=F",
+    "mid_chroma_top=F:0.57",
+    "cos_gain=+0.113",
+    "cqt_rel=1.000",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 366,
+   "end_e8": 368,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=357-368 midi38",
+    "chord=Dmin(tones=D,F,A) bass_pc=D",
+    "mid_chroma_top=D:0.30",
+    "cos_gain=-0.026",
+    "cqt_rel=0.928",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 368,
+   "end_e8": 369,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.58,
+   "evidence": [
+    "from_v11=368-369 midi36",
+    "chord=Dmin(tones=D,F,A) bass_pc=D",
+    "mid_chroma_top=D:0.30",
+    "cos_gain=-0.026",
+    "cqt_rel=0.364",
+    "bass_model_match"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 369,
+   "end_e8": 372,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=369-380 midi36",
+    "chord=C7(tones=C,E,G,Bb) bass_pc=C",
+    "mid_chroma_top=Bb:0.62",
+    "cos_gain=+0.000",
+    "cqt_rel=0.335",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 372,
+   "end_e8": 375,
+   "midi": 46,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.79,
+   "evidence": [
+    "from_v11=369-380 midi36",
+    "chord=C7(tones=C,E,G,Bb) bass_pc=Bb",
+    "mid_chroma_top=Bb:0.76",
+    "cos_gain=+0.066",
+    "cqt_rel=0.282",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 375,
+   "end_e8": 380,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=369-380 midi36",
+    "chord=C5(tones=C,G) bass_pc=C",
+    "mid_chroma_top=C:0.54",
+    "cos_gain=+0.000",
+    "cqt_rel=0.500",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 381,
+   "end_e8": 387,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.63,
+   "evidence": [
+    "from_v11=381-387 midi34",
+    "chord=Fsus(tones=C,F,Bb) bass_pc=C",
+    "mid_chroma_top=C:0.40",
+    "cos_gain=+0.229",
+    "cqt_rel=0.683",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 387,
+   "end_e8": 393,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.57,
+   "evidence": [
+    "from_v11=387-393 midi34",
+    "chord=Bbmaj(tones=D,F,Bb) bass_pc=D",
+    "mid_chroma_top=F:0.36",
+    "cos_gain=+0.121",
+    "cqt_rel=0.302",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 393,
+   "end_e8": 399,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Bbmaj(tones=D,F,Bb) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 399,
+   "end_e8": 405,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 405,
+   "end_e8": 408,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 408,
+   "end_e8": 410,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.81,
+   "evidence": [
+    "from_v11=408-410 midi29",
+    "chord=Fmaj(tones=C,F,A) bass_pc=C",
+    "mid_chroma_top=C:0.81",
+    "cos_gain=+0.061",
+    "cqt_rel=0.407",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 411,
+   "end_e8": 413,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=411-413 midi41",
+    "chord=Fmaj(tones=C,F,A) bass_pc=C",
+    "mid_chroma_top=C:0.71",
+    "cos_gain=+0.066",
+    "cqt_rel=0.159",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "inversion",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 413,
+   "end_e8": 414,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=413-415 midi41",
+    "chord=Fmaj(tones=C,F,A) bass_pc=C",
+    "mid_chroma_top=C:0.71",
+    "cos_gain=+0.066",
+    "cqt_rel=0.198",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "inversion",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 414,
+   "end_e8": 415,
+   "midi": 41,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=413-415 midi41",
+    "chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "mid_chroma_top=C:0.70",
+    "cos_gain=+0.000",
+    "cqt_rel=0.372",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 415,
+   "end_e8": 417,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 417,
+   "end_e8": 420,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=417-424 midi29",
+    "chord=Fmaj(tones=C,F,A) bass_pc=C",
+    "mid_chroma_top=C:0.65",
+    "cos_gain=+0.161",
+    "cqt_rel=0.245",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "inversion",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 420,
+   "end_e8": 424,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=417-424 midi29",
+    "chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "mid_chroma_top=C:0.24",
+    "cos_gain=+0.000",
+    "cqt_rel=1.000",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 429,
+   "end_e8": 430,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 430,
+   "end_e8": 431,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 431,
+   "end_e8": 432,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 432,
+   "end_e8": 433,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 433,
+   "end_e8": 434,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 434,
+   "end_e8": 435,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 435,
+   "end_e8": 436,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 436,
+   "end_e8": 437,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 437,
+   "end_e8": 438,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 438,
+   "end_e8": 439,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 439,
+   "end_e8": 440,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 440,
+   "end_e8": 441,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 441,
+   "end_e8": 442,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 442,
+   "end_e8": 443,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 443,
+   "end_e8": 444,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 444,
+   "end_e8": 445,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.65,
+   "evidence": [
+    "from_v11=444-445 midi31",
+    "chord=Gmin7(tones=D,F,G,Bb) bass_pc=F",
+    "mid_chroma_top=F:0.44",
+    "cos_gain=+0.103",
+    "cqt_rel=0.295",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 445,
+   "end_e8": 446,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.65,
+   "evidence": [
+    "from_v11=445-446 midi31",
+    "chord=Gmin7(tones=D,F,G,Bb) bass_pc=F",
+    "mid_chroma_top=F:0.44",
+    "cos_gain=+0.103",
+    "cqt_rel=0.358",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 446,
+   "end_e8": 447,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.65,
+   "evidence": [
+    "from_v11=446-447 midi31",
+    "chord=Gmin7(tones=D,F,G,Bb) bass_pc=F",
+    "mid_chroma_top=F:0.44",
+    "cos_gain=+0.103",
+    "cqt_rel=0.286",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 447,
+   "end_e8": 448,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.59,
+   "evidence": [
+    "from_v11=447-448 midi31",
+    "chord=Gmin7(tones=D,F,G,Bb) bass_pc=F",
+    "mid_chroma_top=F:0.31",
+    "cos_gain=+0.082",
+    "cqt_rel=0.342",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 448,
+   "end_e8": 449,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.59,
+   "evidence": [
+    "from_v11=448-449 midi31",
+    "chord=Gmin7(tones=D,F,G,Bb) bass_pc=F",
+    "mid_chroma_top=F:0.31",
+    "cos_gain=+0.082",
+    "cqt_rel=0.382",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 449,
+   "end_e8": 450,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.59,
+   "evidence": [
+    "from_v11=449-450 midi31",
+    "chord=Gmin7(tones=D,F,G,Bb) bass_pc=F",
+    "mid_chroma_top=F:0.31",
+    "cos_gain=+0.082",
+    "cqt_rel=0.336",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 450,
+   "end_e8": 451,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 451,
+   "end_e8": 452,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 452,
+   "end_e8": 453,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 453,
+   "end_e8": 454,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 454,
+   "end_e8": 455,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 455,
+   "end_e8": 456,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 456,
+   "end_e8": 457,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 457,
+   "end_e8": 458,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 458,
+   "end_e8": 459,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 459,
+   "end_e8": 460,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 460,
+   "end_e8": 461,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 461,
+   "end_e8": 462,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 462,
+   "end_e8": 463,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmin7(tones=C,Eb,F,Ab) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 463,
+   "end_e8": 464,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmin7(tones=C,Eb,F,Ab) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 464,
+   "end_e8": 465,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmin7(tones=C,Eb,F,Ab) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 465,
+   "end_e8": 466,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.77,
+   "evidence": [
+    "from_v11=465-466 midi29",
+    "chord=Dmin(tones=D,F,A) bass_pc=D",
+    "mid_chroma_top=D:0.71",
+    "cos_gain=+0.146",
+    "cqt_rel=0.667",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 466,
+   "end_e8": 467,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.77,
+   "evidence": [
+    "from_v11=466-467 midi29",
+    "chord=Dmin(tones=D,F,A) bass_pc=D",
+    "mid_chroma_top=D:0.71",
+    "cos_gain=+0.146",
+    "cqt_rel=0.341",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 467,
+   "end_e8": 468,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.77,
+   "evidence": [
+    "from_v11=467-468 midi29",
+    "chord=Dmin(tones=D,F,A) bass_pc=D",
+    "mid_chroma_top=D:0.71",
+    "cos_gain=+0.146",
+    "cqt_rel=0.416",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 468,
+   "end_e8": 469,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.69,
+   "evidence": [
+    "from_v11=468-469 midi29",
+    "chord=Bbmaj(tones=D,F,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.54",
+    "cos_gain=+0.180",
+    "cqt_rel=0.335",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 469,
+   "end_e8": 470,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.69,
+   "evidence": [
+    "from_v11=469-470 midi29",
+    "chord=Bbmaj(tones=D,F,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.54",
+    "cos_gain=+0.180",
+    "cqt_rel=0.254",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 470,
+   "end_e8": 471,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.69,
+   "evidence": [
+    "from_v11=470-471 midi29",
+    "chord=Bbmaj(tones=D,F,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.54",
+    "cos_gain=+0.180",
+    "cqt_rel=0.272",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 471,
+   "end_e8": 474,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 477,
+   "end_e8": 478,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.63,
+   "evidence": [
+    "from_v11=477-478 midi31",
+    "chord=Gsus(tones=C,D,G) bass_pc=C",
+    "mid_chroma_top=C:0.39",
+    "cos_gain=+0.132",
+    "cqt_rel=0.581",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 478,
+   "end_e8": 479,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.63,
+   "evidence": [
+    "from_v11=478-479 midi43",
+    "chord=Gsus(tones=C,D,G) bass_pc=C",
+    "mid_chroma_top=C:0.39",
+    "cos_gain=+0.132",
+    "cqt_rel=0.488",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 479,
+   "end_e8": 480,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.63,
+   "evidence": [
+    "from_v11=479-480 midi31",
+    "chord=Gsus(tones=C,D,G) bass_pc=C",
+    "mid_chroma_top=C:0.39",
+    "cos_gain=+0.132",
+    "cqt_rel=0.611",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 480,
+   "end_e8": 481,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 481,
+   "end_e8": 482,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 482,
+   "end_e8": 483,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 483,
+   "end_e8": 484,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 484,
+   "end_e8": 485,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 485,
+   "end_e8": 486,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 486,
+   "end_e8": 487,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.59,
+   "evidence": [
+    "from_v11=486-487 midi43",
+    "chord=Gsus(tones=C,D,G) bass_pc=C",
+    "mid_chroma_top=C:0.32",
+    "cos_gain=+0.135",
+    "cqt_rel=0.491",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 487,
+   "end_e8": 488,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.59,
+   "evidence": [
+    "from_v11=487-488 midi43",
+    "chord=Gsus(tones=C,D,G) bass_pc=C",
+    "mid_chroma_top=C:0.32",
+    "cos_gain=+0.135",
+    "cqt_rel=0.288",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 488,
+   "end_e8": 489,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.59,
+   "evidence": [
+    "from_v11=488-489 midi31",
+    "chord=Gsus(tones=C,D,G) bass_pc=C",
+    "mid_chroma_top=C:0.32",
+    "cos_gain=+0.135",
+    "cqt_rel=0.950",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 489,
+   "end_e8": 490,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.57,
+   "evidence": [
+    "from_v11=489-490 midi43",
+    "chord=Gsus(tones=C,D,G) bass_pc=C",
+    "mid_chroma_top=C:0.26",
+    "cos_gain=+0.080",
+    "cqt_rel=0.726",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 490,
+   "end_e8": 491,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.57,
+   "evidence": [
+    "from_v11=490-491 midi43",
+    "chord=Gsus(tones=C,D,G) bass_pc=C",
+    "mid_chroma_top=C:0.26",
+    "cos_gain=+0.080",
+    "cqt_rel=0.315",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 491,
+   "end_e8": 492,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.57,
+   "evidence": [
+    "from_v11=491-492 midi43",
+    "chord=Gsus(tones=C,D,G) bass_pc=C",
+    "mid_chroma_top=C:0.26",
+    "cos_gain=+0.080",
+    "cqt_rel=0.701",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 492,
+   "end_e8": 493,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 493,
+   "end_e8": 494,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 494,
+   "end_e8": 495,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 495,
+   "end_e8": 496,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 496,
+   "end_e8": 497,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 497,
+   "end_e8": 498,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 498,
+   "end_e8": 499,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 499,
+   "end_e8": 500,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 500,
+   "end_e8": 501,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 501,
+   "end_e8": 502,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.59,
+   "evidence": [
+    "from_v11=501-502 midi36",
+    "chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.31",
+    "cos_gain=+0.096",
+    "cqt_rel=0.417",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 502,
+   "end_e8": 503,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.59,
+   "evidence": [
+    "from_v11=502-503 midi39",
+    "chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.31",
+    "cos_gain=+0.096",
+    "cqt_rel=0.704",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 503,
+   "end_e8": 504,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.59,
+   "evidence": [
+    "from_v11=503-504 midi39",
+    "chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.31",
+    "cos_gain=+0.096",
+    "cqt_rel=0.352",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 504,
+   "end_e8": 505,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.7,
+   "evidence": [
+    "from_v11=504-505 midi36",
+    "chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.56",
+    "cos_gain=+0.123",
+    "cqt_rel=0.294",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 505,
+   "end_e8": 506,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.7,
+   "evidence": [
+    "from_v11=505-506 midi39",
+    "chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.56",
+    "cos_gain=+0.123",
+    "cqt_rel=0.653",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 506,
+   "end_e8": 507,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.7,
+   "evidence": [
+    "from_v11=506-507 midi39",
+    "chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.56",
+    "cos_gain=+0.123",
+    "cqt_rel=0.300",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 507,
+   "end_e8": 508,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.51,
+   "evidence": [
+    "from_v11=507-508 midi36",
+    "chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "mid_chroma_top=C:0.22",
+    "cos_gain=-0.050",
+    "cqt_rel=0.400",
+    "bass_model_match"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 508,
+   "end_e8": 509,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 509,
+   "end_e8": 510,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 510,
+   "end_e8": 511,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 511,
+   "end_e8": 512,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.62,
+   "evidence": [
+    "from_v11=511-512 midi39",
+    "chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "mid_chroma_top=C:0.37",
+    "cos_gain=+0.076",
+    "cqt_rel=0.357",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 512,
+   "end_e8": 513,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.62,
+   "evidence": [
+    "from_v11=512-513 midi39",
+    "chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "mid_chroma_top=C:0.37",
+    "cos_gain=+0.076",
+    "cqt_rel=0.959",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 513,
+   "end_e8": 514,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.47,
+   "evidence": [
+    "from_v11=513-514 midi36",
+    "chord=Csus(tones=C,F,G) bass_pc=F",
+    "mid_chroma_top=C:0.23",
+    "cos_gain=-0.047",
+    "cqt_rel=0.542",
+    "bass_model_match"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 514,
+   "end_e8": 515,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Csus(tones=C,F,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 515,
+   "end_e8": 516,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Csus(tones=C,F,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 516,
+   "end_e8": 517,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.5,
+   "evidence": [
+    "from_v11=516-517 midi36",
+    "chord=Gmin7(tones=D,F,G,Bb) bass_pc=F",
+    "mid_chroma_top=G:0.22",
+    "cos_gain=-0.061",
+    "cqt_rel=0.442",
+    "bass_model_match"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 517,
+   "end_e8": 518,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 518,
+   "end_e8": 519,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 519,
+   "end_e8": 520,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=519-520 midi36",
+    "chord=Dmin(tones=D,F,A) bass_pc=D",
+    "mid_chroma_top=D:0.57",
+    "cos_gain=+0.177",
+    "cqt_rel=0.286",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 520,
+   "end_e8": 521,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=520-521 midi29",
+    "chord=Dmin(tones=D,F,A) bass_pc=D",
+    "mid_chroma_top=D:0.57",
+    "cos_gain=+0.177",
+    "cqt_rel=0.157",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 521,
+   "end_e8": 522,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=521-522 midi29",
+    "chord=Dmin(tones=D,F,A) bass_pc=D",
+    "mid_chroma_top=D:0.57",
+    "cos_gain=+0.177",
+    "cqt_rel=0.359",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 522,
+   "end_e8": 523,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.48,
+   "evidence": [
+    "from_v11=522-523 midi36",
+    "chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "mid_chroma_top=D:0.37",
+    "cos_gain=-0.070",
+    "cqt_rel=0.579",
+    "bass_model_match"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 523,
+   "end_e8": 524,
+   "midi": 41,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 524,
+   "end_e8": 525,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 525,
+   "end_e8": 526,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.77,
+   "evidence": [
+    "from_v11=525-526 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.71",
+    "cos_gain=+0.085",
+    "cqt_rel=0.497",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 526,
+   "end_e8": 527,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.77,
+   "evidence": [
+    "from_v11=526-527 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.71",
+    "cos_gain=+0.085",
+    "cqt_rel=0.652",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 527,
+   "end_e8": 528,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.77,
+   "evidence": [
+    "from_v11=527-528 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.71",
+    "cos_gain=+0.085",
+    "cqt_rel=0.525",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 528,
+   "end_e8": 529,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.81,
+   "evidence": [
+    "from_v11=528-529 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.79",
+    "cos_gain=+0.101",
+    "cqt_rel=0.660",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 529,
+   "end_e8": 530,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.81,
+   "evidence": [
+    "from_v11=529-530 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.79",
+    "cos_gain=+0.101",
+    "cqt_rel=0.666",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 530,
+   "end_e8": 531,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.81,
+   "evidence": [
+    "from_v11=530-531 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.79",
+    "cos_gain=+0.101",
+    "cqt_rel=0.655",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 531,
+   "end_e8": 532,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.78,
+   "evidence": [
+    "from_v11=531-532 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.73",
+    "cos_gain=+0.081",
+    "cqt_rel=0.358",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 532,
+   "end_e8": 533,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.78,
+   "evidence": [
+    "from_v11=532-533 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.73",
+    "cos_gain=+0.081",
+    "cqt_rel=0.519",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 533,
+   "end_e8": 534,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.78,
+   "evidence": [
+    "from_v11=533-534 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.73",
+    "cos_gain=+0.081",
+    "cqt_rel=0.425",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 534,
+   "end_e8": 535,
+   "midi": 43,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.73,
+   "evidence": [
+    "from_v11=534-535 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.63",
+    "cos_gain=+0.063",
+    "cqt_rel=0.298",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 535,
+   "end_e8": 536,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.73,
+   "evidence": [
+    "from_v11=535-536 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.63",
+    "cos_gain=+0.063",
+    "cqt_rel=0.575",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 536,
+   "end_e8": 537,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.73,
+   "evidence": [
+    "from_v11=536-537 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.63",
+    "cos_gain=+0.063",
+    "cqt_rel=0.331",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 537,
+   "end_e8": 538,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 538,
+   "end_e8": 539,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 539,
+   "end_e8": 540,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 540,
+   "end_e8": 541,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 541,
+   "end_e8": 542,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 542,
+   "end_e8": 543,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 543,
+   "end_e8": 544,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 544,
+   "end_e8": 545,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 545,
+   "end_e8": 546,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 546,
+   "end_e8": 547,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 547,
+   "end_e8": 548,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 548,
+   "end_e8": 549,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 549,
+   "end_e8": 550,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 550,
+   "end_e8": 551,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 551,
+   "end_e8": 552,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 552,
+   "end_e8": 553,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 553,
+   "end_e8": 554,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 554,
+   "end_e8": 555,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 555,
+   "end_e8": 556,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.76,
+   "evidence": [
+    "from_v11=555-556 midi39",
+    "chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.69",
+    "cos_gain=+0.063",
+    "cqt_rel=0.883",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 556,
+   "end_e8": 557,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.76,
+   "evidence": [
+    "from_v11=556-557 midi39",
+    "chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.69",
+    "cos_gain=+0.063",
+    "cqt_rel=0.756",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 557,
+   "end_e8": 558,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.76,
+   "evidence": [
+    "from_v11=557-558 midi39",
+    "chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.69",
+    "cos_gain=+0.063",
+    "cqt_rel=0.502",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 558,
+   "end_e8": 559,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.74,
+   "evidence": [
+    "from_v11=558-559 midi39",
+    "chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.64",
+    "cos_gain=+0.062",
+    "cqt_rel=0.752",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 559,
+   "end_e8": 560,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.74,
+   "evidence": [
+    "from_v11=559-560 midi39",
+    "chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.64",
+    "cos_gain=+0.062",
+    "cqt_rel=1.000",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 560,
+   "end_e8": 561,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.74,
+   "evidence": [
+    "from_v11=560-561 midi39",
+    "chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.64",
+    "cos_gain=+0.062",
+    "cqt_rel=0.424",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 561,
+   "end_e8": 562,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 562,
+   "end_e8": 563,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 563,
+   "end_e8": 564,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 564,
+   "end_e8": 565,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 565,
+   "end_e8": 566,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 566,
+   "end_e8": 567,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 567,
+   "end_e8": 569,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 571,
+   "end_e8": 572,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 572,
+   "end_e8": 573,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=572-573 midi39",
+    "chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.67",
+    "cos_gain=-0.007",
+    "cqt_rel=0.236",
+    "bass_model_match"
+   ],
+   "flags": [
+    "guessed",
+    "inversion",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 573,
+   "end_e8": 574,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Csus(tones=C,F,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 574,
+   "end_e8": 575,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Csus(tones=C,F,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 575,
+   "end_e8": 576,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Csus(tones=C,F,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 576,
+   "end_e8": 577,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Csus(tones=C,F,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 577,
+   "end_e8": 578,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Csus(tones=C,F,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 578,
+   "end_e8": 579,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Csus(tones=C,F,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 579,
+   "end_e8": 580,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Csus(tones=C,F,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 580,
+   "end_e8": 581,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Csus(tones=C,F,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 581,
+   "end_e8": 582,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Csus(tones=C,F,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 582,
+   "end_e8": 583,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Csus(tones=C,F,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 583,
+   "end_e8": 584,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Csus(tones=C,F,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 584,
+   "end_e8": 585,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Csus(tones=C,F,G) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 585,
+   "end_e8": 586,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 586,
+   "end_e8": 587,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 587,
+   "end_e8": 588,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 588,
+   "end_e8": 589,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 589,
+   "end_e8": 590,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 590,
+   "end_e8": 591,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 591,
+   "end_e8": 592,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=591-592 midi29",
+    "chord=Dmin(tones=D,F,A) bass_pc=D",
+    "mid_chroma_top=D:0.63",
+    "cos_gain=+0.096",
+    "cqt_rel=0.330",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 592,
+   "end_e8": 593,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=592-593 midi29",
+    "chord=Dmin(tones=D,F,A) bass_pc=D",
+    "mid_chroma_top=D:0.63",
+    "cos_gain=+0.096",
+    "cqt_rel=0.141",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 593,
+   "end_e8": 594,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=593-594 midi29",
+    "chord=Dmin(tones=D,F,A) bass_pc=D",
+    "mid_chroma_top=D:0.63",
+    "cos_gain=+0.096",
+    "cqt_rel=0.153",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 594,
+   "end_e8": 595,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin7(tones=C,D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 595,
+   "end_e8": 596,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin7(tones=C,D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 596,
+   "end_e8": 597,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin7(tones=C,D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 597,
+   "end_e8": 598,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin7(tones=C,D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 598,
+   "end_e8": 599,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin7(tones=C,D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 599,
+   "end_e8": 600,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin7(tones=C,D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 600,
+   "end_e8": 601,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 601,
+   "end_e8": 602,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 602,
+   "end_e8": 603,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 603,
+   "end_e8": 604,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 604,
+   "end_e8": 605,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 605,
+   "end_e8": 606,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 606,
+   "end_e8": 607,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 607,
+   "end_e8": 608,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 608,
+   "end_e8": 609,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 609,
+   "end_e8": 610,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 610,
+   "end_e8": 611,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 611,
+   "end_e8": 612,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 612,
+   "end_e8": 613,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.65,
+   "evidence": [
+    "from_v11=612-613 midi29",
+    "chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.44",
+    "cos_gain=+0.109",
+    "cqt_rel=1.000",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 613,
+   "end_e8": 614,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.65,
+   "evidence": [
+    "from_v11=613-614 midi29",
+    "chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.44",
+    "cos_gain=+0.109",
+    "cqt_rel=1.000",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 614,
+   "end_e8": 615,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.65,
+   "evidence": [
+    "from_v11=614-615 midi29",
+    "chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.44",
+    "cos_gain=+0.109",
+    "cqt_rel=1.000",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 615,
+   "end_e8": 616,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin7(tones=C,D,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 621,
+   "end_e8": 622,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmin7(tones=C,Eb,F,Ab) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 622,
+   "end_e8": 623,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmin7(tones=C,Eb,F,Ab) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 623,
+   "end_e8": 624,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmin7(tones=C,Eb,F,Ab) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 626,
+   "end_e8": 627,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 627,
+   "end_e8": 630,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=627-631 midi31",
+    "chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.47",
+    "cos_gain=+0.000",
+    "cqt_rel=1.000",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 630,
+   "end_e8": 631,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.28,
+   "evidence": [
+    "from_v11=627-631 midi31",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "mid_chroma_top=G:0.47",
+    "cos_gain=-0.034",
+    "cqt_rel=0.119",
+    "bass_model_match"
+   ],
+   "flags": [
+    "guessed",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 631,
+   "end_e8": 633,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 633,
+   "end_e8": 634,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 636,
+   "end_e8": 637,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 639,
+   "end_e8": 641,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 643,
+   "end_e8": 645,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 645,
+   "end_e8": 648,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 649,
+   "end_e8": 650,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=649-650 midi32",
+    "chord=Gmin(tones=D,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.77",
+    "cos_gain=+0.093",
+    "cqt_rel=0.124",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "inversion",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 650,
+   "end_e8": 651,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=650-651 midi31",
+    "chord=Gmin(tones=D,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.77",
+    "cos_gain=+0.093",
+    "cqt_rel=0.380",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "inversion",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 651,
+   "end_e8": 654,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=651-657 midi31",
+    "chord=Gmin(tones=D,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.73",
+    "cos_gain=+0.149",
+    "cqt_rel=0.052",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "inversion",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 654,
+   "end_e8": 657,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=651-657 midi31",
+    "chord=Gsus(tones=C,D,G) bass_pc=G",
+    "mid_chroma_top=C:0.39",
+    "cos_gain=+0.000",
+    "cqt_rel=1.000",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 657,
+   "end_e8": 658,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 658,
+   "end_e8": 659,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.47,
+   "evidence": [
+    "from_v11=658-659 midi32",
+    "chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "mid_chroma_top=D:0.60",
+    "cos_gain=-0.019",
+    "cqt_rel=0.512",
+    "bass_model_match"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 659,
+   "end_e8": 660,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 660,
+   "end_e8": 663,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.62,
+   "evidence": [
+    "from_v11=660-663 midi31",
+    "chord=Gmin7(tones=D,F,G,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.39",
+    "cos_gain=+0.066",
+    "cqt_rel=0.277",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 663,
+   "end_e8": 664,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 664,
+   "end_e8": 665,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 666,
+   "end_e8": 667,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.45,
+   "evidence": [
+    "from_v11=666-667 midi31",
+    "chord=Dmin(tones=D,F,A) bass_pc=Bb",
+    "mid_chroma_top=F:0.38",
+    "cos_gain=+0.000",
+    "cqt_rel=0.253",
+    "bass_model_match"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 667,
+   "end_e8": 669,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=Bb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 669,
+   "end_e8": 674,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 674,
+   "end_e8": 675,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 675,
+   "end_e8": 680,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Cmin(tones=C,Eb,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 681,
+   "end_e8": 682,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 682,
+   "end_e8": 683,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 683,
+   "end_e8": 684,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 684,
+   "end_e8": 685,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 685,
+   "end_e8": 686,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 686,
+   "end_e8": 687,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gsus(tones=C,D,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 687,
+   "end_e8": 690,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=687-692 midi38",
+    "chord=Bbmaj(tones=D,F,Bb) bass_pc=Bb",
+    "mid_chroma_top=Bb:0.58",
+    "cos_gain=+0.072",
+    "cqt_rel=0.063",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 690,
+   "end_e8": 692,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=687-692 midi38",
+    "chord=Dmin(tones=D,F,A) bass_pc=D",
+    "mid_chroma_top=F:0.35",
+    "cos_gain=+0.000",
+    "cqt_rel=0.087",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 693,
+   "end_e8": 698,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 698,
+   "end_e8": 699,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 699,
+   "end_e8": 702,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.85,
+   "evidence": [
+    "from_v11=699-703 midi31",
+    "chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "mid_chroma_top=D:0.45",
+    "cos_gain=+0.000",
+    "cqt_rel=1.000",
+    "bass_model_match"
+   ],
+   "flags": [
+    "split_at_harmony_change"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 702,
+   "end_e8": 703,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.29,
+   "evidence": [
+    "from_v11=699-703 midi31",
+    "chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "mid_chroma_top=D:0.41",
+    "cos_gain=+0.013",
+    "cqt_rel=0.140",
+    "bass_model_match"
+   ],
+   "flags": [
+    "guessed",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 703,
+   "end_e8": 705,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj7(tones=D,Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 705,
+   "end_e8": 707,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 707,
+   "end_e8": 708,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 708,
+   "end_e8": 711,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 711,
+   "end_e8": 713,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 713,
+   "end_e8": 715,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 715,
+   "end_e8": 717,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 717,
+   "end_e8": 719,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 722,
+   "end_e8": 723,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 723,
+   "end_e8": 727,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 727,
+   "end_e8": 729,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 729,
+   "end_e8": 731,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 732,
+   "end_e8": 734,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 734,
+   "end_e8": 735,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 735,
+   "end_e8": 738,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fsus(tones=C,F,Bb) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 738,
+   "end_e8": 739,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fsus(tones=C,F,Bb) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 739,
+   "end_e8": 741,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fsus(tones=C,F,Bb) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 741,
+   "end_e8": 742,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.7,
+   "evidence": [
+    "from_v11=741-742 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.56",
+    "cos_gain=+0.115",
+    "cqt_rel=1.000",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 742,
+   "end_e8": 743,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.7,
+   "evidence": [
+    "from_v11=742-743 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.56",
+    "cos_gain=+0.115",
+    "cqt_rel=0.559",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 743,
+   "end_e8": 744,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.7,
+   "evidence": [
+    "from_v11=743-744 midi39",
+    "chord=Ebmaj(tones=Eb,G,Bb) bass_pc=G",
+    "mid_chroma_top=G:0.56",
+    "cos_gain=+0.115",
+    "cqt_rel=0.770",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "inversion",
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 744,
+   "end_e8": 745,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 746,
+   "end_e8": 747,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 747,
+   "end_e8": 749,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 749,
+   "end_e8": 750,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 750,
+   "end_e8": 751,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 751,
+   "end_e8": 752,
+   "midi": 39,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Ebmaj(tones=Eb,G,Bb) bass_pc=Eb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 753,
+   "end_e8": 755,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dsus(tones=D,G,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 755,
+   "end_e8": 756,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dsus(tones=D,G,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 756,
+   "end_e8": 759,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dsus(tones=D,G,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 759,
+   "end_e8": 761,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 761,
+   "end_e8": 762,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 762,
+   "end_e8": 763,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 763,
+   "end_e8": 764,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Dmin(tones=D,F,A) bass_pc=D",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 765,
+   "end_e8": 766,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=C7(tones=C,E,G,Bb) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 766,
+   "end_e8": 767,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=C7(tones=C,E,G,Bb) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 767,
+   "end_e8": 768,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=C7(tones=C,E,G,Bb) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 768,
+   "end_e8": 769,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=C7(tones=C,E,G,Bb) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 769,
+   "end_e8": 770,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=C7(tones=C,E,G,Bb) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 770,
+   "end_e8": 771,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=C7(tones=C,E,G,Bb) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 771,
+   "end_e8": 773,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=C5(tones=C,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 773,
+   "end_e8": 774,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=C5(tones=C,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 774,
+   "end_e8": 775,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=C5(tones=C,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 775,
+   "end_e8": 776,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=C5(tones=C,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 776,
+   "end_e8": 777,
+   "midi": 36,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=C5(tones=C,G) bass_pc=C",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 777,
+   "end_e8": 779,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Bbmaj(tones=D,F,Bb) bass_pc=Bb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 779,
+   "end_e8": 780,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Bbmaj(tones=D,F,Bb) bass_pc=Bb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 780,
+   "end_e8": 782,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Bbmaj(tones=D,F,Bb) bass_pc=Bb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 782,
+   "end_e8": 783,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Bbmaj(tones=D,F,Bb) bass_pc=Bb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 783,
+   "end_e8": 785,
+   "midi": 34,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Bbmaj(tones=D,F,Bb) bass_pc=Bb",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 786,
+   "end_e8": 787,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=786-787 midi34",
+    "chord=Bbmaj(tones=D,F,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.60",
+    "cos_gain=+0.131",
+    "cqt_rel=0.106",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "inversion",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 787,
+   "end_e8": 788,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=787-788 midi34",
+    "chord=Bbmaj(tones=D,F,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.60",
+    "cos_gain=+0.131",
+    "cqt_rel=0.168",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "inversion",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 788,
+   "end_e8": 789,
+   "midi": 38,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.38,
+   "evidence": [
+    "from_v11=788-789 midi34",
+    "chord=Bbmaj(tones=D,F,Bb) bass_pc=D",
+    "mid_chroma_top=D:0.60",
+    "cos_gain=+0.131",
+    "cqt_rel=0.082",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "guessed",
+    "inversion",
+    "review",
+    "revoiced_chord_tone",
+    "weak_cqt_evidence"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 789,
+   "end_e8": 791,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Bbmaj(tones=D,F,Bb) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 791,
+   "end_e8": 792,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Bbmaj(tones=D,F,Bb) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 792,
+   "end_e8": 793,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Bbmaj(tones=D,F,Bb) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 793,
+   "end_e8": 795,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Bbmaj(tones=D,F,Bb) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 795,
+   "end_e8": 799,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 799,
+   "end_e8": 801,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin7(tones=D,F,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 801,
+   "end_e8": 803,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 803,
+   "end_e8": 804,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 804,
+   "end_e8": 809,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 809,
+   "end_e8": 811,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 811,
+   "end_e8": 813,
+   "midi": 29,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Fmaj(tones=C,F,A) bass_pc=F",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 813,
+   "end_e8": 823,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.67,
+   "evidence": [
+    "from_v11=813-823 midi29",
+    "chord=G7(tones=D,F,G,B) bass_pc=G",
+    "mid_chroma_top=G:0.49",
+    "cos_gain=+0.119",
+    "cqt_rel=1.000",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 823,
+   "end_e8": 825,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "harmony_bass_v12_revoice",
+   "confidence": 0.82,
+   "evidence": [
+    "from_v11=823-825 midi29",
+    "chord=G7(tones=D,F,G,B) bass_pc=G",
+    "mid_chroma_top=G:0.82",
+    "cos_gain=+0.127",
+    "cqt_rel=0.498",
+    "bass_model_disagrees"
+   ],
+   "flags": [
+    "review",
+    "revoiced_chord_tone"
+   ]
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 825,
+   "end_e8": 837,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=G5(tones=D,G) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  },
+  {
+   "part": "6 Bass",
+   "start_e8": 837,
+   "end_e8": 838,
+   "midi": 31,
+   "layer": "harmony_bass",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen",
+    "pc_kept_chord_tone=chord=Gmin(tones=D,G,Bb) bass_pc=G",
+    "v11_pc_kept_in_chord_tones"
+   ],
+   "flags": []
+  }
+ ],
+ "metadata": {
+  "owner": "Agent A (facts/harmony_bass) follow-up",
+  "variant": "balanced",
+  "method": "supported base + uniform evidence threshold: chord-tone change when low-register CQT supports new pc (rel>=0.25), mid-chroma share>=0.25/1.5x old and cos gain>=0.06; plus listed dominant mid-chroma exceptions (share>=0.55, old<=0.10, gain>=0.06); no fills beyond multi-model fills; all weak-dominant changes listed in metadata",
+  "base_layer": "layers/harmony_bass_v11.json",
+  "thresholds": {
+   "T": 0.25,
+   "G": 0.06,
+   "ratio": 1.5,
+   "relmin": 0.25,
+   "Tw": 0.55,
+   "oldmax": 0.1,
+   "Gw": 0.06,
+   "relw": 0.0
+  },
+  "instrument_preserved": "Electric Bass (config_v12 part '6 Bass', layer harmony_bass; config untouched)",
+  "preserved_v11_fills": [
+   [
+    6,
+    9,
+    31
+   ]
+  ],
+  "model_fills": [
+   {
+    "beat": 7,
+    "start_e8": 21,
+    "end_e8": 24,
+    "pc": 7,
+    "midi": 31,
+    "gain": 0.0,
+    "rel": 0.563,
+    "root": 7,
+    "quality": "sus",
+    "votes": 2,
+    "agree": 2
+   },
+   {
+    "beat": 8,
+    "start_e8": 24,
+    "end_e8": 27,
+    "pc": 7,
+    "midi": 31,
+    "gain": 0.0,
+    "rel": 0.817,
+    "root": 7,
+    "quality": "sus",
+    "votes": 2,
+    "agree": 2
+   }
+  ],
+  "weak_budget": "disabled; dominant mid-chroma exceptions listed in stats.weak_dominant_changes",
+  "conflict_vs_current_chords": {
+   "definition": "beats_with_bass where earliest sounding bass pc == chord root_pc (root_match) or in chord tones {root,quality tones} (chord_tone_match), using facts/chords_v12 root/quality; formal {root,bass_pc} conflict is 0 when bass_pc comes from this layer",
+   "beats_with_bass": 271,
+   "root_match_beats": 190,
+   "root_mismatch_beats": 81,
+   "chord_tone_match_beats": 265,
+   "not_chord_tone_beats": 6,
+   "not_chord_tone_list": [
+    {
+     "beat": 2,
+     "bar": 0,
+     "beat_in_bar": 3,
+     "bass_pc": "G",
+     "root": "F"
+    },
+    {
+     "beat": 54,
+     "bar": 13,
+     "beat_in_bar": 3,
+     "bass_pc": "F",
+     "root": "G"
+    },
+    {
+     "beat": 98,
+     "bar": 24,
+     "beat_in_bar": 3,
+     "bass_pc": "Bb",
+     "root": "D"
+    },
+    {
+     "beat": 213,
+     "bar": 53,
+     "beat_in_bar": 2,
+     "bass_pc": "G",
+     "root": "F"
+    },
+    {
+     "beat": 221,
+     "bar": 55,
+     "beat_in_bar": 2,
+     "bass_pc": "G",
+     "root": "D"
+    },
+    {
+     "beat": 222,
+     "bar": 55,
+     "beat_in_bar": 3,
+     "bass_pc": "Bb",
+     "root": "D"
+    }
+   ]
+  },
+  "stats": {
+   "n_notes": 413,
+   "pc_changed_beats": 57,
+   "weak_dominant_changes": [
+    {
+     "beat": 9,
+     "bar": 2,
+     "beat_in_bar": 2,
+     "old_pc": "G",
+     "new_pc": "D",
+     "cos_gain": 0.0877,
+     "new_mid_share": 0.75,
+     "old_mid_share": 0.033,
+     "rel_support": 0.247
+    },
+    {
+     "beat": 10,
+     "bar": 2,
+     "beat_in_bar": 3,
+     "old_pc": "G",
+     "new_pc": "D",
+     "cos_gain": 0.1007,
+     "new_mid_share": 0.808,
+     "old_mid_share": 0.002,
+     "rel_support": 0.103
+    },
+    {
+     "beat": 13,
+     "bar": 3,
+     "beat_in_bar": 2,
+     "old_pc": "G",
+     "new_pc": "C",
+     "cos_gain": 0.1534,
+     "new_mid_share": 0.762,
+     "old_mid_share": 0.014,
+     "rel_support": 0.081
+    },
+    {
+     "beat": 16,
+     "bar": 4,
+     "beat_in_bar": 1,
+     "old_pc": "G",
+     "new_pc": "Bb",
+     "cos_gain": 0.1542,
+     "new_mid_share": 0.637,
+     "old_mid_share": 0.021,
+     "rel_support": 0.109
+    },
+    {
+     "beat": 17,
+     "bar": 4,
+     "beat_in_bar": 2,
+     "old_pc": "G",
+     "new_pc": "Bb",
+     "cos_gain": 0.1651,
+     "new_mid_share": 0.701,
+     "old_mid_share": 0.037,
+     "rel_support": 0.066
+    },
+    {
+     "beat": 18,
+     "bar": 4,
+     "beat_in_bar": 3,
+     "old_pc": "G",
+     "new_pc": "Bb",
+     "cos_gain": 0.1576,
+     "new_mid_share": 0.606,
+     "old_mid_share": 0.03,
+     "rel_support": 0.086
+    },
+    {
+     "beat": 19,
+     "bar": 4,
+     "beat_in_bar": 4,
+     "old_pc": "G",
+     "new_pc": "Bb",
+     "cos_gain": 0.1919,
+     "new_mid_share": 0.82,
+     "old_mid_share": 0.003,
+     "rel_support": 0.202
+    },
+    {
+     "beat": 20,
+     "bar": 5,
+     "beat_in_bar": 1,
+     "old_pc": "G",
+     "new_pc": "Bb",
+     "cos_gain": 0.2409,
+     "new_mid_share": 0.843,
+     "old_mid_share": 0.002,
+     "rel_support": 0.042
+    },
+    {
+     "beat": 105,
+     "bar": 26,
+     "beat_in_bar": 2,
+     "old_pc": "F",
+     "new_pc": "C",
+     "cos_gain": 0.0937,
+     "new_mid_share": 0.823,
+     "old_mid_share": 0.018,
+     "rel_support": 0.094
+    },
+    {
+     "beat": 137,
+     "bar": 34,
+     "beat_in_bar": 2,
+     "old_pc": "F",
+     "new_pc": "C",
+     "cos_gain": 0.0657,
+     "new_mid_share": 0.711,
+     "old_mid_share": 0.017,
+     "rel_support": 0.159
+    },
+    {
+     "beat": 139,
+     "bar": 34,
+     "beat_in_bar": 4,
+     "old_pc": "F",
+     "new_pc": "C",
+     "cos_gain": 0.1606,
+     "new_mid_share": 0.65,
+     "old_mid_share": 0.049,
+     "rel_support": 0.245
+    },
+    {
+     "beat": 173,
+     "bar": 43,
+     "beat_in_bar": 2,
+     "old_pc": "F",
+     "new_pc": "D",
+     "cos_gain": 0.1769,
+     "new_mid_share": 0.567,
+     "old_mid_share": 0.041,
+     "rel_support": 0.157
+    },
+    {
+     "beat": 197,
+     "bar": 49,
+     "beat_in_bar": 2,
+     "old_pc": "F",
+     "new_pc": "D",
+     "cos_gain": 0.0957,
+     "new_mid_share": 0.635,
+     "old_mid_share": 0.034,
+     "rel_support": 0.141
+    },
+    {
+     "beat": 216,
+     "bar": 54,
+     "beat_in_bar": 1,
+     "old_pc": "G",
+     "new_pc": "D",
+     "cos_gain": 0.0927,
+     "new_mid_share": 0.77,
+     "old_mid_share": 0.005,
+     "rel_support": 0.124
+    },
+    {
+     "beat": 217,
+     "bar": 54,
+     "beat_in_bar": 2,
+     "old_pc": "G",
+     "new_pc": "D",
+     "cos_gain": 0.149,
+     "new_mid_share": 0.728,
+     "old_mid_share": 0.017,
+     "rel_support": 0.052
+    },
+    {
+     "beat": 229,
+     "bar": 57,
+     "beat_in_bar": 2,
+     "old_pc": "D",
+     "new_pc": "Bb",
+     "cos_gain": 0.0721,
+     "new_mid_share": 0.581,
+     "old_mid_share": 0.026,
+     "rel_support": 0.154
+    },
+    {
+     "beat": 262,
+     "bar": 65,
+     "beat_in_bar": 3,
+     "old_pc": "Bb",
+     "new_pc": "D",
+     "cos_gain": 0.1309,
+     "new_mid_share": 0.601,
+     "old_mid_share": 0.016,
+     "rel_support": 0.082
+    },
+    {
+     "beat": 273,
+     "bar": 68,
+     "beat_in_bar": 2,
+     "old_pc": "F",
+     "new_pc": "G",
+     "cos_gain": 0.0955,
+     "new_mid_share": 0.861,
+     "old_mid_share": 0.0,
+     "rel_support": 0.244
+    }
+   ],
+   "weak_dominant_change_count": 18,
+   "fills_added": 2,
+   "changed_beats_vs_v11": 59,
+   "kept_v11_notes": 289,
+   "revoiced_or_split_notes": 122,
+   "weak_note_count": 41,
+   "weak_pct": 9.93
+  },
+  "chords_source": "C:\\Users\\lappland\\Desktop\\扒谱\\worktrees\\agent-harmony-bass\\facts\\chords_v12.json"
+ },
+ "chords": []
+}

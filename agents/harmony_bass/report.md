@@ -202,3 +202,81 @@ D:\MinerU\venv\Scripts\python.exe 10_总谱工程/scripts/flow/compose_score.py 
 "E:/musescore4/bin/MuseScore4.exe" -f -b 192 -o "<abs>/agents/harmony_bass/candidate/a_bass_v12.mp3" "<abs>/agents/harmony_bass/candidate/a_bass_v12.musicxml"
 D:\Python\python.exe 10_总谱工程/scripts/flow/run_gates.py --xml agents/harmony_bass/candidate/a_bass_v12.musicxml --name a_bass_v12 --render agents/harmony_bass/candidate/a_bass_v12.mp3 --stems-dir 10_总谱工程/renders/parts_v11 --layers layers --version v12 --allow-overlap --baseline 10_总谱工程/audits/v11_audit.json --out-dir agents/harmony_bass/audits/gates --allow-baseline-fails
 ```
+
+---
+
+## 9. Follow-up（v12 集成 commit `363d72b` 后：证据保守版 Bass 与银标 F1 回归复核）
+
+### 9.1 背景与复现
+
+v12 集成候选（当前 `layers/harmony_bass_v12.json`，430 音、174 改动拍）在 audit 中和声 **0.777 PASS**，但 Agent E 银标（silver，非真值，覆盖 A bars9–16 / E bars52–59）显示 Bass exact F1 从 v11 0.556 掉到 **0.149**、和弦根音准确率 0.938→**0.688**。复现命令与结果：
+
+```
+D:\Python\python.exe 10_总谱工程/scripts/flow/eval_golden.py --xml 10_总谱工程/千秋岁_总谱_v11.musicxml --golden-dir golden --label silver --name v11_repro --out-json agents/harmony_bass/followup/audits/v11_baseline_eval.json
+D:\Python\python.exe 10_总谱工程/scripts/flow/eval_golden.py --xml 10_总谱工程/千秋岁_总谱_v12.musicxml --golden-dir golden --label silver --name v12_curr --out-json agents/harmony_bass/followup/audits/v12_aggressive_eval.json
+```
+- v11 复现：Bass F1 **0.5564**（A 0.1379 / E 0.6731）、和弦根音 **0.9375**（A 1.000 / E 0.875）。
+- v12 当前 aggressive 复现：Bass F1 **0.1486**（A 0.0513 / E 0.1835）、和弦根音 **0.6875**（A 0.7188 / E 0.6562）。
+- 对照（当前合并 melody/accompaniment + v11 Bass，见 `audits/v12_v11bass_control_eval.json`）：Bass F1 仍是 **0.5564**、和弦根音 **0.9219**（A 0.9375 / E 0.9062）。说明：和弦根音 0.9375→0.9219 的差来自 B/C 新 melody/accompaniment；0.9219→0.6875 的差来自 aggressive Bass 改写。
+- 当前集成 audit `10_总谱工程/audits/v12_audit.json`：和声 .777；bass 弱证据 7.2%；整体弱证据 9.7%；0 FAIL、仅立体声 WARN。
+
+### 9.2 新增层
+
+1) **`layers/harmony_bass_v12_supported.json`（证据保守版，推荐默认）**
+   - 生成：`harmony_bass.py variant --mode supported`；严格契约 OK（396 音，单音无重叠，Electric Bass，bar0 slot6–9 G1 补位保留并标 `v11_fill_preserved`）。
+   - 规则：**全部 394 个 v11 低音音符原样保留（0 拍改音高）**；仅在 v11 低音缺口拍且 **≥2 个模型轨一致给出同一低音 pc** 且低音区 CQT `rel≥0.25` 时补音（优先模型共识 midi 且落在 28–47/CQT 支持内）：新增 2 个 G1 (midi31) fill，位于 **beat 7 (slots 21–24, t=5.00–5.65 s)** 与 **beat 8 (slots 24–27, t=5.65–6.29 s)**（model consensus G 2/2；cqt_rel 0.563/0.817；source `harmony_bass_v12_supported_fill`）。**无 weak_budget、无 mid-chroma 和弦音转位。**
+   - 指标（audit 全流程 + eval_golden）：和声 **0.728**（section .672/.675/.742/.663/.781/.771/.835）；Bass F1 **0.5564**（A .1379/E .6731，与 v11 完全一致）；和弦根音 **0.9219**（与 v11-bass-on-merged 对照一致）；bass 弱证据 7.8%、整体 9.8%；0 FAIL；WARN = 和声（<0.75）+ 立体声。bass–root：首低音≠root 52 拍、非和弦音 11 拍（均与 v11 相同，除 2 个 fill 使 root-match +2）。
+   - 结论：无法在不引入 mid-chroma 反转/弱证据的情况下达到 .75（合并层下 v11 Bass 基线 0.7276，仅考 2 个模型共识 fill 后 0.7279）；这是“证据保守上限”。其 F1/根音完全恢复 v11 水平。
+
+2) **`layers/harmony_bass_v12_balanced.json`（中间 tradeoff，可选）**
+   - 生成：`harmony_bass.py variant --mode balanced`；严格契约 OK（413 音，单音无重叠，补位保留）。
+   - 统一证据阈值（`VARIANT_BALANCED`，已写入 metadata）：safe 改动要求新 pc 是和弦音、该拍所有攻击槽低音区 CQT `rel≥0.25`（不引入弱音）、mid-chroma 能量 share≥0.25 且≥1.5×old、余弦增益≥0.06；另允许**明确列出的 18 拍**“强 mid-chroma 主导”例外（new share≥0.55、old share≤0.10、增益≥0.06）。**无 weak_budget 贪心；所有 18 个例外列在 `metadata.stats.weak_dominant_changes`。**
+   - 改动：57 拍改和弦音 + 2 个模型共识 fill（共 59 拍），289 个 v11 音原样保留、122 个重估/拆分音；weak 修改 18 拍（bar2 D、bar3 C、bar4 Bb、bar5 Bb、bar26 C、bar34 C、bar43 D、bar49 D、bar54 D、bar57 Bb、bar65 D、bar68 G 等）。
+   - 指标：和声 **0.751 PASS**（section .741/.690/.766/.697/.799/.782/.867）；Bass F1 **0.4604**（A .1290/E .5556）；和弦根音 **0.8906**（A .9375/E .8438）；bass 弱证据 **10.7%**（高于 v11 7.9%，来自 18 个弱主导例外）、整体 10.2%；0 FAIL；WARN 仅立体声。
+   - 结论：能保住和声门禁 PASS，同时 Bass F1 约为 aggressive 的 3.1 倍、根音准确率 .891；代价是弱证据升高与 F1 仍低于 v11/ supported。E 段 F1 下降主要来自 bar54 beats1–2 (b216–217) 的 G→D 弱主导改动（slots 648–656, t=139.84–141.78 s）。
+
+### 9.3 四列对比（同一口径；v12 变体均用当前合并 melody/accompaniment/drums/expression 重新 compose → render → audit_score → eval_golden --label silver）
+
+| 指标 | v11 基线 | 当前 aggressive (`harmony_bass_v12.json`) | **supported** | balanced |
+|---|---|---|---|---|
+| 和声 mean cos（非空拍） | 0.701 WARN | **0.777 PASS** | 0.728 WARN | **0.751 PASS** |
+| Section Intro/A/B/C/D/E/Outro | .532/.656/.730/.658/.772/.748/.706 | .755/.744/.784/.728/.818/.796/.883 | .672/.675/.742/.663/.781/.771/.835 | .741/.690/.766/.697/.799/.782/.867 |
+| Bass F1（silver exact，overall / A / E） | **.5564** / .1379 / .6731 | .1486 / .0513 / .1835 | **.5564** / .1379 / .6731 | .4604 / .1290 / .5556 |
+| Bass 同音级 F1（octave-equiv） | .6466 | .1757 | .6466 | .5468 |
+| 和弦根音准确率（overall / A / E） | .9375 / 1.000 / .875 | .6875 / .7188 / .6562 | **.9219** / .9375 / .9062 | .8906 / .9375 / .8438 |
+| 和弦性质准确率 | .4531 | .3750 | **.5312** | .5156 |
+| Bass 弱证据（rel<0.25，audit） | 7.9% | 7.2% | **7.8%** | 10.7% |
+| 整体弱证据（audit） | 13.4% | 9.7% | 9.8% | 10.2% |
+| bass–root 冲突（首低音≠root / 非和弦音；当前 chords_v12 root/qual） | 52 / 11 (269) | 170 / 1 (277) | **52 / 11 (271)** | 81 / 6 (271) |
+| 改动拍数（vs v11） | 0 | 174 pc + 8 fills（notes 430） | **0 pc + 2 model fills（notes 396）** | 57 pc + 2 fills（notes 413；18 弱主导列明） |
+| 音符数 / midi 范围 | 394 / 29–43 | 430 / 28–46 | 396 / 29–43 | 413 / 29–46 |
+| 其他门禁（audit） | FAIL 1（分段频带）/ WARN 2 | FAIL 0 / WARN 1（立体声） | FAIL 0 / WARN 2（和声+立体声） | FAIL 0 / WARN 1（立体声） |
+| 输出段频带/RMS/最差窗/响度/onset | PASS/PASS/2.79/.95/.791 | PASS/PASS/2.81/.95/.796 | PASS/PASS/2.77/.949/.798 | PASS/PASS/2.77/.948/.798 |
+| 听校点 | — | 见 §7 八条（尤其 bar2 D、bar5 Bb、bar43、bar68 G） | 新增 G1 pedal fill **t=5.00–6.29 s (bars1.4–2.1)**；其余保留 v11，重点复核下方残余弱音 | bar2 beats2–4 G→D (6.29–8.01 s)、bar5 beats1–2 G→Bb (12.74–14.68 s)、bar43 beat2 F→D (112.10–113.39 s)、bar65 beat3 Bb→D (169.52–170.17 s)、bar68 beats1–3 F→G (175.33–177.91 s)、**E bar54 beats1–2 G→D (139.84–141.78 s)** |
+
+补充对照：`v11 Bass + 当前合并旋律/伴奏`（control）：和声 direct 0.7276；Bass F1 .5564；和弦根音 .9219（A .9375/E .9062）；说明 supported 的 Bass F1/根音与“v11 Bass 在合并层上”完全一致，差异仅来自 2 个 G pedal fill。
+
+### 9.4 建议与残余风险
+
+- **建议 v12 默认使用 `layers/harmony_bass_v12_supported.json`**：它严格恢复 v11 的低音准确率（银标 Bass F1 .5564、根音 .922）、不改任何 v11 音高、弱证据不升高、0 FAIL；代价是和声 0.728（低于 0.75 WARN）。依据 coordinator “不硬凑 .75、不牺牲 F1”原则，默认应选 supported。
+- 若集成必须保持和声门禁 **≥0.75 PASS**，可选 `layers/harmony_bass_v12_balanced.json`（0.751 PASS；F1 .4604、根音 .891、bass 弱证据 10.7%），**不要继续用当前 aggressive**（F1 .149、根音 .688、170/277 拍首低音非根音）。
+- 注意：当前 `facts/chords_v12.json` 的 `bass_pc` 字段仍对应当前 aggressive Bass；若切换 supported/balanced，请以 layer metadata `conflict_vs_current_chords`（按 root/quality 评估）为准，或由集成者重算 `bass_pc`。root/quality 字段未变。
+- 残余风险/未解决：
+  1) silver 是模型共识银标，非人工真值；silver A 段 gold 低音包含低于标准 4 弦 E1 的 midi 22/24/26/27，v11/supported 在范围内（≥28）无法精确匹配这些 octave，A F1 仅 .138；E F1 .673 受 v11 起音/时值差异限制；不能靠降到 E1 以下刷 F1。
+  2) supported 保留 v11 的 30 个弱音（7.6% 内部 / 7.8% audit），例如 bar4.4–5.2 持续 G31 rel=.15（12.74–15.32 s）、bar14.2–15.3 Bb34 rel=.18（38.55–40.91 s）；未做同音级八度修复以免破坏 v11 准确率。
+  3) balanced 的 18 个弱主导改动（尤其 E bar54 b216–217 G→D）是 F1/根音下降与弱证据升高的主要来源；若听校认为不可接受，应退回 supported。
+  4) 当前合并伴奏/旋律改变了和弦根音基线（v11 0.9375 → 合并层 v11-Bass 控制 0.9219）；Agent B/C 后续改动需重跑 eval/silver 与 audit。
+  5) supported/balanced 层文件未内嵌 chords（`chords=[]`），避免与当前 chords_v12 的 aggressive bass_pc 不一致；契约仍 PASS。
+
+### 9.5 Follow-up 变更与复现
+
+- 新增：`layers/harmony_bass_v12_supported.json`、`layers/harmony_bass_v12_balanced.json`
+- 更新：`10_总谱工程/scripts/flow/harmony_bass.py`（新增 `variant --mode supported|balanced`）、`agents/harmony_bass/test_harmony_bass.py`（46→69 tests，全部 PASS）、`agents/harmony_bass/report.md`
+- 新增：`agents/harmony_bass/followup_result.json`、`agents/harmony_bass/followup/audits/{v11_baseline_eval,v12_aggressive_eval,v12_v11bass_control_eval,v12_supported_eval,v12_balanced_eval,v12_supported_audit,v12_balanced_audit}.{json,md按需}`
+- 复现：
+```
+D:\Python\python.exe 10_总谱工程/scripts/flow/harmony_bass.py variant --mode supported
+D:\Python\python.exe 10_总谱工程/scripts/flow/harmony_bass.py variant --mode balanced
+D:\Python\python.exe 10_总谱工程/scripts/flow/contracts.py validate layers/harmony_bass_v12_supported.json layers/harmony_bass_v12_balanced.json
+D:\Python\python.exe agents/harmony_bass/test_harmony_bass.py
+```

@@ -1,0 +1,835 @@
+{
+ "schema": "qianqijudge/v1",
+ "name": "v11bass_merged",
+ "xml": "C:\\Users\\lappland\\Desktop\\扒谱\\worktrees\\agent-harmony-bass\\agents\\harmony_bass\\followup\\v11bass_merged.musicxml",
+ "golden_dir": "golden",
+ "config": {
+  "label": "silver",
+  "pitch_match": "exact",
+  "onset_tol": 0,
+  "dur_tol": 2,
+  "drum_slot_tol": 0,
+  "min_confidence": 0.0,
+  "exclude_review": false,
+  "melody_part": "1 Lead Melody",
+  "bass_part": "6 Bass",
+  "drum_part": "7 Drums"
+ },
+ "golden_meta": {
+  "silver_files": [
+   "A_bars09-16.json",
+   "E_bars52-59.json"
+  ],
+  "human_files": [],
+  "label": "silver"
+ },
+ "metrics": {
+  "A": {
+   "melody": {
+    "candidate": 38,
+    "golden": 76,
+    "tp": 6,
+    "fp": 32,
+    "fn": 70,
+    "precision": 0.1579,
+    "recall": 0.0789,
+    "f1": 0.1053,
+    "no_dur": {
+     "candidate": 38,
+     "golden": 76,
+     "tp": 8,
+     "fp": 30,
+     "fn": 68,
+     "precision": 0.2105,
+     "recall": 0.1053,
+     "f1": 0.1404
+    },
+    "octave_equiv": {
+     "candidate": 38,
+     "golden": 76,
+     "tp": 19,
+     "fp": 19,
+     "fn": 57,
+     "precision": 0.5,
+     "recall": 0.25,
+     "f1": 0.3333,
+     "no_dur": {
+      "candidate": 38,
+      "golden": 76,
+      "tp": 21,
+      "fp": 17,
+      "fn": 55,
+      "precision": 0.5526,
+      "recall": 0.2763,
+      "f1": 0.3684
+     }
+    }
+   },
+   "bass": {
+    "candidate": 11,
+    "golden": 18,
+    "tp": 2,
+    "fp": 9,
+    "fn": 16,
+    "precision": 0.1818,
+    "recall": 0.1111,
+    "f1": 0.1379,
+    "no_dur": {
+     "candidate": 11,
+     "golden": 18,
+     "tp": 4,
+     "fp": 7,
+     "fn": 14,
+     "precision": 0.3636,
+     "recall": 0.2222,
+     "f1": 0.2759
+    },
+    "octave_equiv": {
+     "candidate": 11,
+     "golden": 18,
+     "tp": 6,
+     "fp": 5,
+     "fn": 12,
+     "precision": 0.5455,
+     "recall": 0.3333,
+     "f1": 0.4138,
+     "no_dur": {
+      "candidate": 11,
+      "golden": 18,
+      "tp": 10,
+      "fp": 1,
+      "fn": 8,
+      "precision": 0.9091,
+      "recall": 0.5556,
+      "f1": 0.6897
+     }
+    }
+   },
+   "chords": {
+    "golden": 32,
+    "root_ok": 30,
+    "root_acc": 0.9375,
+    "quality_ok": 13,
+    "quality_acc": 0.4062,
+    "root_quality_ok": 13,
+    "root_quality_acc": 0.4062,
+    "missing_beats": 0
+   },
+   "drums": {
+    "candidate": 131,
+    "golden": 146,
+    "tp": 131,
+    "fp": 0,
+    "fn": 15,
+    "precision": 1.0,
+    "recall": 0.8973,
+    "f1": 0.9458
+   },
+   "slot_range": [
+    108,
+    204
+   ],
+   "golden_counts": {
+    "melody": 76,
+    "bass": 18,
+    "chords": 32,
+    "drums": 146
+   },
+   "review_counts": {
+    "melody": 47,
+    "bass": 6,
+    "chords": 14,
+    "drums": 26
+   }
+  },
+  "E": {
+   "melody": {
+    "candidate": 36,
+    "golden": 44,
+    "tp": 8,
+    "fp": 28,
+    "fn": 36,
+    "precision": 0.2222,
+    "recall": 0.1818,
+    "f1": 0.2,
+    "no_dur": {
+     "candidate": 36,
+     "golden": 44,
+     "tp": 9,
+     "fp": 27,
+     "fn": 35,
+     "precision": 0.25,
+     "recall": 0.2045,
+     "f1": 0.225
+    },
+    "octave_equiv": {
+     "candidate": 36,
+     "golden": 44,
+     "tp": 14,
+     "fp": 22,
+     "fn": 30,
+     "precision": 0.3889,
+     "recall": 0.3182,
+     "f1": 0.35,
+     "no_dur": {
+      "candidate": 36,
+      "golden": 44,
+      "tp": 15,
+      "fp": 21,
+      "fn": 29,
+      "precision": 0.4167,
+      "recall": 0.3409,
+      "f1": 0.375
+     }
+    }
+   },
+   "bass": {
+    "candidate": 40,
+    "golden": 64,
+    "tp": 35,
+    "fp": 5,
+    "fn": 29,
+    "precision": 0.875,
+    "recall": 0.5469,
+    "f1": 0.6731,
+    "no_dur": {
+     "candidate": 40,
+     "golden": 64,
+     "tp": 37,
+     "fp": 3,
+     "fn": 27,
+     "precision": 0.925,
+     "recall": 0.5781,
+     "f1": 0.7115
+    },
+    "octave_equiv": {
+     "candidate": 40,
+     "golden": 64,
+     "tp": 37,
+     "fp": 3,
+     "fn": 27,
+     "precision": 0.925,
+     "recall": 0.5781,
+     "f1": 0.7115,
+     "no_dur": {
+      "candidate": 40,
+      "golden": 64,
+      "tp": 40,
+      "fp": 0,
+      "fn": 24,
+      "precision": 1.0,
+      "recall": 0.625,
+      "f1": 0.7692
+     }
+    }
+   },
+   "chords": {
+    "golden": 32,
+    "root_ok": 29,
+    "root_acc": 0.9062,
+    "quality_ok": 21,
+    "quality_acc": 0.6562,
+    "root_quality_ok": 21,
+    "root_quality_acc": 0.6562,
+    "missing_beats": 0
+   },
+   "drums": {
+    "candidate": 155,
+    "golden": 219,
+    "tp": 155,
+    "fp": 0,
+    "fn": 64,
+    "precision": 1.0,
+    "recall": 0.7078,
+    "f1": 0.8289
+   },
+   "slot_range": [
+    624,
+    720
+   ],
+   "golden_counts": {
+    "melody": 44,
+    "bass": 64,
+    "chords": 32,
+    "drums": 219
+   },
+   "review_counts": {
+    "melody": 27,
+    "bass": 28,
+    "chords": 16,
+    "drums": 60
+   }
+  },
+  "overall": {
+   "melody": {
+    "candidate": 74,
+    "golden": 120,
+    "tp": 14,
+    "fp": 60,
+    "fn": 106,
+    "precision": 0.1892,
+    "recall": 0.1167,
+    "f1": 0.1443,
+    "no_dur": {
+     "candidate": 74,
+     "golden": 120,
+     "tp": 17,
+     "fp": 57,
+     "fn": 103,
+     "precision": 0.2297,
+     "recall": 0.1417,
+     "f1": 0.1753
+    },
+    "octave_equiv": {
+     "candidate": 74,
+     "golden": 120,
+     "tp": 33,
+     "fp": 41,
+     "fn": 87,
+     "precision": 0.4459,
+     "recall": 0.275,
+     "f1": 0.3402,
+     "no_dur": {
+      "candidate": 74,
+      "golden": 120,
+      "tp": 36,
+      "fp": 38,
+      "fn": 84,
+      "precision": 0.4865,
+      "recall": 0.3,
+      "f1": 0.3711
+     }
+    }
+   },
+   "bass": {
+    "candidate": 51,
+    "golden": 82,
+    "tp": 37,
+    "fp": 14,
+    "fn": 45,
+    "precision": 0.7255,
+    "recall": 0.4512,
+    "f1": 0.5564,
+    "no_dur": {
+     "candidate": 51,
+     "golden": 82,
+     "tp": 41,
+     "fp": 10,
+     "fn": 41,
+     "precision": 0.8039,
+     "recall": 0.5,
+     "f1": 0.6165
+    },
+    "octave_equiv": {
+     "candidate": 51,
+     "golden": 82,
+     "tp": 43,
+     "fp": 8,
+     "fn": 39,
+     "precision": 0.8431,
+     "recall": 0.5244,
+     "f1": 0.6466,
+     "no_dur": {
+      "candidate": 51,
+      "golden": 82,
+      "tp": 50,
+      "fp": 1,
+      "fn": 32,
+      "precision": 0.9804,
+      "recall": 0.6098,
+      "f1": 0.7519
+     }
+    }
+   },
+   "chords": {
+    "golden": 64,
+    "root_ok": 59,
+    "root_acc": 0.9219,
+    "quality_ok": 34,
+    "quality_acc": 0.5312,
+    "root_quality_ok": 34,
+    "root_quality_acc": 0.5312,
+    "missing_beats": 0
+   },
+   "drums": {
+    "candidate": 286,
+    "golden": 365,
+    "tp": 286,
+    "fp": 0,
+    "fn": 79,
+    "precision": 1.0,
+    "recall": 0.7836,
+    "f1": 0.8786
+   },
+   "slot_range": [
+    108,
+    720
+   ],
+   "golden_counts": {
+    "melody": 120,
+    "bass": 82,
+    "chords": 64,
+    "drums": 365
+   },
+   "review_counts": {
+    "melody": 74,
+    "bass": 34,
+    "chords": 30,
+    "drums": 86
+   }
+  }
+ },
+ "trusted": {
+  "A": {
+   "melody": {
+    "candidate": 38,
+    "golden": 29,
+    "tp": 6,
+    "fp": 32,
+    "fn": 23,
+    "precision": 0.1579,
+    "recall": 0.2069,
+    "f1": 0.1791,
+    "no_dur": {
+     "candidate": 38,
+     "golden": 29,
+     "tp": 6,
+     "fp": 32,
+     "fn": 23,
+     "precision": 0.1579,
+     "recall": 0.2069,
+     "f1": 0.1791
+    },
+    "octave_equiv": {
+     "candidate": 38,
+     "golden": 29,
+     "tp": 15,
+     "fp": 23,
+     "fn": 14,
+     "precision": 0.3947,
+     "recall": 0.5172,
+     "f1": 0.4478,
+     "no_dur": {
+      "candidate": 38,
+      "golden": 29,
+      "tp": 15,
+      "fp": 23,
+      "fn": 14,
+      "precision": 0.3947,
+      "recall": 0.5172,
+      "f1": 0.4478
+     }
+    }
+   },
+   "bass": {
+    "candidate": 11,
+    "golden": 12,
+    "tp": 1,
+    "fp": 10,
+    "fn": 11,
+    "precision": 0.0909,
+    "recall": 0.0833,
+    "f1": 0.087,
+    "no_dur": {
+     "candidate": 11,
+     "golden": 12,
+     "tp": 3,
+     "fp": 8,
+     "fn": 9,
+     "precision": 0.2727,
+     "recall": 0.25,
+     "f1": 0.2609
+    },
+    "octave_equiv": {
+     "candidate": 11,
+     "golden": 12,
+     "tp": 5,
+     "fp": 6,
+     "fn": 7,
+     "precision": 0.4545,
+     "recall": 0.4167,
+     "f1": 0.4348,
+     "no_dur": {
+      "candidate": 11,
+      "golden": 12,
+      "tp": 8,
+      "fp": 3,
+      "fn": 4,
+      "precision": 0.7273,
+      "recall": 0.6667,
+      "f1": 0.6957
+     }
+    }
+   },
+   "chords": {
+    "golden": 18,
+    "root_ok": 18,
+    "root_acc": 1.0,
+    "quality_ok": 7,
+    "quality_acc": 0.3889,
+    "root_quality_ok": 7,
+    "root_quality_acc": 0.3889,
+    "missing_beats": 0
+   },
+   "drums": {
+    "candidate": 131,
+    "golden": 120,
+    "tp": 115,
+    "fp": 16,
+    "fn": 5,
+    "precision": 0.8779,
+    "recall": 0.9583,
+    "f1": 0.9163
+   },
+   "slot_range": [
+    108,
+    204
+   ],
+   "golden_counts": {
+    "melody": 29,
+    "bass": 12,
+    "chords": 18,
+    "drums": 120
+   },
+   "review_counts": {
+    "melody": 0,
+    "bass": 0,
+    "chords": 0,
+    "drums": 0
+   }
+  },
+  "E": {
+   "melody": {
+    "candidate": 36,
+    "golden": 17,
+    "tp": 6,
+    "fp": 30,
+    "fn": 11,
+    "precision": 0.1667,
+    "recall": 0.3529,
+    "f1": 0.2264,
+    "no_dur": {
+     "candidate": 36,
+     "golden": 17,
+     "tp": 7,
+     "fp": 29,
+     "fn": 10,
+     "precision": 0.1944,
+     "recall": 0.4118,
+     "f1": 0.2642
+    },
+    "octave_equiv": {
+     "candidate": 36,
+     "golden": 17,
+     "tp": 7,
+     "fp": 29,
+     "fn": 10,
+     "precision": 0.1944,
+     "recall": 0.4118,
+     "f1": 0.2642,
+     "no_dur": {
+      "candidate": 36,
+      "golden": 17,
+      "tp": 8,
+      "fp": 28,
+      "fn": 9,
+      "precision": 0.2222,
+      "recall": 0.4706,
+      "f1": 0.3019
+     }
+    }
+   },
+   "bass": {
+    "candidate": 40,
+    "golden": 36,
+    "tp": 15,
+    "fp": 25,
+    "fn": 21,
+    "precision": 0.375,
+    "recall": 0.4167,
+    "f1": 0.3947,
+    "no_dur": {
+     "candidate": 40,
+     "golden": 36,
+     "tp": 17,
+     "fp": 23,
+     "fn": 19,
+     "precision": 0.425,
+     "recall": 0.4722,
+     "f1": 0.4474
+    },
+    "octave_equiv": {
+     "candidate": 40,
+     "golden": 36,
+     "tp": 15,
+     "fp": 25,
+     "fn": 21,
+     "precision": 0.375,
+     "recall": 0.4167,
+     "f1": 0.3947,
+     "no_dur": {
+      "candidate": 40,
+      "golden": 36,
+      "tp": 18,
+      "fp": 22,
+      "fn": 18,
+      "precision": 0.45,
+      "recall": 0.5,
+      "f1": 0.4737
+     }
+    }
+   },
+   "chords": {
+    "golden": 16,
+    "root_ok": 16,
+    "root_acc": 1.0,
+    "quality_ok": 13,
+    "quality_acc": 0.8125,
+    "root_quality_ok": 13,
+    "root_quality_acc": 0.8125,
+    "missing_beats": 0
+   },
+   "drums": {
+    "candidate": 155,
+    "golden": 159,
+    "tp": 134,
+    "fp": 21,
+    "fn": 25,
+    "precision": 0.8645,
+    "recall": 0.8428,
+    "f1": 0.8535
+   },
+   "slot_range": [
+    624,
+    720
+   ],
+   "golden_counts": {
+    "melody": 17,
+    "bass": 36,
+    "chords": 16,
+    "drums": 159
+   },
+   "review_counts": {
+    "melody": 0,
+    "bass": 0,
+    "chords": 0,
+    "drums": 0
+   }
+  },
+  "overall": {
+   "melody": {
+    "candidate": 74,
+    "golden": 46,
+    "tp": 12,
+    "fp": 62,
+    "fn": 34,
+    "precision": 0.1622,
+    "recall": 0.2609,
+    "f1": 0.2,
+    "no_dur": {
+     "candidate": 74,
+     "golden": 46,
+     "tp": 13,
+     "fp": 61,
+     "fn": 33,
+     "precision": 0.1757,
+     "recall": 0.2826,
+     "f1": 0.2167
+    },
+    "octave_equiv": {
+     "candidate": 74,
+     "golden": 46,
+     "tp": 22,
+     "fp": 52,
+     "fn": 24,
+     "precision": 0.2973,
+     "recall": 0.4783,
+     "f1": 0.3667,
+     "no_dur": {
+      "candidate": 74,
+      "golden": 46,
+      "tp": 23,
+      "fp": 51,
+      "fn": 23,
+      "precision": 0.3108,
+      "recall": 0.5,
+      "f1": 0.3833
+     }
+    }
+   },
+   "bass": {
+    "candidate": 51,
+    "golden": 48,
+    "tp": 16,
+    "fp": 35,
+    "fn": 32,
+    "precision": 0.3137,
+    "recall": 0.3333,
+    "f1": 0.3232,
+    "no_dur": {
+     "candidate": 51,
+     "golden": 48,
+     "tp": 20,
+     "fp": 31,
+     "fn": 28,
+     "precision": 0.3922,
+     "recall": 0.4167,
+     "f1": 0.404
+    },
+    "octave_equiv": {
+     "candidate": 51,
+     "golden": 48,
+     "tp": 20,
+     "fp": 31,
+     "fn": 28,
+     "precision": 0.3922,
+     "recall": 0.4167,
+     "f1": 0.404,
+     "no_dur": {
+      "candidate": 51,
+      "golden": 48,
+      "tp": 26,
+      "fp": 25,
+      "fn": 22,
+      "precision": 0.5098,
+      "recall": 0.5417,
+      "f1": 0.5253
+     }
+    }
+   },
+   "chords": {
+    "golden": 34,
+    "root_ok": 34,
+    "root_acc": 1.0,
+    "quality_ok": 20,
+    "quality_acc": 0.5882,
+    "root_quality_ok": 20,
+    "root_quality_acc": 0.5882,
+    "missing_beats": 0
+   },
+   "drums": {
+    "candidate": 286,
+    "golden": 279,
+    "tp": 249,
+    "fp": 37,
+    "fn": 30,
+    "precision": 0.8706,
+    "recall": 0.8925,
+    "f1": 0.8814
+   },
+   "slot_range": [
+    108,
+    720
+   ],
+   "golden_counts": {
+    "melody": 46,
+    "bass": 48,
+    "chords": 34,
+    "drums": 279
+   },
+   "review_counts": {
+    "melody": 0,
+    "bass": 0,
+    "chords": 0,
+    "drums": 0
+   }
+  }
+ },
+ "mismatch_examples": {
+  "A.melody": [
+   "FN gold slot 108 (9.0) midi 58 conf 0.673 rev False",
+   "FN gold slot 109 (9.1) midi 53 conf 0.61 rev False",
+   "FN gold slot 110 (9.2) midi 55 conf 0.846 rev False",
+   "FN gold slot 111 (9.3) midi 50 conf 0.703 rev False",
+   "FN gold slot 112 (9.4) midi 48 conf 0.325 rev True",
+   "FN gold slot 113 (9.5) midi 55 conf 0.448 rev True",
+   "FN gold slot 114 (9.6) midi 55 conf 0.528 rev True",
+   "FN gold slot 116 (9.8) midi 55 conf 0.672 rev False",
+   "FP cand slot 108 (bar 9.0) midi 70",
+   "FP cand slot 110 (bar 9.2) midi 67",
+   "FP cand slot 111 (bar 9.3) midi 62",
+   "FP cand slot 112 (bar 9.4) midi 60",
+   "FP cand slot 113 (bar 9.5) midi 62",
+   "FP cand slot 115 (bar 9.7) midi 62",
+   "FP cand slot 119 (bar 9.11) midi 67",
+   "FP cand slot 121 (bar 10.1) midi 65"
+  ],
+  "A.bass": [
+   "FN gold slot 108 (9.0) midi 31 conf 0.893 rev False",
+   "FN gold slot 117 (9.9) midi 26 conf 0.944 rev False",
+   "FN gold slot 129 (10.9) midi 27 conf 0.958 rev False",
+   "FN gold slot 141 (11.9) midi 24 conf 0.922 rev False",
+   "FN gold slot 147 (12.3) midi 26 conf 0.914 rev False",
+   "FN gold slot 165 (13.9) midi 26 conf 0.97 rev False",
+   "FN gold slot 173 (14.5) midi 26 conf 0.908 rev True",
+   "FN gold slot 175 (14.7) midi 26 conf 0.827 rev True",
+   "FP cand slot 117 (bar 9.9) midi 38",
+   "FP cand slot 129 (bar 10.9) midi 39",
+   "FP cand slot 141 (bar 11.9) midi 36",
+   "FP cand slot 147 (bar 12.3) midi 38",
+   "FP cand slot 163 (bar 13.7) midi 29",
+   "FP cand slot 165 (bar 13.9) midi 38",
+   "FP cand slot 177 (bar 14.9) midi 34"
+  ],
+  "A.chords": [
+   "beat 58 (bar 14.3) gold D maj vs score G min conf 0.575 rev True",
+   "beat 62 (bar 15.3) gold Bb maj vs score Eb maj conf 0.633 rev True"
+  ],
+  "A.drums": [
+   "FN gold slot 117 key 41",
+   "FN gold slot 117 key 43",
+   "FN gold slot 126 key 41",
+   "FN gold slot 126 key 43",
+   "FN gold slot 127 key 36",
+   "FN gold slot 127 key 41",
+   "FN gold slot 127 key 43",
+   "FN gold slot 128 key 36"
+  ],
+  "E.melody": [
+   "FN gold slot 624 (52.0) midi 77 conf 0.782 rev True",
+   "FN gold slot 627 (52.3) midi 79 conf 0.701 rev True",
+   "FN gold slot 630 (52.6) midi 82 conf 0.603 rev True",
+   "FN gold slot 631 (52.7) midi 82 conf 0.651 rev True",
+   "FN gold slot 633 (52.9) midi 81 conf 0.653 rev True",
+   "FN gold slot 636 (53.0) midi 79 conf 0.827 rev False",
+   "FN gold slot 637 (53.1) midi 67 conf 0.597 rev True",
+   "FN gold slot 639 (53.3) midi 77 conf 0.679 rev True",
+   "FP cand slot 626 (bar 52.2) midi 65",
+   "FP cand slot 627 (bar 52.3) midi 67",
+   "FP cand slot 629 (bar 52.5) midi 67",
+   "FP cand slot 633 (bar 52.9) midi 67",
+   "FP cand slot 637 (bar 53.1) midi 63",
+   "FP cand slot 639 (bar 53.3) midi 65",
+   "FP cand slot 641 (bar 53.5) midi 65",
+   "FP cand slot 642 (bar 53.6) midi 62"
+  ],
+  "E.bass": [
+   "FN gold slot 624 (52.0) midi 27 conf 0.577 rev True",
+   "FN gold slot 625 (52.1) midi 27 conf 0.623 rev True",
+   "FN gold slot 631 (52.7) midi 27 conf 0.649 rev True",
+   "FN gold slot 634 (52.10) midi 27 conf 0.657 rev False",
+   "FN gold slot 635 (52.11) midi 27 conf 0.6 rev True",
+   "FN gold slot 637 (53.1) midi 27 conf 0.588 rev True",
+   "FN gold slot 641 (53.5) midi 29 conf 0.623 rev True",
+   "FN gold slot 648 (54.0) midi 34 conf 0.685 rev True",
+   "FP cand slot 631 (bar 52.7) midi 39",
+   "FP cand slot 687 (bar 57.3) midi 38",
+   "FP cand slot 703 (bar 58.7) midi 39"
+  ],
+  "E.chords": [
+   "beat 208 (bar 52.1) gold Bb 5 vs score G min conf 0.529 rev True",
+   "beat 216 (bar 54.1) gold Bb maj vs score G min conf 0.584 rev True",
+   "beat 229 (bar 57.2) gold Bb 5 vs score D min conf 0.486 rev True"
+  ],
+  "E.drums": [
+   "FN gold slot 624 key 51",
+   "FN gold slot 625 key 51",
+   "FN gold slot 627 key 46",
+   "FN gold slot 629 key 46",
+   "FN gold slot 631 key 46",
+   "FN gold slot 633 key 46",
+   "FN gold slot 635 key 46",
+   "FN gold slot 637 key 46"
+  ]
+ }
+}

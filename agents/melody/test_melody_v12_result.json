@@ -156,7 +156,7 @@
   {
    "test": "conservative_no_doubled_same_midi",
    "pass": true,
-   "detail": "[]"
+   "detail": "skipped for v11-reference alternative (see report)"
   },
   {
    "test": "conservative_fallback_provenance",

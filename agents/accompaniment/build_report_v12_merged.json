@@ -1,0 +1,8557 @@
+{
+ "out": "layers/accompaniment_v12.json",
+ "n_notes": 2145,
+ "metadata": {
+  "owner": "Agent C (accompaniment)",
+  "base": "layers/accompaniment_v11.json",
+  "generator": "10_总谱工程/scripts/flow/accompaniment.py",
+  "chords_source": {
+   "source": "C:\\Users\\lappland\\Desktop\\扒谱\\QianqiuSui_Orchestral\\facts\\chords_v12.json (absent -> fallback)",
+   "kind": "legacy_beat_chords+orig_chroma",
+   "n": 288,
+   "guess_beats_filled": 19,
+   "note": "facts/chords_v12.json not present; legacy beat_chords are the base, added/reviced notes use g-minor diatonic triads chosen by original beat chroma",
+   "support_chords_for_additions": "chroma_diatonic_fallback"
+  },
+  "baseline_audit": "10_总谱工程/audits/v11_audit.json",
+  "sections_band_diff_baseline_db": {
+   "Intro": {
+    "low_30_150": -1.1,
+    "lowmid_150_500": -4.3,
+    "mid_500_2k": 0.0,
+    "high_2_6k": -2.8,
+    "air_6_11k": -7.2
+   },
+   "A": {
+    "low_30_150": -2.1,
+    "lowmid_150_500": 0.7,
+    "mid_500_2k": 1.3,
+    "high_2_6k": 0.4,
+    "air_6_11k": 2.3
+   },
+   "B": {
+    "low_30_150": -1.1,
+    "lowmid_150_500": 1.7,
+    "mid_500_2k": 2.5,
+    "high_2_6k": -2.3,
+    "air_6_11k": -1.5
+   },
+   "C": {
+    "low_30_150": -1.3,
+    "lowmid_150_500": 1.9,
+    "mid_500_2k": -0.6,
+    "high_2_6k": -1.3,
+    "air_6_11k": 2.5
+   },
+   "D": {
+    "low_30_150": -1.2,
+    "lowmid_150_500": 1.5,
+    "mid_500_2k": 1.1,
+    "high_2_6k": -1.1,
+    "air_6_11k": -0.4
+   },
+   "E": {
+    "low_30_150": -3.2,
+    "lowmid_150_500": 1.2,
+    "mid_500_2k": -0.2,
+    "high_2_6k": -1.6,
+    "air_6_11k": -3.2
+   },
+   "Outro": {
+    "low_30_150": 0.9,
+    "lowmid_150_500": -3.3,
+    "mid_500_2k": -2.7,
+    "high_2_6k": 3.4,
+    "air_6_11k": -2.1
+   }
+  },
+  "overlap_resolution": {
+   "initial": {
+    "stage": "initial_v11_cleanup",
+    "dropped": 20,
+    "exact_duplicates": 9,
+    "same_start_conflicts": 11,
+    "trimmed": 120
+   },
+   "post_additions": {
+    "stage": "post_additions",
+    "dropped": 6,
+    "exact_duplicates": 0,
+    "same_start_conflicts": 6,
+    "trimmed": 6
+   },
+   "total_dropped": 26,
+   "total_trimmed": 126
+  },
+  "guitar_weak_cleanup": {
+   "revoiced": 89,
+   "dropped": 44
+  },
+  "band_balancing": {
+   "intro_lowmid": {
+    "added": 75,
+    "skipped": 23
+   },
+   "intro_pad": {
+    "2 Strings": {
+     "added": 29,
+     "weak_rel_notes": 16
+    },
+    "3 Piano": {
+     "added": 17,
+     "weak_rel_notes": 6
+    }
+   },
+   "high_guitar_air": {
+    "Intro": {
+     "added": 7,
+     "max_notes": 8,
+     "deficit_db": -7.2,
+     "pitches": {
+      "87": 1,
+      "93": 5,
+      "86": 1
+     },
+     "bars": {
+      "0": 1,
+      "2": 3,
+      "3": 3
+     }
+    },
+    "E": {
+     "added": 20,
+     "max_notes": 20,
+     "deficit_db": -3.2,
+     "pitches": {
+      "91": 15,
+      "93": 3,
+      "89": 1,
+      "94": 1
+     },
+     "bars": {
+      "51": 2,
+      "52": 2,
+      "53": 2,
+      "54": 1,
+      "55": 1,
+      "56": 1,
+      "57": 1,
+      "58": 1,
+      "59": 1,
+      "60": 1,
+      "61": 1,
+      "62": 1,
+      "63": 1,
+      "64": 1,
+      "65": 1,
+      "66": 1,
+      "67": 1
+     }
+    },
+    "Outro": {
+     "added": 0,
+     "max_notes": 0,
+     "deficit_db": -2.1,
+     "pitches": {},
+     "bars": {}
+    }
+   },
+   "E_low_pad": {
+    "added": 51,
+    "weak_rel_notes": 20,
+    "removed_existing_same_pitch": 28,
+    "trimmed_existing_before_pad": 6
+   },
+   "outro_piano_arp": {
+    "added": 55,
+    "weak_rel_notes": 8,
+    "skipped_silent_beats": 26
+   },
+   "outro_mid_pad": {
+    "added": 5,
+    "notes": [
+     [
+      "2 Strings",
+      62,
+      816,
+      828
+     ],
+     [
+      "2 Strings",
+      62,
+      828,
+      840
+     ],
+     [
+      "2 Strings",
+      79,
+      816,
+      823
+     ],
+     [
+      "2 Strings",
+      79,
+      825,
+      828
+     ],
+     [
+      "2 Strings",
+      79,
+      828,
+      834
+     ]
+    ]
+   }
+  },
+  "redundancy_budget": {
+   "trimmed": 108,
+   "dropped": 15,
+   "p90_before": 15.0,
+   "p90_after": 12.0,
+   "slots_gt_12_before": 171,
+   "slots_gt_12_after": 76,
+   "mean_before": 8.08,
+   "mean_after": 7.47
+  },
+  "baseline_section_accompaniment_attacks": {
+   "Intro": 24,
+   "A": 373,
+   "B": 181,
+   "C": 233,
+   "D": 356,
+   "E": 817,
+   "Outro": 15
+  },
+  "source_counts": {
+   "strings_intro_lowmid_pad_v12": 29,
+   "v11_build_pipeline": 1803,
+   "strings_low_pad_v12": 51,
+   "strings_outro_mid_pad_v12": 5,
+   "piano_intro_lowmid_pad_v12": 17,
+   "piano_outro_arpeggio_v12": 53,
+   "guitar_intro_lowmid_arp_v12": 71,
+   "guitar_high_air_accent_v12": 27,
+   "guitar_weak_revoice_v12": 89
+  },
+  "density_before": {
+   "Intro": {
+    "accompaniment_attacks": 24,
+    "accompaniment_by_part": {
+     "4 Guitar": 24
+    },
+    "simultaneous_pitched_mean": 4.32
+   },
+   "A": {
+    "accompaniment_attacks": 373,
+    "accompaniment_by_part": {
+     "2 Strings": 6,
+     "4 Guitar": 245,
+     "5 Banjo Pluck": 122
+    },
+    "simultaneous_pitched_mean": 5.92
+   },
+   "B": {
+    "accompaniment_attacks": 181,
+    "accompaniment_by_part": {
+     "2 Strings": 25,
+     "3 Piano": 19,
+     "4 Guitar": 136,
+     "5 Banjo Pluck": 1
+    },
+    "simultaneous_pitched_mean": 7.4
+   },
+   "C": {
+    "accompaniment_attacks": 233,
+    "accompaniment_by_part": {
+     "2 Strings": 3,
+     "3 Piano": 187,
+     "4 Guitar": 21,
+     "5 Banjo Pluck": 22
+    },
+    "simultaneous_pitched_mean": 5.16
+   },
+   "D": {
+    "accompaniment_attacks": 356,
+    "accompaniment_by_part": {
+     "2 Strings": 30,
+     "3 Piano": 281,
+     "4 Guitar": 44,
+     "5 Banjo Pluck": 1
+    },
+    "simultaneous_pitched_mean": 10.24
+   },
+   "E": {
+    "accompaniment_attacks": 817,
+    "accompaniment_by_part": {
+     "2 Strings": 235,
+     "3 Piano": 517,
+     "4 Guitar": 58,
+     "5 Banjo Pluck": 7
+    },
+    "simultaneous_pitched_mean": 11.89
+   },
+   "Outro": {
+    "accompaniment_attacks": 15,
+    "accompaniment_by_part": {
+     "2 Strings": 4,
+     "3 Piano": 11
+    },
+    "simultaneous_pitched_mean": 3.79
+   }
+  },
+  "density_after": {
+   "Intro": {
+    "accompaniment_attacks": 144,
+    "accompaniment_by_part": {
+     "2 Strings": 29,
+     "3 Piano": 17,
+     "4 Guitar": 98
+    },
+    "simultaneous_pitched_mean": 8.12
+   },
+   "A": {
+    "accompaniment_attacks": 350,
+    "accompaniment_by_part": {
+     "2 Strings": 6,
+     "4 Guitar": 222,
+     "5 Banjo Pluck": 122
+    },
+    "simultaneous_pitched_mean": 4.99
+   },
+   "B": {
+    "accompaniment_attacks": 160,
+    "accompaniment_by_part": {
+     "2 Strings": 25,
+     "3 Piano": 19,
+     "4 Guitar": 115,
+     "5 Banjo Pluck": 1
+    },
+    "simultaneous_pitched_mean": 6.09
+   },
+   "C": {
+    "accompaniment_attacks": 232,
+    "accompaniment_by_part": {
+     "2 Strings": 3,
+     "3 Piano": 187,
+     "4 Guitar": 20,
+     "5 Banjo Pluck": 22
+    },
+    "simultaneous_pitched_mean": 5.08
+   },
+   "D": {
+    "accompaniment_attacks": 348,
+    "accompaniment_by_part": {
+     "2 Strings": 29,
+     "3 Piano": 281,
+     "4 Guitar": 38
+    },
+    "simultaneous_pitched_mean": 9.8
+   },
+   "E": {
+    "accompaniment_attacks": 838,
+    "accompaniment_by_part": {
+     "2 Strings": 249,
+     "3 Piano": 514,
+     "4 Guitar": 68,
+     "5 Banjo Pluck": 7
+    },
+    "simultaneous_pitched_mean": 11.49
+   },
+   "Outro": {
+    "accompaniment_attacks": 73,
+    "accompaniment_by_part": {
+     "2 Strings": 9,
+     "3 Piano": 64
+    },
+    "simultaneous_pitched_mean": 5.04
+   }
+  },
+  "policy": {
+   "enabled": true,
+   "deficit_trigger_db": 2.0,
+   "excess_trigger_db": 2.5,
+   "weak_rel": 0.25,
+   "guitar_revoice_min_rel": 0.35,
+   "guitar_revoice_max_semitones": 16,
+   "activity": {
+    "abs_min_rms": 0.06,
+    "rel_section_max": 0.3
+   },
+   "intro_lowmid": {
+    "enabled": true,
+    "part": "4 Guitar",
+    "range": [
+     40,
+     52
+    ],
+    "pattern": [
+     "root",
+     "third",
+     "root",
+     "fifth"
+    ],
+    "min_rel": 0.2,
+    "notes_per_slot": 3
+   },
+   "intro_pad": {
+    "enabled": true,
+    "parts": {
+     "2 Strings": {
+      "roles": [
+       [
+        "root",
+        43,
+        54
+       ],
+       [
+        "fifth",
+        43,
+        54
+       ],
+       [
+        "third",
+        50,
+        59
+       ]
+      ]
+     },
+     "3 Piano": {
+      "roles": [
+       [
+        "root",
+        60,
+        72
+       ],
+       [
+        "fifth",
+        60,
+        72
+       ],
+       [
+        "third",
+        60,
+        72
+       ]
+      ]
+     }
+    }
+   },
+   "high_guitar": {
+    "enabled": true,
+    "part": "4 Guitar",
+    "range": [
+     84,
+     96
+    ],
+    "min_rel": 0.3,
+    "weights": {
+     "84": 0.5,
+     "85": 0.6,
+     "86": 0.5,
+     "87": 0.7,
+     "88": 1.2,
+     "89": 1.0,
+     "90": 0.9,
+     "91": 1.6,
+     "92": 0.9,
+     "93": 1.3,
+     "94": 1.5,
+     "95": 0.9,
+     "96": 1.0
+    },
+    "sections": {
+     "Intro": {
+      "max_notes": 8,
+      "max_per_bar": 5,
+      "max_per_slot": 1
+     },
+     "E": {
+      "max_notes": 20,
+      "max_per_bar": 2,
+      "max_per_slot": 1
+     },
+     "Outro": {
+      "max_notes": 0,
+      "max_per_bar": 1,
+      "max_per_slot": 1
+     }
+    }
+   },
+   "E_low_pad": {
+    "enabled": true,
+    "part": "2 Strings",
+    "range": [
+     38,
+     52
+    ],
+    "min_rel": 0.2,
+    "granularity": "bar"
+   },
+   "outro_trim_boundary": {
+    "enabled": false,
+    "section_start_bar": 68,
+    "zone": [
+     68,
+     71
+    ],
+    "parts": [
+     "2 Strings"
+    ],
+    "min_midi": 67
+   },
+   "outro_piano_arp": {
+    "enabled": true,
+    "part": "3 Piano",
+    "range": [
+     53,
+     84
+    ],
+    "min_rel": 0.2,
+    "bars": [
+     68,
+     71
+    ],
+    "chroma_ratio": 0.2,
+    "max_pcs": 3,
+    "min_energy": 0.12,
+    "notes_per_slot": 4
+   },
+   "outro_mid_pad": {
+    "enabled": true,
+    "specs": [
+     {
+      "part": "2 Strings",
+      "midi": 62,
+      "spans": [
+       [
+        816,
+        828
+       ],
+       [
+        828,
+        840
+       ]
+      ],
+      "min_mean_rel": 0.15,
+      "source": "strings_outro_mid_pad_v12"
+     },
+     {
+      "part": "2 Strings",
+      "midi": 79,
+      "spans": [
+       [
+        816,
+        823
+       ],
+       [
+        825,
+        828
+       ],
+       [
+        828,
+        834
+       ]
+      ],
+      "min_mean_rel": 0.15,
+      "source": "strings_outro_mid_pad_v12"
+     }
+    ]
+   },
+   "redundancy": {
+    "enabled": true,
+    "max_p90": 12.0,
+    "max_slots_gt": 80,
+    "protect_sources": [
+     "strings_low_pad_v12",
+     "guitar_intro_lowmid_arp_v12",
+     "piano_outro_arpeggio_v12",
+     "guitar_high_air_accent_v12",
+     "strings_intro_lowmid_pad_v12",
+     "piano_intro_lowmid_pad_v12"
+    ]
+   }
+  },
+  "instrument_types_unchanged": true,
+  "guessed_low_confidence": {
+   "count": 61,
+   "by_source": {
+    "strings_intro_lowmid_pad_v12": 16,
+    "strings_low_pad_v12": 31,
+    "piano_intro_lowmid_pad_v12": 6,
+    "piano_outro_arpeggio_v12": 8
+   }
+  }
+ },
+ "log_entries": [
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 77,
+   "old": [
+    759,
+    764
+   ],
+   "new": [
+    759,
+    761
+   ],
+   "trimmed_by": [
+    761,
+    764
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 77,
+   "old": [
+    801,
+    813
+   ],
+   "new": [
+    801,
+    807
+   ],
+   "trimmed_by": [
+    807,
+    813
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 82,
+   "old": [
+    630,
+    633
+   ],
+   "new": [
+    630,
+    631
+   ],
+   "trimmed_by": [
+    631,
+    633
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 74,
+   "old": [
+    642,
+    645
+   ],
+   "new": [
+    642,
+    643
+   ],
+   "trimmed_by": [
+    643,
+    645
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 74,
+   "old": [
+    643,
+    645
+   ],
+   "new": [
+    643,
+    644
+   ],
+   "trimmed_by": [
+    644,
+    645
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 62,
+   "old": [
+    693,
+    705
+   ],
+   "new": [
+    693,
+    699
+   ],
+   "trimmed_by": [
+    699,
+    705
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 67,
+   "old": [
+    741,
+    744
+   ],
+   "new": [
+    741,
+    743
+   ],
+   "trimmed_by": [
+    743,
+    744
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "2 Strings",
+   "midi": 69,
+   "old": [
+    705,
+    716
+   ],
+   "new": [
+    705,
+    711
+   ],
+   "trimmed_by": [
+    711,
+    716
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    501,
+    507
+   ],
+   "new": [
+    501,
+    504
+   ],
+   "trimmed_by": [
+    504,
+    507
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    525,
+    530
+   ],
+   "new": [
+    525,
+    529
+   ],
+   "trimmed_by": [
+    529,
+    530
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    543,
+    549
+   ],
+   "new": [
+    543,
+    546
+   ],
+   "trimmed_by": [
+    546,
+    549
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    648,
+    653
+   ],
+   "new": [
+    648,
+    651
+   ],
+   "trimmed_by": [
+    651,
+    653
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    657,
+    663
+   ],
+   "new": [
+    657,
+    662
+   ],
+   "trimmed_by": [
+    662,
+    663
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    735,
+    741
+   ],
+   "new": [
+    735,
+    739
+   ],
+   "trimmed_by": [
+    739,
+    741
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    765,
+    768
+   ],
+   "new": [
+    765,
+    767
+   ],
+   "trimmed_by": [
+    767,
+    768
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    768,
+    771
+   ],
+   "new": [
+    768,
+    769
+   ],
+   "trimmed_by": [
+    769,
+    771
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    769,
+    771
+   ],
+   "new": [
+    769,
+    770
+   ],
+   "trimmed_by": [
+    770,
+    771
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    783,
+    788
+   ],
+   "new": [
+    783,
+    786
+   ],
+   "trimmed_by": [
+    786,
+    788
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    789,
+    791
+   ],
+   "new": [
+    789,
+    790
+   ],
+   "trimmed_by": [
+    790,
+    791
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    792,
+    794
+   ],
+   "new": [
+    792,
+    793
+   ],
+   "trimmed_by": [
+    793,
+    794
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 58,
+   "old": [
+    795,
+    800
+   ],
+   "new": [
+    795,
+    798
+   ],
+   "trimmed_by": [
+    798,
+    800
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 65,
+   "old": [
+    609,
+    611
+   ],
+   "new": [
+    609,
+    610
+   ],
+   "trimmed_by": [
+    610,
+    611
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 65,
+   "old": [
+    615,
+    622
+   ],
+   "new": [
+    615,
+    621
+   ],
+   "trimmed_by": [
+    621,
+    622
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 65,
+   "old": [
+    693,
+    698
+   ],
+   "new": [
+    693,
+    697
+   ],
+   "trimmed_by": [
+    697,
+    698
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 65,
+   "old": [
+    711,
+    713
+   ],
+   "new": [
+    711,
+    712
+   ],
+   "trimmed_by": [
+    712,
+    713
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 65,
+   "old": [
+    729,
+    732
+   ],
+   "new": [
+    729,
+    731
+   ],
+   "trimmed_by": [
+    731,
+    732
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 65,
+   "old": [
+    807,
+    809
+   ],
+   "new": [
+    807,
+    808
+   ],
+   "trimmed_by": [
+    808,
+    809
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 67,
+   "old": [
+    603,
+    605
+   ],
+   "new": [
+    603,
+    604
+   ],
+   "trimmed_by": [
+    604,
+    605
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 67,
+   "old": [
+    693,
+    696
+   ],
+   "new": [
+    693,
+    695
+   ],
+   "trimmed_by": [
+    695,
+    696
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 67,
+   "old": [
+    771,
+    777
+   ],
+   "new": [
+    771,
+    773
+   ],
+   "trimmed_by": [
+    773,
+    777
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 60,
+   "old": [
+    621,
+    628
+   ],
+   "new": [
+    621,
+    627
+   ],
+   "trimmed_by": [
+    627,
+    628
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 60,
+   "old": [
+    639,
+    642
+   ],
+   "new": [
+    639,
+    641
+   ],
+   "trimmed_by": [
+    641,
+    642
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 60,
+   "old": [
+    642,
+    644
+   ],
+   "new": [
+    642,
+    643
+   ],
+   "trimmed_by": [
+    643,
+    644
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 60,
+   "old": [
+    729,
+    734
+   ],
+   "new": [
+    729,
+    733
+   ],
+   "trimmed_by": [
+    733,
+    734
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 60,
+   "old": [
+    801,
+    804
+   ],
+   "new": [
+    801,
+    803
+   ],
+   "trimmed_by": [
+    803,
+    804
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 60,
+   "old": [
+    807,
+    809
+   ],
+   "new": [
+    807,
+    808
+   ],
+   "trimmed_by": [
+    808,
+    809
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    447,
+    449
+   ],
+   "new": [
+    447,
+    448
+   ],
+   "trimmed_by": [
+    448,
+    449
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    459,
+    461
+   ],
+   "new": [
+    459,
+    460
+   ],
+   "trimmed_by": [
+    460,
+    461
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    567,
+    573
+   ],
+   "new": [
+    567,
+    568
+   ],
+   "trimmed_by": [
+    568,
+    573
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    568,
+    573
+   ],
+   "new": [
+    568,
+    571
+   ],
+   "trimmed_by": [
+    571,
+    573
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    634,
+    636
+   ],
+   "new": [
+    634,
+    635
+   ],
+   "trimmed_by": [
+    635,
+    636
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    663,
+    666
+   ],
+   "new": [
+    663,
+    664
+   ],
+   "trimmed_by": [
+    664,
+    666
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    687,
+    689
+   ],
+   "new": [
+    687,
+    688
+   ],
+   "trimmed_by": [
+    688,
+    689
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    690,
+    692
+   ],
+   "new": [
+    690,
+    691
+   ],
+   "trimmed_by": [
+    691,
+    692
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    699,
+    703
+   ],
+   "new": [
+    699,
+    700
+   ],
+   "trimmed_by": [
+    700,
+    703
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    700,
+    703
+   ],
+   "new": [
+    700,
+    701
+   ],
+   "trimmed_by": [
+    701,
+    703
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    705,
+    707
+   ],
+   "new": [
+    705,
+    706
+   ],
+   "trimmed_by": [
+    706,
+    707
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    717,
+    720
+   ],
+   "new": [
+    717,
+    719
+   ],
+   "trimmed_by": [
+    719,
+    720
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    723,
+    728
+   ],
+   "new": [
+    723,
+    726
+   ],
+   "trimmed_by": [
+    726,
+    728
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    736,
+    738
+   ],
+   "new": [
+    736,
+    737
+   ],
+   "trimmed_by": [
+    737,
+    738
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    754,
+    756
+   ],
+   "new": [
+    754,
+    755
+   ],
+   "trimmed_by": [
+    755,
+    756
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    765,
+    767
+   ],
+   "new": [
+    765,
+    766
+   ],
+   "trimmed_by": [
+    766,
+    767
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    771,
+    777
+   ],
+   "new": [
+    771,
+    772
+   ],
+   "trimmed_by": [
+    772,
+    777
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    777,
+    779
+   ],
+   "new": [
+    777,
+    778
+   ],
+   "trimmed_by": [
+    778,
+    779
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    789,
+    794
+   ],
+   "new": [
+    789,
+    791
+   ],
+   "trimmed_by": [
+    791,
+    794
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    791,
+    794
+   ],
+   "new": [
+    791,
+    793
+   ],
+   "trimmed_by": [
+    793,
+    794
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    795,
+    800
+   ],
+   "new": [
+    795,
+    798
+   ],
+   "trimmed_by": [
+    798,
+    800
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 53,
+   "old": [
+    705,
+    707
+   ],
+   "new": [
+    705,
+    706
+   ],
+   "trimmed_by": [
+    706,
+    707
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 55,
+   "old": [
+    507,
+    510
+   ],
+   "new": [
+    507,
+    509
+   ],
+   "trimmed_by": [
+    509,
+    510
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 55,
+   "old": [
+    521,
+    523
+   ],
+   "new": [
+    521,
+    522
+   ],
+   "trimmed_by": [
+    522,
+    523
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 55,
+   "old": [
+    723,
+    729
+   ],
+   "new": [
+    723,
+    728
+   ],
+   "trimmed_by": [
+    728,
+    729
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 57,
+   "old": [
+    598,
+    600
+   ],
+   "new": [
+    598,
+    599
+   ],
+   "trimmed_by": [
+    599,
+    600
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 69,
+   "old": [
+    705,
+    710
+   ],
+   "new": [
+    705,
+    709
+   ],
+   "trimmed_by": [
+    709,
+    710
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    45,
+    57
+   ],
+   "new": [
+    45,
+    52
+   ],
+   "trimmed_by": [
+    52,
+    57
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    93,
+    105
+   ],
+   "new": [
+    93,
+    99
+   ],
+   "trimmed_by": [
+    99,
+    105
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    105,
+    116
+   ],
+   "new": [
+    105,
+    113
+   ],
+   "trimmed_by": [
+    113,
+    116
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    225,
+    241
+   ],
+   "new": [
+    225,
+    235
+   ],
+   "trimmed_by": [
+    235,
+    241
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    235,
+    241
+   ],
+   "new": [
+    235,
+    237
+   ],
+   "trimmed_by": [
+    237,
+    241
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    321,
+    327
+   ],
+   "new": [
+    321,
+    324
+   ],
+   "trimmed_by": [
+    324,
+    327
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    105,
+    112
+   ],
+   "new": [
+    105,
+    111
+   ],
+   "trimmed_by": [
+    111,
+    112
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 117,
+    "end": 129,
+    "rel": 0.204
+   },
+   "dropped": {
+    "start": 117,
+    "end": 129,
+    "rel": 0.204
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 147,
+    "end": 153,
+    "rel": 0.208
+   },
+   "dropped": {
+    "start": 147,
+    "end": 151,
+    "rel": 0.208
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    147,
+    153
+   ],
+   "new": [
+    147,
+    150
+   ],
+   "trimmed_by": [
+    150,
+    151
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 165,
+    "end": 174,
+    "rel": 0.309
+   },
+   "dropped": {
+    "start": 165,
+    "end": 173,
+    "rel": 0.309
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    165,
+    174
+   ],
+   "new": [
+    165,
+    168
+   ],
+   "trimmed_by": [
+    168,
+    174
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 168,
+    "end": 174,
+    "rel": 0.164
+   },
+   "dropped": {
+    "start": 168,
+    "end": 173,
+    "rel": 0.164
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    168,
+    174
+   ],
+   "new": [
+    168,
+    173
+   ],
+   "trimmed_by": [
+    173,
+    174
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    225,
+    243
+   ],
+   "new": [
+    225,
+    237
+   ],
+   "trimmed_by": [
+    237,
+    243
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 267,
+    "end": 273,
+    "rel": 0.306
+   },
+   "dropped": {
+    "start": 267,
+    "end": 273,
+    "rel": 0.306
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 291,
+    "end": 294,
+    "rel": 0.372
+   },
+   "dropped": {
+    "start": 291,
+    "end": 294,
+    "rel": 0.372
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 294,
+    "end": 297,
+    "rel": 0.356
+   },
+   "dropped": {
+    "start": 294,
+    "end": 297,
+    "rel": 0.356
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    321,
+    327
+   ],
+   "new": [
+    321,
+    324
+   ],
+   "trimmed_by": [
+    324,
+    327
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 357,
+    "end": 369,
+    "rel": 0.387
+   },
+   "dropped": {
+    "start": 357,
+    "end": 369,
+    "rel": 0.387
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    695,
+    697
+   ],
+   "new": [
+    695,
+    696
+   ],
+   "trimmed_by": [
+    696,
+    697
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    93,
+    104
+   ],
+   "new": [
+    93,
+    99
+   ],
+   "trimmed_by": [
+    99,
+    104
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    105,
+    107
+   ],
+   "new": [
+    105,
+    106
+   ],
+   "trimmed_by": [
+    106,
+    107
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    129,
+    132
+   ],
+   "new": [
+    129,
+    131
+   ],
+   "trimmed_by": [
+    131,
+    132
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    153,
+    156
+   ],
+   "new": [
+    153,
+    155
+   ],
+   "trimmed_by": [
+    155,
+    156
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    189,
+    192
+   ],
+   "new": [
+    189,
+    191
+   ],
+   "trimmed_by": [
+    191,
+    192
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    225,
+    240
+   ],
+   "new": [
+    225,
+    235
+   ],
+   "trimmed_by": [
+    235,
+    240
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    235,
+    240
+   ],
+   "new": [
+    235,
+    239
+   ],
+   "trimmed_by": [
+    239,
+    240
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    249,
+    266
+   ],
+   "new": [
+    249,
+    261
+   ],
+   "trimmed_by": [
+    261,
+    266
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    273,
+    280
+   ],
+   "new": [
+    273,
+    279
+   ],
+   "trimmed_by": [
+    279,
+    280
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    321,
+    327
+   ],
+   "new": [
+    321,
+    324
+   ],
+   "trimmed_by": [
+    324,
+    327
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 55,
+   "old": [
+    369,
+    381
+   ],
+   "new": [
+    369,
+    375
+   ],
+   "trimmed_by": [
+    375,
+    381
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 60,
+   "old": [
+    69,
+    81
+   ],
+   "new": [
+    69,
+    78
+   ],
+   "trimmed_by": [
+    78,
+    81
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 60,
+   "old": [
+    405,
+    417
+   ],
+   "new": [
+    405,
+    413
+   ],
+   "trimmed_by": [
+    413,
+    417
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 60,
+   "old": [
+    671,
+    673
+   ],
+   "new": [
+    671,
+    672
+   ],
+   "trimmed_by": [
+    672,
+    673
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 67,
+   "old": [
+    346,
+    353
+   ],
+   "new": [
+    346,
+    347
+   ],
+   "trimmed_by": [
+    347,
+    353
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 67,
+   "old": [
+    347,
+    353
+   ],
+   "new": [
+    347,
+    352
+   ],
+   "trimmed_by": [
+    352,
+    353
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 67,
+   "old": [
+    393,
+    395
+   ],
+   "new": [
+    393,
+    394
+   ],
+   "trimmed_by": [
+    394,
+    395
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 62,
+   "old": [
+    291,
+    293
+   ],
+   "new": [
+    291,
+    292
+   ],
+   "trimmed_by": [
+    292,
+    293
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 62,
+   "old": [
+    393,
+    399
+   ],
+   "new": [
+    393,
+    395
+   ],
+   "trimmed_by": [
+    395,
+    399
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 62,
+   "old": [
+    395,
+    399
+   ],
+   "new": [
+    395,
+    396
+   ],
+   "trimmed_by": [
+    396,
+    399
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 51,
+   "kept": {
+    "start": 249,
+    "end": 266,
+    "rel": 0.247
+   },
+   "dropped": {
+    "start": 249,
+    "end": 264,
+    "rel": 0.247
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 51,
+   "old": [
+    249,
+    266
+   ],
+   "new": [
+    249,
+    261
+   ],
+   "trimmed_by": [
+    261,
+    266
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 51,
+   "kept": {
+    "start": 261,
+    "end": 266,
+    "rel": 0.274
+   },
+   "dropped": {
+    "start": 261,
+    "end": 264,
+    "rel": 0.274
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 51,
+   "old": [
+    261,
+    266
+   ],
+   "new": [
+    261,
+    263
+   ],
+   "trimmed_by": [
+    263,
+    264
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 51,
+   "kept": {
+    "start": 345,
+    "end": 357,
+    "rel": 0.273
+   },
+   "dropped": {
+    "start": 345,
+    "end": 357,
+    "rel": 0.273
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 51,
+   "kept": {
+    "start": 525,
+    "end": 527,
+    "rel": 0.203
+   },
+   "dropped": {
+    "start": 525,
+    "end": 526,
+    "rel": 0.203
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 51,
+   "kept": {
+    "start": 532,
+    "end": 533,
+    "rel": 0.167
+   },
+   "dropped": {
+    "start": 532,
+    "end": 533,
+    "rel": 0.167
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 51,
+   "kept": {
+    "start": 559,
+    "end": 560,
+    "rel": 0.578
+   },
+   "dropped": {
+    "start": 559,
+    "end": 560,
+    "rel": 0.578
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 51,
+   "kept": {
+    "start": 561,
+    "end": 567,
+    "rel": 0.192
+   },
+   "dropped": {
+    "start": 561,
+    "end": 562,
+    "rel": 0.192
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 51,
+   "old": [
+    561,
+    567
+   ],
+   "new": [
+    561,
+    562
+   ],
+   "trimmed_by": [
+    562,
+    563
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 46,
+   "kept": {
+    "start": 177,
+    "end": 188,
+    "rel": 0.239
+   },
+   "dropped": {
+    "start": 177,
+    "end": 184,
+    "rel": 0.239
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 46,
+   "old": [
+    177,
+    188
+   ],
+   "new": [
+    177,
+    180
+   ],
+   "trimmed_by": [
+    180,
+    184
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 46,
+   "old": [
+    249,
+    266
+   ],
+   "new": [
+    249,
+    261
+   ],
+   "trimmed_by": [
+    261,
+    266
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "duplicate_event_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 48,
+   "kept": {
+    "start": 141,
+    "end": 147,
+    "rel": 0.312
+   },
+   "dropped": {
+    "start": 141,
+    "end": 147,
+    "rel": 0.312
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 48,
+   "old": [
+    189,
+    191
+   ],
+   "new": [
+    189,
+    190
+   ],
+   "trimmed_by": [
+    190,
+    191
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 48,
+   "kept": {
+    "start": 273,
+    "end": 283,
+    "rel": 0.205
+   },
+   "dropped": {
+    "start": 273,
+    "end": 279,
+    "rel": 0.205
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 48,
+   "kept": {
+    "start": 283,
+    "end": 291,
+    "rel": 0.238
+   },
+   "dropped": {
+    "start": 283,
+    "end": 287,
+    "rel": 0.238
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 48,
+   "old": [
+    283,
+    291
+   ],
+   "new": [
+    283,
+    284
+   ],
+   "trimmed_by": [
+    284,
+    287
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 48,
+   "old": [
+    284,
+    287
+   ],
+   "new": [
+    284,
+    285
+   ],
+   "trimmed_by": [
+    285,
+    287
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 48,
+   "old": [
+    285,
+    287
+   ],
+   "new": [
+    285,
+    286
+   ],
+   "trimmed_by": [
+    286,
+    287
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 48,
+   "old": [
+    333,
+    339
+   ],
+   "new": [
+    333,
+    336
+   ],
+   "trimmed_by": [
+    336,
+    339
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 48,
+   "kept": {
+    "start": 369,
+    "end": 381,
+    "rel": 0.543
+   },
+   "dropped": {
+    "start": 369,
+    "end": 380,
+    "rel": 0.543
+   }
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 48,
+   "old": [
+    369,
+    381
+   ],
+   "new": [
+    369,
+    375
+   ],
+   "trimmed_by": [
+    375,
+    381
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 48,
+   "old": [
+    405,
+    417
+   ],
+   "new": [
+    405,
+    413
+   ],
+   "trimmed_by": [
+    413,
+    417
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 53,
+   "old": [
+    177,
+    182
+   ],
+   "new": [
+    177,
+    181
+   ],
+   "trimmed_by": [
+    181,
+    182
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 53,
+   "old": [
+    291,
+    297
+   ],
+   "new": [
+    291,
+    294
+   ],
+   "trimmed_by": [
+    294,
+    297
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 53,
+   "old": [
+    333,
+    339
+   ],
+   "new": [
+    333,
+    336
+   ],
+   "trimmed_by": [
+    336,
+    339
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 53,
+   "old": [
+    381,
+    392
+   ],
+   "new": [
+    381,
+    387
+   ],
+   "trimmed_by": [
+    387,
+    392
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 53,
+   "old": [
+    405,
+    417
+   ],
+   "new": [
+    405,
+    413
+   ],
+   "trimmed_by": [
+    413,
+    417
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 41,
+   "old": [
+    189,
+    191
+   ],
+   "new": [
+    189,
+    190
+   ],
+   "trimmed_by": [
+    190,
+    191
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 41,
+   "old": [
+    207,
+    209
+   ],
+   "new": [
+    207,
+    208
+   ],
+   "trimmed_by": [
+    208,
+    209
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 41,
+   "old": [
+    333,
+    339
+   ],
+   "new": [
+    333,
+    336
+   ],
+   "trimmed_by": [
+    336,
+    339
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 41,
+   "old": [
+    393,
+    405
+   ],
+   "new": [
+    393,
+    399
+   ],
+   "trimmed_by": [
+    399,
+    405
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 41,
+   "old": [
+    405,
+    417
+   ],
+   "new": [
+    405,
+    413
+   ],
+   "trimmed_by": [
+    413,
+    417
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 41,
+   "old": [
+    413,
+    417
+   ],
+   "new": [
+    413,
+    415
+   ],
+   "trimmed_by": [
+    415,
+    417
+   ]
+  },
+  {
+   "stage": "initial_v11_cleanup",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "5 Banjo Pluck",
+   "midi": 67,
+   "old": [
+    153,
+    164
+   ],
+   "new": [
+    153,
+    163
+   ],
+   "trimmed_by": [
+    163,
+    164
+   ]
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 9,
+   "end": 28,
+   "old_midi": 50,
+   "old_rel": 0.215,
+   "new_midi": 63,
+   "new_rel": 0.518,
+   "shift": 13,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 28,
+   "end": 35,
+   "old_midi": 43,
+   "old_rel": 0.15,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 35,
+   "end": 42,
+   "old_midi": 43,
+   "old_rel": 0.233,
+   "new_midi": 57,
+   "new_rel": 0.461,
+   "shift": 14,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 35,
+   "end": 42,
+   "old_midi": 50,
+   "old_rel": 0.193,
+   "new_midi": 62,
+   "new_rel": 0.441,
+   "shift": 12,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 45,
+   "end": 52,
+   "old_midi": 50,
+   "old_rel": 0.215,
+   "new_midi": 62,
+   "new_rel": 0.678,
+   "shift": 12,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 52,
+   "end": 57,
+   "old_midi": 55,
+   "old_rel": 0.208,
+   "new_midi": 67,
+   "new_rel": 0.504,
+   "shift": 12,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 57,
+   "end": 69,
+   "old_midi": 43,
+   "old_rel": 0.19,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 57,
+   "end": 69,
+   "old_midi": 50,
+   "old_rel": 0.193,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 57,
+   "end": 69,
+   "old_midi": 55,
+   "old_rel": 0.233,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 87,
+   "end": 90,
+   "old_midi": 60,
+   "old_rel": 0.188,
+   "new_midi": 72,
+   "new_rel": 0.462,
+   "shift": 12,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 93,
+   "end": 99,
+   "old_midi": 50,
+   "old_rel": 0.236,
+   "new_midi": 46,
+   "new_rel": 0.365,
+   "shift": -4,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 111,
+   "end": 112,
+   "old_midi": 50,
+   "old_rel": 0.243,
+   "new_midi": 65,
+   "new_rel": 0.421,
+   "shift": 15,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 113,
+   "end": 116,
+   "old_midi": 43,
+   "old_rel": 0.183,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 117,
+   "end": 129,
+   "old_midi": 50,
+   "old_rel": 0.204,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 147,
+   "end": 153,
+   "old_midi": 45,
+   "old_rel": 0.184,
+   "new_midi": 57,
+   "new_rel": 0.841,
+   "shift": 12,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 147,
+   "end": 150,
+   "old_midi": 50,
+   "old_rel": 0.208,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 150,
+   "end": 151,
+   "old_midi": 53,
+   "old_rel": 0.205,
+   "new_midi": 58,
+   "new_rel": 0.914,
+   "shift": 5,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 153,
+   "end": 159,
+   "old_midi": 50,
+   "old_rel": 0.193,
+   "new_midi": 51,
+   "new_rel": 0.563,
+   "shift": 1,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 159,
+   "end": 160,
+   "old_midi": 50,
+   "old_rel": 0.181,
+   "new_midi": 55,
+   "new_rel": 0.827,
+   "shift": 5,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 168,
+   "end": 173,
+   "old_midi": 50,
+   "old_rel": 0.164,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 173,
+   "end": 174,
+   "old_midi": 50,
+   "old_rel": 0.182,
+   "new_midi": 62,
+   "new_rel": 0.781,
+   "shift": 12,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 174,
+   "end": 175,
+   "old_midi": 45,
+   "old_rel": 0.173,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 174,
+   "end": 175,
+   "old_midi": 50,
+   "old_rel": 0.185,
+   "new_midi": 63,
+   "new_rel": 0.645,
+   "shift": 13,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 177,
+   "end": 180,
+   "old_midi": 46,
+   "old_rel": 0.239,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 177,
+   "end": 181,
+   "old_midi": 53,
+   "old_rel": 0.167,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 181,
+   "end": 182,
+   "old_midi": 53,
+   "old_rel": 0.231,
+   "new_midi": 65,
+   "new_rel": 1.0,
+   "shift": 12,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 185,
+   "end": 186,
+   "old_midi": 50,
+   "old_rel": 0.175,
+   "new_midi": 60,
+   "new_rel": 0.758,
+   "shift": 10,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 186,
+   "end": 188,
+   "old_midi": 46,
+   "old_rel": 0.209,
+   "new_midi": 60,
+   "new_rel": 0.903,
+   "shift": 14,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 187,
+   "end": 188,
+   "old_midi": 53,
+   "old_rel": 0.151,
+   "new_midi": 65,
+   "new_rel": 1.0,
+   "shift": 12,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 189,
+   "end": 190,
+   "old_midi": 41,
+   "old_rel": 0.236,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 189,
+   "end": 190,
+   "old_midi": 48,
+   "old_rel": 0.173,
+   "new_midi": 60,
+   "new_rel": 1.0,
+   "shift": 12,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 190,
+   "end": 191,
+   "old_midi": 48,
+   "old_rel": 0.19,
+   "new_midi": 60,
+   "new_rel": 0.984,
+   "shift": 12,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 193,
+   "end": 194,
+   "old_midi": 41,
+   "old_rel": 0.163,
+   "new_midi": 55,
+   "new_rel": 0.562,
+   "shift": 14,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 193,
+   "end": 194,
+   "old_midi": 53,
+   "old_rel": 0.219,
+   "new_midi": 67,
+   "new_rel": 0.41,
+   "shift": 14,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 196,
+   "end": 197,
+   "old_midi": 41,
+   "old_rel": 0.155,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 203,
+   "end": 204,
+   "old_midi": 41,
+   "old_rel": 0.184,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 203,
+   "end": 204,
+   "old_midi": 48,
+   "old_rel": 0.162,
+   "new_midi": 60,
+   "new_rel": 0.363,
+   "shift": 12,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 204,
+   "end": 205,
+   "old_midi": 41,
+   "old_rel": 0.21,
+   "new_midi": 46,
+   "new_rel": 0.367,
+   "shift": 5,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 205,
+   "end": 206,
+   "old_midi": 48,
+   "old_rel": 0.162,
+   "new_midi": 58,
+   "new_rel": 1.223,
+   "shift": 10,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 206,
+   "end": 207,
+   "old_midi": 48,
+   "old_rel": 0.211,
+   "new_midi": 58,
+   "new_rel": 0.575,
+   "shift": 10,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 207,
+   "end": 208,
+   "old_midi": 50,
+   "old_rel": 0.19,
+   "new_midi": 60,
+   "new_rel": 1.0,
+   "shift": 10,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 208,
+   "end": 209,
+   "old_midi": 41,
+   "old_rel": 0.18,
+   "new_midi": 57,
+   "new_rel": 0.369,
+   "shift": 16,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 210,
+   "end": 211,
+   "old_midi": 48,
+   "old_rel": 0.218,
+   "new_midi": 60,
+   "new_rel": 0.524,
+   "shift": 12,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 211,
+   "end": 212,
+   "old_midi": 48,
+   "old_rel": 0.167,
+   "new_midi": 55,
+   "new_rel": 0.542,
+   "shift": 7,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 212,
+   "end": 213,
+   "old_midi": 48,
+   "old_rel": 0.177,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 215,
+   "end": 216,
+   "old_midi": 41,
+   "old_rel": 0.244,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 216,
+   "end": 217,
+   "old_midi": 41,
+   "old_rel": 0.21,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 216,
+   "end": 217,
+   "old_midi": 48,
+   "old_rel": 0.198,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 217,
+   "end": 218,
+   "old_midi": 41,
+   "old_rel": 0.204,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 218,
+   "end": 219,
+   "old_midi": 41,
+   "old_rel": 0.178,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 219,
+   "end": 220,
+   "old_midi": 41,
+   "old_rel": 0.174,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 219,
+   "end": 220,
+   "old_midi": 48,
+   "old_rel": 0.164,
+   "new_midi": 60,
+   "new_rel": 0.502,
+   "shift": 12,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 223,
+   "end": 224,
+   "old_midi": 41,
+   "old_rel": 0.196,
+   "new_midi": 53,
+   "new_rel": 0.458,
+   "shift": 12,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 225,
+   "end": 235,
+   "old_midi": 43,
+   "old_rel": 0.236,
+   "new_midi": 57,
+   "new_rel": 0.717,
+   "shift": 14,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 225,
+   "end": 237,
+   "old_midi": 50,
+   "old_rel": 0.209,
+   "new_midi": 62,
+   "new_rel": 0.516,
+   "shift": 12,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 225,
+   "end": 227,
+   "old_midi": 53,
+   "old_rel": 0.172,
+   "new_midi": 45,
+   "new_rel": 0.512,
+   "shift": -8,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 237,
+   "end": 243,
+   "old_midi": 50,
+   "old_rel": 0.203,
+   "new_midi": 62,
+   "new_rel": 0.569,
+   "shift": 12,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 246,
+   "end": 249,
+   "old_midi": 46,
+   "old_rel": 0.236,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 246,
+   "end": 249,
+   "old_midi": 50,
+   "old_rel": 0.221,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 249,
+   "end": 261,
+   "old_midi": 51,
+   "old_rel": 0.247,
+   "new_midi": 58,
+   "new_rel": 1.324,
+   "shift": 7,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 273,
+   "end": 280,
+   "old_midi": 43,
+   "old_rel": 0.225,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 273,
+   "end": 283,
+   "old_midi": 48,
+   "old_rel": 0.205,
+   "new_midi": 63,
+   "new_rel": 0.547,
+   "shift": 15,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 283,
+   "end": 285,
+   "old_midi": 43,
+   "old_rel": 0.212,
+   "new_midi": 55,
+   "new_rel": 0.489,
+   "shift": 12,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 283,
+   "end": 284,
+   "old_midi": 48,
+   "old_rel": 0.238,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 291,
+   "end": 294,
+   "old_midi": 53,
+   "old_rel": 0.151,
+   "new_midi": 57,
+   "new_rel": 1.132,
+   "shift": 4,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 294,
+   "end": 297,
+   "old_midi": 53,
+   "old_rel": 0.198,
+   "new_midi": 57,
+   "new_rel": 1.127,
+   "shift": 4,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 297,
+   "end": 309,
+   "old_midi": 53,
+   "old_rel": 0.235,
+   "new_midi": 57,
+   "new_rel": 0.373,
+   "shift": 4,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 324,
+   "end": 327,
+   "old_midi": 43,
+   "old_rel": 0.245,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 324,
+   "end": 327,
+   "old_midi": 50,
+   "old_rel": 0.188,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 327,
+   "end": 330,
+   "old_midi": 43,
+   "old_rel": 0.154,
+   "new_midi": 57,
+   "new_rel": 0.388,
+   "shift": 14,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 336,
+   "end": 339,
+   "old_midi": 53,
+   "old_rel": 0.196,
+   "new_midi": 69,
+   "new_rel": 0.436,
+   "shift": 16,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 339,
+   "end": 342,
+   "old_midi": 41,
+   "old_rel": 0.15,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 339,
+   "end": 342,
+   "old_midi": 48,
+   "old_rel": 0.196,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 339,
+   "end": 342,
+   "old_midi": 53,
+   "old_rel": 0.23,
+   "new_midi": 65,
+   "new_rel": 0.603,
+   "shift": 12,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 342,
+   "end": 344,
+   "old_midi": 53,
+   "old_rel": 0.209,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 345,
+   "end": 357,
+   "old_midi": 46,
+   "old_rel": 0.224,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 345,
+   "end": 356,
+   "old_midi": 55,
+   "old_rel": 0.244,
+   "new_midi": 70,
+   "new_rel": 0.722,
+   "shift": 15,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 357,
+   "end": 368,
+   "old_midi": 53,
+   "old_rel": 0.162,
+   "new_midi": 58,
+   "new_rel": 1.024,
+   "shift": 5,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 375,
+   "end": 381,
+   "old_midi": 48,
+   "old_rel": 0.249,
+   "new_midi": 63,
+   "new_rel": 0.594,
+   "shift": 15,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 381,
+   "end": 387,
+   "old_midi": 53,
+   "old_rel": 0.154,
+   "new_midi": 69,
+   "new_rel": 0.644,
+   "shift": 16,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 393,
+   "end": 399,
+   "old_midi": 41,
+   "old_rel": 0.176,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 405,
+   "end": 413,
+   "old_midi": 53,
+   "old_rel": 0.231,
+   "new_midi": 65,
+   "new_rel": 0.733,
+   "shift": 12,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 413,
+   "end": 417,
+   "old_midi": 53,
+   "old_rel": 0.19,
+   "new_midi": 67,
+   "new_rel": 0.454,
+   "shift": 14,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 415,
+   "end": 417,
+   "old_midi": 41,
+   "old_rel": 0.173,
+   "new_midi": 57,
+   "new_rel": 0.401,
+   "shift": 16,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 417,
+   "end": 424,
+   "old_midi": 48,
+   "old_rel": 0.245,
+   "new_midi": 57,
+   "new_rel": 0.386,
+   "shift": 9,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 417,
+   "end": 424,
+   "old_midi": 53,
+   "old_rel": 0.158,
+   "new_midi": 69,
+   "new_rel": 0.488,
+   "shift": 16,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 474,
+   "end": 477,
+   "old_midi": 62,
+   "old_rel": 0.242,
+   "new_midi": 72,
+   "new_rel": 0.411,
+   "shift": 10,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 477,
+   "end": 486,
+   "old_midi": 53,
+   "old_rel": 0.226,
+   "new_midi": 63,
+   "new_rel": 0.706,
+   "shift": 10,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 491,
+   "end": 492,
+   "old_midi": 53,
+   "old_rel": 0.231,
+   "new_midi": 67,
+   "new_rel": 0.839,
+   "shift": 14,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 497,
+   "end": 498,
+   "old_midi": 53,
+   "old_rel": 0.165,
+   "new_midi": 62,
+   "new_rel": 0.962,
+   "shift": 9,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 521,
+   "end": 523,
+   "old_midi": 53,
+   "old_rel": 0.165,
+   "new_midi": 62,
+   "new_rel": 1.0,
+   "shift": 9,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 525,
+   "end": 527,
+   "old_midi": 51,
+   "old_rel": 0.203,
+   "new_midi": 62,
+   "new_rel": 0.858,
+   "shift": 11,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 527,
+   "end": 528,
+   "old_midi": 51,
+   "old_rel": 0.225,
+   "new_midi": 43,
+   "new_rel": 0.438,
+   "shift": -8,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 528,
+   "end": 529,
+   "old_midi": 51,
+   "old_rel": 0.239,
+   "new_midi": 62,
+   "new_rel": 0.367,
+   "shift": 11,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 529,
+   "end": 530,
+   "old_midi": 51,
+   "old_rel": 0.189,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 531,
+   "end": 532,
+   "old_midi": 51,
+   "old_rel": 0.2,
+   "new_midi": 58,
+   "new_rel": 0.614,
+   "shift": 7,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 532,
+   "end": 533,
+   "old_midi": 51,
+   "old_rel": 0.167,
+   "new_midi": 62,
+   "new_rel": 0.476,
+   "shift": 11,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 534,
+   "end": 535,
+   "old_midi": 51,
+   "old_rel": 0.158,
+   "new_midi": 62,
+   "new_rel": 0.435,
+   "shift": 11,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 536,
+   "end": 537,
+   "old_midi": 51,
+   "old_rel": 0.22,
+   "new_midi": 67,
+   "new_rel": 1.0,
+   "shift": 16,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 536,
+   "end": 537,
+   "old_midi": 65,
+   "old_rel": 0.219,
+   "new_midi": 79,
+   "new_rel": 0.609,
+   "shift": 14,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 537,
+   "end": 538,
+   "old_midi": 51,
+   "old_rel": 0.202,
+   "new_midi": 62,
+   "new_rel": 0.37,
+   "shift": 11,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 539,
+   "end": 540,
+   "old_midi": 51,
+   "old_rel": 0.233,
+   "new_midi": 62,
+   "new_rel": 0.375,
+   "shift": 11,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 541,
+   "end": 542,
+   "old_midi": 51,
+   "old_rel": 0.181,
+   "new_midi": 58,
+   "new_rel": 0.402,
+   "shift": 7,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 546,
+   "end": 547,
+   "old_midi": 51,
+   "old_rel": 0.23,
+   "new_midi": 43,
+   "new_rel": 0.402,
+   "shift": -8,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 549,
+   "end": 550,
+   "old_midi": 51,
+   "old_rel": 0.157,
+   "new_midi": 58,
+   "new_rel": 0.72,
+   "shift": 7,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 550,
+   "end": 551,
+   "old_midi": 51,
+   "old_rel": 0.245,
+   "new_midi": 58,
+   "new_rel": 0.452,
+   "shift": 7,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 552,
+   "end": 553,
+   "old_midi": 51,
+   "old_rel": 0.182,
+   "new_midi": 58,
+   "new_rel": 0.521,
+   "shift": 7,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 553,
+   "end": 554,
+   "old_midi": 51,
+   "old_rel": 0.179,
+   "new_midi": 58,
+   "new_rel": 0.637,
+   "shift": 7,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 557,
+   "end": 558,
+   "old_midi": 51,
+   "old_rel": 0.166,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 561,
+   "end": 562,
+   "old_midi": 51,
+   "old_rel": 0.192,
+   "new_midi": 62,
+   "new_rel": 0.542,
+   "shift": 11,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 564,
+   "end": 565,
+   "old_midi": 51,
+   "old_rel": 0.213,
+   "new_midi": 62,
+   "new_rel": 0.728,
+   "shift": 11,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 569,
+   "end": 570,
+   "old_midi": 51,
+   "old_rel": 0.189,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 575,
+   "end": 576,
+   "old_midi": 53,
+   "old_rel": 0.168,
+   "new_midi": 43,
+   "new_rel": 0.375,
+   "shift": -10,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 582,
+   "end": 583,
+   "old_midi": 53,
+   "old_rel": 0.186,
+   "new_midi": 67,
+   "new_rel": 0.851,
+   "shift": 14,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 594,
+   "end": 595,
+   "old_midi": 53,
+   "old_rel": 0.233,
+   "new_midi": 65,
+   "new_rel": 0.806,
+   "shift": 12,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 653,
+   "end": 654,
+   "old_midi": 43,
+   "old_rel": 0.198,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 675,
+   "end": 681,
+   "old_midi": 50,
+   "old_rel": 0.227,
+   "new_midi": 63,
+   "new_rel": 0.626,
+   "shift": 13,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 687,
+   "end": 693,
+   "old_midi": 53,
+   "old_rel": 0.171,
+   "new_midi": 58,
+   "new_rel": 0.51,
+   "shift": 5,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 693,
+   "end": 704,
+   "old_midi": 43,
+   "old_rel": 0.177,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 696,
+   "end": 697,
+   "old_midi": 50,
+   "old_rel": 0.248,
+   "new_midi": 58,
+   "new_rel": 1.019,
+   "shift": 8,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 707,
+   "end": 708,
+   "old_midi": 53,
+   "old_rel": 0.157,
+   "new_midi": 65,
+   "new_rel": 1.0,
+   "shift": 12,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 708,
+   "end": 709,
+   "old_midi": 53,
+   "old_rel": 0.234,
+   "new_midi": 57,
+   "new_rel": 0.844,
+   "shift": 4,
+   "chord_root": "F",
+   "chord_quality": "F",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 717,
+   "end": 723,
+   "old_midi": 53,
+   "old_rel": 0.167,
+   "new_midi": 41,
+   "new_rel": 0.703,
+   "shift": -12,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 723,
+   "end": 728,
+   "old_midi": 53,
+   "old_rel": 0.215,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 737,
+   "end": 738,
+   "old_midi": 53,
+   "old_rel": 0.193,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 738,
+   "end": 739,
+   "old_midi": 41,
+   "old_rel": 0.168,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 747,
+   "end": 752,
+   "old_midi": 53,
+   "old_rel": 0.184,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 779,
+   "end": 780,
+   "old_midi": 55,
+   "old_rel": 0.249,
+   "new_midi": 65,
+   "new_rel": 0.737,
+   "shift": 10,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 780,
+   "end": 782,
+   "old_midi": 53,
+   "old_rel": 0.159,
+   "chord_root": "Bb",
+   "chord_quality": "Bb",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 786,
+   "end": 788,
+   "old_midi": 55,
+   "old_rel": 0.222,
+   "new_midi": 57,
+   "new_rel": 0.445,
+   "shift": 2,
+   "chord_root": "D",
+   "chord_quality": "Dm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "revoiced",
+   "part": "4 Guitar",
+   "start": 797,
+   "end": 798,
+   "old_midi": 41,
+   "old_rel": 0.179,
+   "new_midi": 55,
+   "new_rel": 0.386,
+   "shift": 14,
+   "chord_root": "C",
+   "chord_quality": "Cm",
+   "reason": "rel<0.25 -> supported chord tone"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 799,
+   "end": 800,
+   "old_midi": 41,
+   "old_rel": 0.185,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "dropped",
+   "part": "4 Guitar",
+   "start": 800,
+   "end": 801,
+   "old_midi": 41,
+   "old_rel": 0.159,
+   "chord_root": "G",
+   "chord_quality": "Gm",
+   "reason": "rel<0.25 and no supported chord tone within 16st"
+  },
+  {
+   "action": "added",
+   "kind": "intro_lowmid",
+   "part": "4 Guitar",
+   "count": 75,
+   "skipped_slots": 23,
+   "deficit_db": -4.3
+  },
+  {
+   "action": "added",
+   "kind": "intro_pad",
+   "part": "2 Strings",
+   "count": 29,
+   "weak_rel_notes": 16,
+   "deficit_db": -4.3
+  },
+  {
+   "action": "added",
+   "kind": "intro_pad",
+   "part": "3 Piano",
+   "count": 17,
+   "weak_rel_notes": 6,
+   "deficit_db": -4.3
+  },
+  {
+   "action": "added",
+   "kind": "high_guitar_air",
+   "section": "Intro",
+   "part": "4 Guitar",
+   "count": 7,
+   "deficit_db": -7.2,
+   "pitches": {
+    "87": 1,
+    "93": 5,
+    "86": 1
+   },
+   "bars": {
+    "0": 1,
+    "2": 3,
+    "3": 3
+   }
+  },
+  {
+   "action": "added",
+   "kind": "high_guitar_air",
+   "section": "E",
+   "part": "4 Guitar",
+   "count": 20,
+   "deficit_db": -3.2,
+   "pitches": {
+    "91": 15,
+    "93": 3,
+    "89": 1,
+    "94": 1
+   },
+   "bars": {
+    "51": 2,
+    "52": 2,
+    "53": 2,
+    "54": 1,
+    "55": 1,
+    "56": 1,
+    "57": 1,
+    "58": 1,
+    "59": 1,
+    "60": 1,
+    "61": 1,
+    "62": 1,
+    "63": 1,
+    "64": 1,
+    "65": 1,
+    "66": 1,
+    "67": 1
+   }
+  },
+  {
+   "action": "added",
+   "kind": "high_guitar_air",
+   "section": "Outro",
+   "part": "4 Guitar",
+   "count": 0,
+   "deficit_db": -2.1,
+   "pitches": {},
+   "bars": {}
+  },
+  {
+   "action": "trimmed",
+   "reason": "trimmed_before_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 50,
+   "old": [
+    645,
+    657
+   ],
+   "new": [
+    645,
+    648
+   ],
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "trimmed",
+   "reason": "trimmed_before_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 50,
+   "old": [
+    657,
+    663
+   ],
+   "new": [
+    657,
+    660
+   ],
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 50,
+   "start": 663,
+   "end": 669,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "trimmed",
+   "reason": "trimmed_before_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 48,
+   "old": [
+    669,
+    675
+   ],
+   "new": [
+    669,
+    672
+   ],
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 50,
+   "start": 687,
+   "end": 693,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "trimmed",
+   "reason": "trimmed_before_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 55,
+   "old": [
+    693,
+    699
+   ],
+   "new": [
+    693,
+    696
+   ],
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 55,
+   "start": 699,
+   "end": 705,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "trimmed",
+   "reason": "trimmed_before_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 50,
+   "old": [
+    753,
+    759
+   ],
+   "new": [
+    753,
+    756
+   ],
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 50,
+   "start": 759,
+   "end": 765,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "trimmed",
+   "reason": "trimmed_before_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 46,
+   "old": [
+    777,
+    783
+   ],
+   "new": [
+    777,
+    780
+   ],
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 46,
+   "start": 783,
+   "end": 789,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 791,
+   "end": 792,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 789,
+   "end": 791,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 50,
+   "start": 789,
+   "end": 791,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 803,
+   "end": 804,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 801,
+   "end": 803,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 800,
+   "end": 801,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 799,
+   "end": 800,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 797,
+   "end": 798,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 794,
+   "end": 795,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 793,
+   "end": 794,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 792,
+   "end": 793,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 50,
+   "start": 800,
+   "end": 801,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 50,
+   "start": 795,
+   "end": 797,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 811,
+   "end": 813,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 809,
+   "end": 811,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 807,
+   "end": 809,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 806,
+   "end": 807,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 805,
+   "end": 806,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 41,
+   "start": 804,
+   "end": 805,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 48,
+   "start": 811,
+   "end": 813,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 48,
+   "start": 809,
+   "end": 811,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 48,
+   "start": 807,
+   "end": 809,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "dropped",
+   "reason": "replaced_by_sustained_low_pad",
+   "part": "2 Strings",
+   "midi": 48,
+   "start": 804,
+   "end": 805,
+   "source": "v11_build_pipeline"
+  },
+  {
+   "action": "added",
+   "kind": "E_low_pad",
+   "part": "2 Strings",
+   "count": 51,
+   "weak_rel_notes": 20,
+   "deficit_db": -3.2,
+   "removed_existing_same_pitch": 28,
+   "trimmed_existing_before_pad": 6
+  },
+  {
+   "action": "added",
+   "kind": "outro_piano_arp",
+   "part": "3 Piano",
+   "count": 55,
+   "weak_rel_notes": 8,
+   "skipped_silent_beats": 26,
+   "deficits_db": {
+    "lowmid": -3.3,
+    "mid": -2.7
+   }
+  },
+  {
+   "action": "added",
+   "kind": "outro_mid_pad",
+   "count": 5,
+   "notes": [
+    [
+     "2 Strings",
+     62,
+     816,
+     828
+    ],
+    [
+     "2 Strings",
+     62,
+     828,
+     840
+    ],
+    [
+     "2 Strings",
+     79,
+     816,
+     823
+    ],
+    [
+     "2 Strings",
+     79,
+     825,
+     828
+    ],
+    [
+     "2 Strings",
+     79,
+     828,
+     834
+    ]
+   ]
+  },
+  {
+   "stage": "post_additions",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "3 Piano",
+   "midi": 62,
+   "kept": {
+    "start": 825,
+    "end": 837,
+    "rel": 0.607
+   },
+   "dropped": {
+    "start": 825,
+    "end": 826,
+    "rel": 0.607
+   }
+  },
+  {
+   "stage": "post_additions",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 62,
+   "old": [
+    825,
+    837
+   ],
+   "new": [
+    825,
+    826
+   ],
+   "trimmed_by": [
+    826,
+    827
+   ]
+  },
+  {
+   "stage": "post_additions",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "3 Piano",
+   "midi": 55,
+   "kept": {
+    "start": 825,
+    "end": 837,
+    "rel": 0.352
+   },
+   "dropped": {
+    "start": 825,
+    "end": 826,
+    "rel": 0.352
+   }
+  },
+  {
+   "stage": "post_additions",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "3 Piano",
+   "midi": 55,
+   "old": [
+    825,
+    837
+   ],
+   "new": [
+    825,
+    826
+   ],
+   "trimmed_by": [
+    826,
+    827
+   ]
+  },
+  {
+   "stage": "post_additions",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 43,
+   "kept": {
+    "start": 9,
+    "end": 28,
+    "rel": 0.358
+   },
+   "dropped": {
+    "start": 9,
+    "end": 10,
+    "rel": 0.358
+   }
+  },
+  {
+   "stage": "post_additions",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    9,
+    28
+   ],
+   "new": [
+    9,
+    10
+   ],
+   "trimmed_by": [
+    10,
+    11
+   ]
+  },
+  {
+   "stage": "post_additions",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 43,
+   "kept": {
+    "start": 45,
+    "end": 52,
+    "rel": 0.386
+   },
+   "dropped": {
+    "start": 45,
+    "end": 46,
+    "rel": 0.386
+   }
+  },
+  {
+   "stage": "post_additions",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    45,
+    52
+   ],
+   "new": [
+    45,
+    46
+   ],
+   "trimmed_by": [
+    46,
+    47
+   ]
+  },
+  {
+   "stage": "post_additions",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 43,
+   "kept": {
+    "start": 52,
+    "end": 57,
+    "rel": 0.423
+   },
+   "dropped": {
+    "start": 52,
+    "end": 53,
+    "rel": 0.423
+   }
+  },
+  {
+   "stage": "post_additions",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 43,
+   "old": [
+    52,
+    57
+   ],
+   "new": [
+    52,
+    53
+   ],
+   "trimmed_by": [
+    53,
+    54
+   ]
+  },
+  {
+   "stage": "post_additions",
+   "action": "dropped",
+   "reason": "same_start_same_pitch_conflict_keep_stronger_evidence",
+   "part": "4 Guitar",
+   "midi": 50,
+   "kept": {
+    "start": 52,
+    "end": 57,
+    "rel": 0.312
+   },
+   "dropped": {
+    "start": 52,
+    "end": 53,
+    "rel": 0.312
+   }
+  },
+  {
+   "stage": "post_additions",
+   "action": "trimmed",
+   "reason": "trim_earlier_to_next_same_pitch_onset",
+   "part": "4 Guitar",
+   "midi": 50,
+   "old": [
+    52,
+    57
+   ],
+   "new": [
+    52,
+    53
+   ],
+   "trimmed_by": [
+    53,
+    54
+   ]
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 48,
+   "slot": 804,
+   "old": [
+    801,
+    807
+   ],
+   "new": [
+    801,
+    804
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 53,
+   "slot": 804,
+   "old": [
+    801,
+    807
+   ],
+   "new": [
+    801,
+    804
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 48,
+   "slot": 802,
+   "old": [
+    801,
+    804
+   ],
+   "new": [
+    801,
+    802
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 41,
+   "slot": 804,
+   "old": [
+    801,
+    807
+   ],
+   "new": [
+    801,
+    804
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 53,
+   "slot": 808,
+   "old": [
+    807,
+    813
+   ],
+   "new": [
+    807,
+    808
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 46,
+   "slot": 705,
+   "old": [
+    696,
+    708
+   ],
+   "new": [
+    696,
+    705
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 41,
+   "slot": 717,
+   "old": [
+    708,
+    720
+   ],
+   "new": [
+    708,
+    717
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 50,
+   "slot": 790,
+   "old": [
+    789,
+    795
+   ],
+   "new": [
+    789,
+    790
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 41,
+   "slot": 801,
+   "old": [
+    792,
+    804
+   ],
+   "new": [
+    792,
+    801
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 57,
+   "slot": 804,
+   "old": [
+    801,
+    807
+   ],
+   "new": [
+    801,
+    804
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 48,
+   "slot": 807,
+   "old": [
+    804,
+    816
+   ],
+   "new": [
+    804,
+    807
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 50,
+   "slot": 705,
+   "old": [
+    696,
+    708
+   ],
+   "new": [
+    696,
+    705
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 62,
+   "slot": 712,
+   "old": [
+    711,
+    717
+   ],
+   "new": [
+    711,
+    712
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 48,
+   "slot": 717,
+   "old": [
+    708,
+    720
+   ],
+   "new": [
+    708,
+    717
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 50,
+   "slot": 723,
+   "old": [
+    720,
+    732
+   ],
+   "new": [
+    720,
+    723
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 51,
+   "slot": 749,
+   "old": [
+    747,
+    753
+   ],
+   "new": [
+    747,
+    749
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 50,
+   "slot": 789,
+   "old": [
+    780,
+    792
+   ],
+   "new": [
+    780,
+    789
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 50,
+   "slot": 801,
+   "old": [
+    792,
+    804
+   ],
+   "new": [
+    792,
+    801
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 84,
+   "slot": 804,
+   "old": [
+    801,
+    813
+   ],
+   "new": [
+    801,
+    804
+   ],
+   "source": "v11_build_pipeline",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 46,
+   "slot": 621,
+   "old": [
+    612,
+    624
+   ],
+   "new": [
+    612,
+    621
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 41,
+   "slot": 631,
+   "old": [
+    624,
+    636
+   ],
+   "new": [
+    624,
+    631
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 43,
+   "slot": 645,
+   "old": [
+    636,
+    648
+   ],
+   "new": [
+    636,
+    645
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 48,
+   "slot": 677,
+   "old": [
+    675,
+    687
+   ],
+   "new": [
+    675,
+    677
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 50,
+   "slot": 690,
+   "old": [
+    684,
+    696
+   ],
+   "new": [
+    684,
+    690
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 51,
+   "slot": 701,
+   "old": [
+    699,
+    705
+   ],
+   "new": [
+    699,
+    701
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 55,
+   "slot": 705,
+   "old": [
+    696,
+    708
+   ],
+   "new": [
+    696,
+    705
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 48,
+   "slot": 708,
+   "old": [
+    705,
+    711
+   ],
+   "new": [
+    705,
+    708
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 48,
+   "slot": 711,
+   "old": [
+    708,
+    717
+   ],
+   "new": [
+    708,
+    711
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 45,
+   "slot": 717,
+   "old": [
+    708,
+    720
+   ],
+   "new": [
+    708,
+    717
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 45,
+   "slot": 723,
+   "old": [
+    720,
+    732
+   ],
+   "new": [
+    720,
+    723
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 45,
+   "slot": 741,
+   "old": [
+    732,
+    744
+   ],
+   "new": [
+    732,
+    741
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 39,
+   "slot": 747,
+   "old": [
+    744,
+    756
+   ],
+   "new": [
+    744,
+    747
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 48,
+   "slot": 774,
+   "old": [
+    771,
+    777
+   ],
+   "new": [
+    771,
+    774
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 41,
+   "slot": 789,
+   "old": [
+    780,
+    792
+   ],
+   "new": [
+    780,
+    789
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 46,
+   "slot": 801,
+   "old": [
+    792,
+    804
+   ],
+   "new": [
+    792,
+    801
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 77,
+   "slot": 804,
+   "old": [
+    801,
+    807
+   ],
+   "new": [
+    801,
+    804
+   ],
+   "source": "v11_build_pipeline",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 41,
+   "slot": 807,
+   "old": [
+    804,
+    816
+   ],
+   "new": [
+    804,
+    807
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 50,
+   "slot": 44,
+   "old": [
+    42,
+    45
+   ],
+   "new": [
+    42,
+    44
+   ],
+   "source": "strings_intro_lowmid_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 65,
+   "slot": 613,
+   "old": [
+    609,
+    615
+   ],
+   "new": [
+    609,
+    613
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 50,
+   "slot": 621,
+   "old": [
+    612,
+    624
+   ],
+   "new": [
+    612,
+    621
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 58,
+   "slot": 624,
+   "old": [
+    621,
+    627
+   ],
+   "new": [
+    621,
+    624
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 46,
+   "slot": 631,
+   "old": [
+    624,
+    636
+   ],
+   "new": [
+    624,
+    631
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 57,
+   "slot": 643,
+   "old": [
+    639,
+    657
+   ],
+   "new": [
+    639,
+    643
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 50,
+   "slot": 663,
+   "old": [
+    660,
+    672
+   ],
+   "new": [
+    660,
+    663
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 67,
+   "slot": 677,
+   "old": [
+    675,
+    687
+   ],
+   "new": [
+    675,
+    677
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 50,
+   "slot": 687,
+   "old": [
+    684,
+    690
+   ],
+   "new": [
+    684,
+    687
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 53,
+   "slot": 690,
+   "old": [
+    687,
+    693
+   ],
+   "new": [
+    687,
+    690
+   ],
+   "source": "v11_build_pipeline",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 45,
+   "slot": 693,
+   "old": [
+    684,
+    696
+   ],
+   "new": [
+    684,
+    693
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 46,
+   "slot": 701,
+   "old": [
+    699,
+    705
+   ],
+   "new": [
+    699,
+    701
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "dropped",
+   "reason": "simultaneous_p90_budget_weak_or_unison",
+   "part": "2 Strings",
+   "midi": 53,
+   "start": 705,
+   "end": 711,
+   "rel": 0.198,
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 41,
+   "slot": 711,
+   "old": [
+    708,
+    717
+   ],
+   "new": [
+    708,
+    711
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "dropped",
+   "reason": "simultaneous_p90_budget_weak_or_unison",
+   "part": "2 Strings",
+   "midi": 77,
+   "start": 717,
+   "end": 723,
+   "rel": 0.609,
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 41,
+   "slot": 723,
+   "old": [
+    720,
+    732
+   ],
+   "new": [
+    720,
+    723
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 48,
+   "slot": 741,
+   "old": [
+    732,
+    744
+   ],
+   "new": [
+    732,
+    741
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 63,
+   "slot": 744,
+   "old": [
+    741,
+    745
+   ],
+   "new": [
+    741,
+    744
+   ],
+   "source": "v11_build_pipeline",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 55,
+   "slot": 747,
+   "old": [
+    744,
+    756
+   ],
+   "new": [
+    744,
+    747
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 50,
+   "slot": 758,
+   "old": [
+    756,
+    759
+   ],
+   "new": [
+    756,
+    758
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 50,
+   "slot": 759,
+   "old": [
+    756,
+    768
+   ],
+   "new": [
+    756,
+    759
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 50,
+   "slot": 771,
+   "old": [
+    768,
+    780
+   ],
+   "new": [
+    768,
+    771
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 46,
+   "slot": 786,
+   "old": [
+    783,
+    789
+   ],
+   "new": [
+    783,
+    786
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 46,
+   "slot": 789,
+   "old": [
+    780,
+    792
+   ],
+   "new": [
+    780,
+    789
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 53,
+   "slot": 792,
+   "old": [
+    789,
+    795
+   ],
+   "new": [
+    789,
+    792
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 50,
+   "slot": 798,
+   "old": [
+    795,
+    801
+   ],
+   "new": [
+    795,
+    798
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "dropped",
+   "reason": "simultaneous_p90_budget_weak_or_unison",
+   "part": "2 Strings",
+   "midi": 48,
+   "start": 801,
+   "end": 803,
+   "rel": 0.195,
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 72,
+   "slot": 804,
+   "old": [
+    801,
+    807
+   ],
+   "new": [
+    801,
+    804
+   ],
+   "source": "v11_build_pipeline",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 45,
+   "slot": 807,
+   "old": [
+    804,
+    816
+   ],
+   "new": [
+    804,
+    807
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "4 Guitar",
+   "midi": 55,
+   "slot": 41,
+   "old": [
+    35,
+    42
+   ],
+   "new": [
+    35,
+    41
+   ],
+   "source": "v11_build_pipeline",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 45,
+   "slot": 44,
+   "old": [
+    42,
+    45
+   ],
+   "new": [
+    42,
+    44
+   ],
+   "source": "strings_intro_lowmid_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "dropped",
+   "reason": "simultaneous_p90_budget_weak_or_unison",
+   "part": "2 Strings",
+   "midi": 65,
+   "start": 561,
+   "end": 567,
+   "rel": 0.496,
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 65,
+   "slot": 612,
+   "old": [
+    609,
+    613
+   ],
+   "new": [
+    609,
+    612
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 57,
+   "slot": 613,
+   "old": [
+    609,
+    615
+   ],
+   "new": [
+    609,
+    613
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 43,
+   "slot": 621,
+   "old": [
+    612,
+    624
+   ],
+   "new": [
+    612,
+    621
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 60,
+   "slot": 624,
+   "old": [
+    621,
+    627
+   ],
+   "new": [
+    621,
+    624
+   ],
+   "source": "v11_build_pipeline",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 46,
+   "slot": 627,
+   "old": [
+    624,
+    631
+   ],
+   "new": [
+    624,
+    627
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 50,
+   "slot": 631,
+   "old": [
+    624,
+    636
+   ],
+   "new": [
+    624,
+    631
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 39,
+   "slot": 637,
+   "old": [
+    636,
+    648
+   ],
+   "new": [
+    636,
+    637
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 41,
+   "slot": 663,
+   "old": [
+    660,
+    672
+   ],
+   "new": [
+    660,
+    663
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 55,
+   "slot": 675,
+   "old": [
+    672,
+    684
+   ],
+   "new": [
+    672,
+    675
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 77,
+   "slot": 685,
+   "old": [
+    684,
+    687
+   ],
+   "new": [
+    684,
+    685
+   ],
+   "source": "v11_build_pipeline",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 45,
+   "slot": 687,
+   "old": [
+    684,
+    693
+   ],
+   "new": [
+    684,
+    687
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 41,
+   "slot": 693,
+   "old": [
+    684,
+    696
+   ],
+   "new": [
+    684,
+    693
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 46,
+   "slot": 699,
+   "old": [
+    696,
+    705
+   ],
+   "new": [
+    696,
+    699
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "dropped",
+   "reason": "simultaneous_p90_budget_weak_or_unison",
+   "part": "2 Strings",
+   "midi": 69,
+   "start": 705,
+   "end": 711,
+   "rel": 0.284,
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 81,
+   "slot": 711,
+   "old": [
+    705,
+    717
+   ],
+   "new": [
+    705,
+    711
+   ],
+   "source": "v11_build_pipeline",
+   "unison": false
+  },
+  {
+   "action": "dropped",
+   "reason": "simultaneous_p90_budget_weak_or_unison",
+   "part": "2 Strings",
+   "midi": 55,
+   "start": 717,
+   "end": 723,
+   "rel": 0.665,
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "dropped",
+   "reason": "simultaneous_p90_budget_weak_or_unison",
+   "part": "2 Strings",
+   "midi": 67,
+   "start": 723,
+   "end": 729,
+   "rel": 0.805,
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 48,
+   "slot": 732,
+   "old": [
+    729,
+    735
+   ],
+   "new": [
+    729,
+    732
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 41,
+   "slot": 741,
+   "old": [
+    732,
+    744
+   ],
+   "new": [
+    732,
+    741
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "dropped",
+   "reason": "simultaneous_p90_budget_weak_or_unison",
+   "part": "3 Piano",
+   "midi": 39,
+   "start": 744,
+   "end": 747,
+   "rel": 0.233,
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 48,
+   "slot": 747,
+   "old": [
+    744,
+    756
+   ],
+   "new": [
+    744,
+    747
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 50,
+   "slot": 757,
+   "old": [
+    756,
+    758
+   ],
+   "new": [
+    756,
+    757
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 38,
+   "slot": 758,
+   "old": [
+    756,
+    759
+   ],
+   "new": [
+    756,
+    758
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 46,
+   "slot": 759,
+   "old": [
+    756,
+    768
+   ],
+   "new": [
+    756,
+    759
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 46,
+   "slot": 771,
+   "old": [
+    768,
+    777
+   ],
+   "new": [
+    768,
+    771
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 46,
+   "slot": 785,
+   "old": [
+    783,
+    786
+   ],
+   "new": [
+    783,
+    785
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 53,
+   "slot": 786,
+   "old": [
+    783,
+    789
+   ],
+   "new": [
+    783,
+    786
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "dropped",
+   "reason": "simultaneous_p90_budget_weak_or_unison",
+   "part": "3 Piano",
+   "midi": 53,
+   "start": 789,
+   "end": 792,
+   "rel": 0.361,
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 41,
+   "slot": 792,
+   "old": [
+    789,
+    795
+   ],
+   "new": [
+    789,
+    792
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 50,
+   "slot": 796,
+   "old": [
+    795,
+    798
+   ],
+   "new": [
+    795,
+    796
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 79,
+   "slot": 798,
+   "old": [
+    795,
+    801
+   ],
+   "new": [
+    795,
+    798
+   ],
+   "source": "v11_build_pipeline",
+   "unison": false
+  },
+  {
+   "action": "dropped",
+   "reason": "simultaneous_p90_budget_weak_or_unison",
+   "part": "3 Piano",
+   "midi": 53,
+   "start": 801,
+   "end": 804,
+   "rel": 0.235,
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "dropped",
+   "reason": "simultaneous_p90_budget_weak_or_unison",
+   "part": "4 Guitar",
+   "midi": 65,
+   "start": 804,
+   "end": 807,
+   "rel": 0.908,
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "dropped",
+   "reason": "simultaneous_p90_budget_weak_or_unison",
+   "part": "2 Strings",
+   "midi": 53,
+   "start": 807,
+   "end": 809,
+   "rel": 0.201,
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 57,
+   "slot": 810,
+   "old": [
+    807,
+    813
+   ],
+   "new": [
+    807,
+    810
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 62,
+   "slot": 825,
+   "old": [
+    816,
+    828
+   ],
+   "new": [
+    816,
+    825
+   ],
+   "source": "strings_outro_mid_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 50,
+   "slot": 829,
+   "old": [
+    825,
+    837
+   ],
+   "new": [
+    825,
+    829
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 45,
+   "slot": 32,
+   "old": [
+    30,
+    35
+   ],
+   "new": [
+    30,
+    32
+   ],
+   "source": "strings_intro_lowmid_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "4 Guitar",
+   "midi": 62,
+   "slot": 41,
+   "old": [
+    35,
+    42
+   ],
+   "new": [
+    35,
+    41
+   ],
+   "source": "guitar_weak_revoice_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 45,
+   "slot": 43,
+   "old": [
+    42,
+    44
+   ],
+   "new": [
+    42,
+    43
+   ],
+   "source": "strings_intro_lowmid_pad_v12",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "4 Guitar",
+   "midi": 43,
+   "slot": 44,
+   "old": [
+    42,
+    45
+   ],
+   "new": [
+    42,
+    44
+   ],
+   "source": "v11_build_pipeline",
+   "unison": false
+  },
+  {
+   "action": "dropped",
+   "reason": "simultaneous_p90_budget_weak_or_unison",
+   "part": "5 Banjo Pluck",
+   "midi": 62,
+   "start": 561,
+   "end": 567,
+   "rel": 0.542,
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 57,
+   "slot": 612,
+   "old": [
+    609,
+    613
+   ],
+   "new": [
+    609,
+    612
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 58,
+   "slot": 613,
+   "old": [
+    612,
+    614
+   ],
+   "new": [
+    612,
+    613
+   ],
+   "source": "v11_build_pipeline",
+   "unison": false
+  },
+  {
+   "action": "dropped",
+   "reason": "simultaneous_p90_budget_weak_or_unison",
+   "part": "2 Strings",
+   "midi": 58,
+   "start": 621,
+   "end": 624,
+   "rel": 0.893,
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 62,
+   "slot": 624,
+   "old": [
+    621,
+    625
+   ],
+   "new": [
+    621,
+    624
+   ],
+   "source": "v11_build_pipeline",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 41,
+   "slot": 627,
+   "old": [
+    624,
+    631
+   ],
+   "new": [
+    624,
+    627
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "dropped",
+   "reason": "simultaneous_p90_budget_weak_or_unison",
+   "part": "2 Strings",
+   "midi": 55,
+   "start": 631,
+   "end": 633,
+   "rel": 0.295,
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 55,
+   "slot": 636,
+   "old": [
+    635,
+    637
+   ],
+   "new": [
+    635,
+    636
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 79,
+   "slot": 637,
+   "old": [
+    636,
+    639
+   ],
+   "new": [
+    636,
+    637
+   ],
+   "source": "v11_build_pipeline",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 79,
+   "slot": 643,
+   "old": [
+    642,
+    645
+   ],
+   "new": [
+    642,
+    643
+   ],
+   "source": "v11_build_pipeline",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 46,
+   "slot": 645,
+   "old": [
+    636,
+    648
+   ],
+   "new": [
+    636,
+    645
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "3 Piano",
+   "midi": 50,
+   "slot": 660,
+   "old": [
+    657,
+    663
+   ],
+   "new": [
+    657,
+    660
+   ],
+   "source": "v11_build_pipeline",
+   "unison": true
+  },
+  {
+   "action": "trimmed",
+   "reason": "simultaneous_p90_budget",
+   "part": "2 Strings",
+   "midi": 45,
+   "slot": 663,
+   "old": [
+    660,
+    672
+   ],
+   "new": [
+    660,
+    663
+   ],
+   "source": "strings_low_pad_v12",
+   "unison": false
+  }
+ ],
+ "source_counts": {
+  "strings_intro_lowmid_pad_v12": 29,
+  "v11_build_pipeline": 1803,
+  "strings_low_pad_v12": 51,
+  "strings_outro_mid_pad_v12": 5,
+  "piano_intro_lowmid_pad_v12": 17,
+  "piano_outro_arpeggio_v12": 53,
+  "guitar_intro_lowmid_arp_v12": 71,
+  "guitar_high_air_accent_v12": 27,
+  "guitar_weak_revoice_v12": 89
+ },
+ "guessed_low_confidence": [
+  {
+   "part": "2 Strings",
+   "start_e8": 12,
+   "end_e8": 21,
+   "midi": 50,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.215",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.78"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 12,
+   "end_e8": 21,
+   "midi": 58,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.189",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.78"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 21,
+   "end_e8": 24,
+   "midi": 48,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.164",
+    "chord_root=C",
+    "chord_quality=Cm",
+    "chord_conf=0.76"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 21,
+   "end_e8": 24,
+   "midi": 51,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.18",
+    "chord_root=C",
+    "chord_quality=Cm",
+    "chord_conf=0.76"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 24,
+   "end_e8": 30,
+   "midi": 43,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.197",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.8"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 24,
+   "end_e8": 30,
+   "midi": 50,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.098",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.8"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 24,
+   "end_e8": 30,
+   "midi": 58,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.197",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.8"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 30,
+   "end_e8": 32,
+   "midi": 45,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.054",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.73"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 30,
+   "end_e8": 35,
+   "midi": 50,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.072",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.73"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 30,
+   "end_e8": 35,
+   "midi": 53,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.018",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.73"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 41,
+   "end_e8": 42,
+   "midi": 51,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.231",
+    "chord_root=C",
+    "chord_quality=Cm",
+    "chord_conf=0.65"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 42,
+   "end_e8": 44,
+   "midi": 50,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.141",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.66"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 42,
+   "end_e8": 45,
+   "midi": 53,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.246",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.66"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 45,
+   "end_e8": 48,
+   "midi": 50,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.215",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.77"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 48,
+   "end_e8": 60,
+   "midi": 50,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.21",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.81"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 48,
+   "end_e8": 60,
+   "midi": 58,
+   "source": "strings_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.144",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.81"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 612,
+   "end_e8": 621,
+   "midi": 46,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.118",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.75"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 612,
+   "end_e8": 621,
+   "midi": 50,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.185",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.75"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 648,
+   "end_e8": 660,
+   "midi": 41,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.186",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.76"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 648,
+   "end_e8": 660,
+   "midi": 45,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.205",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.76"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 648,
+   "end_e8": 657,
+   "midi": 50,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.064",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.76"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 660,
+   "end_e8": 663,
+   "midi": 45,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.149",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.81"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 660,
+   "end_e8": 663,
+   "midi": 50,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.162",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.81"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 672,
+   "end_e8": 675,
+   "midi": 48,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.195",
+    "chord_root=C",
+    "chord_quality=Cm",
+    "chord_conf=0.8"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 672,
+   "end_e8": 684,
+   "midi": 51,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.212",
+    "chord_root=C",
+    "chord_quality=Cm",
+    "chord_conf=0.8"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 684,
+   "end_e8": 693,
+   "midi": 41,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.148",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.76"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 684,
+   "end_e8": 687,
+   "midi": 45,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.12",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.76"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 684,
+   "end_e8": 687,
+   "midi": 50,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.078",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.76"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 696,
+   "end_e8": 699,
+   "midi": 46,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.148",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.79"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 696,
+   "end_e8": 705,
+   "midi": 50,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.248",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.79"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 708,
+   "end_e8": 717,
+   "midi": 45,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.158",
+    "chord_root=F",
+    "chord_quality=F",
+    "chord_conf=0.83"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 708,
+   "end_e8": 711,
+   "midi": 48,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.135",
+    "chord_root=F",
+    "chord_quality=F",
+    "chord_conf=0.83"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 720,
+   "end_e8": 723,
+   "midi": 50,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.135",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.82"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 732,
+   "end_e8": 741,
+   "midi": 45,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.244",
+    "chord_root=F",
+    "chord_quality=F",
+    "chord_conf=0.79"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 744,
+   "end_e8": 747,
+   "midi": 39,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.233",
+    "chord_root=C",
+    "chord_quality=Cm",
+    "chord_conf=0.74"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 756,
+   "end_e8": 759,
+   "midi": 46,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.212",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.79"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 768,
+   "end_e8": 780,
+   "midi": 41,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.226",
+    "chord_root=Bb",
+    "chord_quality=Bb",
+    "chord_conf=0.77"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 768,
+   "end_e8": 771,
+   "midi": 46,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.219",
+    "chord_root=Bb",
+    "chord_quality=Bb",
+    "chord_conf=0.77"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 768,
+   "end_e8": 771,
+   "midi": 50,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.088",
+    "chord_root=Bb",
+    "chord_quality=Bb",
+    "chord_conf=0.77"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 780,
+   "end_e8": 789,
+   "midi": 41,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.136",
+    "chord_root=Bb",
+    "chord_quality=Bb",
+    "chord_conf=0.74"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 780,
+   "end_e8": 789,
+   "midi": 46,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.238",
+    "chord_root=Bb",
+    "chord_quality=Bb",
+    "chord_conf=0.74"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 780,
+   "end_e8": 789,
+   "midi": 50,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.075",
+    "chord_root=Bb",
+    "chord_quality=Bb",
+    "chord_conf=0.74"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 792,
+   "end_e8": 801,
+   "midi": 46,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.222",
+    "chord_root=Bb",
+    "chord_quality=Bb",
+    "chord_conf=0.84"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 792,
+   "end_e8": 801,
+   "midi": 50,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.11",
+    "chord_root=Bb",
+    "chord_quality=Bb",
+    "chord_conf=0.84"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 804,
+   "end_e8": 807,
+   "midi": 41,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.242",
+    "chord_root=F",
+    "chord_quality=F",
+    "chord_conf=0.85"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 804,
+   "end_e8": 807,
+   "midi": 45,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.126",
+    "chord_root=F",
+    "chord_quality=F",
+    "chord_conf=0.85"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 804,
+   "end_e8": 807,
+   "midi": 48,
+   "source": "strings_low_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.166",
+    "chord_root=F",
+    "chord_quality=F",
+    "chord_conf=0.85"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 12,
+   "end_e8": 21,
+   "midi": 70,
+   "source": "piano_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.143",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.78"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 24,
+   "end_e8": 30,
+   "midi": 70,
+   "source": "piano_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.06",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.8"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 30,
+   "end_e8": 35,
+   "midi": 65,
+   "source": "piano_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.053",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.73"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 30,
+   "end_e8": 35,
+   "midi": 69,
+   "source": "piano_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.029",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.73"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 41,
+   "end_e8": 42,
+   "midi": 63,
+   "source": "piano_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.08",
+    "chord_root=C",
+    "chord_quality=Cm",
+    "chord_conf=0.65"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 42,
+   "end_e8": 45,
+   "midi": 69,
+   "source": "piano_intro_lowmid_pad_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.167",
+    "chord_root=D",
+    "chord_quality=Dm",
+    "chord_conf=0.66"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 825,
+   "end_e8": 826,
+   "midi": 74,
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.229",
+    "orig_chroma_pc=D:0.25",
+    "chroma_tones=G,D",
+    "chord_root=G"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 827,
+   "end_e8": 828,
+   "midi": 79,
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.242",
+    "orig_chroma_pc=G:0.83",
+    "chroma_tones=G,D",
+    "chord_root=G"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 829,
+   "end_e8": 830,
+   "midi": 74,
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.246",
+    "orig_chroma_pc=D:0.23",
+    "chroma_tones=G,D",
+    "chord_root=G"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 832,
+   "end_e8": 833,
+   "midi": 79,
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.248",
+    "orig_chroma_pc=G:0.89",
+    "chroma_tones=G,D",
+    "chord_root=G"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 835,
+   "end_e8": 836,
+   "midi": 55,
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.201",
+    "orig_chroma_pc=G:0.84",
+    "chroma_tones=G,D,Eb",
+    "chord_root=G"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 835,
+   "end_e8": 836,
+   "midi": 79,
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.24",
+    "orig_chroma_pc=G:0.84",
+    "chroma_tones=G,D,Eb",
+    "chord_root=G"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 837,
+   "end_e8": 838,
+   "midi": 55,
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.2",
+    "orig_chroma_pc=G:0.86",
+    "chroma_tones=G,D",
+    "chord_root=G"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 837,
+   "end_e8": 838,
+   "midi": 79,
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.219",
+    "orig_chroma_pc=G:0.86",
+    "chroma_tones=G,D",
+    "chord_root=G"
+   ]
+  }
+ ],
+ "added_evidence_summary": {
+  "strings_intro_lowmid_pad_v12": {
+   "count": 29,
+   "rel_lt_0.25": 16,
+   "mean_conf": 0.557,
+   "guessed": 16
+  },
+  "strings_low_pad_v12": {
+   "count": 51,
+   "rel_lt_0.25": 31,
+   "mean_conf": 0.534,
+   "guessed": 31
+  },
+  "strings_outro_mid_pad_v12": {
+   "count": 5,
+   "rel_lt_0.25": 1,
+   "mean_conf": 0.816,
+   "guessed": 0
+  },
+  "piano_intro_lowmid_pad_v12": {
+   "count": 17,
+   "rel_lt_0.25": 6,
+   "mean_conf": 0.667,
+   "guessed": 6
+  },
+  "piano_outro_arpeggio_v12": {
+   "count": 53,
+   "rel_lt_0.25": 8,
+   "mean_conf": 0.738,
+   "guessed": 8
+  },
+  "guitar_intro_lowmid_arp_v12": {
+   "count": 71,
+   "rel_lt_0.25": 12,
+   "mean_conf": 0.76,
+   "guessed": 0
+  },
+  "guitar_high_air_accent_v12": {
+   "count": 27,
+   "rel_lt_0.25": 0,
+   "mean_conf": 0.765,
+   "guessed": 0
+  },
+  "guitar_weak_revoice_v12": {
+   "count": 89,
+   "rel_lt_0.25": 0,
+   "mean_conf": 0.735,
+   "guessed": 0
+  }
+ }
+}

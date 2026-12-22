@@ -165,7 +165,7 @@ for key in ["guitar_intro_lowmid_arp_v12", "strings_intro_lowmid_pad_v12",
 check("all_added_sources_known", set(srcs) <= {
     "guitar_intro_lowmid_arp_v12", "strings_intro_lowmid_pad_v12", "piano_intro_lowmid_pad_v12",
     "guitar_high_air_accent_v12", "strings_low_pad_v12", "piano_outro_arpeggio_v12",
-    "guitar_weak_revoice_v12"}, sorted(srcs))
+    "guitar_weak_revoice_v12", "strings_outro_mid_pad_v12"}, sorted(srcs))
 
 # ---------------------------------------------------------------- 8. chord adapter (Agent A path)
 try:

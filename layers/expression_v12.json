@@ -242,6 +242,78 @@
   {
    "kind": "pedal",
    "part": "3 Piano",
+   "bar": 0,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 0,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 1,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 1,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 2,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 2,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 3,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 3,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
    "bar": 19,
    "where": "start",
    "type": "start",
@@ -1008,6 +1080,24 @@
    "kind": "pedal",
    "part": "3 Piano",
    "bar": 68,
+   "where": "end",
+   "type": "stop",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 69,
+   "where": "start",
+   "type": "start",
+   "line": "yes",
+   "placement": "below"
+  },
+  {
+   "kind": "pedal",
+   "part": "3 Piano",
+   "bar": 69,
    "where": "end",
    "type": "stop",
    "line": "yes",
@@ -1553,48 +1643,29 @@
    "part": "1 Lead Melody",
    "bar": 15,
    "slot": 9.0,
-   "midi": 60,
+   "midi": 65,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 16,
+   "slot": 0.0,
+   "midi": 70,
+   "attack": true,
+   "mark": "articulation",
+   "name": "tenuto"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 16,
+   "slot": 3.0,
+   "midi": 65,
    "attack": true,
    "mark": "slur",
    "type": "stop",
    "number": 1
-  },
-  {
-   "part": "1 Lead Melody",
-   "bar": 15,
-   "slot": 9.0,
-   "midi": 60,
-   "attack": true,
-   "mark": "articulation",
-   "name": "tenuto"
-  },
-  {
-   "part": "1 Lead Melody",
-   "bar": 16,
-   "slot": 0.0,
-   "midi": 70,
-   "attack": true,
-   "mark": "slur",
-   "type": "start",
-   "number": 1
-  },
-  {
-   "part": "1 Lead Melody",
-   "bar": 16,
-   "slot": 0.0,
-   "midi": 70,
-   "attack": true,
-   "mark": "articulation",
-   "name": "accent"
-  },
-  {
-   "part": "1 Lead Melody",
-   "bar": 16,
-   "slot": 0.0,
-   "midi": 70,
-   "attack": true,
-   "mark": "articulation",
-   "name": "tenuto"
   },
   {
    "part": "1 Lead Melody",
@@ -1612,8 +1683,17 @@
    "midi": 72,
    "attack": true,
    "mark": "slur",
-   "type": "stop",
+   "type": "start",
    "number": 1
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 16,
+   "slot": 6.0,
+   "midi": 72,
+   "attack": true,
+   "mark": "articulation",
+   "name": "accent"
   },
   {
    "part": "1 Lead Melody",
@@ -1626,30 +1706,13 @@
   },
   {
    "part": "1 Lead Melody",
-   "bar": 16,
-   "slot": 9.0,
-   "midi": 60,
-   "attack": true,
-   "mark": "articulation",
-   "name": "accent"
-  },
-  {
-   "part": "1 Lead Melody",
-   "bar": 16,
-   "slot": 9.0,
-   "midi": 60,
-   "attack": true,
-   "mark": "articulation",
-   "name": "tenuto"
-  },
-  {
-   "part": "1 Lead Melody",
    "bar": 17,
    "slot": 0.0,
    "midi": 70,
    "attack": true,
-   "mark": "articulation",
-   "name": "accent"
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
   },
   {
    "part": "1 Lead Melody",
@@ -3068,7 +3131,7 @@
    "part": "1 Lead Melody",
    "bar": 53,
    "slot": 9.0,
-   "midi": 77,
+   "midi": 74,
    "attack": true,
    "mark": "slur",
    "type": "start",
@@ -3078,7 +3141,7 @@
    "part": "1 Lead Melody",
    "bar": 53,
    "slot": 9.0,
-   "midi": 77,
+   "midi": 74,
    "attack": true,
    "mark": "articulation",
    "name": "accent"
@@ -3620,6 +3683,15 @@
    "slot": 7.0,
    "midi": 79,
    "attack": true,
+   "mark": "articulation",
+   "name": "accent"
+  },
+  {
+   "part": "1 Lead Melody",
+   "bar": 68,
+   "slot": 9.0,
+   "midi": 67,
+   "attack": true,
    "mark": "slur",
    "type": "start",
    "number": 1
@@ -3627,8 +3699,8 @@
   {
    "part": "1 Lead Melody",
    "bar": 68,
-   "slot": 7.0,
-   "midi": 79,
+   "slot": 9.0,
+   "midi": 67,
    "attack": true,
    "mark": "articulation",
    "name": "accent"
@@ -3637,17 +3709,7 @@
    "part": "1 Lead Melody",
    "bar": 68,
    "slot": 9.0,
-   "midi": 79,
-   "attack": true,
-   "mark": "slur",
-   "type": "stop",
-   "number": 1
-  },
-  {
-   "part": "1 Lead Melody",
-   "bar": 68,
-   "slot": 9.0,
-   "midi": 79,
+   "midi": 67,
    "attack": true,
    "mark": "articulation",
    "name": "tenuto"
@@ -3658,8 +3720,9 @@
    "slot": 0.0,
    "midi": 67,
    "attack": true,
-   "mark": "articulation",
-   "name": "accent"
+   "mark": "slur",
+   "type": "stop",
+   "number": 1
   },
   {
    "part": "1 Lead Melody",
@@ -3672,11 +3735,18 @@
   }
  ],
  "metadata": {
-  "skipped": {
-   "other_directions": 7,
-   "other_notations": 0
-  },
-  "source": "exported from frozen 千秋岁_总谱_v11.musicxml",
-  "starting_point": "copied from v11 baseline for v12 work"
+  "generator": "refresh_expression_v9style.py (apply_expression_v9 on current layers)",
+  "dynamics_source": "expression_v12.json",
+  "v9_stats": {
+   "piano_pedal_bars": 49,
+   "lead_slurs": 54,
+   "lead_accents": 74,
+   "lead_tenuto": 96,
+   "strings_wedges": 2,
+   "dyn_Piano_35": "mp",
+   "dyn_Piano_51": "mf",
+   "dyn_Guitar_19": "mp",
+   "dyn_Guitar_51": "mf"
+  }
  }
 }

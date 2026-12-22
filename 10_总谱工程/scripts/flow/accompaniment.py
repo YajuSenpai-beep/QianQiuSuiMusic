@@ -84,7 +84,7 @@ DEFAULT_POLICY = {
                     "90": 0.9, "91": 1.6, "92": 0.9, "93": 1.3, "94": 1.5, "95": 0.9, "96": 1.0},
         "sections": {"Intro": {"max_notes": 8, "max_per_bar": 5, "max_per_slot": 1},
                      "E": {"max_notes": 20, "max_per_bar": 2, "max_per_slot": 1},
-                     "Outro": {"max_notes": 1, "max_per_bar": 1, "max_per_slot": 1}},
+                     "Outro": {"max_notes": 0, "max_per_bar": 1, "max_per_slot": 1}},
     },
     "E_low_pad": {
         "enabled": True, "part": "2 Strings", "range": (38, 52),
@@ -93,9 +93,21 @@ DEFAULT_POLICY = {
     "outro_trim_boundary": {"enabled": False, "section_start_bar": 68, "zone": [68, 71],
                             "parts": ["2 Strings"], "min_midi": 67},
     "outro_piano_arp": {
-        "enabled": True, "part": "3 Piano", "range": (53, 79), "min_rel": 0.20,
+        "enabled": True, "part": "3 Piano", "range": (53, 84), "min_rel": 0.20,
         "bars": (68, 71), "chroma_ratio": 0.20, "max_pcs": 3, "min_energy": 0.12,
-        "notes_per_slot": 2,
+        "notes_per_slot": 4,
+    },
+    # v12 integration (post-W1 merge with Agent B melody + Agent A bass): melody in Outro moved
+    # G5->G4 (bar 68-69) and a playable sustained Strings D4 pad restores Outro mid energy without
+    # the unplayable high-Guitar G6 extension; D4 has strong original CQT support in bars 68-69.
+    "outro_mid_pad": {
+        "enabled": True,
+        "specs": [
+            {"part": "2 Strings", "midi": 62, "spans": [[816, 828], [828, 840]],
+             "min_mean_rel": 0.15, "source": "strings_outro_mid_pad_v12"},
+            {"part": "2 Strings", "midi": 79, "spans": [[816, 823], [825, 828], [828, 834]],
+             "min_mean_rel": 0.15, "source": "strings_outro_mid_pad_v12"},
+        ],
     },
     "redundancy": {
         "enabled": True, "max_p90": 12.0, "max_slots_gt": 80,
@@ -970,6 +982,39 @@ def add_outro_piano_arp(notes, chords, guard, diffs, policy, log_entries):
                                "skipped_silent_beats": skipped_silent}
 
 
+def add_outro_mid_pad(notes, chords, guard, diffs, policy, log_entries):
+    """Sustained, playable mid-register pad in Outro (integration fix for merged melody/bass).
+
+    Adds long notes with original CQT support (mean rel over the span >= min_mean_rel); skips
+    melody-conflicting pitches; never exceeds instrument range (Strings 36-96).
+    """
+    cfg = policy.get("outro_mid_pad", {})
+    if not cfg.get("enabled", True) or not policy.get("enabled", True):
+        return notes, {"added": 0}
+    added = []
+    for spec in cfg.get("specs", []):
+        part = spec["part"]; midi = int(spec["midi"]); source = spec.get("source", "outro_mid_pad_v12")
+        min_mean = float(spec.get("min_mean_rel", 0.15))
+        for s, e in spec.get("spans", []):
+            if melody_conflict(guard, s, e, midi):
+                continue
+            rels = [rel_at(k, midi) for k in range(s, e)]
+            if any(r is None for r in rels):
+                continue
+            mean_rel = sum(rels) / max(len(rels), 1)
+            if mean_rel < min_mean:
+                continue
+            conf = round(min(0.9, 0.4 + mean_rel), 2)
+            ev = [f"mean_cqt_rel={mean_rel:.2f}", f"min_cqt_rel={min(rels):.2f}",
+                  "section=Outro", "target_band=mid_500_2k", "outro_mid_pad"]
+            flags = ["section_balance", "outro_mid_pad"]
+            added.append(make_note(part, s, e, midi, source, conf, ev, flags))
+    log_entries.append({"action": "added", "kind": "outro_mid_pad", "count": len(added),
+                        "notes": [[n["part"], n["midi"], n["start_e8"], n["end_e8"]] for n in added]})
+    return notes + added, {"added": len(added),
+                           "notes": [[n["part"], n["midi"], n["start_e8"], n["end_e8"]] for n in added]}
+
+
 def enforce_redundancy_budget(notes, melody, bass, policy, baseline_section_attacks=None):
     """Keep simultaneous pitched-note p90 <= policy max (v11 sits exactly at 12.0) while additions
     are made in dense sections: trim sustained accompaniment notes (attack preserved) or, if no
@@ -1162,6 +1207,7 @@ def build(base_path, out_path, chords_path, audit_path, log_path=None, policy=No
     notes, high_air_stats = add_high_guitar_air(notes, chords, guard, diffs, policy, log_entries)
     notes, e_low_stats = add_E_low_pad(notes, chords, guard, diffs, policy, log_entries)
     notes, outro_arp_stats = add_outro_piano_arp(notes, chords, guard, diffs, policy, log_entries)
+    notes, outro_pad_stats = add_outro_mid_pad(notes, chords, guard, diffs, policy, log_entries)
 
     notes, entries, ov2 = resolve_overlaps(notes, stage="post_additions")
     log_entries += entries
@@ -1201,7 +1247,8 @@ def build(base_path, out_path, chords_path, audit_path, log_path=None, policy=No
         "guitar_weak_cleanup": guitar_weak,
         "band_balancing": {"intro_lowmid": intro_low_stats, "intro_pad": intro_pad_stats,
                            "high_guitar_air": high_air_stats,
-                           "E_low_pad": e_low_stats, "outro_piano_arp": outro_arp_stats},
+                           "E_low_pad": e_low_stats, "outro_piano_arp": outro_arp_stats,
+                           "outro_mid_pad": outro_pad_stats},
         "redundancy_budget": red_stats,
         "baseline_section_accompaniment_attacks": base_sec_attacks,
         "source_counts": dict(collections.Counter(n["source"] for n in notes)),
@@ -1251,7 +1298,11 @@ def main():
     policy = None
     if args.policy:
         policy = json.loads(Path(args.policy).read_text(encoding="utf-8"))
-    build(args.base, args.out, args.chords, args.baseline_audit, args.log, policy)
+    chords_path = args.chords
+    if str(chords_path).strip().lower() == "legacy":
+        # explicit fallback mode (legacy beat_chords + original chroma); recorded in metadata
+        chords_path = str(ROOT / "facts" / "__use_legacy_beat_chords_fallback__.json")
+    build(args.base, args.out, chords_path, args.baseline_audit, args.log, policy)
     return 0
 
 

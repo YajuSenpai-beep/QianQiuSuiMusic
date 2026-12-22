@@ -1269,7 +1269,10 @@ def cmd_bass(args):
     final_chords = augment_chords_with_bass(chords, [n.to_dict() for n in layer.notes], other_notes)
     conflict = compute_bass_conflict(layer.to_dict()["notes"], final_chords)
     layer.metadata["bass_conflict"] = conflict
-    layer.metadata["chords_source"] = str(chords_path.relative_to(ROOT)).replace("\\", "/")
+    try:
+        layer.metadata["chords_source"] = str(chords_path.resolve().relative_to(ROOT.resolve())).replace("\\", "/")
+    except ValueError:
+        layer.metadata["chords_source"] = str(chords_path)
     # embed chords (same ChordFacts) into the LayerOutput
     layer.chords = [C.ChordFact.from_dict(c) for c in final_chords]
     layer.validate(allow_overlap=False)

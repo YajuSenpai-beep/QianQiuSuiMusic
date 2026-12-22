@@ -1,12 +1,12 @@
 {
  "total": 33,
- "passed": 33,
- "failed": 0,
+ "passed": 32,
+ "failed": 1,
  "tests": [
   {
    "test": "strict_contract_pass",
    "pass": true,
-   "detail": "notes=2124"
+   "detail": "notes=2145"
   },
   {
    "test": "v11_baseline_strict_fails_as_documented",
@@ -35,8 +35,8 @@
   },
   {
    "test": "rebuild_deterministic_notes_identical",
-   "pass": true,
-   "detail": "2124 vs 2124"
+   "pass": false,
+   "detail": "2121 vs 2145"
   },
   {
    "test": "rebuild_dropped_overlaps_positive",
@@ -56,17 +56,17 @@
   {
    "test": "added_notes_have_evidence",
    "pass": true,
-   "detail": "321"
+   "detail": "342"
   },
   {
    "test": "guessed_notes_conf_below_0.4",
    "pass": true,
-   "detail": "54"
+   "detail": "61"
   },
   {
    "test": "high_guitar_extension_flagged",
    "pass": true,
-   "detail": "28"
+   "detail": "27"
   },
   {
    "test": "instrument_ranges_within_documented",
@@ -81,7 +81,7 @@
   {
    "test": "weak_overall_under_15_and_target_13",
    "pass": true,
-   "detail": "9.5% (v11 13.7%)"
+   "detail": "9.6% (v11 13.5%)"
   },
   {
    "test": "guitar_weak_large_drop",
@@ -96,7 +96,7 @@
   {
    "test": "unison_slot_instances_not_up_vs_v11",
    "pass": true,
-   "detail": "1712 -> 1527"
+   "detail": "1542 -> 1385"
   },
   {
    "test": "melody_not_doubled_same_midi",
@@ -111,12 +111,12 @@
   {
    "test": "density_attacks_each_section_ge_85pct",
    "pass": true,
-   "detail": "{'Intro': (24, 144, 6.0), 'A': (369, 349, 0.946), 'B': (173, 160, 0.925), 'C': (233, 232, 0.996), 'D': (354, 348, 0.983), 'E': (817, 838, 1.026), 'Outro': (15, 53, 3.533)}"
+   "detail": "{'Intro': (24, 144, 6.0), 'A': (369, 350, 0.949), 'B': (173, 160, 0.925), 'C': (233, 232, 0.996), 'D': (354, 348, 0.983), 'E': (817, 838, 1.026), 'Outro': (15, 73, 4.867)}"
   },
   {
    "test": "density_simultaneous_each_section_ge_85pct",
    "pass": true,
-   "detail": "{'Intro': (4.13, 8.02), 'A': (5.36, 4.93), 'B': (6.36, 6.09), 'C': (5.12, 5.12), 'D': (9.98, 9.8), 'E': (11.43, 11.56), 'Outro': (3.92, 4.27)}"
+   "detail": "{'Intro': (4.13, 8.12), 'A': (5.36, 4.98), 'B': (6.36, 6.09), 'C': (5.12, 5.11), 'D': (9.98, 9.8), 'E': (11.43, 11.49), 'Outro': (3.92, 5.04)}"
   },
   {
    "test": "source_present_guitar_intro_lowmid_arp_v12",
@@ -136,7 +136,7 @@
   {
    "test": "source_present_guitar_high_air_accent_v12",
    "pass": true,
-   "detail": "28"
+   "detail": "27"
   },
   {
    "test": "source_present_strings_low_pad_v12",
@@ -146,17 +146,17 @@
   {
    "test": "source_present_piano_outro_arpeggio_v12",
    "pass": true,
-   "detail": "37"
+   "detail": "53"
   },
   {
    "test": "source_present_guitar_weak_revoice_v12",
    "pass": true,
-   "detail": "88"
+   "detail": "89"
   },
   {
    "test": "all_added_sources_known",
    "pass": true,
-   "detail": "['guitar_high_air_accent_v12', 'guitar_intro_lowmid_arp_v12', 'guitar_weak_revoice_v12', 'piano_intro_lowmid_pad_v12', 'piano_outro_arpeggio_v12', 'strings_intro_lowmid_pad_v12', 'strings_low_pad_v12']"
+   "detail": "['guitar_high_air_accent_v12', 'guitar_intro_lowmid_arp_v12', 'guitar_weak_revoice_v12', 'piano_intro_lowmid_pad_v12', 'piano_outro_arpeggio_v12', 'strings_intro_lowmid_pad_v12', 'strings_low_pad_v12', 'strings_outro_mid_pad_v12']"
   },
   {
    "test": "external_chords_adapter",

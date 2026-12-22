@@ -1,0 +1,221 @@
+{
+ "name": "v12_merge_test",
+ "xml": "10_总谱工程/千秋岁_总谱_v12_candidate.musicxml",
+ "baseline": "10_总谱工程/audits/v11_audit.json",
+ "contract": {
+  "status": "PASS",
+  "notes": {
+   "melody": 231,
+   "harmony_bass": 432,
+   "accompaniment": 2124,
+   "drums": 1186
+  },
+  "expression": "present"
+ },
+ "structure_issues": [],
+ "audit": "10_总谱工程\\audits\\experiments\\audit_runs\\v12_merge_test_audit.json",
+ "tests": [
+  {
+   "script": "C:\\Users\\lappland\\Desktop\\扒谱\\QianqiuSui_Orchestral\\10_总谱工程\\scripts\\flow\\test_audit_checks.py",
+   "returncode": 0,
+   "stdout_tail": "cases=26 pass=26 fail=0\n",
+   "stderr_tail": ""
+  },
+  {
+   "script": "C:\\Users\\lappland\\Desktop\\扒谱\\QianqiuSui_Orchestral\\10_总谱工程\\scripts\\flow\\test_audit_gate_v2.py",
+   "returncode": 0,
+   "stdout_tail": "v2 cases=24 pass=24 fail=0\n",
+   "stderr_tail": ""
+  },
+  {
+   "script": "C:\\Users\\lappland\\Desktop\\扒谱\\QianqiuSui_Orchestral\\10_总谱工程\\scripts\\flow\\test_run_gates.py",
+   "returncode": 0,
+   "stdout_tail": " ['contract: missing layer file C:\\\\Users\\\\lappland\\\\Desktop\\\\扒谱\\\\QianqiuSui_Orchestral\\\\layers\\\\melody_v99_miss\nPASS structure_issue_exit1: {'rc': 1, 'structure_issues': ['part Pa842839f9a3d464913cb7477628d7d35 has 71 measures (expected 72)'], 'blocking': ['structure: part Pa842839f9a3d464913cb7477628d7d35 has 71 measures (expected 72)']}\nPASS regression_test_hook: {'fail_rc': 2, 'pass_rc': 0, 'fail_blocking': ['regression test failed: fail_test.py'], 'fail_test_rc': 1}\nPASS missing_baseline_is_warning_only: {'rc': 0, 'warnings': ['baseline not found: C:\\\\Users\\\\lappland\\\\AppData\\\\Local\\\\Temp\\\\qianqiu_run_gates_7spx575v\\\\does_not_exist.json']}\nPASS new_drum_density_gate_present_skip_audio: {'n_checks': 9, 'last': '鼓分段落活跃槽密度（A–E 各段 ≥50% 八分槽，诊断门禁）'}\nrun_gates tests: cases=10 pass=10 fail=0\n",
+   "stderr_tail": ""
+  },
+  {
+   "script": "C:\\Users\\lappland\\Desktop\\扒谱\\QianqiuSui_Orchestral\\10_总谱工程\\scripts\\flow\\test_eval_golden.py",
+   "returncode": 0,
+   "stdout_tail": "PASS musicxml_drum_keys_are_gm_1based_corrected: [36, 38, 41, 42, 43, 45, 46, 49, 51, 54]\nPASS attack_counts_match_v11_audit: {'melody': 232, 'bass': 394}\nPASS golden_counts_match_silver_files: {'A': {'melody': 76, 'bass': 18, 'chords': 32, 'drums': 146}, 'E': {'melody': 44, 'bass': 64, 'chords': 32, 'drums': 219}}\nPASS deterministic_evaluation: 0.1846\nPASS octave_mode_ge_exact: {'A': (0.1565, 0.3826), 'E': (0.225, 0.375)}\nPASS human_override_per_bar_and_replace_bars: {'silver_A_mel': 76, 'all_A_mel': 54, 'bar9_silver': 11, 'bar10_silver': 12}\nPASS human_override_evaluated: {'tp': 5, 'golden': 54}\nPASS baseline_compare_self_zero: 15\neval_golden tests: cases=8 pass=8 fail=0\n",
+   "stderr_tail": ""
+  }
+ ],
+ "blocking": [
+  "1 FAIL gate(s) (use --allow-baseline-fails for baseline)"
+ ],
+ "warnings": [],
+ "audit_cmd": {
+  "cmd": [
+   "D:\\Python\\python.exe",
+   "C:\\Users\\lappland\\Desktop\\扒谱\\QianqiuSui_Orchestral\\10_总谱工程\\scripts\\flow\\audit_score.py",
+   "--xml",
+   "C:\\Users\\lappland\\Desktop\\扒谱\\QianqiuSui_Orchestral\\10_总谱工程\\千秋岁_总谱_v12_candidate.musicxml",
+   "--name",
+   "v12_merge_test",
+   "--out-dir",
+   "10_总谱工程\\audits\\experiments\\audit_runs",
+   "--render",
+   "C:\\Users\\lappland\\Desktop\\扒谱\\QianqiuSui_Orchestral\\10_总谱工程\\renders\\千秋岁_总谱_v12_merge_test.mp3"
+  ],
+  "returncode": 0,
+  "stdout_tail": "ing_mapping=0 display_positions=8)\n  [PASS] 鼓槽物理合理性（单槽叠键 ≤6 且 ≥5 键槽数=0）: max_keys_per_slot=4, slots_ge5=0 (keys/slot 均值=1.94)\n  [PASS] 鼓键位均在常规鼓组 GM35–59（无拉丁/装饰类临键）: non_kit={} (key_counts={'37': 345, '39': 161, '42': 2, '43': 579, '44': 4, '46': 2, '47': 5, '50': 8, '52': 70, '55': 10})\n  [PASS] 有音高音符弱音频证据比例 (rel<0.25): 9.5% (rel<0.15=1.5% lower_octave_dominant=29.4% subharm_weak=60.5%)\n  [PASS] 主旋律音为原曲中音区最强峰比例 (top1): 68.8% (mean_rel=0.928 rel<0.15=0.0%)\n  [PASS] 旋律被伴奏同音叠奏比例: 0.4% (1/231；跨声部同度槽-实例=1365)\n  [PASS] 旋律空小节数: 2 (≥1拍休止 25 处；≥9半音大跳 10 次)\n  [PASS] 和声逐拍余弦（非空拍均值 ≥0.75）: 0.769 (median=0.79 empty_beats=9 means_by_section={'Intro': 0.759, 'A': 0.724, 'B': 0.777, 'C': 0.721, 'D': 0.818, 'E': 0.794, 'Outro': 0.867})\n  [PASS] 谱面空白拍对应原曲有声（能量>10%中位）: 0 (empty=9 energetic_empty=[])\n  [PASS] 声部冗余（同时发声 p90 ≤12 且 Piano×Guitar 同度槽 ≤200）: p90=12.0, P×G=0 (mean=7.44 max=14 section_mean={'Intro': 8.12, 'A': 4.99, 'B': 6.09, 'C': 5.08, 'D': 9.8, 'E': 11.57, 'Outro': 4.15})\n  [PASS] 表情/奏法记号（wedge/slur/pedal/articulations）: True (dynamics=23 marks={'dynamics_direction': 23, 'wedge': 4, 'articulations': 132, 'staccato': 0, 'accent': 74, 'tenuto': 96, 'slur': 108, 'pedal': 98, 'fermata': 0, 'tie_start': 756, 'tie_stop': 714})\n  [PASS] 全局频带平衡（各带 |diff|≤3 dB，仅全局不是结论）: True ({'low_30_150': -1.7, 'lowmid_150_500': 1.0, 'mid_500_2k': 0.5, 'high_2_6k': -1.8, 'air_6_11k': -1.1})\n  [FAIL] 分段频带平衡（每段每带 |diff|≤3 dB）: 1 段不合格 ([{'Outro': {'mid_500_2k': -3.8}}])\n  [PASS] 分段 RMS（每段 |diff|≤2 dB）: 0 段不合格 ([])\n  [PASS] 最差 4 小节窗口频带 MAE ≤4 dB: 2.65 dB (bars 4–7) (RMS diff -1.5 dB; band diffs [-2.9, -1.5, 0.6, -3.1, -5.2])\n  [PASS] 响度包络相关 ≥0.90: 0.951 (dyn range orig/mock 10.3/8.4 dB)\n  [PASS] onset 包络相关 ≥0.75: 0.796 (best lag 0.0s; lag0 0.796)\n  [WARN] 立体声宽度（corr_LR 接近原曲 ±0.15）: 0.768 (orig corr=0.44 side/mid=0.389; mock side/mid=0.131)\n  [PASS] 鼓分段落活跃槽密度（A–E 各段 ≥50% 八分槽，诊断门禁）: 0 段低于 50% ({'ratios': {'A': 0.75, 'B': 0.87, 'C': 0.87, 'D': 0.929, 'E': 0.667}, 'failed_sections': [], 'threshold': 0.5})\n",
+  "stderr_tail": ""
+ },
+ "candidate_metrics": {
+  "harmony_mean_cos_nonempty": 0.769,
+  "harmony_section_mean_cos": {
+   "Intro": 0.759,
+   "A": 0.724,
+   "B": 0.777,
+   "C": 0.721,
+   "D": 0.818,
+   "E": 0.794,
+   "Outro": 0.867
+  },
+  "melody_notes": 231,
+  "melody_top1_pct": 68.8,
+  "melody_doubled_pct": 0.4,
+  "melody_empty_bars": 2,
+  "melody_leaps_ge9": 10,
+  "melody_max_leap": 12,
+  "weak_support_pct": 9.5,
+  "weak_support_check": "9.5%",
+  "section_band_value": "1 段不合格",
+  "section_band_status": "FAIL",
+  "section_rms_value": "0 段不合格",
+  "redundancy_value": "p90=12.0, P×G=0",
+  "worst_window_mae": 2.65,
+  "loudness_corr": 0.951,
+  "onset_corr": 0.796,
+  "stereo_corr_LR": 0.768,
+  "rms_dB": {
+   "orig": -14.2,
+   "mock": -14.7
+  },
+  "global_bands_dB": {
+   "low_30_150": -1.7,
+   "lowmid_150_500": 1.0,
+   "mid_500_2k": 0.5,
+   "high_2_6k": -1.8,
+   "air_6_11k": -1.1
+  }
+ },
+ "baseline_metrics": {
+  "harmony_mean_cos_nonempty": 0.701,
+  "harmony_section_mean_cos": {
+   "Intro": 0.532,
+   "A": 0.656,
+   "B": 0.73,
+   "C": 0.658,
+   "D": 0.772,
+   "E": 0.748,
+   "Outro": 0.706
+  },
+  "melody_notes": 232,
+  "melody_top1_pct": 69.4,
+  "melody_doubled_pct": 0.0,
+  "melody_empty_bars": 2,
+  "melody_leaps_ge9": 14,
+  "melody_max_leap": 15,
+  "weak_support_pct": 13.4,
+  "weak_support_check": "13.4%",
+  "section_band_value": "3 段不合格",
+  "section_band_status": "FAIL",
+  "section_rms_value": "0 段不合格",
+  "redundancy_value": "p90=12.0, P×G=0",
+  "worst_window_mae": 2.79,
+  "loudness_corr": 0.95,
+  "onset_corr": 0.791,
+  "stereo_corr_LR": 0.761,
+  "rms_dB": {
+   "orig": -14.2,
+   "mock": -14.8
+  },
+  "global_bands_dB": {
+   "low_30_150": -2.1,
+   "lowmid_150_500": 1.0,
+   "mid_500_2k": 0.7,
+   "high_2_6k": -1.6,
+   "air_6_11k": -1.9
+  }
+ },
+ "compare": {
+  "regressions": [],
+  "improvements": [
+   {
+    "name": "和声逐拍余弦（非空拍均值 ≥0.75）",
+    "baseline": "WARN",
+    "candidate": "PASS",
+    "baseline_value": 0.701,
+    "candidate_value": 0.769
+   }
+  ],
+  "changed": [
+   {
+    "name": "有音高音符弱音频证据比例 (rel<0.25)",
+    "baseline": "PASS",
+    "candidate": "PASS",
+    "baseline_value": "13.4%",
+    "candidate_value": "9.5%"
+   },
+   {
+    "name": "主旋律音为原曲中音区最强峰比例 (top1)",
+    "baseline": "PASS",
+    "candidate": "PASS",
+    "baseline_value": "69.4%",
+    "candidate_value": "68.8%"
+   },
+   {
+    "name": "旋律被伴奏同音叠奏比例",
+    "baseline": "PASS",
+    "candidate": "PASS",
+    "baseline_value": "0.0%",
+    "candidate_value": "0.4%"
+   },
+   {
+    "name": "分段频带平衡（每段每带 |diff|≤3 dB）",
+    "baseline": "FAIL",
+    "candidate": "FAIL",
+    "baseline_value": "3 段不合格",
+    "candidate_value": "1 段不合格"
+   },
+   {
+    "name": "最差 4 小节窗口频带 MAE ≤4 dB",
+    "baseline": "PASS",
+    "candidate": "PASS",
+    "baseline_value": "2.79 dB (bars 4–7)",
+    "candidate_value": "2.65 dB (bars 4–7)"
+   },
+   {
+    "name": "响度包络相关 ≥0.90",
+    "baseline": "PASS",
+    "candidate": "PASS",
+    "baseline_value": 0.95,
+    "candidate_value": 0.951
+   },
+   {
+    "name": "onset 包络相关 ≥0.75",
+    "baseline": "PASS",
+    "candidate": "PASS",
+    "baseline_value": 0.791,
+    "candidate_value": 0.796
+   },
+   {
+    "name": "立体声宽度（corr_LR 接近原曲 ±0.15）",
+    "baseline": "WARN",
+    "candidate": "WARN",
+    "baseline_value": 0.761,
+    "candidate_value": 0.768
+   }
+  ],
+  "missing_in_candidate": []
+ },
+ "candidate_fails": [
+  "分段频带平衡（每段每带 |diff|≤3 dB）"
+ ],
+ "new_fails_vs_baseline": [],
+ "pre_existing_baseline_fails": [
+  "分段频带平衡（每段每带 |diff|≤3 dB）"
+ ],
+ "exit_code": 1
+}

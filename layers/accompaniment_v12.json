@@ -1735,23 +1735,6 @@
   {
    "part": "2 Strings",
    "start_e8": 621,
-   "end_e8": 624,
-   "midi": 58,
-   "layer": "accompaniment",
-   "source": "v11_build_pipeline",
-   "confidence": 1.0,
-   "evidence": [
-    "build_full_score_v11_pipeline_replay",
-    "v11_baseline_frozen",
-    "sustain_trimmed_for_simultaneous_p90_budget"
-   ],
-   "flags": [
-    "redundancy_trimmed"
-   ]
-  },
-  {
-   "part": "2 Strings",
-   "start_e8": 621,
    "end_e8": 627,
    "midi": 77,
    "layer": "accompaniment",
@@ -1901,20 +1884,6 @@
    "flags": [
     "overlap_trimmed"
    ]
-  },
-  {
-   "part": "2 Strings",
-   "start_e8": 631,
-   "end_e8": 633,
-   "midi": 55,
-   "layer": "accompaniment",
-   "source": "v11_build_pipeline",
-   "confidence": 1.0,
-   "evidence": [
-    "build_full_score_v11_pipeline_replay",
-    "v11_baseline_frozen"
-   ],
-   "flags": []
   },
   {
    "part": "2 Strings",
@@ -2072,7 +2041,7 @@
   {
    "part": "2 Strings",
    "start_e8": 636,
-   "end_e8": 648,
+   "end_e8": 645,
    "midi": 46,
    "layer": "accompaniment",
    "source": "strings_low_pad_v12",
@@ -2086,11 +2055,13 @@
     "section=E",
     "target_band=low_30_150",
     "deficit_db=-3.2",
-    "wins_over_same_pitch_v11_sustain"
+    "wins_over_same_pitch_v11_sustain",
+    "sustain_trimmed_for_simultaneous_p90_budget"
    ],
    "flags": [
     "section_balance",
-    "low_pad"
+    "low_pad",
+    "redundancy_trimmed"
    ]
   },
   {
@@ -2456,7 +2427,7 @@
   {
    "part": "2 Strings",
    "start_e8": 660,
-   "end_e8": 672,
+   "end_e8": 663,
    "midi": 45,
    "layer": "accompaniment",
    "source": "strings_low_pad_v12",
@@ -2470,12 +2441,14 @@
     "section=E",
     "target_band=low_30_150",
     "deficit_db=-3.2",
-    "wins_over_same_pitch_v11_sustain"
+    "wins_over_same_pitch_v11_sustain",
+    "sustain_trimmed_for_simultaneous_p90_budget"
    ],
    "flags": [
     "section_balance",
     "low_pad",
-    "guessed"
+    "guessed",
+    "redundancy_trimmed"
    ]
   },
   {
@@ -5825,6 +5798,48 @@
   },
   {
    "part": "2 Strings",
+   "start_e8": 816,
+   "end_e8": 825,
+   "midi": 62,
+   "layer": "accompaniment",
+   "source": "strings_outro_mid_pad_v12",
+   "confidence": 0.58,
+   "evidence": [
+    "mean_cqt_rel=0.18",
+    "min_cqt_rel=0.02",
+    "section=Outro",
+    "target_band=mid_500_2k",
+    "outro_mid_pad",
+    "sustain_trimmed_for_simultaneous_p90_budget"
+   ],
+   "flags": [
+    "section_balance",
+    "outro_mid_pad",
+    "redundancy_trimmed"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 816,
+   "end_e8": 823,
+   "midi": 79,
+   "layer": "accompaniment",
+   "source": "strings_outro_mid_pad_v12",
+   "confidence": 0.9,
+   "evidence": [
+    "mean_cqt_rel=0.92",
+    "min_cqt_rel=0.71",
+    "section=Outro",
+    "target_band=mid_500_2k",
+    "outro_mid_pad"
+   ],
+   "flags": [
+    "section_balance",
+    "outro_mid_pad"
+   ]
+  },
+  {
+   "part": "2 Strings",
    "start_e8": 823,
    "end_e8": 825,
    "midi": 67,
@@ -5854,16 +5869,19 @@
   {
    "part": "2 Strings",
    "start_e8": 825,
-   "end_e8": 837,
+   "end_e8": 829,
    "midi": 50,
    "layer": "accompaniment",
    "source": "v11_build_pipeline",
    "confidence": 1.0,
    "evidence": [
     "build_full_score_v11_pipeline_replay",
-    "v11_baseline_frozen"
+    "v11_baseline_frozen",
+    "sustain_trimmed_for_simultaneous_p90_budget"
    ],
-   "flags": []
+   "flags": [
+    "redundancy_trimmed"
+   ]
   },
   {
    "part": "2 Strings",
@@ -5878,6 +5896,66 @@
     "v11_baseline_frozen"
    ],
    "flags": []
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 825,
+   "end_e8": 828,
+   "midi": 79,
+   "layer": "accompaniment",
+   "source": "strings_outro_mid_pad_v12",
+   "confidence": 0.86,
+   "evidence": [
+    "mean_cqt_rel=0.46",
+    "min_cqt_rel=0.24",
+    "section=Outro",
+    "target_band=mid_500_2k",
+    "outro_mid_pad"
+   ],
+   "flags": [
+    "section_balance",
+    "outro_mid_pad"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 828,
+   "end_e8": 840,
+   "midi": 62,
+   "layer": "accompaniment",
+   "source": "strings_outro_mid_pad_v12",
+   "confidence": 0.9,
+   "evidence": [
+    "mean_cqt_rel=0.56",
+    "min_cqt_rel=0.33",
+    "section=Outro",
+    "target_band=mid_500_2k",
+    "outro_mid_pad"
+   ],
+   "flags": [
+    "section_balance",
+    "outro_mid_pad"
+   ]
+  },
+  {
+   "part": "2 Strings",
+   "start_e8": 828,
+   "end_e8": 834,
+   "midi": 79,
+   "layer": "accompaniment",
+   "source": "strings_outro_mid_pad_v12",
+   "confidence": 0.84,
+   "evidence": [
+    "mean_cqt_rel=0.44",
+    "min_cqt_rel=0.25",
+    "section=Outro",
+    "target_band=mid_500_2k",
+    "outro_mid_pad"
+   ],
+   "flags": [
+    "section_balance",
+    "outro_mid_pad"
+   ]
   },
   {
    "part": "3 Piano",
@@ -13490,6 +13568,20 @@
    "part": "3 Piano",
    "start_e8": 621,
    "end_e8": 622,
+   "midi": 39,
+   "layer": "accompaniment",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 621,
+   "end_e8": 622,
    "midi": 46,
    "layer": "accompaniment",
    "source": "v11_build_pipeline",
@@ -14157,6 +14249,20 @@
    "start_e8": 630,
    "end_e8": 631,
    "midi": 63,
+   "layer": "accompaniment",
+   "source": "v11_build_pipeline",
+   "confidence": 1.0,
+   "evidence": [
+    "build_full_score_v11_pipeline_replay",
+    "v11_baseline_frozen"
+   ],
+   "flags": []
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 631,
+   "end_e8": 632,
+   "midi": 39,
    "layer": "accompaniment",
    "source": "v11_build_pipeline",
    "confidence": 1.0,
@@ -15539,16 +15645,19 @@
   {
    "part": "3 Piano",
    "start_e8": 657,
-   "end_e8": 663,
+   "end_e8": 660,
    "midi": 50,
    "layer": "accompaniment",
    "source": "v11_build_pipeline",
    "confidence": 1.0,
    "evidence": [
     "build_full_score_v11_pipeline_replay",
-    "v11_baseline_frozen"
+    "v11_baseline_frozen",
+    "sustain_trimmed_for_simultaneous_p90_budget"
    ],
-   "flags": []
+   "flags": [
+    "redundancy_trimmed"
+   ]
   },
   {
    "part": "3 Piano",
@@ -20977,7 +21086,7 @@
   {
    "part": "3 Piano",
    "start_e8": 825,
-   "end_e8": 827,
+   "end_e8": 826,
    "midi": 62,
    "layer": "accompaniment",
    "source": "v11_build_pipeline",
@@ -20995,18 +21104,44 @@
    "part": "3 Piano",
    "start_e8": 825,
    "end_e8": 826,
-   "midi": 67,
+   "midi": 74,
    "layer": "accompaniment",
    "source": "piano_outro_arpeggio_v12",
-   "confidence": 0.92,
+   "confidence": 0.39,
    "evidence": [
-    "cqt_rel=1.0",
+    "cqt_rel=0.229",
+    "orig_chroma_pc=D:0.25",
+    "chroma_tones=G,D",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.75",
+    "role=broken_chord_b",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones",
+    "guessed"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 825,
+   "end_e8": 826,
+   "midi": 79,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.844,
+   "evidence": [
+    "cqt_rel=0.63",
     "orig_chroma_pc=G:0.83",
     "chroma_tones=G,D",
     "chord_root=G",
     "chord_quality=Gm",
     "chord_conf=0.75",
-    "role=broken_chord_a",
+    "role=broken_chord_b",
     "section=Outro",
     "target_bands=lowmid_150_500,mid_500_2k",
     "deficits_db=lowmid:-3.3,mid:-2.7"
@@ -21045,18 +21180,68 @@
    "part": "3 Piano",
    "start_e8": 826,
    "end_e8": 827,
-   "midi": 67,
+   "midi": 62,
    "layer": "accompaniment",
    "source": "piano_outro_arpeggio_v12",
-   "confidence": 0.92,
+   "confidence": 0.713,
    "evidence": [
-    "cqt_rel=1.0",
+    "cqt_rel=0.258",
+    "orig_chroma_pc=D:0.25",
+    "chroma_tones=G,D",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.75",
+    "role=broken_chord_b",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 826,
+   "end_e8": 827,
+   "midi": 79,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.806,
+   "evidence": [
+    "cqt_rel=0.522",
     "orig_chroma_pc=G:0.83",
     "chroma_tones=G,D",
     "chord_root=G",
     "chord_quality=Gm",
     "chord_conf=0.75",
     "role=broken_chord_a",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 827,
+   "end_e8": 828,
+   "midi": 55,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.748,
+   "evidence": [
+    "cqt_rel=0.356",
+    "orig_chroma_pc=G:0.83",
+    "chroma_tones=G,D",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.75",
+    "role=broken_chord_b",
     "section=Outro",
     "target_bands=lowmid_150_500,mid_500_2k",
     "deficits_db=lowmid:-3.3,mid:-2.7"
@@ -21081,7 +21266,7 @@
     "chord_root=G",
     "chord_quality=Gm",
     "chord_conf=0.75",
-    "role=broken_chord_b",
+    "role=broken_chord_a",
     "section=Outro",
     "target_bands=lowmid_150_500,mid_500_2k",
     "deficits_db=lowmid:-3.3,mid:-2.7"
@@ -21095,25 +21280,26 @@
    "part": "3 Piano",
    "start_e8": 827,
    "end_e8": 828,
-   "midi": 67,
+   "midi": 79,
    "layer": "accompaniment",
    "source": "piano_outro_arpeggio_v12",
-   "confidence": 0.92,
+   "confidence": 0.39,
    "evidence": [
-    "cqt_rel=1.0",
+    "cqt_rel=0.242",
     "orig_chroma_pc=G:0.83",
     "chroma_tones=G,D",
     "chord_root=G",
     "chord_quality=Gm",
     "chord_conf=0.75",
-    "role=broken_chord_a",
+    "role=broken_chord_b",
     "section=Outro",
     "target_bands=lowmid_150_500,mid_500_2k",
     "deficits_db=lowmid:-3.3,mid:-2.7"
    ],
    "flags": [
     "section_balance",
-    "chroma_filtered_chord_tones"
+    "chroma_filtered_chord_tones",
+    "guessed"
    ]
   },
   {
@@ -21152,6 +21338,31 @@
    "evidence": [
     "cqt_rel=0.397",
     "orig_chroma_pc=D:0.23",
+    "chroma_tones=G,D",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.75",
+    "role=broken_chord_b",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 828,
+   "end_e8": 829,
+   "midi": 79,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.774,
+   "evidence": [
+    "cqt_rel=0.432",
+    "orig_chroma_pc=G:0.88",
     "chroma_tones=G,D",
     "chord_root=G",
     "chord_quality=Gm",
@@ -21218,6 +21429,57 @@
   },
   {
    "part": "3 Piano",
+   "start_e8": 829,
+   "end_e8": 830,
+   "midi": 74,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.246",
+    "orig_chroma_pc=D:0.23",
+    "chroma_tones=G,D",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.75",
+    "role=broken_chord_b",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones",
+    "guessed"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 829,
+   "end_e8": 830,
+   "midi": 79,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.92,
+   "evidence": [
+    "cqt_rel=0.849",
+    "orig_chroma_pc=G:0.88",
+    "chroma_tones=G,D",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.75",
+    "role=broken_chord_b",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones"
+   ]
+  },
+  {
+   "part": "3 Piano",
    "start_e8": 830,
    "end_e8": 831,
    "midi": 55,
@@ -21256,6 +21518,31 @@
     "chord_root=G",
     "chord_quality=Gm",
     "chord_conf=0.75",
+    "role=broken_chord_b",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 830,
+   "end_e8": 831,
+   "midi": 79,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.732,
+   "evidence": [
+    "cqt_rel=0.311",
+    "orig_chroma_pc=G:0.88",
+    "chroma_tones=G,D",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.75",
     "role=broken_chord_a",
     "section=Outro",
     "target_bands=lowmid_150_500,mid_500_2k",
@@ -21277,6 +21564,31 @@
    "evidence": [
     "cqt_rel=0.603",
     "orig_chroma_pc=D:0.2",
+    "chroma_tones=G,D",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.74",
+    "role=broken_chord_b",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 831,
+   "end_e8": 832,
+   "midi": 79,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.805,
+   "evidence": [
+    "cqt_rel=0.524",
+    "orig_chroma_pc=G:0.89",
     "chroma_tones=G,D",
     "chord_root=G",
     "chord_quality=Gm",
@@ -21306,7 +21618,7 @@
     "chord_root=G",
     "chord_quality=Gm",
     "chord_conf=0.74",
-    "role=broken_chord_a",
+    "role=broken_chord_b",
     "section=Outro",
     "target_bands=lowmid_150_500,mid_500_2k",
     "deficits_db=lowmid:-3.3,mid:-2.7"
@@ -21314,6 +21626,32 @@
    "flags": [
     "section_balance",
     "chroma_filtered_chord_tones"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 832,
+   "end_e8": 833,
+   "midi": 79,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.248",
+    "orig_chroma_pc=G:0.89",
+    "chroma_tones=G,D",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.74",
+    "role=broken_chord_a",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones",
+    "guessed"
    ]
   },
   {
@@ -21331,7 +21669,57 @@
     "chord_root=G",
     "chord_quality=Gm",
     "chord_conf=0.74",
+    "role=broken_chord_b",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 833,
+   "end_e8": 834,
+   "midi": 79,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.711,
+   "evidence": [
+    "cqt_rel=0.256",
+    "orig_chroma_pc=G:0.89",
+    "chroma_tones=G,D",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.74",
     "role=broken_chord_a",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 834,
+   "end_e8": 835,
+   "midi": 55,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.717,
+   "evidence": [
+    "cqt_rel=0.258",
+    "orig_chroma_pc=G:0.84",
+    "chroma_tones=G,D,Eb",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.78",
+    "role=broken_chord_b",
     "section=Outro",
     "target_bands=lowmid_150_500,mid_500_2k",
     "deficits_db=lowmid:-3.3,mid:-2.7"
@@ -21393,6 +21781,57 @@
   },
   {
    "part": "3 Piano",
+   "start_e8": 834,
+   "end_e8": 835,
+   "midi": 79,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.722,
+   "evidence": [
+    "cqt_rel=0.272",
+    "orig_chroma_pc=G:0.84",
+    "chroma_tones=G,D,Eb",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.78",
+    "role=broken_chord_b",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 835,
+   "end_e8": 836,
+   "midi": 55,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.201",
+    "orig_chroma_pc=G:0.84",
+    "chroma_tones=G,D,Eb",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.78",
+    "role=broken_chord_b",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones",
+    "guessed"
+   ]
+  },
+  {
+   "part": "3 Piano",
    "start_e8": 835,
    "end_e8": 836,
    "midi": 62,
@@ -21443,6 +21882,32 @@
   },
   {
    "part": "3 Piano",
+   "start_e8": 835,
+   "end_e8": 836,
+   "midi": 79,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.24",
+    "orig_chroma_pc=G:0.84",
+    "chroma_tones=G,D,Eb",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.78",
+    "role=broken_chord_b",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones",
+    "guessed"
+   ]
+  },
+  {
+   "part": "3 Piano",
    "start_e8": 836,
    "end_e8": 837,
    "midi": 62,
@@ -21489,6 +21954,57 @@
    "flags": [
     "section_balance",
     "chroma_filtered_chord_tones"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 836,
+   "end_e8": 837,
+   "midi": 79,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.717,
+   "evidence": [
+    "cqt_rel=0.259",
+    "orig_chroma_pc=G:0.84",
+    "chroma_tones=G,D,Eb",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.78",
+    "role=broken_chord_b",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones"
+   ]
+  },
+  {
+   "part": "3 Piano",
+   "start_e8": 837,
+   "end_e8": 838,
+   "midi": 55,
+   "layer": "accompaniment",
+   "source": "piano_outro_arpeggio_v12",
+   "confidence": 0.39,
+   "evidence": [
+    "cqt_rel=0.2",
+    "orig_chroma_pc=G:0.86",
+    "chroma_tones=G,D",
+    "chord_root=G",
+    "chord_quality=Gm",
+    "chord_conf=0.76",
+    "role=broken_chord_b",
+    "section=Outro",
+    "target_bands=lowmid_150_500,mid_500_2k",
+    "deficits_db=lowmid:-3.3,mid:-2.7"
+   ],
+   "flags": [
+    "section_balance",
+    "chroma_filtered_chord_tones",
+    "guessed"
    ]
   },
   {
@@ -25485,6 +26001,29 @@
   },
   {
    "part": "4 Guitar",
+   "start_e8": 189,
+   "end_e8": 190,
+   "midi": 60,
+   "layer": "accompaniment",
+   "source": "guitar_weak_revoice_v12",
+   "confidence": 0.9,
+   "evidence": [
+    "old_midi=48",
+    "old_rel=0.173",
+    "cqt_rel=1.0",
+    "revoice_shift=12",
+    "chord_root=C",
+    "chord_quality=Cm",
+    "chord_conf=0.73",
+    "rule=weak_revoice_within_16st"
+   ],
+   "flags": [
+    "overlap_trimmed",
+    "revoiced"
+   ]
+  },
+  {
+   "part": "4 Guitar",
    "start_e8": 190,
    "end_e8": 191,
    "midi": 41,
@@ -25501,6 +26040,28 @@
    "part": "4 Guitar",
    "start_e8": 190,
    "end_e8": 191,
+   "midi": 60,
+   "layer": "accompaniment",
+   "source": "guitar_weak_revoice_v12",
+   "confidence": 0.893,
+   "evidence": [
+    "old_midi=48",
+    "old_rel=0.19",
+    "cqt_rel=0.984",
+    "revoice_shift=12",
+    "chord_root=C",
+    "chord_quality=Cm",
+    "chord_conf=0.73",
+    "rule=weak_revoice_within_16st"
+   ],
+   "flags": [
+    "revoiced"
+   ]
+  },
+  {
+   "part": "4 Guitar",
+   "start_e8": 190,
+   "end_e8": 191,
    "midi": 62,
    "layer": "accompaniment",
    "source": "v11_build_pipeline",
@@ -25510,28 +26071,6 @@
     "v11_baseline_frozen"
    ],
    "flags": []
-  },
-  {
-   "part": "4 Guitar",
-   "start_e8": 190,
-   "end_e8": 191,
-   "midi": 63,
-   "layer": "accompaniment",
-   "source": "guitar_weak_revoice_v12",
-   "confidence": 0.649,
-   "evidence": [
-    "old_midi=48",
-    "old_rel=0.19",
-    "cqt_rel=0.443",
-    "revoice_shift=15",
-    "chord_root=C",
-    "chord_quality=Cm",
-    "chord_conf=0.73",
-    "rule=weak_revoice_within_16st"
-   ],
-   "flags": [
-    "revoiced"
-   ]
   },
   {
    "part": "4 Guitar",
@@ -25959,15 +26498,15 @@
    "part": "4 Guitar",
    "start_e8": 203,
    "end_e8": 204,
-   "midi": 63,
+   "midi": 60,
    "layer": "accompaniment",
    "source": "guitar_weak_revoice_v12",
    "confidence": 0.613,
    "evidence": [
     "old_midi=48",
     "old_rel=0.162",
-    "cqt_rel=0.362",
-    "revoice_shift=15",
+    "cqt_rel=0.363",
+    "revoice_shift=12",
     "chord_root=C",
     "chord_quality=Cm",
     "chord_conf=0.75",
@@ -31101,30 +31640,6 @@
    ]
   },
   {
-   "part": "4 Guitar",
-   "start_e8": 816,
-   "end_e8": 817,
-   "midi": 91,
-   "layer": "accompaniment",
-   "source": "guitar_high_air_accent_v12",
-   "confidence": 0.88,
-   "evidence": [
-    "cqt_rel=1.0",
-    "air_weight=1.6",
-    "chord_root=G",
-    "chord_quality=Gm",
-    "chord_conf=0.74",
-    "section=Outro",
-    "target_band=air_6_11k",
-    "deficit_db=-2.1"
-   ],
-   "flags": [
-    "section_balance",
-    "high_register_accent",
-    "high_register_extension"
-   ]
-  },
-  {
    "part": "5 Banjo Pluck",
    "start_e8": 108,
    "end_e8": 109,
@@ -33261,7 +33776,7 @@
   "base": "layers/accompaniment_v11.json",
   "generator": "10_总谱工程/scripts/flow/accompaniment.py",
   "chords_source": {
-   "source": "C:\\Users\\lappland\\Desktop\\扒谱\\worktrees\\agent-accompaniment\\facts\\chords_v12.json (absent -> fallback)",
+   "source": "C:\\Users\\lappland\\Desktop\\扒谱\\QianqiuSui_Orchestral\\facts\\chords_v12.json (absent -> fallback)",
    "kind": "legacy_beat_chords+orig_chroma",
    "n": 288,
    "guess_beats_filled": 19,
@@ -33330,17 +33845,17 @@
    },
    "post_additions": {
     "stage": "post_additions",
-    "dropped": 5,
+    "dropped": 6,
     "exact_duplicates": 0,
-    "same_start_conflicts": 5,
+    "same_start_conflicts": 6,
     "trimmed": 6
    },
-   "total_dropped": 25,
+   "total_dropped": 26,
    "total_trimmed": 126
   },
   "guitar_weak_cleanup": {
-   "revoiced": 88,
-   "dropped": 45
+   "revoiced": 89,
+   "dropped": 44
   },
   "band_balancing": {
    "intro_lowmid": {
@@ -33404,15 +33919,11 @@
      }
     },
     "Outro": {
-     "added": 1,
-     "max_notes": 1,
+     "added": 0,
+     "max_notes": 0,
      "deficit_db": -2.1,
-     "pitches": {
-      "91": 1
-     },
-     "bars": {
-      "68": 1
-     }
+     "pitches": {},
+     "bars": {}
     }
    },
    "E_low_pad": {
@@ -33422,20 +33933,55 @@
     "trimmed_existing_before_pad": 6
    },
    "outro_piano_arp": {
-    "added": 38,
-    "weak_rel_notes": 1,
+    "added": 55,
+    "weak_rel_notes": 8,
     "skipped_silent_beats": 26
+   },
+   "outro_mid_pad": {
+    "added": 5,
+    "notes": [
+     [
+      "2 Strings",
+      62,
+      816,
+      828
+     ],
+     [
+      "2 Strings",
+      62,
+      828,
+      840
+     ],
+     [
+      "2 Strings",
+      79,
+      816,
+      823
+     ],
+     [
+      "2 Strings",
+      79,
+      825,
+      828
+     ],
+     [
+      "2 Strings",
+      79,
+      828,
+      834
+     ]
+    ]
    }
   },
   "redundancy_budget": {
-   "trimmed": 103,
+   "trimmed": 108,
    "dropped": 15,
    "p90_before": 15.0,
    "p90_after": 12.0,
-   "slots_gt_12_before": 163,
-   "slots_gt_12_after": 80,
-   "mean_before": 8.0,
-   "mean_after": 7.43
+   "slots_gt_12_before": 171,
+   "slots_gt_12_after": 76,
+   "mean_before": 8.08,
+   "mean_after": 7.47
   },
   "baseline_section_accompaniment_attacks": {
    "Intro": 24,
@@ -33450,11 +33996,12 @@
    "strings_intro_lowmid_pad_v12": 29,
    "v11_build_pipeline": 1803,
    "strings_low_pad_v12": 51,
+   "strings_outro_mid_pad_v12": 5,
    "piano_intro_lowmid_pad_v12": 17,
-   "piano_outro_arpeggio_v12": 37,
+   "piano_outro_arpeggio_v12": 53,
    "guitar_intro_lowmid_arp_v12": 71,
-   "guitar_high_air_accent_v12": 28,
-   "guitar_weak_revoice_v12": 88
+   "guitar_high_air_accent_v12": 27,
+   "guitar_weak_revoice_v12": 89
   },
   "density_before": {
    "Intro": {
@@ -33462,7 +34009,7 @@
     "accompaniment_by_part": {
      "4 Guitar": 24
     },
-    "simultaneous_pitched_mean": 4.22
+    "simultaneous_pitched_mean": 4.32
    },
    "A": {
     "accompaniment_attacks": 373,
@@ -33471,7 +34018,7 @@
      "4 Guitar": 245,
      "5 Banjo Pluck": 122
     },
-    "simultaneous_pitched_mean": 5.86
+    "simultaneous_pitched_mean": 5.92
    },
    "B": {
     "accompaniment_attacks": 181,
@@ -33491,7 +34038,7 @@
      "4 Guitar": 21,
      "5 Banjo Pluck": 22
     },
-    "simultaneous_pitched_mean": 5.22
+    "simultaneous_pitched_mean": 5.16
    },
    "D": {
     "accompaniment_attacks": 356,
@@ -33511,7 +34058,7 @@
      "4 Guitar": 58,
      "5 Banjo Pluck": 7
     },
-    "simultaneous_pitched_mean": 11.88
+    "simultaneous_pitched_mean": 11.89
    },
    "Outro": {
     "accompaniment_attacks": 15,
@@ -33519,7 +34066,7 @@
      "2 Strings": 4,
      "3 Piano": 11
     },
-    "simultaneous_pitched_mean": 3.92
+    "simultaneous_pitched_mean": 3.79
    }
   },
   "density_after": {
@@ -33530,16 +34077,16 @@
      "3 Piano": 17,
      "4 Guitar": 98
     },
-    "simultaneous_pitched_mean": 8.02
+    "simultaneous_pitched_mean": 8.12
    },
    "A": {
-    "accompaniment_attacks": 349,
+    "accompaniment_attacks": 350,
     "accompaniment_by_part": {
      "2 Strings": 6,
-     "4 Guitar": 221,
+     "4 Guitar": 222,
      "5 Banjo Pluck": 122
     },
-    "simultaneous_pitched_mean": 4.93
+    "simultaneous_pitched_mean": 4.99
    },
    "B": {
     "accompaniment_attacks": 160,
@@ -33559,7 +34106,7 @@
      "4 Guitar": 20,
      "5 Banjo Pluck": 22
     },
-    "simultaneous_pitched_mean": 5.15
+    "simultaneous_pitched_mean": 5.08
    },
    "D": {
     "accompaniment_attacks": 348,
@@ -33573,21 +34120,20 @@
    "E": {
     "accompaniment_attacks": 838,
     "accompaniment_by_part": {
-     "2 Strings": 251,
-     "3 Piano": 512,
+     "2 Strings": 249,
+     "3 Piano": 514,
      "4 Guitar": 68,
      "5 Banjo Pluck": 7
     },
-    "simultaneous_pitched_mean": 11.56
+    "simultaneous_pitched_mean": 11.49
    },
    "Outro": {
-    "accompaniment_attacks": 53,
+    "accompaniment_attacks": 73,
     "accompaniment_by_part": {
-     "2 Strings": 4,
-     "3 Piano": 48,
-     "4 Guitar": 1
+     "2 Strings": 9,
+     "3 Piano": 64
     },
-    "simultaneous_pitched_mean": 4.27
+    "simultaneous_pitched_mean": 5.04
    }
   },
   "policy": {
@@ -33695,7 +34241,7 @@
       "max_per_slot": 1
      },
      "Outro": {
-      "max_notes": 1,
+      "max_notes": 0,
       "max_per_bar": 1,
       "max_per_slot": 1
      }
@@ -33728,7 +34274,7 @@
     "part": "3 Piano",
     "range": [
      53,
-     79
+     84
     ],
     "min_rel": 0.2,
     "bars": [
@@ -33738,7 +34284,48 @@
     "chroma_ratio": 0.2,
     "max_pcs": 3,
     "min_energy": 0.12,
-    "notes_per_slot": 2
+    "notes_per_slot": 4
+   },
+   "outro_mid_pad": {
+    "enabled": true,
+    "specs": [
+     {
+      "part": "2 Strings",
+      "midi": 62,
+      "spans": [
+       [
+        816,
+        828
+       ],
+       [
+        828,
+        840
+       ]
+      ],
+      "min_mean_rel": 0.15,
+      "source": "strings_outro_mid_pad_v12"
+     },
+     {
+      "part": "2 Strings",
+      "midi": 79,
+      "spans": [
+       [
+        816,
+        823
+       ],
+       [
+        825,
+        828
+       ],
+       [
+        828,
+        834
+       ]
+      ],
+      "min_mean_rel": 0.15,
+      "source": "strings_outro_mid_pad_v12"
+     }
+    ]
    },
    "redundancy": {
     "enabled": true,
@@ -33756,12 +34343,12 @@
   },
   "instrument_types_unchanged": true,
   "guessed_low_confidence": {
-   "count": 54,
+   "count": 61,
    "by_source": {
     "strings_intro_lowmid_pad_v12": 16,
     "strings_low_pad_v12": 31,
     "piano_intro_lowmid_pad_v12": 6,
-    "piano_outro_arpeggio_v12": 1
+    "piano_outro_arpeggio_v12": 8
    }
   }
  }

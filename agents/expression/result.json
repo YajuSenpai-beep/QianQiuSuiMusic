@@ -1,0 +1,193 @@
+{
+ "role": "expression",
+ "branch": "agent/expression",
+ "commit": "",
+ "base_commit": "363d72b",
+ "changed_files": [
+  "10_总谱工程/scripts/flow/expression_layer.py",
+  "layers/expression_v12.json",
+  "agents/expression/scripts/build_expression_v12.py",
+  "agents/expression/scripts/playability_check.py",
+  "agents/expression/scripts/test_expression_extension.py",
+  "agents/expression/report.md",
+  "agents/expression/result.json",
+  "agents/expression/work/final_summary.json",
+  "agents/expression/work/playability.json",
+  "agents/expression/work/final_audit.json",
+  "agents/expression/work/no_expression_audit.json",
+  "agents/expression/work/final_vs_v11_gates.json",
+  "agents/expression/work/final_vs_v11_gates.md",
+  "agents/expression/work/final_vs_v12_gates.json",
+  "agents/expression/work/final_vs_v12_gates.md",
+  "agents/expression/work/final_v12.pdf"
+ ],
+ "expression_counts": {
+  "before": {
+   "dynamics": 23,
+   "directives": 102,
+   "pedal_directives": 98,
+   "pedal_bars": 49,
+   "wedges": 2,
+   "wedge_directives": 4,
+   "rehearsals": 0,
+   "text_directions": 0,
+   "note_marks": 278,
+   "slur_tags": 108,
+   "slur_count": 54,
+   "accent": 74,
+   "tenuto": 96,
+   "staccato": 0,
+   "breath_mark": 0,
+   "down_bow": 0,
+   "up_bow": 0
+  },
+  "after": {
+   "dynamics": 42,
+   "directives": 250,
+   "pedal_directives": 232,
+   "pedal_bars": 49,
+   "pedal_changes": 67,
+   "pedal_change_bars": 42,
+   "wedges": 9,
+   "wedge_directives": 18,
+   "rehearsal_definitions": 7,
+   "rehearsal_tags": 7,
+   "text_directions": 4,
+   "note_marks": 510,
+   "slur_tags": 130,
+   "slur_count": 65,
+   "accent": 78,
+   "tenuto": 179,
+   "staccato": 86,
+   "breath_mark": 29,
+   "down_bow": 7,
+   "up_bow": 1,
+   "tie_start": 760,
+   "tie_stop": 720
+  }
+ },
+ "metrics_before": {
+  "note_expression_reference": {
+   "statuses": {"PASS": 14, "WARN": 2, "FAIL": 4},
+   "rms_dB": {"orig": -14.2, "mock": -20.7},
+   "global_bands_diff_dB": {"low_30_150": -8.1, "lowmid_150_500": -3.4, "mid_500_2k": -7.3, "high_2_6k": -4.6, "air_6_11k": -6.5},
+   "loudness_corr": 0.948,
+   "onset_corr": 0.786,
+   "worst_window_mae_dB": 8.73,
+   "section_mock_diff_dB": {"Intro": -2.5, "A": -4.2, "B": -6.0, "C": -5.6, "D": -7.1, "E": -8.6, "Outro": -5.9}
+  },
+  "v12_baseline_expression": {
+   "statuses": {"PASS": 19, "WARN": 1, "FAIL": 0},
+   "rms_dB": {"orig": -14.2, "mock": -14.7},
+   "global_bands_diff_dB": {"low_30_150": -1.7, "lowmid_150_500": 1.0, "mid_500_2k": 0.5, "high_2_6k": -1.7, "air_6_11k": -1.1},
+   "loudness_corr": 0.950,
+   "mock_dyn_range_p95_p5_dB": 8.7,
+   "onset_corr": 0.796,
+   "worst_window_mae_dB": 2.81,
+   "stereo_corr_LR": 0.766,
+   "harmony_mean_cos_nonempty": 0.777,
+   "section_band_fail_count": 0,
+   "section_rms_fail_count": 0,
+   "section_mock_diff_dB": {"Intro": -1.2, "A": -0.8, "B": 0.5, "C": -0.4, "D": -0.1, "E": -1.0, "Outro": -0.8}
+  }
+ },
+ "metrics_after": {
+  "statuses": {"PASS": 19, "WARN": 1, "FAIL": 0},
+  "rms_dB": {"orig": -14.2, "mock": -14.7},
+  "global_bands_diff_dB": {"low_30_150": -1.6, "lowmid_150_500": 1.2, "mid_500_2k": 0.3, "high_2_6k": -1.5, "air_6_11k": -0.9},
+  "loudness_corr": 0.948,
+  "mock_dyn_range_p95_p5_dB": 9.6,
+  "onset_corr": 0.796,
+  "worst_window_mae_dB": 2.78,
+  "stereo_corr_LR": 0.765,
+  "harmony_mean_cos_nonempty": 0.777,
+  "melody": {"notes": 231, "top1_pct": 68.8, "doubled_same_midi_pct": 0.0, "empty_bars": 2, "leaps_ge9": 10, "max_leap": 12},
+  "weak_support_pct": 9.7,
+  "redundancy": "p90=12.0, P×G=0",
+  "section_band_fail_count": 0,
+  "section_rms_fail_count": 0,
+  "section_mock_diff_dB": {"Intro": -1.0, "A": -0.7, "B": 0.3, "C": -0.3, "D": -0.2, "E": -1.0, "Outro": -0.9},
+  "delta_vs_v12_baseline": {
+   "rms_dB": 0.0,
+   "global_bands_diff_dB": {"low_30_150": 0.1, "lowmid_150_500": 0.2, "mid_500_2k": -0.2, "high_2_6k": 0.2, "air_6_11k": 0.2},
+   "loudness_corr": -0.002,
+   "onset_corr": 0.0,
+   "worst_window_mae_dB": -0.03,
+   "stereo_corr_LR": -0.001,
+   "section_rms_mock_dB": {"Intro": 0.2, "A": 0.1, "B": -0.2, "C": 0.1, "D": -0.1, "E": 0.0, "Outro": -0.1}
+  },
+  "notation_notes_identical": true,
+  "note_events": 4352,
+  "expression_gate": "PASS",
+  "expression_gate_detail": "dynamics=42 marks={'dynamics_direction': 42, 'wedge': 18, 'articulations': 312, 'staccato': 86, 'accent': 78, 'tenuto': 179, 'slur': 130, 'pedal': 232, 'fermata': 0, 'tie_start': 760, 'tie_stop': 720}"
+ },
+ "gate_delta": {
+  "vs_v12_baseline": {
+   "exit_code": 0,
+   "blocking": [],
+   "contract": "PASS",
+   "regressions": 0,
+   "improvements": 0,
+   "new_fails": [],
+   "pre_existing_fails": [],
+   "changed": [
+    {"name": "最差 4 小节窗口频带 MAE ≤4 dB", "before": "2.81 dB (bars 4–7)", "after": "2.78 dB (bars 4–7)", "status": "PASS->PASS"},
+    {"name": "响度包络相关 ≥0.90", "before": 0.95, "after": 0.948, "status": "PASS->PASS"},
+    {"name": "立体声宽度（corr_LR 接近原曲 ±0.15）", "before": 0.766, "after": 0.765, "status": "WARN->WARN"}
+   ]
+  },
+  "vs_v11_baseline": {
+   "exit_code": 0,
+   "blocking": [],
+   "allow_baseline_fails": true,
+   "contract": "PASS",
+   "regressions": 0,
+   "improvements": [
+    {"name": "和声逐拍余弦（非空拍均值 ≥0.75）", "before": "WARN 0.701", "after": "PASS 0.777"},
+    {"name": "分段频带平衡（每段每带 |diff|≤3 dB）", "before": "FAIL 3 段不合格", "after": "PASS 0 段不合格"}
+   ],
+   "new_fails": [],
+   "pre_existing_fails": [],
+   "changed": 6
+  }
+ },
+ "playability": {
+  "issues_total": 14,
+  "by_severity": {"high": 1, "warn": 6, "info": 7},
+  "high": ["GUITAR-1: 25 notes MIDI 89-94 (bars 2-3,51-67) exceed 24-fret electric guitar E6=88; source guitar_high_air_accent_v12"],
+  "warn": [
+   "PIANO-1: 12/289 attack groups cannot fit two hands within an octave (11 >14 semitones; worst bar63 slot3 7 notes span41 min hand span19); 34 groups >=6 notes",
+   "STRINGS-1: 28 attack groups >=4 notes (8 >=5, 5 >=6; max 7 notes), max span 40; divisi text added from bar53",
+   "STRINGS-2: range 39-91 (Eb2-G6) on treble clef, 2 notes <40 and 16 >84",
+   "GUITAR-2: 30 attack groups >=4 notes (8 >=5, 1 >=6 at bar3 span52)",
+   "BANJO-1: 32 double stops, 10 span >12 (max 24 at bar17); 23 notes below open G3 (MIDI 55)",
+   "FLUTE-2: continuous runs up to 7.53 s (bars46-49) and 7.31 s (bars49-52); 5 runs >=6 s; 29 breath marks added"
+  ],
+  "pedal": {"piano_active_bars": 49, "pedal_bars": 49, "coverage_pct": 100.0, "pedal_changes": 67, "change_bars": 42, "piano_bars_with_harmony_change": 44}
+ },
+ "tests": [
+  {"name": "contracts.py validate layers/*_v12.json (strict)", "pass": true},
+  {"name": "compose_score.py --layers layers --version v12 --config configs/config_v12.json", "pass": true, "detail": "missing_targets=0, rehearsals=7, text_directions=4"},
+  {"name": "agents/expression/scripts/test_expression_extension.py", "pass": true, "detail": "13/13 PASS"},
+  {"name": "run_gates.py vs v12_audit baseline", "pass": true, "detail": "exit 0, PASS19/WARN1/FAIL0, 0 regressions, 0 new fails"},
+  {"name": "run_gates.py vs v11_audit baseline --allow-baseline-fails", "pass": true, "detail": "exit 0, 0 regressions, 2 improvements"},
+  {"name": "audit_score.py final", "pass": true, "detail": "expression gate PASS; notation note events identical (4352); 0 new FAIL"},
+  {"name": "MuseScore 4 mp3 + PDF render", "pass": true, "detail": "mp3 md5 8ea6b444eaf37457d4b9982f36a80db1; PDF 31 pages; no clipping"}
+ ],
+ "listening_cues": [
+  {"time": "0:39.19-0:49.52", "bars_0based": "15-19", "why": "Lead new crescendo f->ff into B, full-duration phrase slurs/accents/tenuto/breath; check swell and fewer Lead accents vs v9"},
+  {"time": "1:54.03-2:12.10", "bars_0based": "44-51", "why": "Strings D crescendo + Piano 48-51 crescendo into E; D high band +1.1 dB vs baseline (toward original); check not too early"},
+  {"time": "2:12.10-2:35.33", "bars_0based": "51-60", "why": "Strings existing 51-60 cresc/60-68 dim plus Guitar same-shape hairpin; Strings divisi text bar53; piano pedal changes at harmony; check balance/clarity"},
+  {"time": "2:43.71", "bars_0based": "63 slot3", "why": "Piano 7-note 41-semitone chord + Strings 4-7 note chords; check whether playback should be rolled/arpeggiated or notes reassigned"},
+  {"time": "2:55.97-3:03.71", "bars_0based": "68-71", "why": "Outro reset dynamics, no non-Lead accents added; check quiet ending and breath/tenuto"},
+  {"time": "0:05.63-0:09.52", "bars_0based": "2-3", "why": "Guitar high-air notes MIDI 93 / 7-note span-52 chord unplayable; check octave-down or reassignment"}
+ ],
+ "unresolved": [
+  "Guitar MIDI 89-94 notes (25, bars 2-3, 51-67) exceed 24-fret electric guitar range; requires note-layer change by Agent C/integrator (report only).",
+  "Piano 12 unplayable two-hand chord groups / 34 groups >=6 notes and Strings 28 groups >=4 notes / Guitar 30 groups >=4 / Banjo 10 double stops >12 semitones need arrangement decisions (divisi/arpeggio/split); only reported and divisi text added.",
+  "Per-section band diffs B lowmid +0.7, B mid -0.9, D high +1.1, Intro low +0.6 dB vs v12 baseline exceed strict ±0.3 dB per-section tolerance though all sections PASS and Intro/D magnitudes move toward original; global bands/section RMS/loudness/onset are within tolerance.",
+  "Do not rerun refresh_expression_v9style.py on v12 after merge; it would overwrite layers/expression_v12.json with v9-style marks.",
+  "MuseScore 4 CLI ignores <sound dynamics> values and uses dynamic symbol velocity tables; sound values are set to contract defaults for consistency with other renderers.",
+  "Lead phrase grouping now uses full layer durations (55 phrases / 48 slurs / 55 accents vs v9 54 / 74 accents); B/D Lead accents reduced, compensated by sparse non-Lead accents; requires listening confirmation."
+ ]
+}

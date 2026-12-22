@@ -1,0 +1,1344 @@
+{
+ "parts": {
+  "1 Lead Melody": {
+   "notes": 231,
+   "range_midi": [
+    60,
+    79
+   ],
+   "range_note": "C4–G5",
+   "max_attacks_per_slot": 1,
+   "max_sounding_per_slot": 1,
+   "slots_attack_ge4": 0,
+   "slots_attack_ge5": 0,
+   "slots_sounding_ge5": 0,
+   "max_attack_span_semitones": 0
+  },
+  "2 Strings": {
+   "notes": 350,
+   "range_midi": [
+    39,
+    91
+   ],
+   "range_note": "Eb2–G6",
+   "max_attacks_per_slot": 7,
+   "max_sounding_per_slot": 9,
+   "slots_attack_ge4": 28,
+   "slots_attack_ge5": 8,
+   "slots_sounding_ge5": 103,
+   "max_attack_span_semitones": 40
+  },
+  "3 Piano": {
+   "notes": 1082,
+   "range_midi": [
+    36,
+    79
+   ],
+   "range_note": "C2–G5",
+   "max_attacks_per_slot": 9,
+   "max_sounding_per_slot": 9,
+   "slots_attack_ge4": 108,
+   "slots_attack_ge5": 64,
+   "slots_sounding_ge5": 209,
+   "max_attack_span_semitones": 41
+  },
+  "4 Guitar": {
+   "notes": 561,
+   "range_midi": [
+    41,
+    94
+   ],
+   "range_note": "F2–Bb6",
+   "max_attacks_per_slot": 7,
+   "max_sounding_per_slot": 7,
+   "slots_attack_ge4": 30,
+   "slots_attack_ge5": 8,
+   "slots_sounding_ge5": 32,
+   "max_attack_span_semitones": 52
+  },
+  "5 Banjo Pluck": {
+   "notes": 152,
+   "range_midi": [
+    46,
+    79
+   ],
+   "range_note": "Bb2–G5",
+   "max_attacks_per_slot": 2,
+   "max_sounding_per_slot": 3,
+   "slots_attack_ge4": 0,
+   "slots_attack_ge5": 0,
+   "slots_sounding_ge5": 0,
+   "max_attack_span_semitones": 24
+  },
+  "6 Bass": {
+   "notes": 430,
+   "range_midi": [
+    28,
+    46
+   ],
+   "range_note": "E1–Bb2",
+   "max_attacks_per_slot": 1,
+   "max_sounding_per_slot": 1,
+   "slots_attack_ge4": 0,
+   "slots_attack_ge5": 0,
+   "slots_sounding_ge5": 0,
+   "max_attack_span_semitones": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "FLUTE-1",
+   "part": "1 Lead Melody",
+   "severity": "info",
+   "finding": "音域 MIDI 60–79（C4–G5），在长笛标准音域内；单声部。",
+   "evidence": "standard 60–96; range_ok=True"
+  },
+  {
+   "id": "FLUTE-2",
+   "part": "1 Lead Melody",
+   "severity": "warn",
+   "finding": "连续吹奏不断句最长 7.53 s（bars 46–49）；≥6 s 的连续段共 5 处，长笛需循环呼吸或气口。",
+   "evidence": [
+    "bars 46–49: 7.53s",
+    "bars 49–52: 7.31s",
+    "bars 24–25: 6.24s",
+    "bars 3–5: 6.02s",
+    "bars 61–64: 6.02s"
+   ]
+  },
+  {
+   "id": "FLUTE-3",
+   "part": "1 Lead Melody",
+   "severity": "info",
+   "finding": "≥9 半音大跳 10 处（最大 12 半音），已由 Agent B 记录；不影响长笛可演奏性但需听校。",
+   "evidence": [
+    {
+     "from_bar": 14,
+     "to_bar": 15,
+     "semitones": 10,
+     "from_midi": 60,
+     "to_midi": 70
+    },
+    {
+     "from_bar": 28,
+     "to_bar": 28,
+     "semitones": 12,
+     "from_midi": 60,
+     "to_midi": 72
+    },
+    {
+     "from_bar": 29,
+     "to_bar": 29,
+     "semitones": 12,
+     "from_midi": 79,
+     "to_midi": 67
+    },
+    {
+     "from_bar": 42,
+     "to_bar": 42,
+     "semitones": 12,
+     "from_midi": 72,
+     "to_midi": 60
+    },
+    {
+     "from_bar": 48,
+     "to_bar": 48,
+     "semitones": 10,
+     "from_midi": 72,
+     "to_midi": 62
+    },
+    {
+     "from_bar": 49,
+     "to_bar": 50,
+     "semitones": 9,
+     "from_midi": 65,
+     "to_midi": 74
+    },
+    {
+     "from_bar": 53,
+     "to_bar": 53,
+     "semitones": 12,
+     "from_midi": 62,
+     "to_midi": 74
+    },
+    {
+     "from_bar": 53,
+     "to_bar": 54,
+     "semitones": 12,
+     "from_midi": 74,
+     "to_midi": 62
+    },
+    {
+     "from_bar": 63,
+     "to_bar": 63,
+     "semitones": 9,
+     "from_midi": 74,
+     "to_midi": 65
+    },
+    {
+     "from_bar": 68,
+     "to_bar": 68,
+     "semitones": 12,
+     "from_midi": 79,
+     "to_midi": 67
+    }
+   ]
+  },
+  {
+   "id": "PIANO-1",
+   "part": "3 Piano",
+   "severity": "warn",
+   "finding": "289 个同时起音和弦组中，12 组无法用双手在八度内同时按下（最优分手下单手跨度仍 >12 半音；>14 半音 11 组），其中 34 组同时 ≥6 音。",
+   "evidence": [
+    "bar 63 slot 3: n=7 span=41 best_hand_span=19 midis=[38, 45, 50, 53, 60, 74, 79]",
+    "bar 68 slot 9: n=7 span=36 best_hand_span=17 midis=[43, 50, 55, 58, 62, 74, 79]",
+    "bar 59 slot 9: n=6 span=34 best_hand_span=17 midis=[43, 55, 60, 62, 65, 77]",
+    "bar 44 slot 7: n=4 span=33 best_hand_span=16 midis=[39, 46, 55, 72]",
+    "bar 48 slot 9: n=4 span=33 best_hand_span=16 midis=[41, 48, 57, 74]",
+    "bar 49 slot 3: n=4 span=33 best_hand_span=16 midis=[41, 48, 57, 74]",
+    "bar 49 slot 9: n=6 span=31 best_hand_span=15 midis=[41, 48, 57, 60, 67, 72]",
+    "bar 53 slot 1: n=6 span=31 best_hand_span=15 midis=[39, 51, 55, 58, 65, 70]",
+    "bar 45 slot 3: n=5 span=31 best_hand_span=15 midis=[39, 46, 55, 58, 70]",
+    "bar 51 slot 1: n=5 span=31 best_hand_span=15 midis=[41, 48, 57, 65, 72]",
+    "bar 51 slot 2: n=5 span=31 best_hand_span=15 midis=[41, 48, 57, 65, 72]",
+    "bar 56 slot 9: n=8 span=31 best_hand_span=14 midis=[36, 43, 48, 53, 55, 58, 60, 67]"
+   ]
+  },
+  {
+   "id": "PIANO-2",
+   "part": "3 Piano",
+   "severity": "info",
+   "finding": "建议：左手跨 24 半音以上的柱式和弦可由踏板延音 + 滚奏/琶音处理，或把最高音分给 Strings/Guitar；这些是织体重建产生的密集和弦，不改音，仅记谱提示。",
+   "evidence": "max sounding/slot=9"
+  },
+  {
+   "id": "STRINGS-1",
+   "part": "2 Strings",
+   "severity": "warn",
+   "finding": "E 段等出现 28 个 ≥4 音同时起音和弦（≥5 音 8，≥6 音 5，最大 span 40 半音），单独一件弦乐器不可演奏，必须 divisi 或拆成高低声部；已在谱面加 'divisi' 文字提示。",
+   "evidence": [
+    "bar 66 slot 9: n=7 span=31 midis=[53, 57, 60, 67, 72, 77, 84]",
+    "bar 66 slot 0: n=7 span=26 midis=[41, 46, 50, 53, 58, 62, 67]",
+    "bar 67 slot 0: n=7 span=24 midis=[41, 45, 48, 53, 57, 60, 65]",
+    "bar 65 slot 9: n=6 span=29 midis=[53, 58, 62, 65, 77, 82]",
+    "bar 62 slot 0: n=6 span=28 midis=[39, 48, 51, 55, 58, 67]",
+    "bar 64 slot 3: n=5 span=36 midis=[48, 55, 60, 79, 84]",
+    "bar 59 slot 3: n=5 span=29 midis=[53, 60, 62, 69, 82]",
+    "bar 66 slot 8: n=5 span=17 midis=[53, 58, 62, 69, 70]",
+    "bar 53 slot 0: n=4 span=40 midis=[39, 43, 46, 79]",
+    "bar 55 slot 0: n=4 span=36 midis=[41, 45, 50, 77]"
+   ]
+  },
+  {
+   "id": "STRINGS-2",
+   "part": "2 Strings",
+   "severity": "warn",
+   "finding": "音域 MIDI 39–91（约 4.3 个八度，高音到 G6、低音到 D#2），单一高音谱号记谱需要大量下加线；低音 <40 的 2 个音建议另设低音谱表，或把小提琴/大提琴声部拆分。",
+   "evidence": "below40=2 above84=16"
+  },
+  {
+   "id": "GUITAR-1",
+   "part": "4 Guitar",
+   "severity": "high",
+   "finding": "有 25 个音在 MIDI 89–94（A5#–A#6，超 24 品电吉他最高 E6=88），来自 source=guitar_high_air_accent_v12，分布于 bars [2, 3, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67]。建议降八度到 77–82 或改由 Strings/Flute 泛音承担（需 Agent C/集成者改音符，本层只报告）。",
+   "evidence": "count=25; midi>88; sources={'guitar_high_air_accent_v12': 25}"
+  },
+  {
+   "id": "GUITAR-2",
+   "part": "4 Guitar",
+   "severity": "warn",
+   "finding": "30 个 ≥4 音同时起音组（≥5 音 8，≥6 音 1，最大 span 52 半音）；电吉他实际为 6 弦/4 指，大跨度多音组需扫弦/分指或删减内声部。",
+   "evidence": [
+    "bar 3 slot 6: n=7 span=52 midis=[41, 43, 45, 55, 62, 67, 93]",
+    "bar 18 slot 8: n=5 span=41 midis=[41, 48, 58, 70, 82]",
+    "bar 18 slot 5: n=5 span=38 midis=[41, 48, 60, 67, 79]",
+    "bar 18 slot 9: n=5 span=32 midis=[45, 55, 57, 62, 77]",
+    "bar 18 slot 7: n=5 span=31 midis=[48, 53, 60, 67, 79]",
+    "bar 0 slot 9: n=5 span=20 midis=[43, 48, 51, 55, 63]",
+    "bar 29 slot 9: n=5 span=20 midis=[45, 50, 57, 58, 65]",
+    "bar 3 slot 9: n=5 span=19 midis=[43, 46, 50, 55, 62]"
+   ]
+  },
+  {
+   "id": "BANJO-1",
+   "part": "5 Banjo Pluck",
+   "severity": "warn",
+   "finding": "32 处双音，其中 10 处跨度 >12 半音（最大 24 半音，bar 17），5 弦班卓琴无法同时按出；建议改琶音/滚奏或拆声部。",
+   "evidence": [
+    "bar 17 slot 3: span=24 midis=[50, 74]",
+    "bar 17 slot 6: span=24 midis=[55, 79]",
+    "bar 17 slot 7: span=24 midis=[53, 77]",
+    "bar 13 slot 6: span=19 midis=[55, 74]",
+    "bar 15 slot 1: span=19 midis=[53, 72]",
+    "bar 16 slot 1: span=19 midis=[53, 72]",
+    "bar 15 slot 0: span=16 midis=[58, 74]",
+    "bar 16 slot 0: span=16 midis=[58, 74]"
+   ]
+  },
+  {
+   "id": "BANJO-2",
+   "part": "5 Banjo Pluck",
+   "severity": "info",
+   "finding": "有 23 个音低于标准 5 弦班卓空弦 G3（MIDI 55），最低 MIDI 46；需 drop-C/低音定弦或降八度演奏，分布在 bars [9, 13, 15, 16, 17, 18, 37, 39, 40, 41, 42, 43]。",
+   "evidence": "below55=23"
+  },
+  {
+   "id": "BASS-1",
+   "part": "6 Bass",
+   "severity": "info",
+   "finding": "音域 MIDI 28–46（E1–A#2），4 弦电贝斯可演奏；单声部。",
+   "evidence": "standard E1(28)–G2(43)+ up to Bb2(46) on G string"
+  },
+  {
+   "id": "DRUMS-1",
+   "part": "7 Drums",
+   "severity": "info",
+   "finding": "单槽最多 4 键、无 ≥5 键槽；GM 键均在常规鼓组。已在鼓谱 bar 0 加鼓组图例（words），并在全谱加段落排练号。",
+   "evidence": "keys=[36, 38, 41, 42, 43, 45, 46, 49, 51, 54]"
+  },
+  {
+   "id": "PEDAL-1",
+   "part": "3 Piano",
+   "severity": "info",
+   "finding": "钢琴活跃 49 小节，踏板覆盖 100.0%（每小节 start/stop），并在 44 个含和声变化的小节内加 67 处换踏板（stop+start）。",
+   "evidence": "harmony_change_bars=44, change_points=67"
+  }
+ ],
+ "pedal": {
+  "piano_active_bars": 49,
+  "pedal_bars": 49,
+  "pedal_coverage_pct": 100.0,
+  "pedal_change_points": 67,
+  "piano_bars_with_harmony_change": 44,
+  "bars_missing_pedal": []
+ },
+ "rehearsals_text": {
+  "rehearsals": [
+   {
+    "bar": 0,
+    "label": "Intro",
+    "parts": [
+     "1 Lead Melody"
+    ]
+   },
+   {
+    "bar": 5,
+    "label": "A",
+    "parts": [
+     "1 Lead Melody"
+    ]
+   },
+   {
+    "bar": 19,
+    "label": "B",
+    "parts": [
+     "1 Lead Melody"
+    ]
+   },
+   {
+    "bar": 35,
+    "label": "C",
+    "parts": [
+     "1 Lead Melody"
+    ]
+   },
+   {
+    "bar": 44,
+    "label": "D",
+    "parts": [
+     "1 Lead Melody"
+    ]
+   },
+   {
+    "bar": 51,
+    "label": "E",
+    "parts": [
+     "1 Lead Melody"
+    ]
+   },
+   {
+    "bar": 68,
+    "label": "Outro",
+    "parts": [
+     "1 Lead Melody"
+    ]
+   }
+  ],
+  "text_directions": [
+   {
+    "part": "7 Drums",
+    "bar": 0,
+    "text": "Drum kit: 36 Bass Drum 1 | 38 Acoustic Snare | 41 Low Floor Tom | 42 Closed Hi-Hat | 43 High Floor Tom",
+    "placement": "below",
+    "font_size": 7,
+    "default_y": -45
+   },
+   {
+    "part": "7 Drums",
+    "bar": 0,
+    "text": "Drum kit: 45 Low Tom | 46 Open Hi-Hat | 49 Crash Cymbal 1 | 51 Ride Cymbal 1 | 54 Tambourine",
+    "placement": "below",
+    "font_size": 7,
+    "default_y": -62
+   },
+   {
+    "part": "2 Strings",
+    "bar": 53,
+    "text": "divisi (a2/a3: chords of 3-7 notes)",
+    "placement": "above",
+    "font_size": 8
+   },
+   {
+    "part": "3 Piano",
+    "bar": 0,
+    "text": "Pedal: change at harmony",
+    "placement": "below",
+    "font_size": 8
+   }
+  ]
+ },
+ "flute": {
+  "range_midi": [
+   60,
+   79
+  ],
+  "standard_range_midi": [
+   60,
+   96
+  ],
+  "practical_comfort": [
+   60,
+   91
+  ],
+  "range_ok": true,
+  "monophonic": true,
+  "continuous_runs": 70,
+  "longest_runs": [
+   {
+    "total_slots": 35,
+    "seconds": 7.53,
+    "bar_start": 46,
+    "bar_end": 49,
+    "notes": 8
+   },
+   {
+    "total_slots": 34,
+    "seconds": 7.31,
+    "bar_start": 49,
+    "bar_end": 52,
+    "notes": 14
+   },
+   {
+    "total_slots": 29,
+    "seconds": 6.24,
+    "bar_start": 24,
+    "bar_end": 25,
+    "notes": 6
+   },
+   {
+    "total_slots": 28,
+    "seconds": 6.02,
+    "bar_start": 3,
+    "bar_end": 5,
+    "notes": 5
+   },
+   {
+    "total_slots": 28,
+    "seconds": 6.02,
+    "bar_start": 61,
+    "bar_end": 64,
+    "notes": 12
+   },
+   {
+    "total_slots": 27,
+    "seconds": 5.81,
+    "bar_start": 15,
+    "bar_end": 17,
+    "notes": 8
+   },
+   {
+    "total_slots": 26,
+    "seconds": 5.59,
+    "bar_start": 30,
+    "bar_end": 32,
+    "notes": 7
+   },
+   {
+    "total_slots": 24,
+    "seconds": 5.16,
+    "bar_start": 6,
+    "bar_end": 8,
+    "notes": 4
+   }
+  ],
+  "runs_over_6s": [
+   {
+    "total_slots": 35,
+    "seconds": 7.53,
+    "bar_start": 46,
+    "bar_end": 49,
+    "notes": 8
+   },
+   {
+    "total_slots": 34,
+    "seconds": 7.31,
+    "bar_start": 49,
+    "bar_end": 52,
+    "notes": 14
+   },
+   {
+    "total_slots": 29,
+    "seconds": 6.24,
+    "bar_start": 24,
+    "bar_end": 25,
+    "notes": 6
+   },
+   {
+    "total_slots": 28,
+    "seconds": 6.02,
+    "bar_start": 3,
+    "bar_end": 5,
+    "notes": 5
+   },
+   {
+    "total_slots": 28,
+    "seconds": 6.02,
+    "bar_start": 61,
+    "bar_end": 64,
+    "notes": 12
+   }
+  ],
+  "leaps_ge9": [
+   {
+    "from_bar": 14,
+    "to_bar": 15,
+    "semitones": 10,
+    "from_midi": 60,
+    "to_midi": 70
+   },
+   {
+    "from_bar": 28,
+    "to_bar": 28,
+    "semitones": 12,
+    "from_midi": 60,
+    "to_midi": 72
+   },
+   {
+    "from_bar": 29,
+    "to_bar": 29,
+    "semitones": 12,
+    "from_midi": 79,
+    "to_midi": 67
+   },
+   {
+    "from_bar": 42,
+    "to_bar": 42,
+    "semitones": 12,
+    "from_midi": 72,
+    "to_midi": 60
+   },
+   {
+    "from_bar": 48,
+    "to_bar": 48,
+    "semitones": 10,
+    "from_midi": 72,
+    "to_midi": 62
+   },
+   {
+    "from_bar": 49,
+    "to_bar": 50,
+    "semitones": 9,
+    "from_midi": 65,
+    "to_midi": 74
+   },
+   {
+    "from_bar": 53,
+    "to_bar": 53,
+    "semitones": 12,
+    "from_midi": 62,
+    "to_midi": 74
+   },
+   {
+    "from_bar": 53,
+    "to_bar": 54,
+    "semitones": 12,
+    "from_midi": 74,
+    "to_midi": 62
+   },
+   {
+    "from_bar": 63,
+    "to_bar": 63,
+    "semitones": 9,
+    "from_midi": 74,
+    "to_midi": 65
+   },
+   {
+    "from_bar": 68,
+    "to_bar": 68,
+    "semitones": 12,
+    "from_midi": 79,
+    "to_midi": 67
+   }
+  ],
+  "empty_bars": [
+   70,
+   71
+  ]
+ },
+ "piano": {
+  "range_midi": [
+   36,
+   79
+  ],
+  "attack_groups_ge2": 289,
+  "groups_infeasible_2hands_gt12": 12,
+  "groups_infeasible_gt14": 11,
+  "groups_ge6_notes": 34,
+  "worst_chords": [
+   {
+    "bar": 63,
+    "slot": 3,
+    "notes": 7,
+    "midis": [
+     38,
+     45,
+     50,
+     53,
+     60,
+     74,
+     79
+    ],
+    "span": 41,
+    "min_2hand_max_span": 19,
+    "left": [
+     38,
+     45,
+     50,
+     53
+    ],
+    "right": [
+     60,
+     74,
+     79
+    ]
+   },
+   {
+    "bar": 68,
+    "slot": 9,
+    "notes": 7,
+    "midis": [
+     43,
+     50,
+     55,
+     58,
+     62,
+     74,
+     79
+    ],
+    "span": 36,
+    "min_2hand_max_span": 17,
+    "left": [
+     43,
+     50,
+     55,
+     58
+    ],
+    "right": [
+     62,
+     74,
+     79
+    ]
+   },
+   {
+    "bar": 59,
+    "slot": 9,
+    "notes": 6,
+    "midis": [
+     43,
+     55,
+     60,
+     62,
+     65,
+     77
+    ],
+    "span": 34,
+    "min_2hand_max_span": 17,
+    "left": [
+     43,
+     55
+    ],
+    "right": [
+     60,
+     62,
+     65,
+     77
+    ]
+   },
+   {
+    "bar": 44,
+    "slot": 7,
+    "notes": 4,
+    "midis": [
+     39,
+     46,
+     55,
+     72
+    ],
+    "span": 33,
+    "min_2hand_max_span": 16,
+    "left": [
+     39,
+     46,
+     55
+    ],
+    "right": [
+     72
+    ]
+   },
+   {
+    "bar": 48,
+    "slot": 9,
+    "notes": 4,
+    "midis": [
+     41,
+     48,
+     57,
+     74
+    ],
+    "span": 33,
+    "min_2hand_max_span": 16,
+    "left": [
+     41,
+     48,
+     57
+    ],
+    "right": [
+     74
+    ]
+   },
+   {
+    "bar": 49,
+    "slot": 3,
+    "notes": 4,
+    "midis": [
+     41,
+     48,
+     57,
+     74
+    ],
+    "span": 33,
+    "min_2hand_max_span": 16,
+    "left": [
+     41,
+     48,
+     57
+    ],
+    "right": [
+     74
+    ]
+   },
+   {
+    "bar": 49,
+    "slot": 9,
+    "notes": 6,
+    "midis": [
+     41,
+     48,
+     57,
+     60,
+     67,
+     72
+    ],
+    "span": 31,
+    "min_2hand_max_span": 15,
+    "left": [
+     41,
+     48
+    ],
+    "right": [
+     57,
+     60,
+     67,
+     72
+    ]
+   },
+   {
+    "bar": 53,
+    "slot": 1,
+    "notes": 6,
+    "midis": [
+     39,
+     51,
+     55,
+     58,
+     65,
+     70
+    ],
+    "span": 31,
+    "min_2hand_max_span": 15,
+    "left": [
+     39,
+     51
+    ],
+    "right": [
+     55,
+     58,
+     65,
+     70
+    ]
+   },
+   {
+    "bar": 45,
+    "slot": 3,
+    "notes": 5,
+    "midis": [
+     39,
+     46,
+     55,
+     58,
+     70
+    ],
+    "span": 31,
+    "min_2hand_max_span": 15,
+    "left": [
+     39,
+     46
+    ],
+    "right": [
+     55,
+     58,
+     70
+    ]
+   },
+   {
+    "bar": 51,
+    "slot": 1,
+    "notes": 5,
+    "midis": [
+     41,
+     48,
+     57,
+     65,
+     72
+    ],
+    "span": 31,
+    "min_2hand_max_span": 15,
+    "left": [
+     41,
+     48
+    ],
+    "right": [
+     57,
+     65,
+     72
+    ]
+   },
+   {
+    "bar": 51,
+    "slot": 2,
+    "notes": 5,
+    "midis": [
+     41,
+     48,
+     57,
+     65,
+     72
+    ],
+    "span": 31,
+    "min_2hand_max_span": 15,
+    "left": [
+     41,
+     48
+    ],
+    "right": [
+     57,
+     65,
+     72
+    ]
+   },
+   {
+    "bar": 56,
+    "slot": 9,
+    "notes": 8,
+    "midis": [
+     36,
+     43,
+     48,
+     53,
+     55,
+     58,
+     60,
+     67
+    ],
+    "span": 31,
+    "min_2hand_max_span": 14,
+    "left": [
+     36,
+     43,
+     48
+    ],
+    "right": [
+     53,
+     55,
+     58,
+     60,
+     67
+    ]
+   }
+  ],
+  "sounding_max": 9
+ },
+ "strings": {
+  "range_midi": [
+   39,
+   91
+  ],
+  "groups_ge4_attacks": 28,
+  "groups_ge5_attacks": 8,
+  "groups_ge6_attacks": 5,
+  "max_sounding_per_slot": 9,
+  "notes_below_40": 2,
+  "notes_above_84": 16,
+  "divisi_bars": [
+   53,
+   55,
+   56,
+   57,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68
+  ],
+  "worst_groups": [
+   {
+    "bar": 66,
+    "slot": 9,
+    "notes": 7,
+    "span": 31,
+    "midis": [
+     53,
+     57,
+     60,
+     67,
+     72,
+     77,
+     84
+    ]
+   },
+   {
+    "bar": 66,
+    "slot": 0,
+    "notes": 7,
+    "span": 26,
+    "midis": [
+     41,
+     46,
+     50,
+     53,
+     58,
+     62,
+     67
+    ]
+   },
+   {
+    "bar": 67,
+    "slot": 0,
+    "notes": 7,
+    "span": 24,
+    "midis": [
+     41,
+     45,
+     48,
+     53,
+     57,
+     60,
+     65
+    ]
+   },
+   {
+    "bar": 65,
+    "slot": 9,
+    "notes": 6,
+    "span": 29,
+    "midis": [
+     53,
+     58,
+     62,
+     65,
+     77,
+     82
+    ]
+   },
+   {
+    "bar": 62,
+    "slot": 0,
+    "notes": 6,
+    "span": 28,
+    "midis": [
+     39,
+     48,
+     51,
+     55,
+     58,
+     67
+    ]
+   },
+   {
+    "bar": 64,
+    "slot": 3,
+    "notes": 5,
+    "span": 36,
+    "midis": [
+     48,
+     55,
+     60,
+     79,
+     84
+    ]
+   },
+   {
+    "bar": 59,
+    "slot": 3,
+    "notes": 5,
+    "span": 29,
+    "midis": [
+     53,
+     60,
+     62,
+     69,
+     82
+    ]
+   },
+   {
+    "bar": 66,
+    "slot": 8,
+    "notes": 5,
+    "span": 17,
+    "midis": [
+     53,
+     58,
+     62,
+     69,
+     70
+    ]
+   },
+   {
+    "bar": 53,
+    "slot": 0,
+    "notes": 4,
+    "span": 40,
+    "midis": [
+     39,
+     43,
+     46,
+     79
+    ]
+   },
+   {
+    "bar": 55,
+    "slot": 0,
+    "notes": 4,
+    "span": 36,
+    "midis": [
+     41,
+     45,
+     50,
+     77
+    ]
+   }
+  ]
+ },
+ "guitar": {
+  "range_midi": [
+   41,
+   94
+  ],
+  "notes_above_midi88": 25,
+  "high_note_bars": [
+   2,
+   3,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67
+  ],
+  "high_note_range": [
+   89,
+   94
+  ],
+  "high_note_sources": {
+   "guitar_high_air_accent_v12": 25
+  },
+  "groups_ge4_attacks": 30,
+  "groups_ge5_attacks": 8,
+  "groups_ge6_attacks": 1,
+  "worst_groups": [
+   {
+    "bar": 3,
+    "slot": 6,
+    "notes": 7,
+    "span": 52,
+    "midis": [
+     41,
+     43,
+     45,
+     55,
+     62,
+     67,
+     93
+    ]
+   },
+   {
+    "bar": 18,
+    "slot": 8,
+    "notes": 5,
+    "span": 41,
+    "midis": [
+     41,
+     48,
+     58,
+     70,
+     82
+    ]
+   },
+   {
+    "bar": 18,
+    "slot": 5,
+    "notes": 5,
+    "span": 38,
+    "midis": [
+     41,
+     48,
+     60,
+     67,
+     79
+    ]
+   },
+   {
+    "bar": 18,
+    "slot": 9,
+    "notes": 5,
+    "span": 32,
+    "midis": [
+     45,
+     55,
+     57,
+     62,
+     77
+    ]
+   },
+   {
+    "bar": 18,
+    "slot": 7,
+    "notes": 5,
+    "span": 31,
+    "midis": [
+     48,
+     53,
+     60,
+     67,
+     79
+    ]
+   },
+   {
+    "bar": 0,
+    "slot": 9,
+    "notes": 5,
+    "span": 20,
+    "midis": [
+     43,
+     48,
+     51,
+     55,
+     63
+    ]
+   },
+   {
+    "bar": 29,
+    "slot": 9,
+    "notes": 5,
+    "span": 20,
+    "midis": [
+     45,
+     50,
+     57,
+     58,
+     65
+    ]
+   },
+   {
+    "bar": 3,
+    "slot": 9,
+    "notes": 5,
+    "span": 19,
+    "midis": [
+     43,
+     46,
+     50,
+     55,
+     62
+    ]
+   }
+  ]
+ },
+ "banjo": {
+  "range_midi": [
+   46,
+   79
+  ],
+  "double_stops": 32,
+  "double_stops_span_gt12": 10,
+  "notes_below_55_openG": 23,
+  "low_note_bars": [
+   9,
+   13,
+   15,
+   16,
+   17,
+   18,
+   37,
+   39,
+   40,
+   41,
+   42,
+   43
+  ],
+  "worst_double_stops": [
+   {
+    "bar": 17,
+    "slot": 3,
+    "notes": 2,
+    "span": 24,
+    "midis": [
+     50,
+     74
+    ]
+   },
+   {
+    "bar": 17,
+    "slot": 6,
+    "notes": 2,
+    "span": 24,
+    "midis": [
+     55,
+     79
+    ]
+   },
+   {
+    "bar": 17,
+    "slot": 7,
+    "notes": 2,
+    "span": 24,
+    "midis": [
+     53,
+     77
+    ]
+   },
+   {
+    "bar": 13,
+    "slot": 6,
+    "notes": 2,
+    "span": 19,
+    "midis": [
+     55,
+     74
+    ]
+   },
+   {
+    "bar": 15,
+    "slot": 1,
+    "notes": 2,
+    "span": 19,
+    "midis": [
+     53,
+     72
+    ]
+   },
+   {
+    "bar": 16,
+    "slot": 1,
+    "notes": 2,
+    "span": 19,
+    "midis": [
+     53,
+     72
+    ]
+   },
+   {
+    "bar": 15,
+    "slot": 0,
+    "notes": 2,
+    "span": 16,
+    "midis": [
+     58,
+     74
+    ]
+   },
+   {
+    "bar": 16,
+    "slot": 0,
+    "notes": 2,
+    "span": 16,
+    "midis": [
+     58,
+     74
+    ]
+   }
+  ]
+ },
+ "bass": {
+  "range_midi": [
+   28,
+   46
+  ],
+  "standard_4string_range_midi": [
+   28,
+   46
+  ],
+  "polyphony_max": 1
+ },
+ "drums": {
+  "hits": 1186,
+  "distinct_keys": [
+   36,
+   38,
+   41,
+   42,
+   43,
+   45,
+   46,
+   49,
+   51,
+   54
+  ],
+  "max_keys_per_slot": 4,
+  "slots_ge5": 0
+ },
+ "summary": {
+  "n_issues": 14,
+  "by_severity": {
+   "info": 7,
+   "warn": 6,
+   "high": 1
+  }
+ }
+}

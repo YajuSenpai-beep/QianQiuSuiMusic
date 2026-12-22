@@ -1,0 +1,60 @@
+{
+ "dynamics_total": 42,
+ "dynamics_by_part": {
+  "1 Lead Melody": 6,
+  "2 Strings": 6,
+  "3 Piano": 6,
+  "4 Guitar": 6,
+  "5 Banjo Pluck": 4,
+  "6 Bass": 7,
+  "7 Drums": 7
+ },
+ "directives_total": 250,
+ "directives_by_kind": {
+  "wedge": 18,
+  "pedal": 232
+ },
+ "wedges": 9,
+ "pedal_marks": 232,
+ "piano_pedal_bars": 49,
+ "pedal_changes": 67,
+ "pedal_change_bars": 42,
+ "note_marks_total": 510,
+ "note_marks_by_part": {
+  "1 Lead Melody": 306,
+  "2 Strings": 57,
+  "3 Piano": 32,
+  "4 Guitar": 64,
+  "5 Banjo Pluck": 17,
+  "6 Bass": 34
+ },
+ "note_marks_by_kind": {
+  "slur": 130,
+  "accent": 78,
+  "tenuto": 179,
+  "breath-mark": 29,
+  "staccato": 86,
+  "down-bow": 7,
+  "up-bow": 1
+ },
+ "lead_phrases": 55,
+ "lead_slurs": 48,
+ "lead_breath_marks": 29,
+ "lead_staccato": 24,
+ "strings_slurs": 7,
+ "strings_down_bow": 7,
+ "strings_up_bow": 1,
+ "strings_accents": 2,
+ "strings_tenuto": 28,
+ "strings_staccato": 5,
+ "piano_slurs": 10,
+ "piano_accents": 3,
+ "piano_tenuto": 9,
+ "guitar_accents": 5,
+ "guitar_staccato": 40,
+ "guitar_tenuto": 19,
+ "banjo_accents": 0,
+ "banjo_staccato": 17,
+ "bass_accents": 13,
+ "bass_tenuto": 21
+}

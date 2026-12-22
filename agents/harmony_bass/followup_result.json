@@ -2,7 +2,7 @@
  "role": "Agent A (facts + harmony/bass) — follow-up",
  "branch": "agent/harmony-bass",
  "base_integration_commit": "363d72b",
- "commit": "PENDING_CONTENT_COMMIT",
+ "commit": "c9d9fcc",
  "recommendation": "Use layers/harmony_bass_v12_supported.json as v12 default: restores Bass F1 .5564 / chord root .9219 / 0 pitch changes to v11, 0 FAIL, weak unchanged; harmony .728 (WARN). Use layers/harmony_bass_v12_balanced.json only if the integration gate must keep harmony >=0.75 PASS (harmony .751 PASS, Bass F1 .4604, root .8906, bass weak 10.7% from 18 listed weak-dominant changes). Do not keep current aggressive harmony_bass_v12.json (Bass F1 .1486, root .6875, 170/277 beats bass pc != chord root).",
  "changed_files": [
   "10_总谱工程/scripts/flow/harmony_bass.py",
@@ -477,5 +477,6 @@
   ],
   "report": "agents/harmony_bass/report.md (§9)",
   "tests": "agents/harmony_bass/test_harmony_bass.py"
- }
+ },
+ "commit_note": "content commit c9d9fcc; metadata-only follow-up commit records hash here"
 }

@@ -447,5 +447,6 @@
  "followup_layers": [
   "layers/harmony_bass_v12_supported.json",
   "layers/harmony_bass_v12_balanced.json"
- ]
+ ],
+ "followup_commit": "c9d9fcc"
 }
